@@ -1,0 +1,280 @@
+const STORAGE_KEY = "sastrasvam_mastery_v1";
+
+let allDhatus = [];
+let filteredDhatus = [];
+let currentIndex = 0;
+let isFlipped = false;
+let currentMode = "flashcard";
+let mastery = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+let currentMcqItem = null;
+
+const el = (id) => document.getElementById(id);
+
+function shuffle(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+async function init() {
+  try {
+    const res = await fetch("data/dhatus.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    allDhatus = await res.json();
+  } catch (err) {
+    console.error("Failed to load data/dhatus.json:", err);
+    el("front-dhatu").textContent = "Run via local server";
+    return;
+  }
+
+  populateBatchFilter();
+  bindEvents();
+  applyFilters();
+  updateMasterySummary();
+}
+
+function populateBatchFilter() {
+  const batches = [...new Set(allDhatus.map((d) => d.batch))].sort((a, b) => a - b);
+  const select = el("filter-batch");
+  batches.forEach((b) => {
+    const opt = document.createElement("option");
+    opt.value = b;
+    opt.textContent = `Batch ${b}`;
+    select.appendChild(opt);
+  });
+}
+
+function applyFilters() {
+  const batch = el("filter-batch").value;
+  const gana = el("filter-gana").value;
+  const pada = el("filter-pada").value;
+
+  filteredDhatus = allDhatus.filter((d) => {
+    if (batch !== "all" && String(d.batch) !== batch) return false;
+    if (gana !== "all" && String(d.gana) !== gana) return false;
+    if (pada !== "all" && d.pada !== pada) return false;
+    return true;
+  });
+
+  currentIndex = 0;
+  isFlipped = false;
+  renderCurrentView();
+}
+
+function renderCurrentView() {
+  if (currentMode === "flashcard") renderFlashcard();
+  if (currentMode === "mcq") renderMcq();
+  if (currentMode === "browse") renderBrowse();
+}
+
+function formatMeta(d) {
+  const parts = [`${d.gana}${d.pada}`, d.it_status, d.karma];
+  if (d.subgroup) parts.push(d.subgroup);
+  return parts.join(" · ");
+}
+
+function renderFlashcard() {
+  const badge = el("card-status-badge");
+
+  if (!filteredDhatus.length) {
+    el("card-counter").textContent = "0 / 0";
+    badge.textContent = "—";
+    badge.className = "status-badge";
+    el("front-dhatu").textContent = "No matching dhātus";
+    el("front-meta").textContent = "";
+    el("front-meta").classList.add("hidden");
+    el("card-front").classList.remove("hidden");
+    el("card-back").classList.add("hidden");
+    return;
+  }
+
+  const d = filteredDhatus[currentIndex];
+  const state = mastery[d.id] || "new";
+
+  el("card-counter").textContent = `${currentIndex + 1} / ${filteredDhatus.length}`;
+  badge.textContent = state === "mastered" ? "Mastered" : state === "learning" ? "Learning" : "New";
+  badge.className = `status-badge ${state}`;
+
+  el("front-dhatu").textContent = d.dhatu;
+  el("front-meta").textContent = formatMeta(d);
+  el("front-meta").classList.toggle("hidden", !el("toggle-meta").checked);
+
+  el("back-dhatu").textContent = d.dhatu;
+  el("back-meta").textContent = formatMeta(d);
+  el("back-core").innerHTML = `<span class="sa">${d.artha_sa}</span> — ${d.artha_en} — <span class="sa">${d.lat_3sg}</span>`;
+
+  el("back-examples").innerHTML = (d.examples || [])
+    .map(
+      (ex) => `
+      <div class="example-item">
+        <div class="example-quote">${ex.quote_html}</div>
+        <div class="example-source">${ex.source}</div>
+        <div class="example-trans">${ex.translation}</div>
+      </div>`
+    )
+    .join("");
+
+  el("back-words").innerHTML = (d.derived_words || [])
+    .map((w) => `<div class="word-pill"><strong>${w.word}</strong> <span>(${w.meaning})</span></div>`)
+    .join("");
+
+  el("card-front").classList.toggle("hidden", isFlipped);
+  el("card-back").classList.toggle("hidden", !isFlipped);
+}
+
+function flipCard() {
+  if (!filteredDhatus.length) return;
+  if (window.getSelection && window.getSelection().toString().trim().length > 0) return;
+  isFlipped = !isFlipped;
+  el("card-front").classList.toggle("hidden", isFlipped);
+  el("card-back").classList.toggle("hidden", !isFlipped);
+}
+
+function rateCard(status) {
+  if (!filteredDhatus.length) return;
+  const d = filteredDhatus[currentIndex];
+  mastery[d.id] = status;
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(mastery));
+  updateMasterySummary();
+  nextCard();
+}
+
+function nextCard() {
+  if (!filteredDhatus.length) return;
+  currentIndex = (currentIndex + 1) % filteredDhatus.length;
+  isFlipped = false;
+  renderFlashcard();
+}
+
+function prevCard() {
+  if (!filteredDhatus.length) return;
+  currentIndex = (currentIndex - 1 + filteredDhatus.length) % filteredDhatus.length;
+  isFlipped = false;
+  renderFlashcard();
+}
+
+function updateMasterySummary() {
+  const count = allDhatus.filter((d) => mastery[d.id] === "mastered").length;
+  el("mastery-summary").textContent = `${count} / ${allDhatus.length} Mastered`;
+}
+
+/* MCQ Mode with Fixed Homophone / Same-Gaṇa Distractor Prioritization */
+function renderMcq() {
+  if (filteredDhatus.length < 2) {
+    el("mcq-dhatu").textContent = "Need ≥ 2 dhātus";
+    el("mcq-meta").textContent = "";
+    el("mcq-options").innerHTML = "";
+    el("mcq-feedback").textContent = "";
+    el("btn-mcq-next").classList.add("hidden");
+    return;
+  }
+
+  currentMcqItem = filteredDhatus[Math.floor(Math.random() * filteredDhatus.length)];
+  el("mcq-dhatu").textContent = currentMcqItem.dhatu;
+  el("mcq-meta").textContent = formatMeta(currentMcqItem);
+  el("mcq-feedback").textContent = "";
+  el("btn-mcq-next").classList.add("hidden");
+
+  const others = allDhatus.filter((d) => d.id !== currentMcqItem.id);
+  const traps = shuffle(others.filter((d) => d.dhatu === currentMcqItem.dhatu || d.gana === currentMcqItem.gana));
+  const trapIds = new Set(traps.map((d) => d.id));
+  const nonTraps = shuffle(others.filter((d) => !trapIds.has(d.id)));
+  const distractors = [...traps, ...nonTraps].slice(0, 3);
+  const options = shuffle([currentMcqItem, ...distractors]);
+
+  el("mcq-options").innerHTML = options
+    .map(
+      (opt) => `
+      <button class="mcq-opt" data-id="${opt.id}">
+        <span class="sa">${opt.lat_3sg}</span> — ${opt.artha_en} (<span class="sa">${opt.artha_sa}</span>)
+      </button>`
+    )
+    .join("");
+
+  document.querySelectorAll(".mcq-opt").forEach((btn) => {
+    btn.addEventListener("click", () => handleMcqAnswer(btn));
+  });
+}
+
+function handleMcqAnswer(selectedBtn) {
+  const chosenId = selectedBtn.dataset.id;
+  const isCorrect = chosenId === currentMcqItem.id;
+
+  document.querySelectorAll(".mcq-opt").forEach((btn) => {
+    btn.disabled = true;
+    if (btn.dataset.id === currentMcqItem.id) btn.classList.add("correct");
+    else if (btn === selectedBtn && !isCorrect) btn.classList.add("wrong");
+  });
+
+  el("mcq-feedback").textContent = isCorrect
+    ? "Correct!"
+    : `Correct answer: ${currentMcqItem.lat_3sg} — ${currentMcqItem.artha_en}`;
+  el("btn-mcq-next").classList.remove("hidden");
+}
+
+/* Browse Mode */
+function renderBrowse() {
+  const q = el("browse-search").value.trim().toLowerCase();
+  const list = filteredDhatus.filter((d) => {
+    if (!q) return true;
+    const blob = `${d.id} ${d.dhatu} ${d.artha_sa} ${d.artha_en} ${d.lat_3sg} ${d.subgroup || ""} ${(d.derived_words || []).map((w) => w.word).join(" ")}`.toLowerCase();
+    return blob.includes(q);
+  });
+
+  el("browse-list").innerHTML = list
+    .map(
+      (d) => `
+      <div class="browse-row">
+        <div class="browse-left">
+          <span class="browse-dhatu">${d.dhatu}</span>
+          <span class="browse-lat">${d.lat_3sg}</span>
+          <span>— ${d.artha_en}</span>
+        </div>
+        <div class="browse-right">${formatMeta(d)}</div>
+      </div>`
+    )
+    .join("");
+}
+
+function bindEvents() {
+  el("flashcard").addEventListener("click", flipCard);
+  el("btn-prev").addEventListener("click", prevCard);
+  el("btn-next").addEventListener("click", nextCard);
+  el("btn-mcq-next").addEventListener("click", renderMcq);
+  el("browse-search").addEventListener("input", renderBrowse);
+
+  ["filter-batch", "filter-gana", "filter-pada"].forEach((id) =>
+    el(id).addEventListener("change", applyFilters)
+  );
+  el("toggle-meta").addEventListener("change", renderFlashcard);
+
+  document.querySelectorAll(".rate-btn").forEach((btn) =>
+    btn.addEventListener("click", () => rateCard(btn.dataset.rate))
+  );
+
+  document.querySelectorAll(".mode-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".mode-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      currentMode = btn.dataset.mode;
+      document.querySelectorAll(".view").forEach((v) => v.classList.add("hidden"));
+      el(`view-${currentMode}`).classList.remove("hidden");
+      renderCurrentView();
+    });
+  });
+
+  document.addEventListener("keydown", (e) => {
+    const tag = e.target.tagName;
+    if (currentMode !== "flashcard" || tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
+    if (e.code === "Space") { e.preventDefault(); flipCard(); }
+    if (e.code === "ArrowRight") nextCard();
+    if (e.code === "ArrowLeft") prevCard();
+    if (e.key === "1") rateCard("learning");
+    if (e.key === "2") rateCard("mastered");
+  });
+}
+
+init();

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Śāstrasvam — शास्त्रस्वम् | Pāṇinian Vyākaraṇa Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-sa">शास्त्रस्वम्</span>
+      <span class="brand-en">Śāstrasvam</span>
+    </div>
+    <nav class="module-nav" aria-label="Modules">
+      <button class="mod-btn active" data-module="dhatus">Dhātus</button>
+      <button class="mod-btn" disabled title="Phase 2">Tiṅ</button>
+      <button class="mod-btn" disabled title="Phase 3">Sup</button>
+      <button class="mod-btn" disabled title="Phase 4">Kṛt</button>
+      <button class="mod-btn" disabled title="Phase 5">Taddhita</button>
+    </nav>
+    <div class="stats-pill" id="mastery-summary">0 / 0 Mastered</div>
+  </header>
+
+  <main class="container">
+    <!-- Controls & Filters -->
+    <section class="controls-bar">
+      <div class="mode-tabs">
+        <button class="mode-btn active" data-mode="flashcard">Flashcards</button>
+        <button class="mode-btn" data-mode="mcq">MCQ Drill</button>
+        <button class="mode-btn" data-mode="browse">Browse All</button>
+      </div>
+
+      <div class="filters">
+        <select id="filter-batch" aria-label="Filter by Batch">
+          <option value="all">All Batches</option>
+        </select>
+        <select id="filter-gana" aria-label="Filter by Gaṇa">
+          <option value="all">All Gaṇas</option>
+          <option value="1">1 · Bhvādi</option>
+          <option value="2">2 · Adādi</option>
+          <option value="3">3 · Juhotyādi</option>
+          <option value="4">4 · Divādi</option>
+          <option value="5">5 · Svādi</option>
+          <option value="6">6 · Tudādi</option>
+          <option value="7">7 · Rudhādi</option>
+          <option value="8">8 · Tanādi</option>
+          <option value="9">9 · Kryādi</option>
+          <option value="10">10 · Curādi</option>
+        </select>
+        <select id="filter-pada" aria-label="Filter by Pada">
+          <option value="all">All Padas</option>
+          <option value="P">Parasmaipada (P)</option>
+          <option value="A">Ātmanepada (A)</option>
+          <option value="U">Ubhayapada (U)</option>
+        </select>
+        <label class="toggle-label">
+          <input type="checkbox" id="toggle-meta" />
+          <span>Show tags on front</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- Flashcard View -->
+    <section id="view-flashcard" class="view active">
+      <div class="progress-row">
+        <span id="card-counter">0 / 0</span>
+        <span id="card-status-badge" class="status-badge">New</span>
+      </div>
+
+      <div class="flashcard" id="flashcard" tabindex="0" role="button" aria-label="Flip flashcard">
+        <div class="card-front" id="card-front">
+          <div class="dhatu-head sa" id="front-dhatu">—</div>
+          <div class="meta-badges hidden" id="front-meta"></div>
+          <div class="flip-hint">Click or press Space to reveal</div>
+        </div>
+
+        <div class="card-back hidden" id="card-back">
+          <div class="back-header">
+            <span class="back-dhatu sa" id="back-dhatu"></span>
+            <span class="back-meta" id="back-meta"></span>
+          </div>
+
+          <div class="core-line" id="back-core"></div>
+
+          <div class="section-block">
+            <div class="section-label">Scriptural Usage</div>
+            <div id="back-examples" class="examples-list"></div>
+          </div>
+
+          <div class="section-block">
+            <div class="section-label">Famous Derived Words</div>
+            <div id="back-words" class="words-grid"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <button class="nav-btn" id="btn-prev">← Prev</button>
+        <div class="rate-group">
+          <button class="rate-btn again" data-rate="learning">Still Learning (1)</button>
+          <button class="rate-btn mastered" data-rate="mastered">Mastered (2)</button>
+        </div>
+        <button class="nav-btn" id="btn-next">Next →</button>
+      </div>
+    </section>
+
+    <!-- MCQ View -->
+    <section id="view-mcq" class="view hidden">
+      <div class="mcq-card">
+        <div class="mcq-prompt-label">Identify the Laṭ Lakāra (3rd Sg.) & Meaning</div>
+        <div class="mcq-dhatu sa" id="mcq-dhatu">—</div>
+        <div class="mcq-meta" id="mcq-meta"></div>
+        <div class="mcq-options" id="mcq-options"></div>
+        <div class="mcq-feedback" id="mcq-feedback"></div>
+        <button class="nav-btn hidden" id="btn-mcq-next">Next Question →</button>
+      </div>
+    </section>
+
+    <!-- Browse View -->
+    <section id="view-browse" class="view hidden">
+      <input type="search" id="browse-search" class="search-input" placeholder="Search by Devanāgarī root, Laṭ form, meaning, or derived word..." />
+      <div id="browse-list" class="browse-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

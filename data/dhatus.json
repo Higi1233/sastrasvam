@@ -1,0 +1,619 @@
+[
+  {
+    "id": "dhatu_001",
+    "batch": 1,
+    "dhatu": "अक्षू",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "veṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "व्याप्तौ संघाते च",
+    "artha_en": "to pervade; to accumulate",
+    "lat_3sg": "अक्षति",
+    "examples": [
+      {
+        "quote_html": "एतद्वै तद<u>क्ष</u>रं गार्गि ब्राह्मणा अभिवदन्ति।",
+        "source": "Śruti · बृहदारण्यकोपनिषत् ३.८.८",
+        "translation": "O Gārgī, the knowers of Brahman declare this to be the Imperishable/All-pervading Reality (akṣaram)."
+      },
+      {
+        "quote_html": "अ<u>क्ष</u>रमम्बरान्तधृतेः।",
+        "source": "Brahma Sūtra · १.३.१०",
+        "translation": "The Imperishable (akṣaram) is the Supreme Brahman, because It supports everything up to space (ākāśa)."
+      },
+      {
+        "quote_html": "अ<u>क्ष</u>रं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते।",
+        "source": "Itihāsa · श्रीमद्भगवद्गीता ८.३",
+        "translation": "The Imperishable (akṣaram) is the Supreme Brahman; His own nature is called Adhyātma."
+      },
+      {
+        "quote_html": "स वै पुंसां परो धर्मो यतो भक्तिरधो<u>क्ष</u>जे।",
+        "source": "Sāttvika Purāṇa · श्रीमद्भागवतम् १.२.६",
+        "translation": "The supreme dharma for all beings is that by which devotion arises toward Lord Adhokṣaja (Viṣṇu, who is beyond material sense perception—akṣa)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अक्षम्",
+        "meaning": "sense organ / eye / axle"
+      },
+      {
+        "word": "अक्षरम्",
+        "meaning": "imperishable Brahman / syllable"
+      },
+      {
+        "word": "प्रत्यक्षम्",
+        "meaning": "direct perception"
+      },
+      {
+        "word": "अधोक्षजः",
+        "meaning": "Name of Lord Viṣṇu (beyond the senses)"
+      },
+      {
+        "word": "पुण्डरीकाक्षः",
+        "meaning": "the Lotus-Eyed Lord"
+      }
+    ]
+  },
+  {
+    "id": "dhatu_004",
+    "batch": 1,
+    "dhatu": "अघ",
+    "gana": 10,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "kathādi",
+    "artha_sa": "पापकरणे",
+    "artha_en": "to sin",
+    "lat_3sg": "अघयति",
+    "examples": [
+      {
+        "quote_html": "अप नः शोशुचद<u>घ</u>म्।",
+        "source": "Śruti · ऋग्वेदः १.९७.१ / तैत्तिरीयनारायणोपनिषत्",
+        "translation": "May the Supreme Effulgence burn away all our sins (agham)."
+      },
+      {
+        "quote_html": "भुञ्जते ते त्व<u>घं</u> पापा ये पचन्त्यात्मकारणात्।",
+        "source": "Itihāsa · श्रीमद्भगवद्गीता ३.१३",
+        "translation": "Those who cook food only for themselves verily eat sin (agham)."
+      },
+      {
+        "quote_html": "अन<u>घो</u> विजयो जेता विश्वयोनिः पुनर्वसुः।",
+        "source": "Itihāsa · श्रीविष्णुसहस्रनाम",
+        "translation": "Lord Viṣṇu is praised as Anaghaḥ — the completely sinless and taintless One."
+      },
+      {
+        "quote_html": "न निष्कृतैरुदितैर्ब्रह्मवादिभिस्तथा विशुद्ध्य<u>त्यघ</u>वान् व्रतादिभिः।",
+        "source": "Sāttvika Purāṇa · श्रीमद्भागवतम् ६.२.११",
+        "translation": "A sinful person (aghavān — one who commits sin / aghayati) is not purified as much by expiations or vows as by hearing the glories of Hari."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अघम्",
+        "meaning": "sin / impurity / transgression"
+      },
+      {
+        "word": "अनघः",
+        "meaning": "sinless — Name of Viṣṇu, Rāma, Arjuna"
+      },
+      {
+        "word": "अघमर्षणम्",
+        "meaning": "Vedic hymn that destroys all sins"
+      },
+      {
+        "word": "अघासुरः",
+        "meaning": "the python demon liberated by Kṛṣṇa"
+      }
+    ]
+  },
+  {
+    "id": "dhatu_011",
+    "batch": 2,
+    "dhatu": "अठि",
+    "gana": 1,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतौ",
+    "artha_en": "to go, move",
+    "lat_3sg": "अण्ठते",
+    "examples": [
+      {
+        "quote_html": "<u>अण्ठते</u> ग्रामम्। (इदित्त्वान्नुमागमः)",
+        "source": "Vyākaraṇa · माधवीयधातुवृत्तिः (भ्वादिः आत्मनेपदी)",
+        "translation": "Because of its i-marker (idit), aṭhi inserts the nasal augment num to form aṇṭhate (goes/moves); finite usages are preserved primarily in the Pāṇinian grammatical tradition."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अण्ठनम्",
+        "meaning": "going / moving"
+      },
+      {
+        "word": "अण्ठितः",
+        "meaning": "gone / approached"
+      }
+    ]
+  },
+  {
+    "id": "dhatu_012",
+    "batch": 2,
+    "dhatu": "अड",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "उद्यमे",
+    "artha_en": "to strive, endeavor",
+    "lat_3sg": "अडति",
+    "examples": [
+      {
+        "quote_html": "<u>अडति</u> उद्यमं करोति।",
+        "source": "Vyākaraṇa · माधवीयधातुवृत्तिः (भ्वादिः परस्मैपदी)",
+        "translation": "A rare 1st-class root meaning to exert oneself or strive (aḍati), preserved chiefly in the Dhātupāṭha and grammatical commentaries."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अडनम्",
+        "meaning": "striving / endeavoring"
+      },
+      {
+        "word": "अडितः",
+        "meaning": "attempted / striven"
+      }
+    ]
+  },
+  {
+    "id": "dhatu_013",
+    "batch": 2,
+    "dhatu": "अण",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "शब्दे",
+    "artha_en": "to sound, resonate",
+    "lat_3sg": "अणति",
+    "examples": [
+      {
+        "quote_html": "<u>अणो</u>रणीयान् महतो महीयान् आत्मास्य जन्तोर्निहितो गुहायाम्।",
+        "source": "Śruti · कठोपनिषत् १.२.२०",
+        "translation": "Subtler than the subtlest atom (aṇor aṇīyān) and greater than the greatest, the Self is seated in the cavity of every creature's heart."
+      },
+      {
+        "quote_html": "कविं पुराणमनुशासितारम<u>णो</u>रणीयांसमनुस्मरेद्यः।",
+        "source": "Itihāsa · श्रीमद्भगवद्गीता ८.९",
+        "translation": "One who meditates upon the Supreme Person as the omniscient, ancient Ruler, subtler than the subtlest (aṇor aṇīyāṁsam)."
+      },
+      {
+        "quote_html": "<u>अणु</u>र्बृहत्कृशः स्थूलो गुणभृन्निर्गुणो महान्।",
+        "source": "Itihāsa · श्रीविष्णुसहस्रनाम",
+        "translation": "Lord Viṣṇu is praised as Aṇuḥ — the infinitely subtle One dwelling within the smallest particle."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अणुः",
+        "meaning": "atom / subtle particle / Name of Viṣṇu"
+      },
+      {
+        "word": "अणिमा",
+        "meaning": "the yogic siddhi of becoming infinitesimally small"
+      },
+      {
+        "word": "अणनम्",
+        "meaning": "sounding / resonating"
+      }
+    ]
+  },
+  {
+    "id": "dhatu_014",
+    "batch": 2,
+    "dhatu": "अत",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "सातत्यगमने",
+    "artha_en": "to go constantly, walk continuously",
+    "lat_3sg": "अतति",
+    "examples": [
+      {
+        "quote_html": "अ<u>ति</u>थिदेवो भव।",
+        "source": "Śruti · तैत्तिरीयोपनिषत् १.११.२",
+        "translation": "Regard the guest (atithi — one who travels/comes constantly without a fixed date, from atati) as God."
+      },
+      {
+        "quote_html": "<u>आत्मा</u> वा इदमेक एवाग्र आसीत्।",
+        "source": "Śruti · ऐतरेयोपनिषत् १.१.१",
+        "translation": "In the beginning, the Self (Ātmā — classically derived in Nirukta/Uṇādi from atati, 'that which pervades and moves continuously') alone existed."
+      },
+      {
+        "quote_html": "नैनं छिन्दन्ति शस्त्राणि... अ<u>ज</u>ो नित्यः शाश्वतोऽयं पुराणः... <u>आत्मा</u>।",
+        "source": "Itihāsa · श्रीमद्भगवद्गीता २.२०–२३",
+        "translation": "Ātmā (the eternal, all-pervading Self) is linked by Yāska and Pāṇinian commentators to atati (continuous pervasion)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अतिथिः",
+        "meaning": "guest (one who arrives without a fixed tithi)"
+      },
+      {
+        "word": "आत्मा",
+        "meaning": "the Self / Soul / Supreme Brahman (Uṇādi derivation)"
+      },
+      {
+        "word": "अतनम्",
+        "meaning": "continuous wandering / going"
+      }
+    ]
+  },
+  {
+    "id": "dhatu_015",
+    "batch": 2,
+    "dhatu": "अद",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "भक्षणे",
+    "artha_en": "to eat",
+    "lat_3sg": "अत्ति",
+    "examples": [
+      {
+        "quote_html": "तयोरन्यः पिप्पलं स्वाद्व<u>त्ति</u> अनश्नन्नन्यो अभिचाकशीति।",
+        "source": "Śruti · मुण्डकोपनिषत् ३.१.१",
+        "translation": "Of the two birds (Jīva and Paramātmā), one eats (atti) the sweet fruit of karma, while the other looks on without eating."
+      },
+      {
+        "quote_html": "अ<u>त्ता</u> चराचरग्रहणात्।",
+        "source": "Brahma Sūtra · १.२.९",
+        "translation": "The Eater/Devourer (attā) spoken of in the Kaṭha Upaniṣad is the Supreme Brahman, because both moving and unmoving beings are taken as His food."
+      },
+      {
+        "quote_html": "अ<u>न्ना</u>द्भवन्ति भूतानि पर्जन्याद<u>न्न</u>सम्भवः।",
+        "source": "Itihāsa · श्रीमद्भगवद्गीता ३.१४",
+        "translation": "All living beings subsist on food (annāt — that which is eaten), and food is produced from rain."
+      },
+      {
+        "quote_html": "य एक ईशो जगदात्मलीलया सृजत्यवत्य<u>त्ति</u> न तत्र सज्जते।",
+        "source": "Sāttvika Purāṇa · श्रीमद्भागवतम् १.१०.२४",
+        "translation": "The one Supreme Lord who by His own pastime creates, maintains, and withdraws/devours (atti) the universe, yet is never attached to it."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अन्नम्",
+        "meaning": "food / grain (that which is eaten)"
+      },
+      {
+        "word": "अत्ता",
+        "meaning": "eater / cosmic absorber (Brahman)"
+      },
+      {
+        "word": "अदितिः",
+        "meaning": "Mother of the Devas / the boundless"
+      },
+      {
+        "word": "अन्नादः",
+        "meaning": "consumer of food"
+      }
+    ]
+  },
+  {
+    "id": "dhatu_016",
+    "batch": 2,
+    "dhatu": "अन",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "rud-ādi",
+    "artha_sa": "प्राणने",
+    "artha_en": "to breathe, live",
+    "lat_3sg": "अनिति",
+    "examples": [
+      {
+        "quote_html": "को ह्येवान्यात् कः प्रा<u>ण्या</u>त् यदेष आकाश आनन्दो न स्यात्।",
+        "source": "Śruti · तैत्तिरीयोपनिषत् २.७.१",
+        "translation": "Who indeed could breathe (prāṇyāt — from pra + an) or live, if this blissful Supreme Reality did not exist in the space of the heart?"
+      },
+      {
+        "quote_html": "अत एव प्रा<u>ण</u>ः।",
+        "source": "Brahma Sūtra · १.१.२३",
+        "translation": "For the very same reason, the term Prāṇa (vital breath/life-force, from pra + an) refers to the Supreme Brahman."
+      },
+      {
+        "quote_html": "प्रा<u>ण</u>दः प्रा<u>ण</u>ः प्रा<u>ण</u>भृत्प्रा<u>ण</u>जीवनः।",
+        "source": "Itihāsa · श्रीविष्णुसहस्रनाम",
+        "translation": "Lord Viṣṇu is praised as Prāṇadaḥ (giver of life-breath), Prāṇaḥ (the vital force itself), and Prāṇajīvanaḥ (the sustainer of all breathing beings)."
+      },
+      {
+        "quote_html": "मद्गतप्रा<u>णा</u> बोधयन्तः परस्परम्।",
+        "source": "Itihāsa · श्रीमद्भगवद्गीता १०.९",
+        "translation": "With their very lives/vital breaths (prāṇāḥ) dedicated to Me, devotees enlighten one another."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्राणः",
+        "meaning": "vital breath / life-force / Name of Viṣṇu"
+      },
+      {
+        "word": "अपानः",
+        "meaning": "downward-moving vital air"
+      },
+      {
+        "word": "अनिलः",
+        "meaning": "wind / Vāyu (that which breathes/moves)"
+      },
+      {
+        "word": "प्राणी",
+        "meaning": "living, breathing creature"
+      },
+      {
+        "word": "प्राणायामः",
+        "meaning": "regulation of the vital breath"
+      }
+    ]
+  },
+  {
+    "id": "dhatu_017",
+    "batch": 2,
+    "dhatu": "अन्त",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "बन्धने",
+    "artha_en": "to bind, fix limits",
+    "lat_3sg": "अन्तति",
+    "examples": [
+      {
+        "quote_html": "सत्यं ज्ञानमन<u>न्त</u>ं ब्रह्म।",
+        "source": "Śruti · तैत्तिरीयोपनिषत् २.१.१",
+        "translation": "Brahman is Truth, Consciousness, and Infinite (anantam — without boundary or end, anta)."
+      },
+      {
+        "quote_html": "अ<u>न्त</u>स्तद्धर्मोपदेशात्।",
+        "source": "Brahma Sūtra · १.१.२०",
+        "translation": "The Golden Person within (antaḥ) the sun and the eye is the Supreme Brahman, because His unique attributes are taught there."
+      },
+      {
+        "quote_html": "अनादिमध्या<u>न्त</u>मन<u>न्त</u>वीर्यमन<u>न्त</u>बाहुं शशिसूर्यनेत्रम्।",
+        "source": "Itihāsa · श्रीमद्भगवद्गीता ११.१९",
+        "translation": "I behold You without beginning, middle, or end (anta), of infinite (ananta) power and infinite arms."
+      },
+      {
+        "quote_html": "अ<u>न्त</u>कः सर्वभूतानाम्... अन<u>न्त</u>ः।",
+        "source": "Sāttvika Purāṇa · श्रीमद्भागवतम् १०.३.१३",
+        "translation": "The Lord is Ananta (the Infinite One, also Śeṣa) and Antaka (the ultimate terminator/limit of all beings)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अन्तः",
+        "meaning": "end / boundary / conclusion / death"
+      },
+      {
+        "word": "अनन्तः",
+        "meaning": "infinite / eternal — Name of Viṣṇu and Ādiśeṣa"
+      },
+      {
+        "word": "वेदान्तः",
+        "meaning": "the culmination of the Vedas (Upaniṣads)"
+      },
+      {
+        "word": "अन्तकः",
+        "meaning": "Yama / Time, the ender of all"
+      },
+      {
+        "word": "अन्तिमः",
+        "meaning": "final / last"
+      }
+    ]
+  },
+  {
+    "id": "dhatu_018",
+    "batch": 2,
+    "dhatu": "अन्ध",
+    "gana": 10,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "kathādi",
+    "artha_sa": "दृष्ट्युपघाते",
+    "artha_en": "to blind, obscure sight",
+    "lat_3sg": "अन्धयति",
+    "examples": [
+      {
+        "quote_html": "अ<u>न्धं</u> तमः प्रविशन्ति येऽविद्यामुपासते।",
+        "source": "Śruti · ईशावास्योपनिषत् ९",
+        "translation": "Into blinding darkness (andham tamaḥ) enter those who worship ignorance."
+      },
+      {
+        "quote_html": "कामा<u>न्ध</u>ः / मोहा<u>न्ध</u>ः",
+        "source": "Itihāsa · महाभारतम् / वाल्मीकिरामायणम्",
+        "translation": "Blinded (andha) by lust or delusion — a recurring epic warning against uncontrolled passion."
+      },
+      {
+        "quote_html": "अ<u>न्ध</u>तामिस्रे पतन्ति।",
+        "source": "Sāttvika Purāṇa · श्रीमद्भागवतम् ५.२६.७",
+        "translation": "Andhatāmisra is the region of blinding darkness described in the Bhāgavatam's account of karmic retribution."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अन्धः",
+        "meaning": "blind / obscured"
+      },
+      {
+        "word": "अन्धकारः",
+        "meaning": "darkness / spiritual ignorance"
+      },
+      {
+        "word": "धर्मांधः / मदान्धः",
+        "meaning": "blinded by pride or arrogance"
+      },
+      {
+        "word": "अन्धतामिस्रम्",
+        "meaning": "blinding gloom / severe ignorance"
+      }
+    ]
+  },
+  {
+    "id": "dhatu_019",
+    "batch": 2,
+    "dhatu": "अभ्र",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गत्यर्थे",
+    "artha_en": "to wander, drift (like clouds)",
+    "lat_3sg": "अभ्रति",
+    "examples": [
+      {
+        "quote_html": "कच्चिन्नोभयविभ्रष्टश्छिन्ना<u>भ्र</u>मिव नश्यति।",
+        "source": "Itihāsa · श्रीमद्भगवद्गीता ६.३८",
+        "translation": "Does he not perish like a riven cloud (chinnābhram — abhra, that which drifts across the sky), fallen from both paths?"
+      },
+      {
+        "quote_html": "नीला<u>भ्र</u>वर्णम्... मेघश्यामम्।",
+        "source": "Sāttvika Purāṇa · श्रीमद्भागवतम् १०.२०.३",
+        "translation": "Abhra denotes a drifting rain-cloud or the sky, frequently used in the Bhāgavatam to describe the dark-blue complexion of Lord Kṛṣṇa."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अभ्रम्",
+        "meaning": "cloud / sky / atmosphere"
+      },
+      {
+        "word": "अभ्रङ्कषः",
+        "meaning": "sky-scraping / touching the clouds"
+      },
+      {
+        "word": "अभ्रणम्",
+        "meaning": "drifting / wandering"
+      }
+    ]
+  },
+  {
+    "id": "dhatu_020",
+    "batch": 2,
+    "dhatu": "अम",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतौ",
+    "artha_en": "to go, move; to serve; to sound",
+    "lat_3sg": "अमति",
+    "examples": [
+      {
+        "quote_html": "आ<u>म</u>यावी न भवति।",
+        "source": "Śruti · तैत्तिरीयब्राह्मणप्रसङ्गः",
+        "translation": "With the prefix ā-, āmaya (from am) denotes sickness or affliction; freedom from it is anāmayam."
+      },
+      {
+        "quote_html": "अना<u>म</u>यं पदं विष्णोः।",
+        "source": "Itihāsa · महाभारतम् / श्रीमद्भगवद्गीता २.५१",
+        "translation": "In Bhagavad Gītā 2.51, the wise yogīs attain the state beyond all sorrow and affliction (anāmayam padam)."
+      },
+      {
+        "quote_html": "अ<u>मा</u>त्यैः सहितो राजा दशरथः।",
+        "source": "Itihāsa · वाल्मीकिरामायणम् (बालकाण्डम्)",
+        "translation": "Amātya (minister/counselor — one who stays/moves close together with the king, amā) appears throughout the Rāmāyaṇa and Mahābhārata."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अमात्यः",
+        "meaning": "royal minister / close counselor"
+      },
+      {
+        "word": "अमावास्या",
+        "meaning": "new moon day (when Sun and Moon dwell together)"
+      },
+      {
+        "word": "आमयः",
+        "meaning": "disease / affliction"
+      },
+      {
+        "word": "अनामयम्",
+        "meaning": "health / the sorrowless supreme abode (Gītā 2.51)"
+      }
+    ]
+  },
+  {
+    "id": "dhatu_037",
+    "batch": 4,
+    "dhatu": "अस",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "भुवि (सत्तायामित्यर्थः)",
+    "artha_en": "to be, become, exist",
+    "lat_3sg": "अस्ति",
+    "examples": [
+      {
+        "quote_html": "अ<u>स्ती</u>त्येवोपलब्धव्यस्तत्त्वभावेन चोभयोः।",
+        "source": "Śruti · कठोपनिषत् २.३.१३",
+        "translation": "He is to be apprehended simply as 'He exists' (asti), and in His true essential nature."
+      },
+      {
+        "quote_html": "स<u>त्त्वा</u>च्चावरस्य।",
+        "source": "Brahma Sūtra · २.१.१६",
+        "translation": "And because of the pre-existence (sattvāt — from as) of the effect (the universe) within its cause (Brahman)."
+      },
+      {
+        "quote_html": "मत्तः परतरं नान्यत्किञ्चिद<u>स्ति</u> धनञ्जय।",
+        "source": "Itihāsa · श्रीमद्भगवद्गीता ७.७",
+        "translation": "O Dhanañjaya, there exists (asti) nothing whatsoever higher than Me."
+      },
+      {
+        "quote_html": "अहमेवा<u>स</u>मेवाग्रे नान्यद्यत्सदसत्परम्।",
+        "source": "Sāttvika Purāṇa · श्रीमद्भागवतम् २.९.३३",
+        "translation": "Before creation, I alone existed (āsam); there was nothing else—neither gross (sat) nor subtle (asat)—other than Me."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सत्",
+        "meaning": "eternal existence / Ultimate Reality"
+      },
+      {
+        "word": "सत्यम्",
+        "meaning": "truth / Supreme Brahman"
+      },
+      {
+        "word": "सत्त्वम्",
+        "meaning": "goodness / purity / essence"
+      },
+      {
+        "word": "अस्तित्वम्",
+        "meaning": "existence / being"
+      },
+      {
+        "word": "सती",
+        "meaning": "virtuous woman / chaste"
+      }
+    ]
+  }
+]

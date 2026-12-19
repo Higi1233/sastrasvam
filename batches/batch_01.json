@@ -1,0 +1,168 @@
+[
+  {
+    "id": "dhatu_001",
+    "batch": 1,
+    "dhatu": "अक्षू",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "veṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "व्याप्तौ संघाते च",
+    "artha_en": "to pervade; to accumulate",
+    "lat_3sg": "अक्षति",
+    "examples": [
+      {
+        "quote_html": "एतद्वै तद<u>क्ष</u>रं गार्गि ब्राह्मणा अभिवदन्ति।",
+        "source": "Śruti · बृहदारण्यकोपनिषत् ३.८.८",
+        "translation": "O Gārgī, the knowers of Brahman declare this to be the Imperishable/All-pervading Reality (akṣaram)."
+      },
+      {
+        "quote_html": "अ<u>क्ष</u>रमम्बरान्तधृतेः।",
+        "source": "Brahma Sūtra · १.३.१०",
+        "translation": "The Imperishable (akṣaram) is the Supreme Brahman, because It supports everything up to space (ākāśa)."
+      },
+      {
+        "quote_html": "अ<u>क्ष</u>रं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते।",
+        "source": "Itihāsa · श्रीमद्भगवद्गीता ८.३",
+        "translation": "The Imperishable (akṣaram) is the Supreme Brahman; His own nature is called Adhyātma."
+      },
+      {
+        "quote_html": "स वै पुंसां परो धर्मो यतो भक्तिरधो<u>क्ष</u>जे।",
+        "source": "Sāttvika Purāṇa · श्रीमद्भागवतम् १.२.६",
+        "translation": "The supreme dharma for all beings is that by which devotion arises toward Lord Adhokṣaja (Viṣṇu, who is beyond material sense perception—akṣa)."
+      }
+    ],
+    "derived_words": [
+      { "word": "अक्षम्", "meaning": "sense organ / eye / axle" },
+      { "word": "अक्षरम्", "meaning": "imperishable Brahman / syllable" },
+      { "word": "प्रत्यक्षम्", "meaning": "direct perception" },
+      { "word": "अधोक्षजः", "meaning": "Name of Lord Viṣṇu (beyond the senses)" },
+      { "word": "पुण्डरीकाक्षः", "meaning": "the Lotus-Eyed Lord" }
+    ]
+  },
+  {
+    "id": "dhatu_004",
+    "batch": 1,
+    "dhatu": "अघ",
+    "gana": 10,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "kathādi",
+    "artha_sa": "पापकरणे",
+    "artha_en": "to sin",
+    "lat_3sg": "अघयति",
+    "examples": [
+      {
+        "quote_html": "अप नः शोशुचद<u>घ</u>म्।",
+        "source": "Śruti · ऋग्वेदः १.९७.१ / तैत्तिरीयनारायणोपनिषत्",
+        "translation": "May the Supreme Effulgence burn away all our sins (agham)."
+      },
+      {
+        "quote_html": "भुञ्जते ते त्व<u>घं</u> पापा ये पचन्त्यात्मकारणात्।",
+        "source": "Itihāsa · श्रीमद्भगवद्गीता ३.१३",
+        "translation": "Those who cook food only for themselves verily eat sin (agham)."
+      },
+      {
+        "quote_html": "अन<u>घो</u> विजयो जेता विश्वयोनिः पुनर्वसुः।",
+        "source": "Itihāsa · श्रीविष्णुसहस्रनाम",
+        "translation": "Lord Viṣṇu is praised as Anaghaḥ — the completely sinless and taintless One."
+      },
+      {
+        "quote_html": "न निष्कृतैरुदितैर्ब्रह्मवादिभिस्तथा विशुद्ध्य<u>त्यघ</u>वान् व्रतादिभिः।",
+        "source": "Sāttvika Purāṇa · श्रीमद्भागवतम् ६.२.११",
+        "translation": "A sinful person (aghavān — one who commits sin / aghayati) is not purified as much by expiations or vows as by hearing the glories of Hari."
+      }
+    ],
+    "derived_words": [
+      { "word": "अघम्", "meaning": "sin / impurity / transgression" },
+      { "word": "अनघः", "meaning": "sinless — Name of Viṣṇu, Rāma, Arjuna" },
+      { "word": "अघमर्षणम्", "meaning": "Vedic hymn that destroys all sins" },
+      { "word": "अघासुरः", "meaning": "the python demon liberated by Kṛṣṇa" }
+    ]
+  },
+  {
+    "id": "dhatu_015",
+    "batch": 2,
+    "dhatu": "अद",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "भक्षणे",
+    "artha_en": "to eat",
+    "lat_3sg": "अत्ति",
+    "examples": [
+      {
+        "quote_html": "तयोरन्यः पिप्पलं स्वाद्व<u>त्ति</u> अनश्नन्नन्यो अभिचाकशीति।",
+        "source": "Śruti · मुण्डकोपनिषत् ३.१.१",
+        "translation": "Of the two birds (Jīva and Paramātmā), one eats (atti) the sweet fruit of karma, while the other looks on without eating."
+      },
+      {
+        "quote_html": "अ<u>त्ता</u> चराचरग्रहणात्।",
+        "source": "Brahma Sūtra · १.२.९",
+        "translation": "The Eater/Devourer (attā) spoken of in the Kaṭha Upaniṣad is the Supreme Brahman, because both moving and unmoving beings are taken as His food."
+      },
+      {
+        "quote_html": "अ<u>न्ना</u>द्भवन्ति भूतानि पर्जन्याद<u>न्न</u>सम्भवः।",
+        "source": "Itihāsa · श्रीमद्भगवद्गीता ३.१४",
+        "translation": "All living beings subsist on food (annāt — that which is eaten), and food is produced from rain."
+      },
+      {
+        "quote_html": "य एक ईशो जगदात्मलीलया सृजत्यवत्य<u>त्ति</u> न तत्र सज्जते।",
+        "source": "Sāttvika Purāṇa · श्रीमद्भागवतम् १.१०.२४",
+        "translation": "The one Supreme Lord who by His own pastime creates, maintains, and withdraws/devours (atti) the universe, yet is never attached to it."
+      }
+    ],
+    "derived_words": [
+      { "word": "अन्नम्", "meaning": "food / grain (that which is eaten)" },
+      { "word": "अत्ता", "meaning": "eater / cosmic absorber (Brahman)" },
+      { "word": "अदितिः", "meaning": "Mother of the Devas / the boundless" },
+      { "word": "अन्नादः", "meaning": "consumer of food" }
+    ]
+  },
+  {
+    "id": "dhatu_037",
+    "batch": 4,
+    "dhatu": "अस",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "भुवि (सत्तायामित्यर्थः)",
+    "artha_en": "to be, become, exist",
+    "lat_3sg": "अस्ति",
+    "examples": [
+      {
+        "quote_html": "अ<u>स्ती</u>त्येवोपलब्धव्यस्तत्त्वभावेन चोभयोः।",
+        "source": "Śruti · कठोपनिषत् २.३.१३",
+        "translation": "He is to be apprehended simply as 'He exists' (asti), and in His true essential nature."
+      },
+      {
+        "quote_html": "स<u>त्त्वा</u>च्चावरस्य।",
+        "source": "Brahma Sūtra · २.१.१६",
+        "translation": "And because of the pre-existence (sattvāt — from as) of the effect (the universe) within its cause (Brahman)."
+      },
+      {
+        "quote_html": "मत्तः परतरं नान्यत्किञ्चिद<u>स्ति</u> धनञ्जय।",
+        "source": "Itihāsa · श्रीमद्भगवद्गीता ७.७",
+        "translation": "O Dhanañjaya, there exists (asti) nothing whatsoever higher than Me."
+      },
+      {
+        "quote_html": "अहमेवा<u>स</u>मेवाग्रे नान्यद्यत्सदसत्परम्।",
+        "source": "Sāttvika Purāṇa · श्रीमद्भागवतम् २.९.३३",
+        "translation": "Before creation, I alone existed (āsam); there was nothing else—neither gross (sat) nor subtle (asat)—other than Me."
+      }
+    ],
+    "derived_words": [
+      { "word": "सत्", "meaning": "eternal existence / Ultimate Reality" },
+      { "word": "सत्यम्", "meaning": "truth / Supreme Brahman" },
+      { "word": "सत्त्वम्", "meaning": "goodness / purity / essence" },
+      { "word": "अस्तित्वम्", "meaning": "existence / being" },
+      { "word": "सती", "meaning": "virtuous woman / chaste" }
+    ]
+  }
+]
