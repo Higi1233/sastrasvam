@@ -1,0 +1,1242 @@
+[
+  {
+    "id": "jg_0537",
+    "jg_num": 537,
+    "dhatu": "वच",
+    "gana": 2,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"तस्मात्सत्यं वदेत् / उवाच\" (श्रीमद्भगवद्गीता २.२ — \"श्रीभगवानुवाच\") (पाणिनीयसूत्रे 'ब्रुवो वचिः' २.४.५३ + 'वचिस्वपियजादीनां किति' ६.१.१५ सम्प्रसारणे उक्तः, उक्त्वा; अदादिः परस्मैपदी अनिट् — वक्ति, वक्तः, ब्रुवन्ति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 2P root (`वक्ति` — vakti, 'speaks, declares, recites'; Liṭ `उवाच`, kta `उक्तः` via samprasāraṇa by Pāṇini 6.1.15; also supplies all ārdhadhātuka forms of ब्रूञ् by 2.4.53). Opens every discourse of Lord Kṛṣṇa in the Bhagavad Gītā (`श्रीभगवानुवाच`) and gives वाक् (sacred speech), वाक्यम् (sentence), वचनम् (word/number), and वक्ता (speaker)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वाक् (वाच्)",
+        "meaning": "sacred speech / Goddess Sarasvatī / voice (Gītā 10.34)"
+      },
+      {
+        "word": "वाक्यम् / महावाक्यम्",
+        "meaning": "sentence / supreme Upaniṣadic declaration (e.g. तत्त्वमसि)"
+      },
+      {
+        "word": "वचनम्",
+        "meaning": "utterance / promise / grammatical number (ekavacana, bahuvacana)"
+      },
+      {
+        "word": "वक्ता / प्रवक्ता",
+        "meaning": "eloquent speaker / expositor (tṛc)"
+      },
+      {
+        "word": "उक्तम् / सूक्तिः",
+        "meaning": "spoken / well-spoken aphorism (सु + उक्तिः)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0041",
+    "jg_num": 41,
+    "dhatu": "वञ्चु",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"न वञ्चयेत् कञ्चित्\" (नीतिशास्त्रे / महाभारते) (माधवीयधातुवृत्तौ — \"वञ्चु गतौ भ्वादिः वञ्चति; प्रलम्भने चुरादिः आत्मनेपदी — वञ्चयते; प्रलम्भनं कपटेन वञ्चनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "In Gaṇa 1P (`वञ्चति` — 'moves crookedly/wanders') and especially Gaṇa 10A (`वञ्चयते` — 'deceives, cheats, deprives'), this root yields वञ्चना (deception/fraud), वञ्चकः (cheater/jackal), and वञ्चितः (cheated or deprived of something precious)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वञ्चना",
+        "meaning": "deception / fraud / trickery"
+      },
+      {
+        "word": "वञ्चकः",
+        "meaning": "deceiver / cheat / cunning jackal"
+      },
+      {
+        "word": "वञ्चितः / प्रवञ्चितः",
+        "meaning": "deceived / deprived of"
+      }
+    ]
+  },
+  {
+    "id": "jg_0504",
+    "jg_num": 504,
+    "dhatu": "वद",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"सत्यं वद। धर्मं चर।\" (तैत्तिरीयोपनिषत् १.११.१) तथा च श्रीमद्भगवद्गीतायाम् २.११ — \"प्रज्ञावादांश्च भाषसे।\" (पाणिनीयसूत्रे 'वचिस्वपियजादीनां किति' ६.१.१५ सम्प्रसारणे उदितः; भ्वादिः परस्मैपदी सेट् — वदति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Taittirīya Upaniṣad · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "The universal Sanskrit verb for speaking truthfully or conversing (`वदति` — vadati, Gaṇa 1P seṭ; kta `उदितः` via samprasāraṇa 6.1.15). Anchors the timeless convocation command of Taittirīya Upaniṣad 1.11.1 (`सत्यं वद` — 'Speak the truth!') and yields वादः (philosophical dialogue), संवादः (sacred conversation — Gītā 18.70), विवादः (dispute), and अनुवादः (translation/restatement)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वादः / संवादः",
+        "meaning": "truth-seeking debate (Nyāya Sūtra 1.2.1) · sacred dialogue (Gītā 18.70)"
+      },
+      {
+        "word": "विवादः / अपवादः",
+        "meaning": "dispute / quarrel · exception to a grammatical rule / censure"
+      },
+      {
+        "word": "अनुवादः",
+        "meaning": "translation / restatement / explanatory repetition"
+      },
+      {
+        "word": "वदनम्",
+        "meaning": "face / mouth / speaking (Gītā 11.30)"
+      },
+      {
+        "word": "वाद्यम्",
+        "meaning": "musical instrument ('that which is made to sound')"
+      }
+    ]
+  },
+  {
+    "id": "jg_0256",
+    "jg_num": 256,
+    "dhatu": "वदि",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"वन्दे गुरुणां चरणारविन्दे\" / \"वन्दे मातरम्\" (माधवीयधातुवृत्तौ — \"वदि अभिवादनस्तुत्योः भ्वादिः आत्मनेपदी सेट्; इदित्त्वान्नुमागमः — वन्दते; वन्दनीयः = पूज्यः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Bhakti & Stotra Tradition · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), vad[i] forms `वन्दते` (vandate — salutes reverently, bows in adoration, praises). Opens countless Sanskrit stotras (`वन्दे` — 'I bow in reverence!') and yields वन्दनम् (adoration), अभिवादनम् (respectful greeting), and वन्दनीयः (venerable)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वन्दनम् / वन्दना",
+        "meaning": "reverent salutation / devotional prayer (one of 9 bhakti limbs)"
+      },
+      {
+        "word": "अभिवादनम्",
+        "meaning": "respectful greeting to elders and teachers"
+      },
+      {
+        "word": "वन्द्यः / वन्दनीयः",
+        "meaning": "adorable / venerable / worthy of salutation"
+      },
+      {
+        "word": "वन्दे",
+        "meaning": "I bow in reverence (1st sg. Ātmanepada, e.g. वन्दे मातरम्)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0110",
+    "jg_num": 110,
+    "dhatu": "वन",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"वनति शब्दायते सेवते वा\" (माधवीयधातुवृत्तौ — \"वन शब्दे भ्वादिः परस्मैपदी सेट् — वनति; वनम् = अरण्यं जलञ्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "A Gaṇa 1P seṭ root (`वनति` — vanati, 'sounds, honors, wins, or loves'), distinct from Gaṇa 8A वनु (`वनुते` — 'begs/requests'); traditionally linked to वनम् (sacred forest/grove — e.g. वृन्दावनम्, तपोवनम्, वनवासः) and वनमाली (Lord Kṛṣṇa wearing a forest-flower garland)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वनम् / उपवनम्",
+        "meaning": "forest / sacred grove / garden (e.g. वृन्दावनम्)"
+      },
+      {
+        "word": "वनवासः / वानप्रस्थः",
+        "meaning": "forest dwelling / 3rd stage of life (āśrama)"
+      },
+      {
+        "word": "वनमाली",
+        "meaning": "Lord Kṛṣṇa adorned with a garland of forest flowers"
+      }
+    ]
+  },
+  {
+    "id": "jg_0845",
+    "jg_num": 845,
+    "dhatu": "वनु",
+    "gana": 8,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"वनुते याचते / संवननम्\" (माधवीयधातुवृत्तौ — \"वनु याचने तनादिः आत्मनेपदी सेट् — वनुते; वनिता = प्रिया स्त्री\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 8 (Tanādi, Ātmanepada: `वनुते` — vanute, 'requests, desires, honors, wins affection'), this root yields वनिता (beloved woman/wife) and संवननम् (winning hearts / harmony)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वनिता",
+        "meaning": "beloved woman / wife"
+      },
+      {
+        "word": "संवननम्",
+        "meaning": "winning affection / harmony"
+      }
+    ]
+  },
+  {
+    "id": "jg_0498",
+    "jg_num": 498,
+    "dhatu": "डुवप",
+    "gana": 1,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"क्षेत्रे बीजं वपति कृषकः\" (पाणिनीयसूत्रे 'वचिस्वपियजादीनां किति' ६.१.१५ सम्प्रसारणे उप्तः; भ्वादिः उभयपदी अनिट् — वपति, वपते; वपनम् = बीजारोपणं केशमुण्डनं च)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1U root (`वपति / वपते` — 'sows seeds, scatters, shaves/shears'; kta `उप्तः` via samprasāraṇa 6.1.15). Yields वपनम् (sowing seeds / ritual shaving), वापः (sowing), वापी (step-well/reservoir), and उप्तः (sown)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वपनम् / बीजवपनम्",
+        "meaning": "sowing seeds / ritual tonsure"
+      },
+      {
+        "word": "उप्तः / उप्तिः",
+        "meaning": "sown / planted (samprasāraṇa by 6.1.15)"
+      },
+      {
+        "word": "वापी",
+        "meaning": "step-well / lotus-pond / tank"
+      }
+    ]
+  },
+  {
+    "id": "jg_0454",
+    "jg_num": 454,
+    "dhatu": "टुवम",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"वमति उद्गिरति\" (चरकसंहितायां कल्पस्थाने — \"वमनम्\") (पाणिनीयसूत्रे 'एदित्त्वाद्' / 'ट्वितोऽथुच्' — वमथुः; भ्वादिः परस्मैपदी सेट् — वमति; क्तप्रत्यये वान्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Caraka Saṁhitā · Mādhavīya Dhātuvṛtti",
+        "translation": "A Gaṇa 1P seṭ root marked with initial टु ([ṭu] → `वमथुः`), meaning to emit, eject, or vomit (`वमति` — vamati; kta `वान्तः`). Central to Āyurvedic Pañcakarma as वमनम् (therapeutic emesis for Kapha detox)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वमनम्",
+        "meaning": "therapeutic emesis (one of the 5 Pañcakarma cleanses in Āyurveda)"
+      },
+      {
+        "word": "वान्तः / वमथुः",
+        "meaning": "vomited / emitted ([ṭu] → -अथु)"
+      },
+      {
+        "word": "उद्वमनम्",
+        "meaning": "spouting forth / ejecting"
+      }
+    ]
+  },
+  {
+    "id": "jg_1089",
+    "jg_num": 1089,
+    "dhatu": "वर्ण",
+    "gana": 10,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"चातुर्वर्ण्यं मया सृष्टं गुणकर्मविभागशः।\" (श्रीमद्भगवद्गीता ४.१३) (माधवीयधातुवृत्तौ — \"वर्ण वर्णक्रियाविस्तारगुणवचनेषु चुरादिः — वर्णयति; वर्णः = अक्षरं रङ्गः स्तुतिश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10P (`वर्णयति` — varṇayati, 'describes vividly, paints, praises, illuminates'), this root yields वर्णनम् (vivid poetic description), वर्णः (phoneme/letter of the alphabet, color/hue, and social vocation in Gītā 4.13), वर्णमाला (Sanskrit alphabet), and सुवर्णम् (radiant gold)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वर्णनम् / वर्णना",
+        "meaning": "vivid description / narration"
+      },
+      {
+        "word": "वर्णः / वर्णमाला",
+        "meaning": "color / letter-phoneme / vocation (Gītā 4.13) · alphabet"
+      },
+      {
+        "word": "सुवर्णम्",
+        "meaning": "gold ('of beautiful luster')"
+      },
+      {
+        "word": "अनिर्वचनीयः / अवर्णनीयः",
+        "meaning": "indescribable / beyond words"
+      }
+    ]
+  },
+  {
+    "id": "jg_0027",
+    "jg_num": 27,
+    "dhatu": "वल्ग",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"वल्गति तुरगः / वल्गु वचनम्\" (वाल्मीकिरामायणे महाभारते च) (माधवीयधातुवृत्तौ — \"वल्ग गतौ भ्वादिः परस्मैपदी सेट् — वल्गति; वल्गनम् = प्लुतगतिः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to bound, prance, gallop gracefully, or leap with joy (`वल्गति` — valgati, Gaṇa 1P seṭ), vivid in epic descriptions of royal steeds and dancing warriors; linked with वल्गु (lovely, charming, sweet-sounding)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वल्गनम् / वल्गितम्",
+        "meaning": "galloping / prancing / bounding joyfully"
+      },
+      {
+        "word": "वल्गु",
+        "meaning": "lovely / charming / sweet (e.g. वल्गुवाक्)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0508",
+    "jg_num": 508,
+    "dhatu": "वश",
+    "gana": 2,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"तानि सर्वाणि संयम्य युक्त आसीत मत्परः। वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता॥\" (श्रीमद्भगवद्गीता २.६१) (पाणिनीयसूत्रे 'ग्रहिज्यावयिव्यधिवष्टि...' ६.१.१६ सम्प्रसारणे उश्मः, उशन्ति; अदादिः अनिट् — वष्टि)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 2P root undergoing samprasāraṇa in weak forms by Pāṇini 6.1.16 (`वष्टि`, dual `उष्टः`, pl. `उशन्ति` — 'wills, desires, commands, controls'). Anchors Bhagavad Gītā 2.61 ('One whose senses are under complete mastery [vaśe] has steady wisdom') and gives वशः (control), वश्यः (subdued/obedient), and वशिष्ठः (Sage Vasiṣṭha — 'supreme master of the senses')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वशः / वश्यः",
+        "meaning": "mastery / self-control / obedient (Gītā 2.61, 6.36: वश्यात्मना)"
+      },
+      {
+        "word": "वशीकरणम्",
+        "meaning": "bringing under mastery / subduing"
+      },
+      {
+        "word": "अवशः",
+        "meaning": "helpless / driven against one's will (Gītā 3.5, 9.8)"
+      },
+      {
+        "word": "वसिष्ठः / वशिष्ठः",
+        "meaning": "Great Ṛṣi Vasiṣṭha (preceptor of the Raghu dynasty)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0503",
+    "jg_num": 503,
+    "dhatu": "वस",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"वासं करोति / निवसति\" (श्रीमद्भगवद्गीता १२.८ — \"निवसिष्यसि मय्येव अत ऊर्ध्वं न संशयः॥\") (पाणिनीयसूत्रे 'वचिस्वपियजादीनां किति' ६.१.१५ सम्प्रसारणे उषितः; भ्वादिः परस्मैपदी अनिट् — वसति; लृटि वत्स्यति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1P root meaning to dwell, reside, or abide (`वसति` — vasati; kta `उषितः` via samprasāraṇa 6.1.15; future `वत्स्यति` / `निवसिष्यति`). Immortalized in Lord Kṛṣṇa's promise in Bhagavad Gītā 12.8: 'Thereafter you shall dwell (nivasiṣyasi) in Me alone—of this there is no doubt!' Note also Pāṇini 1.4.48 (`उपान्वाध्याङ्वसः` — governing Accusative with उप/अनु/अधि/आङ्)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वासः / निवासः / आवासः",
+        "meaning": "dwelling / residence / abode (Gītā 9.18)"
+      },
+      {
+        "word": "वसतिः / वासुदेवः",
+        "meaning": "dwelling / Lord Vāsudeva ('dwelling in all beings & son of Vasudeva')"
+      },
+      {
+        "word": "उषितः / पर्युषितम्",
+        "meaning": "dwelt / stayed overnight / stale food (Gītā 17.10)"
+      },
+      {
+        "word": "वस्तु / वास्तु",
+        "meaning": "real substance/thing · sacred architecture (Vāstu-śāstra)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0553",
+    "jg_num": 553,
+    "dhatu": "वस",
+    "gana": 2,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि।\" (श्रीमद्भगवद्गीता २.२२) (माधवीयधातुवृत्तौ — \"वस आच्छादने अदादिः आत्मनेपदी सेट् — वस्ते, वसाते, वसते; वस्ते आच्छादयति इति वस्त्रम्, वसनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Completely distinct from 1P `वसति` ('dwells'), this seṭ Gaṇa 2A root `वस्ते` (vaste) means to wear, put on garments, or clothe oneself! Immortalized in Bhagavad Gītā 2.22 (`वासांसि जीर्णानि` — 'worn-out garments') and gives वस्त्रम् (cloth/garment), वसनम् (raiment), and पीतवासाः (Lord Viṣṇu clad in yellow silk)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वस्त्रम् / वसनम्",
+        "meaning": "garment / cloth / attire"
+      },
+      {
+        "word": "वासः (वासस्)",
+        "meaning": "garment / robe (Gītā 2.22: वासांसि जीर्णानि)"
+      },
+      {
+        "word": "पीतवासाः / दिगम्बरः",
+        "meaning": "Lord Viṣṇu/Kṛṣṇa clad in golden yellow silk (पीतवासाः)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0499",
+    "jg_num": 499,
+    "dhatu": "वह",
+    "gana": 1,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥\" (श्रीमद्भगवद्गीता ९.२२) (पाणिनीयसूत्रे 'वचिस्वपियजादीनां किति' ६.१.१५ + 'वहो ढः' — क्तप्रत्यये ऊढः; लृटि वक्ष्यति; भ्वादिः उभयपदी अनिट् — वहति, वहते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1U root meaning to carry, bear, flow, blow, or wed (`वहति / वहते`; kta `ऊढः` via samprasāraṇa + `ढ`-elision; future `वक्ष्यति`). Anchors Lord Kṛṣṇa's beloved vow in Bhagavad Gītā 9.22: 'I personally carry (vahāmi) the welfare and security of My steadfast devotees!' Also gives विवाहः (sacred marriage), प्रवाहः (flowing stream), and वाहनम् (vehicle)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वहनम् / वाहनम्",
+        "meaning": "carrying / bearing · vehicle or divine mount (vāhana)"
+      },
+      {
+        "word": "प्रवाहः / निर्वाहः",
+        "meaning": "flowing current / stream · carrying through / livelihood"
+      },
+      {
+        "word": "विवाहः / उद्वहनम्",
+        "meaning": "sacred marriage ceremony ('leading the bride home')"
+      },
+      {
+        "word": "ऊढः / व्यूढः / प्रौढः",
+        "meaning": "carried / married · arrayed · mature (प्र + ऊढः → प्रौढः)"
+      },
+      {
+        "word": "वह्निः",
+        "meaning": "sacred fire Agni ('carrier of oblations to the Devas')"
+      }
+    ]
+  },
+  {
+    "id": "jg_0523",
+    "jg_num": 523,
+    "dhatu": "वा",
+    "gana": 2,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता।\" (श्रीमद्भगवद्गीता ६.१९) तथा च गीतायाम् २.७२ — \"ब्रह्मनिर्वाणमृच्छति॥\" (माधवीयधातुवृत्तौ — \"वा गतिगन्धनयोः अदादिः परस्मैपदी अनिट् — वाति, वातः, वान्ति; वातीति वायुः, वातः; निर्वाणम् = शान्तिः मोक्षश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 2P root meaning to blow (as the wind) or emit fragrance (`वाति` — vāti). Gives वायुः / वातः (wind / vital air / Āyurvedic Vāta-doṣa), निवातः (windless sheltered calm, Gītā 6.19), and the supreme spiritual term निर्वाणम् ('blown out / extinguished of all craving — supreme peace in Brahman', Gītā 2.72 `ब्रह्मनिर्वाणम्`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वायुः / वातः",
+        "meaning": "wind / life-breath / Vāta-doṣa in Āyurveda"
+      },
+      {
+        "word": "निर्वाणम् / ब्रह्मनिर्वाणम्",
+        "meaning": "supreme peace / liberation in Brahman (Gītā 2.72, 5.24)"
+      },
+      {
+        "word": "निवातः",
+        "meaning": "windless / sheltered from gusts (Gītā 6.19)"
+      },
+      {
+        "word": "वातावरणम् / वातायनम्",
+        "meaning": "atmosphere / environment · window ('wind-passage')"
+      }
+    ]
+  },
+  {
+    "id": "jg_0777",
+    "jg_num": 777,
+    "dhatu": "विच्छ",
+    "gana": 6,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"विच्छायति गच्छति\" (पाणिनीयसूत्रे 'गुपूधूपविच्छिपणपनिभ्य आयः' ३.१.२८ — आयप्रत्यये विच्छायति; तुदादिः परस्मैपदी सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the five roots in Pāṇini 3.1.28 that take the special -आय suffix in the present system (`विच्छायति` — vicchāyati, 'goes, approaches, shines'), alongside गुपू (`गोपायति`) and धूप (`धूपायति`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "विच्छायनम्",
+        "meaning": "approaching / moving / shining"
+      }
+    ]
+  },
+  {
+    "id": "jg_0581",
+    "jg_num": 581,
+    "dhatu": "विजिर्",
+    "gana": 3,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"विवेकः / विविक्तदेशसेवित्वम्\" (श्रीमद्भगवद्गीता १३.१०) (पाणिनीयसूत्रे 'निजां त्रयाणां गुणः श्लौ' ७.४.७५ — अभ्यासस्य गुणे वेवेक्ति, वेविक्ते; जुहोत्यादिः उभयपदी अनिट्; क्तप्रत्यये विक्तः, विविक्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the three Gaṇa 3U roots taking guṇa in their reduplicate by Pāṇini 7.4.75 (`वेवेक्ति / वेविक्ते` — 'separates, sifts, discriminates clearly'; kta `विक्तः` / `विविक्तः`). Yields the cornerstone of Vedānta: विवेकः (spiritual discrimination between the eternal and the transient), विविक्तः (solitary/pure — Gītā 13.10, 18.52), and विवेचनम् (analytical inquiry)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "विवेकः",
+        "meaning": "spiritual discrimination between Real and unreal (1st pillar of Sādhana-catuṣṭaya)"
+      },
+      {
+        "word": "विविक्तः",
+        "meaning": "solitary / pure / distinct (Gītā 13.10: विविक्तदेशसेवित्वम्, 18.52)"
+      },
+      {
+        "word": "विवेचनम्",
+        "meaning": "analytical examination / discernment"
+      },
+      {
+        "word": "विवेकी / अविवेकी",
+        "meaning": "discerning sage vs indiscriminate person"
+      }
+    ]
+  },
+  {
+    "id": "jg_0814",
+    "jg_num": 814,
+    "dhatu": "ओविजी",
+    "gana": 6,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः।\" (श्रीमद्भगवद्गीता १२.१५) तथा च गीतायाम् २.५६ — \"दुःखेष्वनुद्विग्नमनाः\" (पाणिनीयसूत्रे 'विज इट्' १.२.२ + 'ओदितश्च' ८.२.४५ क्तप्रत्यये विग्नः, उद्विग्नः; तुदादिः आत्मनेपदी सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "Marked with initial ओ ([o] → kta `विग्नः` / `उद्विग्नः` by 8.2.45), this Gaṇa 6A root (`विजते` / `उद्विजते` — 'trembles, shrinks in anxiety, is agitated') shines in Bhagavad Gītā 12.15 ('By whom the world is not agitated [nodvijate], and who is not agitated by the world') and Gītā 2.56 (`अनुद्विग्नमनाः` — unperturbed in sorrow)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "उद्वेगः / उद्विग्नः",
+        "meaning": "anxiety / agitation / distress (Gītā 12.15)"
+      },
+      {
+        "word": "अनुद्विग्नः",
+        "meaning": "unperturbed / calm amidst adversity (Gītā 2.56)"
+      },
+      {
+        "word": "निर्विग्नः",
+        "meaning": "free from all tremor or worry"
+      }
+    ]
+  },
+  {
+    "id": "jg_0534",
+    "jg_num": 534,
+    "dhatu": "विद",
+    "gana": 2,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"सत्यं ज्ञानमनन्तं ब्रह्म। यो वेद निहितं गुहायाम्...\" (तैत्तिरीयोपनिषत् २.१.१) तथा च श्रीमद्भगवद्गीतायाम् ४.९ — \"जन्म कर्म च मे दिव्यमेवं यो वेत्ति तत्त्वतः।\" (पाणिनीयसूत्रे 'विदो लटो वा' ३.४.८३ — वेत्ति/वेद, वित्तः/विदतुः, विदन्ति/विदुः; अदादिः परस्मैपदी सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Taittirīya Upaniṣad · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "The supreme knowledge root of Sanātana Dharma (`वेत्ति` or `वेद` in Laṭ by Pāṇini 3.4.83, pl. `विदन्ति` or `विदुः`, 'knows, realizes directly'). Gives वेदः (the eternal Vedas), विद्या (sacred knowledge), वेदान्तः (culmination of the Vedas), विद्वान् (learned sage), and Bhagavad Gītā 4.9 ('He who knows [vetti] My divine birth and deeds in truth...')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वेदः / वेदान्तः",
+        "meaning": "the eternal Vedas / Upaniṣadic philosophy ('end/essence of the Veda')"
+      },
+      {
+        "word": "विद्या / अविद्या",
+        "meaning": "sacred liberating knowledge vs spiritual ignorance"
+      },
+      {
+        "word": "विद्वान् (विद्वस्)",
+        "meaning": "learned scholar / realized knower (Gītā 3.25)"
+      },
+      {
+        "word": "वेत्ता / आत्मवित्",
+        "meaning": "knower (Gītā 11.38: वेत्तासि वेद्यं च) · knower of the Self"
+      },
+      {
+        "word": "निवेदनम् / संवेदना",
+        "meaning": "humble offering/report (आत्मनिवेदनम्) · deep sensitivity"
+      }
+    ]
+  },
+  {
+    "id": "jg_0692",
+    "jg_num": 692,
+    "dhatu": "विद",
+    "gana": 4,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"नासतो विद्यते भावो नाभावो विद्यते सतः।\" (श्रीमद्भगवद्गीता २.१६) तथा च गीतायाम् ४.३८ — \"न हि ज्ञानेन सदृशं पवित्रमिह विद्यते।\" (माधवीयधातुवृत्तौ — \"विद सत्तायां दिवादिः आत्मनेपदी अनिट् — विद्यते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "The aniṭ Gaṇa 4A root meaning to exist, be present, or be found (`विद्यते` — vidyate; distinct from 2P `वेत्ति` 'knows'!). Crowns Bhagavad Gītā 2.16 ('The unreal has no enduring existence [na vidyate], and the Real never ceases to exist [na abhāvo vidyate]') and Gītā 4.38."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "विद्यमानः",
+        "meaning": "existing / presently manifest (śānac participle)"
+      },
+      {
+        "word": "अविद्यमानः",
+        "meaning": "non-existent / absent"
+      }
+    ]
+  },
+  {
+    "id": "jg_0740",
+    "jg_num": 740,
+    "dhatu": "विदॢ",
+    "gana": 6,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"विद्यया विन्दतेऽमृतम्।\" (केनोपनिषत् २.४) तथा च श्रीमद्भगवद्गीतायाम् ५.२१ — \"स ब्रह्मयोगयुक्तात्मा सुखमक्षयमश्नुते\" / ५.२४ — \"योऽन्तःसुखोऽन्तरारामः...\" (पाणिनीयसूत्रे 'शे मुचादीनाम्' ७.१.५९ — विन्दति, विन्दते; तुदादिः उभयपदी अनिट्; क्तप्रत्यये वित्तः / विन्नः ८.२.५६)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Kena Upaniṣad · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A mucādi Gaṇa 6U aniṭ root inserting a nasal before śa (`विन्दति / विन्दते` — 'finds, obtains, gains, experiences'; kta `वित्तः` or `विन्नः` by 8.2.56). Immortalized in Kena Upaniṣad 2.4 ('Through spiritual knowledge one attains [vindate] immortality!') and yields गोविन्दः (Lord Kṛṣṇa — 'He who is found/known through the Vedas and delights the cows/senses'), अरविन्दम् (lotus), and वित्तम् (wealth)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "गोविन्दः",
+        "meaning": "Lord Kṛṣṇa ('known through the Vedas / giver of joy to cows & senses')"
+      },
+      {
+        "word": "अरविन्दम्",
+        "meaning": "lotus ('having spoked petals')"
+      },
+      {
+        "word": "वित्तम्",
+        "meaning": "wealth / acquired fortune (Pāṇini 8.2.56: वित्तः)"
+      },
+      {
+        "word": "विन्दुः / बिन्दुः",
+        "meaning": "drop / sacred center-point"
+      }
+    ]
+  },
+  {
+    "id": "jg_0838",
+    "jg_num": 838,
+    "dhatu": "विद",
+    "gana": 7,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"विन्ते विचारयति\" (माधवीयधातुवृत्तौ — \"विद विचारणे रुधादिः आत्मनेपदी अनिट् — विन्ते, विन्दाते, विन्दते; विचारणं तत्त्वान्वेषणम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "The fourth distinct Pāṇinian विद root (Gaṇa 7A Rudhādi: `विन्ते` — vinte, 'examines, deliberates, ponders carefully'), completing the famous grammatical quartet: `वेत्ति` (2P knows), `विद्यते` (4A exists), `विन्दति` (6U finds), and `विन्ते` (7A reflects)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "विन्ते",
+        "meaning": "examines / reflects upon (7A present 3sg)"
+      },
+      {
+        "word": "संवित्तिः",
+        "meaning": "deep reflective awareness / cognition"
+      }
+    ]
+  },
+  {
+    "id": "jg_0778",
+    "jg_num": 778,
+    "dhatu": "विश",
+    "gana": 6,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"ततो मां तत्त्वतो ज्ञात्वा विशते तदनन्तरम्॥\" (श्रीमद्भगवद्गीता १८.५५) तथा च गीतायाम् ११.२८ — \"समुद्रमेवाभिमुखा द्रवन्ति... विशन्ति\" (पाणिनीयसूत्रे 'नेर्विशः' १.३.१७ — निपूर्वः आत्मनेपदम् निविशते; तुदादिः अनिट् — विशति; क्तप्रत्यये विष्टः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 6P root meaning to enter, penetrate, or settle into (`विशति` — viśati; switches to Ātmanepada after नि by Pāṇini 1.3.17 → `निविशते`; kta `विष्टः`). Crowns Bhagavad Gītā 18.55 ('Knowing Me in truth through devotion, one enters [viśate] into Me') and gives प्रवेशः (entrance), वेशः (attire), निविष्टः (absorbed), and विश्वम् (the universe — pervaded by Viṣṇu)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्रवेशः / आवेशः",
+        "meaning": "entering / admission · deep spiritual absorption or inspiration"
+      },
+      {
+        "word": "वेशः / वेषः",
+        "meaning": "attire / costume / outward guise"
+      },
+      {
+        "word": "निविष्टः / उपविष्टः",
+        "meaning": "deeply absorbed (Gītā 12.8: निवेशय) · seated"
+      },
+      {
+        "word": "विश्वम् / विश्वरूपम्",
+        "meaning": "the entire universe (Gītā Ch. 11)"
+      },
+      {
+        "word": "विश् / वैश्यः",
+        "meaning": "citizen / community / merchant-agriculturist vocation"
+      }
+    ]
+  },
+  {
+    "id": "jg_0582",
+    "jg_num": 582,
+    "dhatu": "विषॢ",
+    "gana": 3,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"वेवेष्टि व्याप्नोति विश्वमिति विष्णुः।\" (निरुक्तम् / विष्णुपुराणम् ३.१.४५ — \"यस्माद्विष्टमिदं सर्वं तस्य शक्त्या महात्मनः। तस्मादेवोच्यते विष्णुर्विशेर्धातोः प्रवेशनात्॥\") (पाणिनीयसूत्रे 'निजां त्रयाणां गुणः श्लौ' ७.४.७५ — वेवेष्टि, वेविष्टे; जुहोत्यादिः अनिट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Viṣṇu Purāṇa · Nirukta · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the three Gaṇa 3U roots taking guṇa in their reduplicate by Pāṇini 7.4.75 (`वेवेष्टि / वेविष्टे` — 'pervades all, encompasses, serves food'). Directly yields the supreme Name विष्णुः (Lord Viṣṇu — the All-Pervading One!), विषम् (poison — that which rapidly pervades the body), and परिवेषणम् (serving food attentively)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "विष्णुः",
+        "meaning": "Lord Viṣṇu — the All-Pervading Supreme Lord (वेवेष्टि व्याप्नोति इति विष्णुः)"
+      },
+      {
+        "word": "विषम् / विषधरः",
+        "meaning": "poison / venom · serpent"
+      },
+      {
+        "word": "परिवेषणम्",
+        "meaning": "serving food lovingly at a meal"
+      },
+      {
+        "word": "विष्टः / परिविष्टः",
+        "meaning": "pervaded / surrounded / served"
+      }
+    ]
+  },
+  {
+    "id": "jg_0520",
+    "jg_num": 520,
+    "dhatu": "वी",
+    "gana": 2,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"वेति गच्छति व्याप्नोति वा\" (माधवीयधातुवृत्तौ — \"वी गतिव्याप्तिप्रजनकान्त्यसनखादनेषु अदादिः परस्मैपदी अनिट् — वेति, वीतः, वियन्ति; वीतिहोत्रः = अग्निः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Ṛgveda · Mādhavīya Dhātuvṛtti",
+        "translation": "An ancient aniṭ Gaṇa 2P Vedic root (`वेति` — veti, 'moves swiftly, pervades, desires, accepts oblations, shines'), common in the Ṛgveda when inviting Agni and Indra to accept Soma offerings (`वीहि सोमम्`). Yields वीतिहोत्रः (Agni) and वीथिः / वीथी (avenue/row)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वीतिहोत्रः",
+        "meaning": "Fire / Agni ('who enjoys sacrificial oblations')"
+      },
+      {
+        "word": "वीथिः / वीथी",
+        "meaning": "road / avenue / row / one-act drama in Nāṭyaśāstra"
+      }
+    ]
+  },
+  {
+    "id": "jg_0713",
+    "jg_num": 713,
+    "dhatu": "वृञ्",
+    "gana": 5,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"अज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति जन्तवः॥\" (श्रीमद्भगवद्गीता ५.१५) तथा च कठोपनिषदि १.२.२३ — \"यमेवैष वृणुते तेन लभ्यः।\" (माधवीयधातुवृत्तौ — \"वृञ् वरणे स्वादिः उभयपदी सेट् — वृणोति, वृणुते; आवरणम् = आच्छादनम्, वरः = श्रेष्ठः आशीर्वादश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Kaṭha Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "A seṭ Gaṇa 5U root meaning both 'to choose/select' (`वृणुते` — Kaṭha Upaniṣad 1.2.23: 'Whomsoever the Self chooses [vṛṇute], by him alone is It attained!') and 'to cover/envelop/surround' (`आवृणोति` — Gītā 5.15: 'Wisdom is veiled [āvṛtam] by ignorance'). Yields वरः (boon/bridegroom/best), आवरणम् (veil), and परिवारः (family/retinue)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वरणम् / स्वयम्बरः",
+        "meaning": "choosing / selecting / ancient royal bride's self-choice"
+      },
+      {
+        "word": "आवरणम् / पर्यावरणम्",
+        "meaning": "covering / veiling power of Māyā · environment (परि + आवरणम्)"
+      },
+      {
+        "word": "वरः / वरदानम्",
+        "meaning": "boon / blessing / bridegroom / supreme or best"
+      },
+      {
+        "word": "परिवारः",
+        "meaning": "family / surrounding retinue"
+      },
+      {
+        "word": "आवृतः / संवृतः / विवृतः",
+        "meaning": "veiled (Gītā 5.15) · closed · uncovered / open (phonetic effort)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0893",
+    "jg_num": 893,
+    "dhatu": "वृङ्",
+    "gana": 9,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"वृणीते गुरुं शिष्यः\" (माधवीयधातुवृत्तौ — \"वृङ् सम्भक्तौ क्र्यादिः आत्मनेपदी सेट् — वृणीते, वृणाते, वृणते; सम्भक्तिः सेवनं वरणं च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "The Gaṇa 9A (Kryādi) partner of वृञ् (`वृणीते` — vṛṇīte, 'chooses with devotion, serves, courts'), used across epic svayaṁvara scenes and Vedic prayers for choosing the supreme good."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वृणानः",
+        "meaning": "choosing / serving devotedly (śānac participle)"
+      },
+      {
+        "word": "वरेण्यः",
+        "meaning": "most adorable / supreme to be chosen (Gāyatrī: तत्सवितुर्वरेण्यम्)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0834",
+    "jg_num": 834,
+    "dhatu": "वृजी",
+    "gana": 7,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"कामरागविवर्जितम्\" (श्रीमद्भगवद्गीता ७.११) (माधवीयधातुवृत्तौ — \"वृजी वर्जने रुधादिः वृणक्ति; अदादौ वृङ्क्ते; चुरादौ वर्जयति; अपवर्गः = मोक्षः, वर्गः = समूहः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Conjugated in Gaṇa 7P (`वृणक्ति`), Gaṇa 2A (`वृङ्क्ते`), and Gaṇa 10P (`वर्जयति` — 'avoids, gives up, excludes, turns away'). Yields वर्जितः / विवर्जितः ('completely free from', Gītā 7.11), वर्जनम् (avoidance), वर्गः (class/group of consonants), and अपवर्गः (final liberation — turning completely away from suffering, Nyāya Sūtra 1.1.22)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वर्जनम् / वर्जितः",
+        "meaning": "avoiding / renouncing · devoid of / free from (Gītā 7.11)"
+      },
+      {
+        "word": "अपवर्गः",
+        "meaning": "final liberation from all sorrow (Nyāya Sūtra 1.1.22, Bhāgavatam 1.2.8)"
+      },
+      {
+        "word": "वर्गः",
+        "meaning": "class / consonant-group (कवर्ग, चवर्ग...) / square in math"
+      }
+    ]
+  },
+  {
+    "id": "jg_0410",
+    "jg_num": 410,
+    "dhatu": "वृतु",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किञ्चन... वर्त एव च कर्मणि॥\" (श्रीमद्भगवद्गीता ३.२२) (माधवीयधातुवृत्तौ — \"वृतु वर्तने भ्वादिः आत्मनेपदी सेट् — वर्तते; लृटि वर्तिष्यते / वत्स्यति; वृत्तिः = चित्तवृत्तिः आजीविका च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Yoga Sūtra · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the most versatile Gaṇa 1A seṭ roots (`वर्तते` — vartate, 'turns, exists, abides, behaves, occurs'). Anchors Bhagavad Gītā 3.22 ('I have no duty left in the three worlds, yet I remain engaged [varta eva] in action!') and creates an immense family: वृत्तिः (mind-wave/commentary/livelihood), प्रवृत्तिः vs निवृत्तिः (active engagement vs inward withdrawal), वर्तमानः (present tense), and आवृत्तिः (repetition)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वृत्तिः / चित्तवृत्तिः",
+        "meaning": "mental modification (Yoga Sūtra 1.2) / grammatical gloss (Dhātuvṛtti) / livelihood"
+      },
+      {
+        "word": "प्रवृत्तिः / निवृत्तिः",
+        "meaning": "outward activity vs inward renunciation (Gītā 16.7)"
+      },
+      {
+        "word": "वर्तमानः",
+        "meaning": "present time / present tense (Laṭ)"
+      },
+      {
+        "word": "आवृत्तिः / परिवर्तनम्",
+        "meaning": "repetition / frequency · transformation / change"
+      },
+      {
+        "word": "वर्तनम् / अनुवर्तनम्",
+        "meaning": "conduct / behavior · following faithfully (Gītā 3.23)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0411",
+    "jg_num": 411,
+    "dhatu": "वृधु",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"एतेन वर्धते धर्मः\" (वाल्मीकिरामायणे / श्रीमद्भागवते) (माधवीयधातुवृत्तौ — \"वृधु वृद्धौ भ्वादिः आत्मनेपदी सेट् — वर्धते; क्तप्रत्यये वृद्धः, क्तिन्प्रत्यये वृद्धिः; वर्धयति = पोषयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to grow, prosper, thrive, or increase (`वर्धते` — vardhate, Gaṇa 1A seṭ; causative `वर्धयति` 'causes to grow / congratulates'). Gives वृद्धिः (growth, prosperity, and the highest vowel-grade in Pāṇini's very first sūtra 1.1.1 `वृद्धिरादैच्`!), वृद्धः (elder/grown), and वर्धमानः (ever-increasing)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वृद्धिः",
+        "meaning": "growth / prosperity / highest vowel grade (Pāṇini 1.1.1: वृद्धिरादैच्)"
+      },
+      {
+        "word": "वृद्धः / वयोवृद्धः",
+        "meaning": "aged / elder / wise senior (Gītā 1.12: कुरुवृद्धः)"
+      },
+      {
+        "word": "संवर्धनम् / वर्धनम्",
+        "meaning": "fostering / nourishing / increasing"
+      },
+      {
+        "word": "वर्धमानः",
+        "meaning": "ever-growing / prospering (also name of Lord Mahāvīra)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0180",
+    "jg_num": 180,
+    "dhatu": "वृषु",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अन्नाद्भवन्ति भूतानि पर्जन्यादन्नसम्भवः।\" (श्रीमद्भगवद्गीता ३.१४) तथा च गीतायाम् ९.१९ — \"अहं वर्षं निगृह्णाम्युत्सृजामि च।\" (माधवीयधातुवृत्तौ — \"वृषु सेचने भ्वादिः परस्मैपदी सेट् — वर्षति; वर्षतीति वर्षम्, वृषभः = धर्मः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to rain, shower down abundantly, or sprinkle (`वर्षति` — varṣati, Gaṇa 1P seṭ), this root yields वर्षम् (rain, monsoon, a full year, and a continent — e.g. भारतवर्षम्), वृष्टिः (rainfall / shower of flowers `पुष्पवृष्टिः`), and वृषः / वृषभः (bull — the classical symbol of Dharma in Bhāgavatam 1.17)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वर्षम् / वर्षा",
+        "meaning": "rain / year / continent (भारतवर्षम्) · monsoon season"
+      },
+      {
+        "word": "वृष्टिः / पुष्पवृष्टिः",
+        "meaning": "rainfall / celestial shower of flowers"
+      },
+      {
+        "word": "वृषः / वृषभः",
+        "meaning": "bull / personified Dharma (Bhāgavatam 1.17) / zodiac sign Taurus"
+      },
+      {
+        "word": "वार्षिकः",
+        "meaning": "annual / yearly"
+      }
+    ]
+  },
+  {
+    "id": "jg_0500",
+    "jg_num": 500,
+    "dhatu": "वेञ्",
+    "gana": 1,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"मयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव॥\" (श्रीमद्भगवद्गीता ७.७) तथा च बृहदारण्यकोपनिषदि ३.८.७ — \"कस्मिन्खल्वाकाश ओतश्च प्रोतश्चेति।\" (पाणिनीयसूत्रे 'वेञः' ६.१.१५ सम्प्रसारणे उतः, प्रोतः; भ्वादिः उभयपदी अनिट् — वयति, वयते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Bṛhadāraṇyaka Upaniṣad · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1U root meaning to weave or string together (`वयति / वयते`; kta `उतः` via samprasāraṇa). Powers two of the grandest unity metaphors in Vedānta: Bhagavad Gītā 7.7 ('All this is strung [protam] upon Me like pearls on a thread') and Bṛhadāraṇyaka 3.8.7 (`ओतप्रोतः` — woven warp and woof into the Imperishable)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ओतप्रोतः",
+        "meaning": "interwoven warp and woof / thoroughly pervaded (Bṛhadāraṇyaka 3.8.7)"
+      },
+      {
+        "word": "प्रोतम् / उतम्",
+        "meaning": "strung / woven (Gītā 7.7: सूत्रे मणिगणा इव)"
+      },
+      {
+        "word": "वायनम् / वयनम्",
+        "meaning": "weaving cloth"
+      },
+      {
+        "word": "तन्तुवायः",
+        "meaning": "weaver"
+      }
+    ]
+  },
+  {
+    "id": "jg_0315",
+    "jg_num": 315,
+    "dhatu": "टुवेपृ",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"वेपथुश्च शरीरे मे रोमहर्षश्च जायते।\" (श्रीमद्भगवद्गीता १.२९) (पाणिनीयसूत्रे 'ट्वितोऽथुच्' ३.३.८९ — वेपथुः; भ्वादिः आत्मनेपदी सेट् — वेपते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "Marked with initial टु ([ṭu] → `-अथु` by Pāṇini 3.3.89, yielding `वेपथुः` 'trembling/shivering'), this Gaṇa 1A seṭ root (`वेपते` — vepate, 'trembles, quakes') captures Arjuna's visceral crisis on the battlefield in Bhagavad Gītā 1.29: 'Trembling (vepathuḥ) seizes my body and my hair stands on end!'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वेपथुः",
+        "meaning": "trembling / quivering of the body (Gītā 1.29; [ṭu] → -अथु)"
+      },
+      {
+        "word": "वेपनम्",
+        "meaning": "shaking / trembling"
+      },
+      {
+        "word": "वेपितः / प्रवेपितः",
+        "meaning": "shaken / trembling"
+      }
+    ]
+  },
+  {
+    "id": "jg_0136",
+    "jg_num": 136,
+    "dhatu": "वेल्ल",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"वेल्लति लता पवनवेगेन\" (काव्येषु / माधवीयधातुवृत्तौ — \"वेल्ल चलने भ्वादिः परस्मैपदी सेट् — वेल्लति; वेल्लितः = कम्पितः कुटिलो वा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Classical Kāvya",
+        "translation": "Meaning to sway, wave, roll, or tremble gently (`वेल्लति` — vellati, Gaṇa 1P seṭ), favored in classical Sanskrit poetry for swaying vines, curling waves, and rolling glances (`उद्वेल्लितः`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वेल्लनम् / वेल्लितः",
+        "meaning": "swaying / rolling / gently waving"
+      },
+      {
+        "word": "उद्वेल्लितः",
+        "meaning": "surging / tossed upward / overflowing"
+      }
+    ]
+  },
+  {
+    "id": "jg_0301",
+    "jg_num": 301,
+    "dhatu": "वेष्ट",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"परिवेष्टितः\" (वाल्मीकिरामायणे महाभारते च) (माधवीयधातुवृत्तौ — \"वेष्ट वेष्टने भ्वादिः आत्मनेपदी सेट् — वेष्टते; परिवेष्टयति = परितो वृणोति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to surround, wrap around, wind, or besiege (`वेष्टते` — veṣṭate, Gaṇa 1A seṭ), yielding वेष्टनम् (wrapping/turban `शिरोवेष्टनम्`), परिवेष्टितः (surrounded/encircled), and अवगुण्ठन/परिवेष्टनम्."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वेष्टनम् / परिवेष्टनम्",
+        "meaning": "wrapping / encircling / surrounding"
+      },
+      {
+        "word": "वेष्टितः / परिवेष्टितः",
+        "meaning": "wrapped / surrounded / encircled"
+      },
+      {
+        "word": "उद्वेष्टनम्",
+        "meaning": "unwrapping / unwinding"
+      }
+    ]
+  },
+  {
+    "id": "jg_0416",
+    "jg_num": 416,
+    "dhatu": "व्यथ",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"यं हि न व्यथयन्त्येते पुरुषं पुरुषर्षभ। समदुःखसुखं धीरं सोऽमृतत्वाय कल्पते॥\" (श्रीमद्भगवद्गीता २.१५) तथा च गीतायाम् १२.१६ — \"गतव्यथः\" (माधवीयधातुवृत्तौ — \"व्यथ भयसञ्चलनयोः भ्वादिः घटादिः आत्मनेपदी सेट् — व्यथते; णिचि व्यथयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "A ghaṭādi Gaṇa 1A seṭ root (short causative `व्यथयति`, 'distresses, pains, agitates'). Immortalized in Bhagavad Gītā 2.15 ('The steadfast person whom these dualities do not distress [na vyathayanti] is fit for immortality') and Gītā 12.16 praising the devotee who is `गतव्यथः` ('free from all anguish')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "व्यथा",
+        "meaning": "pain / anguish / mental distress"
+      },
+      {
+        "word": "अव्यथः / गतव्यथः",
+        "meaning": "untroubled / free from all sorrow (Gītā 12.16)"
+      },
+      {
+        "word": "व्यथितः",
+        "meaning": "pained / distressed / agitated"
+      }
+    ]
+  },
+  {
+    "id": "jg_0613",
+    "jg_num": 613,
+    "dhatu": "व्यध",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"बाणेन विध्यति लक्ष्यम्\" (मुण्डकोपनिषत् २.२.३ — \"विद्धि तदेव सोम्य\") (पाणिनीयसूत्रे 'ग्रहिज्यावयिव्यधिवष्टि...' ६.१.१६ सम्प्रसारणे विध्यति; क्तप्रत्यये विद्धः; लृटि वेत्स्यति; दिवादिः अनिट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Muṇḍaka Upaniṣad · Mahābhārata · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 4P root undergoing samprasāraṇa (`य → इ`) by Pāṇini 6.1.16 (`विध्यति` — vidhyati, 'pierces, shoots through a target'; kta `विद्धः`, future `वेत्स्यति`). Famous in epic archery (`शरविद्धः`), Muṇḍaka Upaniṣad's bow-and-arrow meditation, and Jyotiṣa (`वेधः` — astronomical observation/eclipse-penetration)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वेधः / वेधनम्",
+        "meaning": "piercing / shooting a target / astronomical observation (Jyotiṣa)"
+      },
+      {
+        "word": "विद्धः / शरविद्धः",
+        "meaning": "pierced / struck by an arrow"
+      },
+      {
+        "word": "व्याधः",
+        "meaning": "hunter ('one who pierces game' — e.g. Dharma-vyādha in Mahābhārata)"
+      },
+      {
+        "word": "वेधशाला",
+        "meaning": "astronomical observatory (e.g. Jantar Mantar)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0501",
+    "jg_num": 501,
+    "dhatu": "व्येञ्",
+    "gana": 1,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"संव्ययति वस्त्रम्\" (पाणिनीयसूत्रे 'ग्रहिज्यावयिव्यधिवष्टि... व्येञ्...' ६.१.१५–१६ सम्प्रसारणे वीतः; भ्वादिः उभयपदी अनिट् — व्ययति, व्ययते; संवीतः = यज्ञोपवीतम्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1U root meaning to cover, wrap, or drape (`व्ययति / व्ययते`; kta `वीतः` via samprasāraṇa). Gives the sacred Vedic term यज्ञोपवीतम् (yajñopavītam — the sacred thread draped over the left shoulder during Upanayana) and संवीतः (draped/clad)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "यज्ञोपवीतम् / उपवीतम्",
+        "meaning": "the sacred thread worn during Vedic initiation (Upanayana)"
+      },
+      {
+        "word": "संवीतः",
+        "meaning": "draped / covered / clad"
+      },
+      {
+        "word": "प्राचीनावीतम्",
+        "meaning": "draping the sacred thread over the right shoulder during pitṛ-tarpaṇa"
+      }
+    ]
+  },
+  {
+    "id": "jg_0061",
+    "jg_num": 61,
+    "dhatu": "व्रज",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।\" (श्रीमद्भगवद्गीता १८.६६) तथा च गीतायाम् २.५४ — \"किमासीत व्रजेत किम्॥\" (माधवीयधातुवृत्तौ — \"व्रज गतौ भ्वादिः परस्मैपदी सेट् — व्रजति; व्रजः = गोष्ठं वृन्दावनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to walk, go forth, proceed, or take refuge (`व्रजति` — vrajati, Gaṇa 1P seṭ). Immortalized in Lord Kṛṣṇa's ultimate call of surrender in Bhagavad Gītā 18.66 (`मामेकं शरणं व्रज` — 'Take refuge [vraja] in Me alone!'), and gives व्रजः (sacred Vraja-bhūmi where Kṛṣṇa tended cows), परिव्राजकः (wandering sannyāsī), and प्रव्रज्या (monastic renunciation)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "व्रजः / व्रजभूमिः",
+        "meaning": "sacred pastoral land of Vraja / Vṛndāvana"
+      },
+      {
+        "word": "परिव्राजकः",
+        "meaning": "wandering renunciant monk (sannyāsī)"
+      },
+      {
+        "word": "प्रव्रज्या",
+        "meaning": "going forth into monastic life / renunciation"
+      },
+      {
+        "word": "अव्रजत् / व्रजेत",
+        "meaning": "walked / should walk (Gītā 2.54)"
+      }
+    ]
+  },
+  {
+    "id": "jg_1088",
+    "jg_num": 1088,
+    "dhatu": "व्रण",
+    "gana": 10,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"व्रणचिकित्सा\" (सुश्रुतसंहितायाम् — शल्यतन्त्रम्) (माधवीयधातुवृत्तौ — \"व्रण गात्रविचूर्णने चुरादिः व्रणयति; भ्वादौ शब्दे व्रणति; व्रणः = क्षतम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Suśruta Saṁhitā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to wound, injure, or bruise (`व्रणयति` 10P / `व्रणति` 1P), this root is central to Suśruta Saṁhitā (classical Indian surgery, Śalya-tantra), yielding व्रणः (wound, ulcer, scar) and व्रणितः (wounded)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "व्रणः",
+        "meaning": "wound / ulcer / scar (central topic of Suśruta Saṁhitā)"
+      },
+      {
+        "word": "व्रणितः / अव्रणः",
+        "meaning": "wounded / injured vs unblemished / scarless"
+      }
+    ]
+  },
+  {
+    "id": "jg_0748",
+    "jg_num": 748,
+    "dhatu": "ओव्रश्चू",
+    "gana": 6,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"वृश्चति छिनत्ति\" (पाणिनीयसूत्रे 'ग्रहिज्यावयिव्यधिवष्टि... व्रश्च...' ६.१.१६ सम्प्रसारणे वृश्चति; 'ओदितश्च' ८.२.४५ क्तप्रत्यये वृक्णः; तुदादिः परस्मैपदी वेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "A Gaṇa 6P Veṭ root marked with ओ ([o] → kta `वृक्णः` by 8.2.45) and undergoing samprasāraṇa (`र → ऋ`, 6.1.16 → `वृश्चति`, 'cuts, hews down, cleaves'). Yields वृश्चिकः (scorpion / zodiac sign Scorpio — 'that which stings/cuts') and वृक्षः (tree — traditionally linked to felling/hewing in Uṇādi)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वृश्चिकः",
+        "meaning": "scorpion / zodiac sign Scorpio"
+      },
+      {
+        "word": "वृक्णः",
+        "meaning": "cut down / severed ([o] → -न, Pāṇini 8.2.45)"
+      },
+      {
+        "word": "वृक्षः",
+        "meaning": "tree (Uṇādi traditional derivation from व्रश्च्)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0876",
+    "jg_num": 876,
+    "dhatu": "व्री",
+    "gana": 9,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"व्रीणाति वृणोति\" (माधवीयधातुवृत्तौ — \"व्री वरणे क्र्यादिः परस्मैपदी सेट् — व्रीणाति, व्रीणीतः, व्रीणन्ति; व्रीडा = लज्जा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "A Gaṇa 9P seṭ root (`व्रीणाति` — vrīṇāti, 'chooses, selects, covers'), paired with व्रीड (`व्रीडते` — 'feels modest/bashful'), giving व्रीडा (modesty/bashfulness) and व्रीहिः (paddy/rice grain)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "व्रीडा / व्रीडितः",
+        "meaning": "modesty / bashfulness / abashed"
+      },
+      {
+        "word": "व्रीहिः",
+        "meaning": "rice / paddy grain (Vedic staple)"
+      }
+    ]
+  }
+]
