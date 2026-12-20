@@ -1,0 +1,393 @@
+﻿[
+  {
+    "id": "dhatu_031",
+    "batch": 4,
+    "dhatu": "अस",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "भुवि (सत्तायाम्)",
+    "artha_en": "to be, exist",
+    "lat_3sg": "अस्ति",
+    "examples": [
+      {
+        "quote_html": "अ<u>स्ती</u>त्येवोपलब्धव्यस्तत्त्वभावेन चोभयोः।",
+        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 2.3.13 (कठोपनिषत् २.३.१३)",
+        "translation": "He is to be apprehended simply as 'He exists' (asti), and in His true essential nature."
+      },
+      {
+        "quote_html": "स<u>त्त्वा</u>च्चावरस्य।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 2.1.16 (२.१.१६)",
+        "translation": "And because of the pre-existence (sattvāt — from as) of the effect (the universe) within its cause (Brahman)."
+      },
+      {
+        "quote_html": "मत्तः परतरं नान्यत्किञ्चिद<u>स्ति</u> धनञ्जय।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 7.7 (श्रीमद्भगवद्गीता ७.७)",
+        "translation": "O Dhanañjaya, there exists (asti) nothing whatsoever higher than Me."
+      },
+      {
+        "quote_html": "अहमेवा<u>स</u>मेवाग्रे नान्यद्यत्सदसत्परम्।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 2.9.33 (श्रीमद्भागवतम् २.९.३३)",
+        "translation": "Before creation, I alone existed (āsam); there was nothing else—neither gross (sat) nor subtle (asat)—other than Me."
+      }
+    ],
+    "derived_words": [
+      { "word": "सत्", "meaning": "eternal existence / Ultimate Reality" },
+      { "word": "सत्यम्", "meaning": "truth / Supreme Brahman" },
+      { "word": "सत्त्वम्", "meaning": "goodness / purity / essence" },
+      { "word": "अस्तित्वम्", "meaning": "existence / being" }
+    ]
+  },
+  {
+    "id": "dhatu_032",
+    "batch": 4,
+    "dhatu": "आपॢ",
+    "gana": 5,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "व्याप्तौ",
+    "artha_en": "to obtain, reach, attain; to pervade",
+    "lat_3sg": "आप्नोति",
+    "examples": [
+      {
+        "quote_html": "ब्रह्मविद<u>ाप्नो</u>ति परम्।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.1.1 (तैत्तिरीयोपनिषत् २.१.१)",
+        "translation": "The knower of Brahman attains (āpnoti) the Supreme."
+      },
+      {
+        "quote_html": "मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम्। न<u>ाप्नु</u>वन्ति महात्मानः संसिद्धिं परमां गताः॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.15 (श्रीमद्भगवद्गीता ८.१५)",
+        "translation": "Having attained Me, the great souls do not obtain (na āpnuvanti) rebirth, which is a temporary abode of sorrow."
+      },
+      {
+        "quote_html": "अ<u>वाप्त</u>समस्तकामः / व्या<u>प्त</u>म्।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.2.7 (Context) (१.२.७ (प्रसङ्गः))",
+        "translation": "With vi-, vyāpta means all-pervading; with ava-, avāpta means completely attained."
+      },
+      {
+        "quote_html": "यत्पादपङ्कजपलाशविलासभक्त्या... परं पदम<u>वाप्नु</u>वन्ति।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 4.22.39 (श्रीमद्भागवतम् ४.२२.३९)",
+        "translation": "Through devotion to the Lord's lotus feet, sages attain (avāpnuvanti) the supreme abode."
+      }
+    ],
+    "derived_words": [
+      { "word": "प्राप्तिः", "meaning": "attainment / achievement" },
+      { "word": "व्याप्तिः", "meaning": "pervasion / universal concomitance" },
+      { "word": "आप्तः", "meaning": "trustworthy authority / attained" },
+      { "word": "पर्याप्तम्", "meaning": "sufficient / ample" },
+      { "word": "समाप्तिः", "meaning": "completion / conclusion" }
+    ]
+  },
+  {
+    "id": "dhatu_033",
+    "batch": 4,
+    "dhatu": "आस",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "उपवेशने",
+    "artha_en": "to sit, dwell, remain; (with upa-) to worship, meditate",
+    "lat_3sg": "आस्ते",
+    "examples": [
+      {
+        "quote_html": "<u>आसी</u>नो दूरं व्रजति शयानो याति सर्वतः।",
+        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.2.21 (कठोपनिषत् १.२.२१)",
+        "translation": "Though sitting still (āsīnaḥ), He travels far; though reclining, He goes everywhere."
+      },
+      {
+        "quote_html": "<u>आसी</u>नः सम्भवात्।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.1.7 (४.१.७)",
+        "translation": "One should practice meditation while seated (āsīnaḥ), because deep concentration is possible in that posture."
+      },
+      {
+        "quote_html": "तत्रैकाग्रं मनः कृत्वा... युञ्ज्याद्योगमात्मविशुद्धये... शुचौ देशे प्रतिष्ठाप्य स्थिरम<u>ास</u>नमात्मनः।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.11–12 (श्रीमद्भगवद्गीता ६.११–१२)",
+        "translation": "Establishing a firm seat (āsanam) in a clean place, one should practice yoga for self-purification."
+      },
+      {
+        "quote_html": "ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः। अनन्येनैव योगेन मां ध्यायन्त उप<u>ास</u>ते॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.6 (श्रीमद्भगवद्गीता १२.६)",
+        "translation": "Those who, renouncing all actions in Me and intent on Me, worship/meditate upon (upāsate — upa + ās) Me with exclusive devotion."
+      }
+    ],
+    "derived_words": [
+      { "word": "आसनम्", "meaning": "seat / yogic posture" },
+      { "word": "उपासना", "meaning": "meditation / devotional worship (sitting near the Lord)" },
+      { "word": "उपासकः", "meaning": "worshipper / meditator" },
+      { "word": "आसीनः", "meaning": "seated / abiding" }
+    ]
+  },
+  {
+    "id": "dhatu_034",
+    "batch": 4,
+    "dhatu": "इण्",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतौ",
+    "artha_en": "to go, reach, attain",
+    "lat_3sg": "एति",
+    "examples": [
+      {
+        "quote_html": "सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः। येनाक्रमन्त्यृषयो ह्याप्तकामा यत्र तत्सत्यस्य परमं निधानम्... उप<u>ैति</u>।",
+        "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.1.3 & 3.1.6 (मुण्डकोपनिषत् ३.१.३ / ३.१.६)",
+        "translation": "In Muṇḍaka 3.1.3, the wise seer attains (upaiti — upa + eti) supreme likeness with the Lord."
+      },
+      {
+        "quote_html": "जन्म कर्म च मे दिव्यमेवं यो वेत्ति तत्त्वतः। त्यक्त्वा देहं पुनर्जन्म न<u>ैति</u> मामेति सोऽर्जुन॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.9 (श्रीमद्भगवद्गीता ४.९)",
+        "translation": "One who truly knows My divine birth and deeds does not go (na eti) to rebirth upon leaving the body, but comes (eti) to Me, O Arjuna."
+      },
+      {
+        "quote_html": "न च पुनरावर्तते... परं पदम<u>ेति</u>।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.4.22 (Context) (४.४.२२ (प्रसङ्गः))",
+        "translation": "Eti and upaiti are standard Vedāntic verbs for the liberated soul attaining Brahman."
+      }
+    ],
+    "derived_words": [
+      { "word": "इतिहासः", "meaning": "sacred history (Rāmāyaṇa & Mahābhārata)" },
+      { "word": "उदयः / अस्तमयः", "meaning": "rising / setting (from ud/asta + i)" },
+      { "word": "प्रत्ययः", "meaning": "grammatical suffix / conviction (prati + i)" },
+      { "word": "अन्वयः", "meaning": "logical connection / syntax / lineage (anu + i)" }
+    ]
+  },
+  {
+    "id": "dhatu_035",
+    "batch": 4,
+    "dhatu": "इङ्",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "अध्ययने (अधिपूर्वकः)",
+    "artha_en": "to study, recite, learn (always with prefix adhi-)",
+    "lat_3sg": "अधीते",
+    "examples": [
+      {
+        "quote_html": "स्वाध्यायान्मा प्रमदः... वेदम<u>धी</u>त्य।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 1.11.1 (तैत्तिरीयोपनिषत् १.११.१)",
+        "translation": "Having studied (adhītya — adhi + iṅ) the Veda, the teacher instructs the disciple: do not neglect daily scriptural study (svādhyāya)."
+      },
+      {
+        "quote_html": "अ<u>ध्ये</u>ष्यते च य इमं धर्म्यं संवादमावयोः। ज्ञानयज्ञेन तेनाहमिष्टः स्यामिति मे मतिः॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.70 (श्रीमद्भगवद्गीता १८.७०)",
+        "translation": "Whoever shall study (adhyeṣyate — future of adhi + iṅ) this sacred dialogue of ours, by him I shall be worshipped through the sacrifice of knowledge."
+      },
+      {
+        "quote_html": "वेदम<u>धी</u>ते / अ<u>ध्य</u>यनम्।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.11.14 (श्रीमद्भागवतम् ७.११.१४)",
+        "translation": "Adhyayanam (studying the Vedas) and adhyāpanam (teaching) are primary dharmas of a scholar."
+      }
+    ],
+    "derived_words": [
+      { "word": "अध्ययनम्", "meaning": "study / Vedic recitation" },
+      { "word": "अध्यायः", "meaning": "chapter / section of a scripture" },
+      { "word": "स्वाध्यायः", "meaning": "self-study of sacred scriptures" },
+      { "word": "अध्यापकः", "meaning": "teacher / preceptor" }
+    ]
+  },
+  {
+    "id": "dhatu_036",
+    "batch": 4,
+    "dhatu": "इन्ध",
+    "gana": 7,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "दीप्तौ",
+    "artha_en": "to kindle, ignite, blaze, shine",
+    "lat_3sg": "इन्धे",
+    "examples": [
+      {
+        "quote_html": "यथैधांसि स<u>मिद्धो</u>ऽग्निर्भस्मसात्कुरुतेऽर्जुन। ज्ञानाग्निः सर्वकर्माणि भस्मसात्कुरुते तथा॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.37 (श्रीमद्भगवद्गीता ४.३७)",
+        "translation": "As a blazing/kindled (samiddhaḥ — sam + indh) fire reduces firewood (edhāṁsi) to ashes, so does the fire of knowledge reduce all karmas to ashes."
+      },
+      {
+        "quote_html": "स<u>मि</u>त्पाणिः श्रोत्रियं ब्रह्मनिष्ठम्।",
+        "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 1.2.12 (मुण्डकोपनिषत् १.२.१२)",
+        "translation": "With sacrificial firewood (samit — from sam + indh) in hand, the seeker should approach a guru learned in the Vedas and established in Brahman."
+      },
+      {
+        "quote_html": "स<u>मिद्ध</u>ं वह्निमिव।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 3.28.40 (श्रीमद्भागवतम् ३.२८.४०)",
+        "translation": "Like a brightly kindled (samiddham) fire, the purified mind shines with spiritual radiance."
+      }
+    ],
+    "derived_words": [
+      { "word": "इन्धनम्", "meaning": "fuel / firewood" },
+      { "word": "समिध्", "meaning": "sacrificial twig / firewood" },
+      { "word": "समिद्धः", "meaning": "kindled / brightly blazing" },
+      { "word": "इद्धः", "meaning": "ignited / luminous" }
+    ]
+  },
+  {
+    "id": "dhatu_037",
+    "batch": 4,
+    "dhatu": "इषु",
+    "gana": 6,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "इच्छायाम्",
+    "artha_en": "to wish, desire, seek, choose",
+    "lat_3sg": "इच्छति",
+    "examples": [
+      {
+        "quote_html": "यद<u>िच्छ</u>न्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण ब्रवीमि। ओमित्येतत्॥",
+        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.2.15 (कठोपनिषत् १.२.१५)",
+        "translation": "That goal desiring which (icchantaḥ) seekers practice brahmacarya, I declare to you in brief: it is Oṁ."
+      },
+      {
+        "quote_html": "न च काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च... एतान्न हन्तुम<u>िच्छा</u>मि घ्नतोऽपि मधुसूदन।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.32 & 1.35 (श्रीमद्भगवद्गीता १.३२ / १.३५)",
+        "translation": "O Madhusūdana, I do not wish (na icchāmi) to slay them, even if they slay me."
+      },
+      {
+        "quote_html": "इ<u>च्छा</u>द्वेषसमुत्थेन द्वन्द्वमोहेन भारत।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 7.27 (श्रीमद्भगवद्गीता ७.२७)",
+        "translation": "By the delusion of dualities arising from desire (icchā) and aversion (dveṣa), all beings fall into bewilderment."
+      },
+      {
+        "quote_html": "इ<u>ष्टो</u>ऽविशिष्टः शिष्टे<u>ष्ट</u>ः शिखण्डी नहुषो वृषः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Lord Viṣṇu is praised as Iṣṭaḥ (the Beloved/Desired One) and Śiṣṭeṣṭaḥ (dear to the wise and virtuous)."
+      }
+    ],
+    "derived_words": [
+      { "word": "इच्छा", "meaning": "desire / wish / will" },
+      { "word": "इष्टः", "meaning": "beloved / desired / chosen deity (Iṣṭadevatā)" },
+      { "word": "अनिष्टम्", "meaning": "undesired / misfortune" },
+      { "word": "अन्वेषणम्", "meaning": "search / inquiry (anu + iṣ)" }
+    ]
+  },
+  {
+    "id": "dhatu_038",
+    "batch": 4,
+    "dhatu": "ईक्ष",
+    "gana": 1,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "दर्शने",
+    "artha_en": "to see, behold, perceive, contemplate",
+    "lat_3sg": "ईक्षते",
+    "examples": [
+      {
+        "quote_html": "तद<u>ैक्ष</u>त बहु स्यां प्रजायेयेति।",
+        "source": "Śruti (श्रुतिः) · Chāndogya Upaniṣad 6.2.3 (छान्दोग्योपनिषत् ६.२.३)",
+        "translation": "That Supreme Being (Sat) willed/contemplated (aikṣata — imperfect of īkṣ): 'May I become many; may I bring forth creation.'"
+      },
+      {
+        "quote_html": "<u>ईक्ष</u>तेर्नाशब्दम्।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.1.5 (१.१.५)",
+        "translation": "Because the Śruti attributes conscious seeing/willing (īkṣateḥ) to the First Cause, insentient Pradhāna (which is not taught by scripture) cannot be the cause of the universe."
+      },
+      {
+        "quote_html": "सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि। <u>ईक्ष</u>ते योगयुक्तात्मा सर्वत्र समदर्शनः॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.29 (श्रीमद्भगवद्गीता ६.२९)",
+        "translation": "The yogī whose mind is harmonized beholds (īkṣate) the Self abiding in all beings and all beings in the Self, seeing the same everywhere."
+      },
+      {
+        "quote_html": "स <u>ईक्ष</u>तात्मानम्... पद्मनेत्रः।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 3.5.24 (श्रीमद्भागवतम् ३.५.२४)",
+        "translation": "By His mere glance (īkṣaṇa), the Supreme Lord energizes Prakṛti and initiates cosmic creation."
+      }
+    ],
+    "derived_words": [
+      { "word": "ईक्षणम्", "meaning": "seeing / glance / creative will of the Lord" },
+      { "word": "परीक्षा", "meaning": "examination / test (pari + īkṣ)" },
+      { "word": "प्रतीक्षा", "meaning": "waiting / expectation (prati + īkṣ)" },
+      { "word": "उपेक्षा", "meaning": "indifference / overlooking (upa + īkṣ)" },
+      { "word": "अपेक्षा", "meaning": "expectation / dependence (apa + īkṣ)" }
+    ]
+  },
+  {
+    "id": "dhatu_039",
+    "batch": 4,
+    "dhatu": "ईड",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "स्तुतौ",
+    "artha_en": "to praise, laud, glorify, adore",
+    "lat_3sg": "ईट्टे",
+    "examples": [
+      {
+        "quote_html": "अग्निम<u>ीळे</u> पुरोहितं यज्ञस्य देवमृत्विजम्।",
+        "source": "Śruti (श्रुतिः) · Ṛgveda 1.1.1 (ऋग्वेदः १.१.१)",
+        "translation": "I praise/adore (īḷe — Vedic form of īḍe, 1st sg. of īḍ) Agni, the foremost priest and divine minister of the sacrifice."
+      },
+      {
+        "quote_html": "तस्मात्प्रणम्य प्रणिधाय कायं प्रसादये त्वामह<u>मीश</u>म<u>ीड्य</u>म्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.44 (श्रीमद्भगवद्गीता ११.४४)",
+        "translation": "Therefore, bowing down and prostrating my body, I seek Your grace, O adorable/praiseworthy (īḍyam) Lord!"
+      },
+      {
+        "quote_html": "नमो भगवते तुभ्यं वासुदेवाय धीमहि... <u>ईड्य</u>म्।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 8.3.26 (श्रीमद्भागवतम् ८.३.२६)",
+        "translation": "In Gajendra's prayer and throughout the Bhāgavatam, the Lord is extolled as īḍya — supremely worthy of praise."
+      }
+    ],
+    "derived_words": [
+      { "word": "ईड्यः", "meaning": "praiseworthy / adorable (Gītā 11.44)" },
+      { "word": "ईडनम्", "meaning": "praising / glorification" },
+      { "word": "ईडितः", "meaning": "praised / glorified" }
+    ]
+  },
+  {
+    "id": "dhatu_040",
+    "batch": 4,
+    "dhatu": "ईश",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "ऐश्वर्ये",
+    "artha_en": "to rule, govern, be master of, have power over",
+    "lat_3sg": "ईष्टे",
+    "examples": [
+      {
+        "quote_html": "<u>ईशा</u>वास्यमिदं सर्वं यत्किञ्च जगत्यां जगत्।",
+        "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 1 (ईशावास्योपनिषत् १)",
+        "translation": "All this—whatever moves in this moving universe—is pervaded and indwelt by the Supreme Ruler (Īśā)."
+      },
+      {
+        "quote_html": "<u>ईश्व</u>रः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.61 (श्रीमद्भगवद्गीता १८.६१)",
+        "translation": "O Arjuna, the Supreme Lord (Īśvaraḥ) dwells in the heart-region of all living beings."
+      },
+      {
+        "quote_html": "<u>ईशा</u>नः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Lord Viṣṇu is praised as Īśānaḥ — the Sovereign Controller of all worlds and beings."
+      },
+      {
+        "quote_html": "य एक <u>ईशो</u> जगदात्मलीलया सृजत्यवत्यत्ति न तत्र सज्जते।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.10.24 (श्रीमद्भागवतम् १.१०.२४)",
+        "translation": "The one Supreme Sovereign (Īśaḥ) who by His own pastime creates, maintains, and withdraws the universe."
+      }
+    ],
+    "derived_words": [
+      { "word": "ईशः / ईश्वरः", "meaning": "the Supreme Lord / Controller" },
+      { "word": "ऐश्वर्यम्", "meaning": "sovereignty / divine opulence / majesty" },
+      { "word": "ईशानः", "meaning": "Ruler / Controller / Northeast direction" },
+      { "word": "परमेश्वरः", "meaning": "the Supreme Sovereign Lord" }
+    ]
+  }
+]

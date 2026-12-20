@@ -297,3 +297,15 @@ body {
 }
 .reveal-btn:hover { background: var(--accent-soft); }
 .reveal-btn.open { background: var(--accent); color: #121316; }
+
+/* External Vocabulary Link (VakYatra) */
+a.vocab-link {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(224, 169, 82, 0.4);
+  color: var(--accent);
+}
+a.vocab-link:hover {
+  background: var(--accent-soft);
+}
