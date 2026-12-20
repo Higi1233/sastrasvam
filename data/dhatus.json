@@ -609,8 +609,27 @@
     "artha_en": "to sound, roar",
     "lat_3sg": "नर्दति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"नर्दति सिंहो वने / मेघो नर्दति\" (वाल्मीकिरामायणे युद्धकाण्डे महाभारते च) (माधवीयधातुवृत्तौ — \"नर्द शब्दे भ्वादिः परस्मैपदी सेट् — नर्दति; नर्दनं सिंहगर्जनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to roar, bellow, or thunder fiercely (नर्दति — nardati, Gaṇa 1P seṭ; true dental न because of internal र्), used across epic battle scenes for the roar of lions, elephants, and mighty warriors."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "नर्दनम् / नर्दितम्",
+        "meaning": "roaring / bellowing / battle-shout"
+      },
+      {
+        "word": "विनर्दनम्",
+        "meaning": "loud roaring / thundering"
+      },
+      {
+        "word": "नर्दत्",
+        "meaning": "roaring / bellowing (śatṛ participle)"
+      }
+    ],
     "iast": "nard[a]",
     "alpha_rank": 524,
     "alpha_aksara": "न"
@@ -749,6 +768,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"नन्दति आनन्दं भजते\" (ब्रह्मसंहिता ५.१ — \"ईश्वरः परमः कृष्णः सच्चिदानन्दविग्रहः\") तथा च तैत्तिरीयोपनिषदि ३.६.१ — \"आनन्दो ब्रह्मेति व्यजानात्।\" (माधवीयधातुवृत्तौ — \"टुनदि समृद्धौ भ्वादिः; इदित्त्वान्नुमागमः — नन्दति; ट्वितोऽथुच् नन्दथुः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Taittirīya Upaniṣad · Brahma Saṁhitā · Mādhavīya Dhātuvṛtti",
+        "translation": "Marked with both initial टु ([ṭu] → नन्दथुः) and final इ (idit → nasal insertion), टुनदि forms नन्दति (nandati — rejoices, thrives, delights). Yields आनन्दः (transcendental Bliss — Taittirīya Upaniṣad 3.6.1 `आनन्दो ब्रह्मेति`), नन्दः (Kṛṣṇa's foster-father), नन्दनः (son/delighter), and अभिनन्दनम् (warm greeting)."
+      },
+      {
         "quote_html": "आ<u>नन्दं</u> ब्रह्मणो विद्वान् न बिभेति कुतश्चन।",
         "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.4.1 (तैत्तिरीयोपनिषत् २.४.१)",
         "translation": "Knowing the infinite Bliss (ānandam — ā + nadi) of Brahman, the sage fears nothing at all."
@@ -762,15 +786,23 @@
     "derived_words": [
       {
         "word": "आनन्दः",
-        "meaning": "transcendental bliss / supreme joy"
+        "meaning": "transcendental bliss / supreme joy (Sat-Cit-Ānanda)"
       },
       {
         "word": "नन्दनः",
-        "meaning": "delighter / son (e.g., Yaśodānandana)"
+        "meaning": "son / delighter / Indra's celestial garden (Nandana-vana)"
       },
       {
         "word": "अभिनन्दनम्",
         "meaning": "joyful greeting / congratulation / welcoming"
+      },
+      {
+        "word": "नन्दथुः",
+        "meaning": "joy / happiness ([ṭu] → -अथु, Pāṇini 3.3.89)"
+      },
+      {
+        "word": "नन्दी",
+        "meaning": "Lord Śiva's sacred bull attendant (Nandikeśvara)"
       }
     ],
     "iast": "[ṭu]nad[i]",
@@ -2856,6 +2888,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"पठति वेदं ब्रह्मचारी\" (माधवीयधातुवृत्तौ — \"पठ व्यक्तायां वाचि भ्वादिः परस्मैपदी सेट् — पठति; पठनम् = अध्ययनम्; पाठः = स्वाध्यायः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Educational Tradition",
+        "translation": "The universal Sanskrit verb for reading aloud, reciting scripture, or studying (पठति — paṭhati, Gaṇa 1P seṭ; causative पाठयति 'teaches'). Gives पाठः (lesson / Vedic recitation), पाठशाला (school), पठनम् (reading), and पाठ्यपुस्तकम् (textbook)."
+      },
+      {
         "quote_html": "नामान्यनन्तस्य हतत्रपः <u>पठ</u>न् गुह्यानि भद्राणि कृतानि च स्मरन्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.6.26 (श्रीमद्भागवतम् १.६.२६)",
         "translation": "Free from worldly hesitation, reciting/chanting (paṭhan — śatṛ of paṭh) the holy names of the Infinite Lord and remembering His auspicious pastimes, Nārada wandered the earth."
@@ -2887,6 +2924,18 @@
       {
         "word": "पाठशाला",
         "meaning": "traditional school / academy of learning"
+      },
+      {
+        "word": "पाठः / पठनम्",
+        "meaning": "lesson / sacred recitation (e.g. शान्तिपाठः) / reading"
+      },
+      {
+        "word": "पाठकः / अध्यापकः",
+        "meaning": "reader / reciter / teacher"
+      },
+      {
+        "word": "पठितः / अपठितः",
+        "meaning": "read / studied vs unread"
       }
     ],
     "iast": "paṭh[a]",
@@ -7200,8 +7249,19 @@
     "artha_en": "to dry, wither",
     "lat_3sg": "पायति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पायति शुष्यति\" (माधवीयधातुवृत्तौ — \"पै शोषणे भ्वादिः परस्मैपदी अनिट् — पायति; क्तप्रत्यये पातः / पानः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1P root meaning to dry up or wither (पायति — pāyati, paired with रै/स्त्यै/क्षै in Bhvādi), preserved in the Pāṇinian Dhātuvṛtti."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पायनम्",
+        "meaning": "drying up / withering"
+      }
+    ],
     "iast": "pai",
     "alpha_rank": 588,
     "alpha_aksara": "प"
@@ -7325,6 +7385,11 @@
     "panini_note": "Substitutes पिब in śit (Pāṇini 7.3.78)",
     "examples": [
       {
+        "quote_html": "\"पिबत भागवतं रसमालयम्\" (श्रीमद्भागवतम् १.१.३) (पाणिनीयसूत्रे 'पाघ्राध्मास्थाम्ना...' ७.३.७८ शिति पिबादेशः — पिबति; क्तप्रत्यये पीतः ६.४.६६; तुमुन् पातुम्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Pāṇini Aṣṭādhyāyī",
+        "translation": "By Pāṇini 7.3.78, Gaṇa 1P पा ('to drink') substitutes पिब in the present system (`पिबति` — 'drinks, imbibes'), while reverting to पा in पातुम् ('to drink') and पीतः ('drunk', 6.4.66). Immortalized in Śrīmad Bhāgavatam 1.1.3: 'O rasikas, drink deeply (pibata) this nectar of the Bhāgavatam until liberation!'"
+      },
+      {
         "quote_html": "ऋतं <u>पिब</u>न्तौ सुकृतस्य लोके गुहां प्रविष्टौ परमे परार्धे।",
         "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.3.1 (कठोपनिषत् १.३.१)",
         "translation": "The two (Jīva and Paramātmā), entered into the cave of the heart in the supreme abode, partake of / drink (pibantau) the fruits of righteous deeds."
@@ -7356,6 +7421,22 @@
       {
         "word": "पादपः",
         "meaning": "tree (that which drinks water through its roots/feet)"
+      },
+      {
+        "word": "पानम् / पानीयम्",
+        "meaning": "drinking / beverage / drinking water"
+      },
+      {
+        "word": "पेयम्",
+        "meaning": "drinkable / nectar-beverage"
+      },
+      {
+        "word": "पीतः / निपीतः",
+        "meaning": "drunk / imbibed (kta via 6.4.66)"
+      },
+      {
+        "word": "पिपासा / पिपासुः",
+        "meaning": "thirst / thirsty (desiderative of पा)"
       }
     ],
     "iast": "pā",
@@ -9247,8 +9328,27 @@
     "artha_en": "to beg; to afflict; to rule; to bless",
     "lat_3sg": "नाधते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"नाधते याचते आशिषं वा आशास्ते\" (पाणिनीयसूत्रे 'आशिषि नाथः' २.३.५५ — \"सर्पिषो नाथते\" इति षष्ठीविभक्तिः; भ्वादिः आत्मनेपदी सेट् — नाधते / नाथते; नाथः = स्वामी रक्षकः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Paired with नाथृ (`नाधृ नाथृ याच्ञोपतापैश्वर्याशीःषु` — 'begs, blesses, has mastery, or suffers'), this Gaṇa 1A root governs the Genitive case in the sense of wishing/blessing (Pāṇini 2.3.55). Gives the beloved Sanskrit title नाथः (Lord, Master, Protector — e.g. जगन्नाथः, विश्वनाथः, बदरीनाथः) and अनाथः (helpless/orphan)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "नाथः",
+        "meaning": "Lord / Master / Protector (e.g. जगन्नाथः, द्वारकानाथः, विश्वनाथः)"
+      },
+      {
+        "word": "अनाथः / सनाथः",
+        "meaning": "helpless or orphaned vs protected by a Lord"
+      },
+      {
+        "word": "नाधनम् / नाथनम्",
+        "meaning": "beseeching / seeking refuge or blessing"
+      }
+    ],
     "iast": "nādh[ṛ]",
     "alpha_rank": 526,
     "alpha_aksara": "न"
@@ -10181,8 +10281,27 @@
     "artha_en": "to accumulate, roll into a ball",
     "lat_3sg": "पिण्डते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पिण्डयति सङ्घाते\" (श्रीमद्भगवद्गीता १.४२ — \"लुप्तपिण्डोदकक्रियाः\") (माधवीयधातुवृत्तौ — \"पिडि सङ्घाते भ्वादिः आत्मनेपदी; इदित्त्वान्नुमागमः — पिण्डते; चुरादौ पिण्डयति; पिण्डः = गोलकः शरीरं च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), piḍ[i] forms पिण्डते (1A) and पिण्डयति (10P — 'rolls into a ball, compacts, masses together'). Yields पिण्डः (sacred rice-ball offered in śrāddha — Gītā 1.42 — and the physical microcosmic body in `यत् पिण्डे तत् ब्रह्माण्डे`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पिण्डः",
+        "meaning": "sacred rice-ball offering (Gītā 1.42) / physical body (microcosm)"
+      },
+      {
+        "word": "पिण्डदानम्",
+        "meaning": "ancestral oblation rite (śrāddha)"
+      },
+      {
+        "word": "पिण्डीकरणम्",
+        "meaning": "consolidating / rolling into one compact mass"
+      }
+    ],
     "iast": "piḍ[i]",
     "alpha_rank": 554,
     "alpha_aksara": "प"
@@ -10900,8 +11019,31 @@
     "artha_en": "to barter, bet; to praise",
     "lat_3sg": "पणायते / पणते",
     "panini_note": "Takes आय (3.1.28) in sense of praise",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पणते व्यवहरति / पणायति स्तौति\" (पाणिनीयसूत्रे 'गुपूधूपविच्छिपणपनिभ्य आयः' ३.१.२८ — स्तुतौ पणायति, व्यवहारे तु पणते; भ्वादिः आत्मनेपदी सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Arthaśāstra · Mādhavīya Dhātuvṛtti",
+        "translation": "A dual-sense Gaṇa 1 root: in the sense of trading/bargaining/wagering it conjugates as पणते (paṇate), while in the sense of praising it takes -आय by Pāṇini 3.1.28 (`पणायति`). Yields पणः (wager, stake, ancient silver coin, trade), विपणिः (market), and पण्यम् (merchandise/commodity)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पणः",
+        "meaning": "wager / stake / ancient silver currency / business transaction"
+      },
+      {
+        "word": "विपणिः / आपणः",
+        "meaning": "marketplace / bazaar / shop"
+      },
+      {
+        "word": "पण्यम्",
+        "meaning": "merchandise / tradable goods (Arthaśāstra: पण्याध्यक्षः)"
+      },
+      {
+        "word": "विपणनम्",
+        "meaning": "marketing / selling / trade"
+      }
+    ],
     "iast": "paṇ[a]",
     "alpha_rank": 536,
     "alpha_aksara": "प"
@@ -10920,8 +11062,23 @@
     "artha_en": "to barter, bet; to praise",
     "lat_3sg": "पनायते / पनते",
     "panini_note": "Takes आय (3.1.28) in sense of praise",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पनायति स्तौति देवान्\" (पाणिनीयसूत्रे 'गुपूधूपविच्छिपणपनिभ्य आयः' ३.१.२८ — पनायति; स्तुतौ भ्वादिः सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Ṛgveda · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking -आय by Pāṇini 3.1.28 (`पनायति` — panāyati, 'praises, admires, marvels at'), this Vedic and Pāṇinian root appears in Ṛgvedic hymns as पनस्युः ('praiseworthy/glorious') and पनाय्यः ('admirable')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पनाय्यः / पनस्युः",
+        "meaning": "praiseworthy / admirable / glorious (Vedic)"
+      },
+      {
+        "word": "पनायनम्",
+        "meaning": "praising / admiring"
+      }
+    ],
     "iast": "pan[a]",
     "alpha_rank": 543,
     "alpha_aksara": "प"
@@ -11326,8 +11483,27 @@
     "artha_en": "to split; to stink, putrefy",
     "lat_3sg": "पूयते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पूयते विशीर्यते दुर्गन्धं वा भजते\" (माधवीयधातुवृत्तौ — \"पूयी विशरणे दुर्गन्धे च भ्वादिः आत्मनेपदी सेट् — पूयते; क्तप्रत्यये पूतः / पूयम् = पूतिकः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Āyurveda · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to decay, split apart, or putrefy (पूयते — pūyate, Gaṇa 1A seṭ — never to be confused with पूङ् `पवते` 'purifies'!). Yields पूयः (pus in Āyurveda), पूतिः (foul-smelling/putrid — Bhagavad Gītā 17.10 `पूति पर्युषितं च यत्` describing tāmasic food), and पूतना (the demoness Pūtanā)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पूतिः",
+        "meaning": "putrid / stale / foul-smelling (Gītā 17.10: यातयामां गतरसं पूति)"
+      },
+      {
+        "word": "पूयः",
+        "meaning": "pus / suppuration (Āyurvedic pathology)"
+      },
+      {
+        "word": "पूतना",
+        "meaning": "the demoness Pūtanā liberated by baby Kṛṣṇa (Bhāgavatam 10.6)"
+      }
+    ],
     "iast": "pūy[ī]",
     "alpha_rank": 573,
     "alpha_aksara": "प"
@@ -11406,8 +11582,27 @@
     "artha_en": "to swell, increase, grow",
     "lat_3sg": "प्यायते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"आप्याययति प्राणान्\" (माधवीयधातुवृत्तौ — \"ओप्यायी वृद्धौ भ्वादिः आत्मनेपदी सेट् — प्यायते; ओदित्त्वाद् क्तप्रत्यये 'प्यायः पी' ६.१.२८ — पीनः, आपीनः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Marked with initial ओ ([o] → kta takes -न) and undergoing पी-substitution by Pāṇini 6.1.28 (`पीनः` — 'full, plump, refreshed'), ओप्यायी (`प्यायते` / `आप्यायते`) means to swell, grow full, or be deeply refreshed and revitalized."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "आप्यायनम्",
+        "meaning": "refreshment / nourishing / revitalizing joy"
+      },
+      {
+        "word": "पीनः / आपीनः",
+        "meaning": "full / plump / robust / refreshed (Pāṇini 6.1.28)"
+      },
+      {
+        "word": "प्यायितः / आप्यायितः",
+        "meaning": "refreshed / delighted / nourished"
+      }
+    ],
     "iast": "[o]pyāy[ī]",
     "alpha_rank": 589,
     "alpha_aksara": "प"
@@ -12607,8 +12802,23 @@
     "artha_en": "to jump, swim, float",
     "lat_3sg": "प्रवते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"प्रवते गच्छति\" (माधवीयधातुवृत्तौ — \"प्रुङ् गतौ भ्वादिः आत्मनेपदी अनिट् — प्रवते; प्लुङ्-धातोः सहचरः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1A root meaning to spring forward, move swiftly, or leap (प्रवते — pravate), the close phonological twin of प्लुङ् (`प्लवते`, 'floats/leaps')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्रवणः",
+        "meaning": "inclined toward / devoted to / sloping downward (e.g. भक्तिप्रवणः)"
+      },
+      {
+        "word": "प्रुतः",
+        "meaning": "sprung / leaped forward"
+      }
+    ],
     "iast": "pru[ṅ]",
     "alpha_rank": 597,
     "alpha_aksara": "प"
@@ -12627,8 +12837,35 @@
     "artha_en": "to jump, swim, float",
     "lat_3sg": "प्लवते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"अपि चेदसि पापेभ्यः सर्वेभ्यः पापकृत्तमः। सर्वं ज्ञानप्लवेनैव वृजिनं सन्तरिष्यसि॥\" (श्रीमद्भगवद्गीता ४.३६) (माधवीयधातुवृत्तौ — \"प्लुङ् गतौ भ्वादिः आत्मनेपदी अनिट् — प्लवते; प्लवः = नौका; आप्लवते = स्नाति; विप्लवः = उपद्रवः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1A root meaning to float, swim, sail, or leap across (प्लवते — plavate). Immortalized in Bhagavad Gītā 4.36 ('Even the greatest sinner shall cross over all sin on the raft/boat of knowledge [jñāna-plavenaiva]') and yields प्लवगः / प्लवङ्गमः (monkey — 'moving by leaps', epithet of Hanumān), आप्लावनम् (flooding/bathing), and प्लुतः (protracted 3-mātrā vowel in Pāṇini 1.2.27)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्लवः",
+        "meaning": "raft / boat / floating vessel (Gītā 4.36: ज्ञानप्लवेन)"
+      },
+      {
+        "word": "प्लवगः / प्लवङ्गमः",
+        "meaning": "monkey ('leaper' — Vālmīki Rāmāyaṇa)"
+      },
+      {
+        "word": "प्लुतः",
+        "meaning": "protracted 3-mātrā vowel in Sanskrit phonetics (Pāṇini 1.2.27) / leaped"
+      },
+      {
+        "word": "आप्लावनम् / विप्लवः",
+        "meaning": "deluge / flooding / bathing · upheaval / calamity"
+      },
+      {
+        "word": "सम्प्लुतः",
+        "meaning": "completely flooded / immersed (Gītā 2.46: सर्वतः सम्प्लुतोदके)"
+      }
+    ],
     "iast": "plu[ṅ]",
     "alpha_rank": 601,
     "alpha_aksara": "प"
@@ -12832,6 +13069,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"पवनः पवतामस्मि रामः शस्त्रभृतामहम्।\" (श्रीमद्भगवद्गीता १०.३१) तथा च गीतायाम् ४.३८ — \"न हि ज्ञानेन सदृशं पवित्रमिह विद्यते।\" (माधवीयधातुवृत्तौ — \"पूङ् पवने भ्वादिः आत्मनेपदी सेट् — पवते; पवत इति पवनः, पवित्रम्, पावनः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "A Gaṇa 1A seṭ root meaning to purify, blow cleanly, or sanctify (पवते — pavate; distinct from 9U पूञ् `पुनाति`). Shines in Bhagavad Gītā 10.31 ('Of purifiers/swift movers [pavatām], I am the Wind [pavanaḥ]') and Gītā 4.38 (`पवित्रम्` — 'most purifying'). Also gives पावकः (purifying fire, Gītā 2.23) and पावनः."
+      },
+      {
         "quote_html": "<u>पव</u>नः <u>पव</u>तामस्मि रामः शस्त्रभृतामहम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.31 (श्रीमद्भगवद्गीता १०.३१)",
         "translation": "Among purifiers (pavatām — śatṛ of pū) I am the wind (pavanaḥ); among wielders of weapons I am Śrī Rāma."
@@ -12849,7 +13091,7 @@
       },
       {
         "word": "पवनः",
-        "meaning": "wind / purifier"
+        "meaning": "wind / Vāyu ('the great purifier' — Gītā 10.31)"
       },
       {
         "word": "पावनः",
@@ -12857,7 +13099,19 @@
       },
       {
         "word": "पूतः",
-        "meaning": "purified / cleansed"
+        "meaning": "purified / sanctified (Gītā 4.10: ज्ञानतपसा पूताः)"
+      },
+      {
+        "word": "पवित्रम् / पवित्रता",
+        "meaning": "sacred / purifying / purity (Gītā 4.38, 10.12)"
+      },
+      {
+        "word": "पावनः / पतितपावनः",
+        "meaning": "purifier / Savior of the fallen (epithet of Lord Hari & Gaṅgā)"
+      },
+      {
+        "word": "पावकः",
+        "meaning": "fire / Agni ('the purifier' — Gītā 2.23, 10.23)"
       }
     ],
     "iast": "pū[ṅ]",
@@ -13798,6 +14052,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"अर्चिरादिना तत्प्रथितेः।\" (ब्रह्मसूत्रम् ४.३.१) तथा च श्रीमद्भगवद्गीतायाम् १५.१८ — \"अतोऽस्मि लोके वेदे च प्रथितः पुरुषोत्तमः॥\" (माधवीयधातुवृत्तौ — \"प्रथ प्रख्याने भ्वादिः घटादिः आत्मनेपदी सेट् — प्रथते; णिचि प्रथयति; प्रथते विस्तारं यातीति पृथिवी\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Brahma Sūtra · Mādhavīya Dhātuvṛtti",
+        "translation": "A ghaṭādi Gaṇa 1A seṭ root (short causative: प्रथयति) meaning to spread far and wide or become celebrated (प्रथते — prathate). In Bhagavad Gītā 15.18, Lord Kṛṣṇa declares: 'Therefore I am renowned (prathitaḥ) in the world and in the Vedas as Puruṣottama!' Yields पृथिवी / पृथ्वी (the vast wide Earth), प्रथा (custom/fame), and प्रथमः (first)."
+      },
+      {
         "quote_html": "तस्य यशः सर्वलोकेषु <u>प्रथ</u>ते।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "The fame of the righteous spreads far and wide (prathate) across all worlds."
@@ -13811,11 +14070,11 @@
     "derived_words": [
       {
         "word": "प्रथा",
-        "meaning": "fame / custom / widespread practice"
+        "meaning": "fame / established custom / tradition"
       },
       {
         "word": "पृथिवी / पृथ्वी",
-        "meaning": "the broad Earth (extended wide)"
+        "meaning": "the wide Earth ('the vast expanse')"
       },
       {
         "word": "प्रथितः",
@@ -13824,6 +14083,14 @@
       {
         "word": "प्रथमः",
         "meaning": "first / foremost"
+      },
+      {
+        "word": "प्रथितः / सुप्रथितः",
+        "meaning": "renowned / celebrated / well-known (Gītā 15.18)"
+      },
+      {
+        "word": "पृथुः / प्रथिमा",
+        "meaning": "broad / vast / Emperor Pṛthu (Bhāgavatam Canto 4)"
       }
     ],
     "iast": "prath[a]",
@@ -14621,6 +14888,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"प्रणिपातेन परिप्रश्नेन सेवया।\" (श्रीमद्भगवद्गीता ४.३४) तथा च गीतायाम् १६.१६ — \"पतन्ति नरकेऽशुचौ।\" (पाणिनीयसूत्रे 'पतः पुम्' ७.४.१९ इति लुङि अपप्तत्; भ्वादिः परस्मैपदी सेट् — पतति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "Meaning to fall, descend, fly, or prostrate oneself (पतति — patati, Gaṇa 1P seṭ; famous irregular aorist अपप्तत् by Pāṇini 7.4.19). Shines in Bhagavad Gītā 4.34 (`प्रणिपातेन` — 'through humble prostration') and gives पतङ्गः (bird/moth/sun), पत्रम् (leaf/wing), and निपातः (grammatical indeclinable particle)."
+      },
+      {
         "quote_html": "तद्विद्धि प्रणि<u>पाते</u>न परिप्रश्नेन सेवया।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.34 (श्रीमद्भगवद्गीता ४.३४)",
         "translation": "Learn that truth through humble prostration (praṇipātena — pra + ni + pat), sincere inquiry, and service."
@@ -14634,7 +14906,7 @@
     "derived_words": [
       {
         "word": "पतनम्",
-        "meaning": "fall / downfall / descent"
+        "meaning": "falling / downfall / moral decline"
       },
       {
         "word": "प्रणिपातः",
@@ -14647,6 +14919,14 @@
       {
         "word": "निपातः",
         "meaning": "falling down / grammatical indeclinable particle (ni + pat)"
+      },
+      {
+        "word": "प्रणिपातः / साष्टाङ्गप्रणिपातः",
+        "meaning": "humble prostration before a Guru or deity (Gītā 4.34)"
+      },
+      {
+        "word": "पत्रम्",
+        "meaning": "leaf / petal / wing / letter (Gītā 9.26: पत्रं पुष्पं फलं तोयम्)"
       }
     ],
     "iast": "pat[ḷ]",
@@ -16083,6 +16363,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"अहं वैश्वानरो भूत्वा प्राणिनां देहमाश्रितः। प्राणापानसमायुक्तः पचाम्यन्नं चतुर्विधम्॥\" (श्रीमद्भगवद्गीता १५.१४) (पाणिनीयसूत्रे 'पचो वः' ८.२.५२ इति क्तप्रत्यये पक्वः; 'ड्वितः क्त्रिः' ३.३.८८ — पक्त्रिमम्; भ्वादिः उभयपदी अनिट् — पचति, पचते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A classic Pāṇinian Ubhayapada model root (पचति 'cooks for others' vs पचते 'cooks for oneself'; kta पक्वः by Pāṇini 8.2.52; [ḍu] → पक्त्रिमम् 'ripened/cooked'). Immortalized in Bhagavad Gītā 15.14: 'Becoming the digestive fire Vaiśvānara within living beings, I digest (pacāmi) the four kinds of food!'"
+      },
+      {
         "quote_html": "भुञ्जते ते त्वघं पापा ये <u>पच</u>न्त्यात्मकारणात्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 3.13 (श्रीमद्भगवद्गीता ३.१३)",
         "translation": "Those selfish ones who cook (pacanti) solely for themselves partake only of sin."
@@ -16100,11 +16385,27 @@
       },
       {
         "word": "पक्वः / अपक्वः",
-        "meaning": "ripe, mature / unripe, immature"
+        "meaning": "cooked / ripe / spiritually mature vs raw / immature (Pāṇini 8.2.52)"
       },
       {
         "word": "पचनम्",
         "meaning": "cooking / digestion"
+      },
+      {
+        "word": "पाकः / पाकशाला",
+        "meaning": "cooking / digestion / ripening / kitchen"
+      },
+      {
+        "word": "परिपाकः / विपाकः",
+        "meaning": "full maturation / karmic fruition (Yoga Sūtra 2.13)"
+      },
+      {
+        "word": "पचनम् / पाचनम्",
+        "meaning": "cooking / digestive process (Āyurveda)"
+      },
+      {
+        "word": "पक्त्रिमम्",
+        "meaning": "cooked / artificially ripened ([ḍu] → -त्रिम, Pāṇini 3.3.88)"
       }
     ],
     "iast": "[ḍu]pac[aṣ]",
@@ -17615,6 +17916,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"पाति लोकान् हरिः\" (माधवीयधातुवृत्तौ — \"पा रक्षणे अदादिः परस्मैपदी अनिट् — पाति, पातः, पान्ति; गाः पातीति गोपः, नृन् पातीति नृपः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "The Gaṇa 2 (Adādi) root पा (`पाति` — pāti, 'protects, guards, rules' — completely distinct from 1P `पिबति` 'drinks'!). Forms the final element `-पः` in royal and divine protector compounds: नृपः (king), भूपः (ruler), गोपः (protector of cows), and लोकपालः."
+      },
+      {
         "quote_html": "विश्वं <u>पा</u>ति स भगवान्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Unlike 1P pā ('to drink', pibati), 2P pā ('to protect', pāti) describes the Supreme Lord who protects and sustains the universe."
@@ -17636,7 +17942,19 @@
       },
       {
         "word": "पाता",
-        "meaning": "protector / guardian"
+        "meaning": "protector / guardian (tṛc)"
+      },
+      {
+        "word": "नृपः / भूपः / महीपः",
+        "meaning": "king / sovereign ('protector of citizens/earth')"
+      },
+      {
+        "word": "गोपः / गोपाः",
+        "meaning": "protector / cowherd (Vedic & Purāṇic)"
+      },
+      {
+        "word": "पात्रम्",
+        "meaning": "vessel / worthy recipient ('that which protects/holds contents')"
       }
     ],
     "iast": "pā",
@@ -19770,8 +20088,31 @@
     "artha_en": "to nourish, protect; to fill",
     "lat_3sg": "पिपर्ति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पिपर्ति पालयति पूरयति वा\" (पाणिनीयसूत्रे 'अर्तिपिपर्त्योश्च' ७.४.७७ अभ्यासस्य इत्वम् — पिपर्ति, पिपृतः / पिपूर्तः; जुहोत्यादिः परस्मैपदी अनिट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Ṛgveda · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 3 (Juhotyādi), पॄ reduplicates with इ by Pāṇini 7.4.77 (`पिपर्ति` — 'protects, rescues, fills, nourishes'), celebrated in Vedic prayers asking the deities to carry the devotee safely across difficulties (`पिपृहि नः`). Yields पुरम् / पुरी (fortified city — 'filled with inhabitants')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पुरम् / पुरी",
+        "meaning": "fortified city / town / the nine-gated body-city (Gītā 5.13: नवद्वारे पुरे देही)"
+      },
+      {
+        "word": "पुरुषः",
+        "meaning": "the Indwelling Spirit / Cosmic Person ('dwelling in the body-city' — पुरि शेते)"
+      },
+      {
+        "word": "पौरः",
+        "meaning": "citizen / townsman"
+      },
+      {
+        "word": "पूर्तः / इष्टापूर्तम्",
+        "meaning": "public charitable works (building wells, temples, gardens)"
+      }
+    ],
     "iast": "pṝ",
     "alpha_rank": 585,
     "alpha_aksara": "प"
@@ -20457,6 +20798,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"नृत्यति कृष्णो रासमण्डले\" (श्रीमद्भागवतम् १०.३३ — रासलीला) (माधवीयधातुवृत्तौ — \"नृती गात्रविक्षेपे दिवादिः परस्मैपदी सेट् — नृत्यति; लृटि नर्तिष्यति / नर्त्स्यति ७.२.५७\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to dance rhythmically or express with graceful bodily movement (नृत्यति — nṛtyati, Gaṇa 4P seṭ; optional iṭ in Lṛṭ by Pāṇini 7.2.57 → नर्तिष्यति / नर्त्स्यति). Celebrated in Lord Śiva's Tāṇḍava and Śrī Kṛṣṇa's Rāsa-nṛtya (Bhāgavatam 10.33)."
+      },
+      {
         "quote_html": "<u>नृत्य</u>न्ति गायन्ति च भक्तवृन्दाः।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Overwhelmed with spiritual ecstasy in saṅkīrtana, devotees sing and dance (nṛtyanti) in joy."
@@ -20474,11 +20820,19 @@
       },
       {
         "word": "नर्तकः / नर्तकी",
-        "meaning": "dancer"
+        "meaning": "dancer (male / female)"
       },
       {
         "word": "नर्तनम्",
-        "meaning": "dancing / rhythmic movement"
+        "meaning": "dancing / graceful rhythmic motion"
+      },
+      {
+        "word": "नृत्यम् / नृत्तम्",
+        "meaning": "expressive classical dance (with abhinaya) vs pure rhythmic dance (Nāṭyaśāstra)"
+      },
+      {
+        "word": "नर्तितः",
+        "meaning": "danced / caused to dance"
       }
     ],
     "iast": "nṛt[ī]",
@@ -20572,8 +20926,23 @@
     "artha_en": "to hurt, crush",
     "lat_3sg": "पुथ्यति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पोथयति शत्रुम्\" (महाभारते भीमसेनयुद्धेषु) (माधवीयधातुवृत्तौ — \"पुथ हिंसायां दिवादौ पुथ्यति, चुरादौ पोथयति; पोतः = शिशुः नौका च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to crush, smash, or strike down (पुथ्यति 4P / पोथयति 10P — 'crushes an opponent', vivid in Bhīma's wrestling duels in the Mahābhārata); yields पोथनम् (crushing/beating)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पोथनम् / सम्पोथनम्",
+        "meaning": "crushing / bruising / pounding"
+      },
+      {
+        "word": "पोथितः",
+        "meaning": "crushed / smashed"
+      }
+    ],
     "iast": "puth[a]",
     "alpha_rank": 563,
     "alpha_aksara": "प"
@@ -20614,6 +20983,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।\" (श्रीमद्भगवद्गीता ९.२६) (माधवीयधातुवृत्तौ — \"पुष्प विकसने दिवादिः परस्मैपदी सेट् — पुष्प्यति; पुष्प्यति विकसतीति पुष्पम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to bloom, flower, or open in beauty (पुष्प्यति — puṣpyati, Gaṇa 4P seṭ), this root yields पुष्पम् (flower/blossom — offered with devotion in Bhagavad Gītā 9.26), पुष्पितः (in full bloom — Gītā 2.42 `पुष्पितां वाचम्` 'flowery speech'), and पुष्पकम् (the celestial aerial chariot)."
+      },
+      {
         "quote_html": "पत्रं <u>पुष्पं</u> फलं तोयं यो मे भक्त्या प्रयच्छति।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.26 (श्रीमद्भगवद्गीता ९.२६)",
         "translation": "Whoever offers Me with devotion a leaf, a flower (puṣpam), a fruit, or water—that loving offering I gladly accept."
@@ -20627,11 +21001,19 @@
     "derived_words": [
       {
         "word": "पुष्पम्",
-        "meaning": "flower / blossom"
+        "meaning": "flower / blossom (Gītā 9.26)"
       },
       {
         "word": "पुष्पितः",
-        "meaning": "in full bloom / flowery"
+        "meaning": "in full bloom / flowery (Gītā 2.42: यामिमां पुष्पितां वाचम्)"
+      },
+      {
+        "word": "पुष्पाञ्जलिः",
+        "meaning": "handful of flowers offered in reverence"
+      },
+      {
+        "word": "पुष्पकम्",
+        "meaning": "Puṣpaka Vimāna (aerial chariot in the Rāmāyaṇa)"
       }
     ],
     "iast": "puṣp[a]",
@@ -21199,6 +21581,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"पुष्णामि चौषधीः सर्वाः सोमो भूत्वा रसात्मकः।\" (श्रीमद्भगवद्गीता १५.१३) (पाणिनीयसूत्रे 'पुषादिद्युताद्यृदितः परस्मैपदेषु' ३.१.५५ — पुषादिगणस्यादिधातुः; दिवादौ पुष्यति 'वर्धते', क्र्यादौ पुष्णाति 'वर्धयति')",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "The eponymous lead root of the puṣādi subgroup (taking aṅ aorist by Pāṇini 3.1.55 → `अपुषत्`). In Gaṇa 4P (`पुष्यति`, intransitive) it means 'thrives, flourishes, grows nourished'; its Gaṇa 9P partner (`पुष्णाति`, transitive) appears in Bhagavad Gītā 15.13 ('Becoming the nectarous moon, I nourish [puṣṇāmi] all herbs!')."
+      },
+      {
         "quote_html": "<u>पुष्णा</u>मि चौषधीः सर्वाः सोमो भूत्वा रसात्मकः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 15.13 (श्रीमद्भगवद्गीता १५.१३)",
         "translation": "Becoming the ambrosial Moon, I nourish (puṣṇāmi — 9P; 4P puṣyati) all medicinal herbs and crops."
@@ -21212,15 +21599,27 @@
     "derived_words": [
       {
         "word": "पुष्टिः",
-        "meaning": "nourishment / divine grace / fullness"
+        "meaning": "nourishment / vitality / divine grace (Puṣṭi-mārga)"
       },
       {
         "word": "पोषणम्",
-        "meaning": "fostering / sustaining"
+        "meaning": "nurturing / feeding / fostering"
       },
       {
         "word": "पुष्टः",
         "meaning": "well-nourished / thriving / strong"
+      },
+      {
+        "word": "पुष्टः / परिपुष्टः",
+        "meaning": "well-nourished / thriving / strong"
+      },
+      {
+        "word": "पोषकः",
+        "meaning": "nourisher / sustainer / patron"
+      },
+      {
+        "word": "पुषादिः",
+        "meaning": "the Divādi subgroup headed by पुष (Pāṇini 3.1.55)"
       }
     ],
     "iast": "puṣ[a]",
@@ -22452,8 +22851,23 @@
     "artha_en": "to burn, scorch",
     "lat_3sg": "प्लुष्यति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"प्लुष्यति दहति\" (माधवीयधातुवृत्तौ — \"प्लुष दाहे भ्वादौ प्लोषति, दिवादौ प्लुष्यति, क्र्यादौ प्लुष्णाति सेट्; क्तप्रत्यये प्लुष्टः = दग्धः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Conjugated across Gaṇas 1P (`प्लोषति`), 4P (`प्लुष्यति`), and 9P (`प्लुष्णाति`), this root means to singe, scorch, or burn (kta प्लुष्टः — 'scorched/charred', as in अग्निप्लुष्टः)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्लुष्टः / परिप्लुष्टः",
+        "meaning": "scorched / singed / charred by fire"
+      },
+      {
+        "word": "प्लोषणम्",
+        "meaning": "scorching / burning"
+      }
+    ],
     "iast": "pluṣ[a]",
     "alpha_rank": 602,
     "alpha_aksara": "प"
@@ -23530,8 +23944,23 @@
     "artha_en": "to drink",
     "lat_3sg": "पीयते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पीयते पयः\" (माधवीयधातुवृत्तौ — \"पीङ् पाने दिवादिः आत्मनेपदी अनिट् — पीयते; पीयूषम् = अमृतम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 4A root meaning to drink or imbibe (पीयते — pīyate), parallel to 1P पा (`पिबति`), and traditionally linked by Uṇādi etymologists to पीयूषम् (pīyūṣam — heavenly nectar/ambrosia, immortalizing drink)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पीयूषम्",
+        "meaning": "nectar / ambrosia / beestings (first milk of a cow)"
+      },
+      {
+        "word": "पीतिः",
+        "meaning": "drinking / draught"
+      }
+    ],
     "iast": "pī[ṅ]",
     "alpha_rank": 559,
     "alpha_aksara": "प"
@@ -23609,8 +24038,23 @@
     "artha_en": "to be pleased, delighted",
     "lat_3sg": "प्रीयते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"प्रीयते भक्त्या भगवान्\" (श्रीमद्भागवते) (माधवीयधातुवृत्तौ — \"प्रीङ् प्रीतौ दिवादिः आत्मनेपदी अनिट् — प्रीयते; प्रीञ्-धातुस्तु क्र्यादिः उभयपदी सकर्मकः प्रीणयति/प्रीणाति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "The intransitive Gaṇa 4A counterpart of प्रीञ् (`प्रीयते` — prīyate, 'is delighted, feels loving joy, is gratified'), omnipresent in bhakti benedictions (`तेन प्रीयेत भगवान्` — 'May the Supreme Lord be pleased!')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्रीयमाणः",
+        "meaning": "rejoicing / deeply pleased (śānac participle)"
+      },
+      {
+        "word": "सम्प्रीतिः",
+        "meaning": "mutual affection / harmonious delight"
+      }
+    ],
     "iast": "prī[ṅ]",
     "alpha_rank": 594,
     "alpha_aksara": "प"
@@ -23766,6 +24210,11 @@
     "panini_note": "Pāṇinian: akarmaka (Jīva Gosvāmī table: sak)",
     "examples": [
       {
+        "quote_html": "\"आपूर्यमाणमचलप्रतिष्ठं समुद्रमापः प्रविशन्ति यद्वत्।\" (श्रीमद्भगवद्गीता २.७०) तथा च ईशावास्यशान्तिपाठे — \"पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते।\" (माधवीयधातुवृत्तौ — \"पूरी आप्यायने दिवादिः आत्मनेपदी — पूर्यते; चुरादौ पूरयति; क्तप्रत्यये पूर्णः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Īśāvāsya Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to become full, fill up, or satisfy completely (पूर्यते 4A / पूरयति 10P; kta पूर्णः). Shines in the supreme Śānti-mantra of the Īśāvāsya & Bṛhadāraṇyaka Upaniṣads (`पूर्णमदः पूर्णमिदम्` — 'That is Infinite Fullness; this is Infinite Fullness') and Bhagavad Gītā 2.70 (`आपूर्यमाणम्` — the ever-filling yet unmoved ocean)."
+      },
+      {
         "quote_html": "आ<u>पूर्य</u>माणमचलप्रतिष्ठं समुद्रमापः प्रविशन्ति यद्वत्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.70 (श्रीमद्भगवद्गीता २.७०)",
         "translation": "Just as waters enter the ocean, which though ever being filled (āpūryamāṇam) remains motionless within its bounds."
@@ -23788,6 +24237,22 @@
       {
         "word": "पूरणम्",
         "meaning": "filling / satisfying"
+      },
+      {
+        "word": "पूर्णम् / पूर्णता",
+        "meaning": "full / complete / the Infinite Whole (Īśāvāsya Śānti-pāṭha)"
+      },
+      {
+        "word": "पूरणम् / पूरकः",
+        "meaning": "filling / complementary / deep inhalation in Prāṇāyāma (Pūraka)"
+      },
+      {
+        "word": "पूर्णचन्द्रः / पूर्णिमा",
+        "meaning": "full moon / full-moon night"
+      },
+      {
+        "word": "सम्पूर्णः",
+        "meaning": "entire / wholly complete"
       }
     ],
     "iast": "pūr[ī]",
@@ -24062,6 +24527,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते।\" (श्रीमद्भगवद्गीता ७.१४) तथा च गीतायाम् ४.११ — \"ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम्।\" (माधवीयधातुवृत्तौ — \"पद गतौ दिवादिः आत्मनेपदी अनिट् — पद्यते; प्रपद्यते = शरणं गच्छति; क्तप्रत्यये पन्नः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 4A root meaning to step, attain, approach, or arise (पद्यते — padyate; kta पन्नः). With prefixes it forms the backbone of Sanskrit theology and grammar: प्रपद्यते (surrenders unto the Lord — Gītā 4.11, 7.14), उत्पद्यते (arises), सम्पद्यते (succeeds/becomes), आपद्यते (falls into calamity), and पदम् (inflected word / sacred foot / supreme abode)."
+      },
+      {
         "quote_html": "ये यथा मां प्र<u>पद्य</u>न्ते तांस्तथैव भजाम्यहम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.11 (श्रीमद्भगवद्गीता ४.११)",
         "translation": "In whatever way people surrender/approach (prapadyante — pra + pad) Me, in that very way I reciprocate with them."
@@ -24080,7 +24550,7 @@
     "derived_words": [
       {
         "word": "पदम्",
-        "meaning": "foot / step / supreme abode / inflected word in Vyākaraṇa"
+        "meaning": "foot / step / inflected Sanskrit word (Pāṇini 1.4.14) / supreme abode (तद्विष्णोः परमं पदम्)"
       },
       {
         "word": "प्रपत्तिः",
@@ -24093,6 +24563,22 @@
       {
         "word": "उत्पत्तिः",
         "meaning": "origin / creation / birth"
+      },
+      {
+        "word": "प्रपत्तिः / प्रपन्नः",
+        "meaning": "complete surrender to the Lord / surrendered devotee (Gītā 2.7, 7.14)"
+      },
+      {
+        "word": "सम्पद् / आपद् / विपद्",
+        "meaning": "divine wealth/virtue (Gītā 16.5) vs calamity/misfortune"
+      },
+      {
+        "word": "उत्पत्तिः / निष्पत्तिः",
+        "meaning": "origin / birth / production · accomplishment"
+      },
+      {
+        "word": "पादः",
+        "meaning": "foot / quarter of a verse (śloka-pāda)"
       }
     ],
     "iast": "pad[a]",
@@ -26763,8 +27249,27 @@
     "artha_en": "to act virtuously",
     "lat_3sg": "पुणति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पुणति शुभकर्मणि\" (श्रीमद्भगवद्गीता ७.९ — \"पुण्यो गन्धः पृथिव्यां च\") (माधवीयधातुवृत्तौ — \"पुण कर्मणि शुभे तुदादिः परस्मैपदी सेट् — पुणति; पुण्यते शुभेन कर्मणा इति पुण्यम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to act virtuously or perform pure, auspicious deeds (पुणति — puṇati, Gaṇa 6P seṭ), this root is the direct source of पुण्यम् (spiritual merit, virtue, purity — Bhagavad Gītā 7.9 `पुण्यो गन्धः` 'pure fragrance of the earth' and Gītā 9.21 `क्षीणे पुण्ये`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पुण्यम्",
+        "meaning": "spiritual merit / righteousness / sacredness (Gītā 7.9, 9.21)"
+      },
+      {
+        "word": "पुण्यात्मा / पुण्यश्लोकः",
+        "meaning": "virtuous soul / one of sacred renown (epithet of Yudhiṣṭhira, Nala, Sītā, Kṛṣṇa)"
+      },
+      {
+        "word": "पुण्यभूमिः",
+        "meaning": "sacred land of Dharma (Bhāratavarṣa)"
+      }
+    ],
     "iast": "puṇ[a]",
     "alpha_rank": 562,
     "alpha_aksara": "प"
@@ -26863,6 +27368,11 @@
     "panini_note": "Samprasāraṇa before śa (6.1.16)",
     "examples": [
       {
+        "quote_html": "\"पृच्छामि त्वां धर्मसम्मूढचेताः।\" (श्रीमद्भगवद्गीता २.७) तथा च गीतायाम् ४.३४ — \"तद्विद्धि प्रणिपातेन परिप्रश्नेन सेवया।\" (पाणिनीयसूत्रे 'ग्रहिज्यावयिव्यधिवष्टि... प्रच्छि...' ६.१.१६ सम्प्रसारणे पृच्छति; क्तप्रत्यये पृष्टः; लृटि प्रक्ष्यति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 6P root undergoing samprasāraṇa (र → ऋ, Pāṇini 6.1.16) to form पृच्छति (pṛcchati — asks, inquires; kta पृष्टः; future प्रक्ष्यति). Drives the entire dialogue of the Bhagavad Gītā (2.7: 'With my heart bewildered about Dharma, I ask [pṛcchāmi] You'; 4.34: 'Learn Truth by humble inquiry [paripraśnena]') and names the Praśna Upaniṣad."
+      },
+      {
         "quote_html": "अथ हैनं कबन्ध्या कात्यायन उपेत्य प<u>प्रच्छ</u>।",
         "source": "Śruti (श्रुतिः) · Praśna Upaniṣad 1.3 (प्रश्नोपनिषत् १.३)",
         "translation": "Approaching Sage Pippalāda, Kabandhī Kātyāyana asked (papraccha — Liṭ of pracch) where creatures are born from."
@@ -26893,7 +27403,15 @@
       },
       {
         "word": "आप्रच्छनम्",
-        "meaning": "taking leave / bidding farewell"
+        "meaning": "bidding affectionate farewell (with आङ्: आपृच्छते)"
+      },
+      {
+        "word": "प्रश्नः / परिप्रश्नः",
+        "meaning": "question / earnest philosophical inquiry (Gītā 4.34; Praśna Upaniṣad)"
+      },
+      {
+        "word": "पृच्छा / परिपृच्छा",
+        "meaning": "inquiry / questioning"
       }
     ],
     "iast": "pracch[a]",
@@ -28161,8 +28679,27 @@
     "artha_en": "to be busy, active",
     "lat_3sg": "प्रियते",
     "panini_note": "Takes रिङ् (7.4.28); usually with व्या-/आ-",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"कर्मसु व्याप्रियते जनः\" (पाणिनीयसूत्रे 'रिङ् शयग्लिङ्क्षु' ७.४.२८ — प्रियते; तुदादिः आत्मनेपदी अनिट्, नित्यं वि-आङ्पूर्वः — व्याप्रियते; व्यापारः = कर्म व्यवहारश्च)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Always preceded by वि + आङ् (`व्याप्रियते` — vyāpriyate, 'is actively engaged, occupied, operates'; undergoes रिङ्-substitution by Pāṇini 7.4.28). Yields the hugely important word व्यापारः (activity, function, trade, or verbal operation in Vyākaraṇa — `फलव्यापारयोर्धातुः`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "व्यापारः",
+        "meaning": "activity / function / business / trade / operation of a verb in Vyākaraṇa"
+      },
+      {
+        "word": "व्यापृतः",
+        "meaning": "engaged / occupied / busily absorbed in work"
+      },
+      {
+        "word": "व्यापारी",
+        "meaning": "merchant / trader"
+      }
+    ],
     "iast": "pṛ[ṅ]",
     "alpha_rank": 581,
     "alpha_aksara": "प"
@@ -28877,8 +29414,31 @@
     "artha_en": "to grind, crush",
     "lat_3sg": "पिनष्टि",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पिनष्टि चन्दनम्\" (पाणिनीयसूत्रे 'रुधादिभ्यः श्नम्' ३.१.७८ — पिनष्टि, पिंष्टः, पिंषन्ति; तुदादिवद् लुङि 'पुषादिद्युताद्यृदितः' अङ् — अपिषत्; क्तप्रत्यये पिष्टः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 7P (Rudhādi) root inserting śnam to form पिनष्टि (pinaṣṭi — grinds, crushes, pulverizes; kta पिष्टः). Gives पेषणम् (grinding), पेषणी (grinding millstone — Manu Smṛti 3.68), पिष्टम् (flour/paste), and the idiom पिष्टपेषणम् ('grinding already-ground flour' — wasted effort)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पेषणम् / पिष्टपेषणम्",
+        "meaning": "grinding / futile repetition ('grinding what is already flour')"
+      },
+      {
+        "word": "पिष्टम्",
+        "meaning": "ground flour / paste / dough"
+      },
+      {
+        "word": "पेषणी",
+        "meaning": "grinding stone / mill (Manu Smṛti 3.68)"
+      },
+      {
+        "word": "पिष्टः / निष्पिष्टः",
+        "meaning": "ground / crushed"
+      }
+    ],
     "iast": "piṣ[ḷ]",
     "alpha_rank": 556,
     "alpha_aksara": "प"
@@ -29247,8 +29807,27 @@
     "artha_en": "to join, come in contact",
     "lat_3sg": "पृणक्ति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"वागर्थाविव सम्पृक्तौ वागर्थप्रतिपत्तये।\" (कालिदासस्य रघुवंशम् १.१) (माधवीयधातुवृत्तौ — \"पृची सम्पर्के रुधादिः — पृणक्ति; अदादौ पृङ्क्ते; क्तप्रत्यये पृक्तः, सम्पृक्तः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Raghuvaṁśa (Kālidāsa) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to unite intimately, mingle, or bring into contact (पृणक्ति 7P / पृङ्क्ते 2A; kta पृक्तः). Immortalized in the opening benediction of Kālidāsa's Raghuvaṁśa (1.1): 'I bow to Pārvatī and Parameśvara, inseparably united (sampṛktau) like Word and Meaning!' Gives सम्पर्कः (contact/association) and असम्पृक्तः (untouched/unmixed)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सम्पर्कः",
+        "meaning": "contact / close association / connection"
+      },
+      {
+        "word": "सम्पृक्तः / असम्पृक्तः",
+        "meaning": "inseparably united (Raghuvaṁśa 1.1) vs unmixed / detached"
+      },
+      {
+        "word": "पृथक्",
+        "meaning": "separate / apart (contrastive etymological pair)"
+      }
+    ],
     "iast": "pṛc[ī]",
     "alpha_rank": 584,
     "alpha_aksara": "प"
@@ -29743,6 +30322,11 @@
     "panini_note": "Pāṇinian DP: तर्पणे कान्तौ च (Jīva Gosvāmī: तर्पणे इच्छायां च)",
     "examples": [
       {
+        "quote_html": "\"यो मद्भक्तः स मे प्रियः।\" (श्रीमद्भगवद्गीता १२.१४–२०) तथा च गीतायाम् १०.१ — \"प्रवक्ष्यामि हितकाम्यया... प्रीयमाणाय\" (माधवीयधातुवृत्तौ — \"प्रीञ् तर्पणे कान्तौ च क्र्यादिः उभयपदी अनिट् — प्रीणाति, प्रीणीते; णिचि प्रीणयति; क्तप्रत्यये प्रीतः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 9U transitive root meaning to gladden, gratify, cherish, or love (प्रीणाति / प्रीणीते — prīṇāti / prīṇīte; causative प्रीणयति). Gives the heart-melting refrain of Bhagavad Gītā Chapter 12 (`स मे प्रियः` — 'that devotee is dear [priyaḥ] to Me') along with प्रीतिः (deep love/delight) and प्रेयस् (the pleasant vs श्रेयस् the supreme good in Kaṭha Upaniṣad 1.2.1)."
+      },
+      {
         "quote_html": "तेषां सततयुक्तानां भजतां <u>प्रीति</u>पूर्वकम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.10 (श्रीमद्भगवद्गीता १०.१०)",
         "translation": "To those ever-devoted souls who worship Me with love/affection (prītipūrvakam — prīti from prī), I grant discernment."
@@ -29756,7 +30340,7 @@
     "derived_words": [
       {
         "word": "प्रीतिः",
-        "meaning": "love / affection / joy / satisfaction"
+        "meaning": "loving affection / joy / delight (Gītā 10.10: प्रीतिपूर्वकम्)"
       },
       {
         "word": "प्रियः",
@@ -29765,6 +30349,22 @@
       {
         "word": "प्रीतः",
         "meaning": "pleased / delighted"
+      },
+      {
+        "word": "प्रियः / प्रियतमः",
+        "meaning": "beloved / dear / dearest (Gītā 12.14–20, 18.69)"
+      },
+      {
+        "word": "प्रीतः / सुप्रीतः",
+        "meaning": "delighted / deeply gratified"
+      },
+      {
+        "word": "प्रीणनम्",
+        "meaning": "gratifying / gladdening / loving service"
+      },
+      {
+        "word": "प्रेयः (प्रेयस्)",
+        "meaning": "the immediately pleasant (contrasted with श्रेयः in Kaṭha Upaniṣad 1.2.1)"
       }
     ],
     "iast": "prī[ñ]",
@@ -29927,6 +30527,11 @@
     "panini_note": "Shortens vowel before śnā (7.3.80)",
     "examples": [
       {
+        "quote_html": "\"अद्यापि गङ्गा भुवनं पुनाति\" (पुराणपरम्परायाम्) (पाणिनीयसूत्रे 'प्वादीनां ह्रस्वः' ७.३.८० — प्वादिगणस्यादिधातुः, ह्रस्वत्वे पुनाति / पुनीते; क्र्यादिः उभयपदी सेट्; क्तप्रत्यये पूतः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Purāṇa Tradition · Mādhavīya Dhātuvṛtti",
+        "translation": "The eponymous lead root of the pvādi subgroup (Pāṇini 7.3.80 `प्वादीनां ह्रस्वः`), shortening its long ऊ before śnā to form पुनाति / पुनीते ('purifies, cleanses, sanctifies'). Used across Vedic Soma hymns and Purāṇic praises of Mother Gaṅgā (`भुवनं पुनाति` — 'sanctifies the entire world')."
+      },
+      {
         "quote_html": "गङ्गा <u>पुना</u>ति विश्वम्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "The sacred Gaṅgā, flowing from Lord Viṣṇu's lotus feet, purifies (punāti — Laṭ 9P of pūñ) the three worlds."
@@ -29949,6 +30554,18 @@
       {
         "word": "पावनी",
         "meaning": "purifier (epithet of Gaṅgā)"
+      },
+      {
+        "word": "पूतः / परिपूतः",
+        "meaning": "purified / consecrated / pure (kta of पूञ्)"
+      },
+      {
+        "word": "पुनानः / पावनी",
+        "meaning": "purifying / sacred purifier (epithet of Gaṅgā & Tulasī)"
+      },
+      {
+        "word": "प्वादिः",
+        "meaning": "the Kryādi subgroup headed by पूञ् that shortens its vowel (Pāṇini 7.3.80)"
       }
     ],
     "iast": "pū[ñ]",
@@ -30208,8 +30825,23 @@
     "artha_en": "to nourish, protect; to fill",
     "lat_3sg": "पृणाति",
     "panini_note": "Shortens ॠ (7.3.80)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पृणाति पूरयति प्रीणयति च\" (पाणिनीयसूत्रे 'प्वादीनां ह्रस्वः' ७.३.८० — पृणाति, पृणीतः, पृणन्ति; क्र्यादिः परस्मैपदी सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Ṛgveda · Mādhavīya Dhātuvṛtti",
+        "translation": "The Gaṇa 9 (Kryādi) entry of पॄ, shortening its vowel by Pāṇini 7.3.80 (`पृणाति` — pṛṇāti, 'fills up, bestows bountifully, delights'), famous in the Ṛgveda's Dāna-stuti (`मोघमन्नं विन्दते अप्रचेताः... पृणाति`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पृणत्",
+        "meaning": "bestowing generously / filling (Vedic participle)"
+      },
+      {
+        "word": "प्रपृणः",
+        "meaning": "bountiful giver"
+      }
+    ],
     "iast": "pṝ",
     "alpha_rank": 586,
     "alpha_aksara": "प"
@@ -31048,8 +31680,27 @@
     "artha_en": "to nourish, foster",
     "lat_3sg": "पुष्णाति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पुष्णामि चौषधीः सर्वाः सोमो भूत्वा रसात्मकः।\" (श्रीमद्भगवद्गीता १५.१३) (माधवीयधातुवृत्तौ — \"पुष पुष्टौ क्र्यादिः परस्मैपदी सेट् — पुष्णाति, पुष्णीतः, पुष्णन्ति; सकर्मकः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "The transitive Gaṇa 9 (Kryādi) entry of पुष (`पुष्णाति` — puṣṇāti, 'nourishes, supports, fosters, brings up'), directly spoken by Lord Kṛṣṇa in Bhagavad Gītā 15.13 (`पुष्णामि चौषधीः सर्वाः`) and 3.11 (`परस्परं भावयन्तः` context of sustaining)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पुष्णन्",
+        "meaning": "nourishing / sustaining (śatṛ of Gaṇa 9)"
+      },
+      {
+        "word": "सुपोषितः",
+        "meaning": "well-nurtured / richly sustained"
+      },
+      {
+        "word": "पुष्यः",
+        "meaning": "the auspicious Puṣya nakṣatra / lunar month Pauṣa"
+      }
+    ],
     "iast": "puṣ[a]",
     "alpha_rank": 567,
     "alpha_aksara": "प"
@@ -31436,6 +32087,11 @@
     "panini_note": "Pāṇinian DP: अवगाहने (Jīva Gosvāmī adds दुःखक्रियायाम्)",
     "examples": [
       {
+        "quote_html": "\"आत्मनः पीडया\" (श्रीमद्भगवद्गीता १७.१९) तथा च महाभारते — \"परोपकारः पुण्याय पापाय परपीडनम्।\" (माधवीयधातुवृत्तौ — \"पीड अवगाहने चुरादिः परस्मैपदी सेट् — पीडयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10 (पीडयति — pīḍayati, 'presses, squeezes, pains, torments, afflicts'), this root anchors Bhagavad Gītā 17.19 (condemning tāmasic austerity performed with self-torture `आत्मनो वा पीडया`) and Vyāsa's famous summary of all 18 Purāṇas: 'Helping others is merit; hurting others (para-pīḍanam) is sin!'"
+      },
+      {
         "quote_html": "<u>पीड</u>या परया युक्ताः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 17.19 (श्रीमद्भगवद्गीता १७.१९)",
         "translation": "Austerity practiced with foolish obstinacy for self-torture (ātmano pīḍayā — from pīḍ) or to harm others is tāmasika."
@@ -31458,6 +32114,22 @@
       {
         "word": "पीडितः",
         "meaning": "afflicted / pained / troubled"
+      },
+      {
+        "word": "पीडा / पीडनम्",
+        "meaning": "pain / suffering / torment / oppression (Gītā 17.19)"
+      },
+      {
+        "word": "पीडितः / प्रपीडितः",
+        "meaning": "afflicted / pained / oppressed"
+      },
+      {
+        "word": "परपीडनम्",
+        "meaning": "harming or tormenting others"
+      },
+      {
+        "word": "निष्पीडनम्",
+        "meaning": "squeezing out juice / pressing"
       }
     ],
     "iast": "pīḍ[a]",
@@ -31663,8 +32335,31 @@
     "artha_en": "to wrap, spread, split",
     "lat_3sg": "पाटयति",
     "panini_note": "Pāṇinian DP: वेष्टने / ग्रन्थे (Jīva Gosvāmī: विस्तारे)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पटति गच्छति / पाटयति भिनत्ति\" (माधवीयधातुवृत्तौ — \"पट गतौ भ्वादिः सेट् — पटति; चुरादौ वेष्टने पटयति / भाषार्थे पाटयति; पटः = वस्त्रम्, पटुः = निपुणः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "In Gaṇa 1P (`पटति` — 'moves, goes') and Gaṇa 10P (`पाटयति` — 'splits, tears open' / `पटयति` — 'wraps, weaves'), this root yields पटः (woven cloth/canvas, famous in Vedānta's `तन्तुपटन्यायः`), पटलम् (layer/chapter/veil), and पटुः (clever, sharp, eloquent)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पटः / पटम्",
+        "meaning": "woven cloth / painted canvas / screen (e.g. चित्रपटम्)"
+      },
+      {
+        "word": "पटुः / पटुता",
+        "meaning": "clever / skillful / eloquent / sharpness"
+      },
+      {
+        "word": "पटलम्",
+        "meaning": "layer / film / chapter of a treatise / eyelid"
+      },
+      {
+        "word": "उत्पाटनम्",
+        "meaning": "uprooting / tearing out (from 10P पाटयति)"
+      }
+    ],
     "iast": "paṭ[a]",
     "alpha_rank": 533,
     "alpha_aksara": "प"
@@ -31784,8 +32479,27 @@
     "artha_en": "to hurt, kill; to dwell, take",
     "lat_3sg": "पिञ्जयति",
     "panini_note": "Pāṇinian DP: हिंसाबलादाननिकेतनेषु (Jīva Gosvāmī: हिंसायाम्)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पिङ्क्ते रञ्जयति\" (माधवीयधातुवृत्तौ — \"पिजि वर्णे अदादिः आत्मनेपदी; इदित्त्वान्नुमागमः — पिङ्क्ते; चुरादौ भाषायां पिञ्जयति; पिङ्गलः = कपिलवर्णः छन्दःशास्त्रप्रणेता च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Chandaḥśāstra",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), pij[i] forms पिङ्क्ते (2A) and पिञ्जयति (10P — 'dyes, colors tawny/golden, shines'). Gives पिङ्गलः (tawny/golden-brown, and Ācārya Piṅgala, founder of Sanskrit prosody & binary combinatorics) and पिञ्जरः (golden/cage)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पिङ्गलः / पिङ्गः",
+        "meaning": "tawny / golden-brown / Ācārya Piṅgala (author of Chandaḥśāstra)"
+      },
+      {
+        "word": "पिञ्जरः",
+        "meaning": "reddish-yellow / golden / bird-cage / rib-cage"
+      },
+      {
+        "word": "पिञ्जनम्",
+        "meaning": "coloring / carding cotton"
+      }
+    ],
     "iast": "pij[i]",
     "alpha_rank": 553,
     "alpha_aksara": "प"
@@ -31979,8 +32693,23 @@
     "artha_en": "to destroy, kill",
     "lat_3sg": "नक्कयति",
     "panini_note": "Pāṇinian ṇopadeśa: णक्क",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"नक्कयति नाशयति\" (माधवीयधातुवृत्तौ — \"नक्क नाशने चुरादिः परस्मैपदी सेट् — नक्कयति; नक्रः = मकरः, नक्तम् = रात्रिः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "A Gaṇa 10 (Curādi) root meaning to destroy or cause to perish (नक्कयति — nakkayati), recorded in Pāṇini's Curādi-gaṇa alongside धक्क (dhakkayati)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "नक्कनम्",
+        "meaning": "destroying / annihilating"
+      },
+      {
+        "word": "नक्कितः",
+        "meaning": "destroyed / ruined"
+      }
+    ],
     "iast": "ṇakk[a]",
     "alpha_rank": 366,
     "alpha_aksara": "ण"
@@ -32355,6 +33084,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"गोपालः / प्रतिपालनम्\" (श्रीमद्भागवते) (माधवीयधातुवृत्तौ — \"पाल रक्षणे चुरादिः परस्मैपदी सेट् — पालयति; गोपालः = गवां पालकः श्रीकृष्णः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10 (पालयति — pālayati, 'protects, guards, upholds a vow, governs, nourishes'), this beloved root yields गोपालः (Lord Kṛṣṇa — Protector of cows, senses, and Earth), पालनम् (nurturing/observance), and राज्यपालः (governor)."
+      },
+      {
         "quote_html": "प्रजां धर्मेण <u>पाल</u>यति।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "A righteous king protects and nurtures (pālayati) his citizens according to dharma."
@@ -32377,6 +33111,22 @@
       {
         "word": "प्रतिपालनम्",
         "meaning": "cherishing / fulfilling / guarding"
+      },
+      {
+        "word": "पालनम् / प्रतिपालनम्",
+        "meaning": "protecting / nurturing / upholding Dharma or a vow"
+      },
+      {
+        "word": "पालकः / गोपालः",
+        "meaning": "guardian / Lord Kṛṣṇa as Gopāla"
+      },
+      {
+        "word": "लोकपालः / दिक्पालः",
+        "meaning": "guardian deity of the worlds / cardinal directions"
+      },
+      {
+        "word": "पालितः",
+        "meaning": "protected / cherished / observed"
       }
     ],
     "iast": "pāl[a]",
@@ -32601,6 +33351,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"भीष्मद्रोणौ... पूजार्हावरिसूदन।\" (श्रीमद्भगवद्गीता २.४) तथा च गीतायाम् १७.१४ — \"देवद्विजगुरुप्राज्ञपूजनम्\" (माधवीयधातुवृत्तौ — \"पूज पूजायां चुरादिः परस्मैपदी सेट् — पूजयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "The universal Sanskrit verb for worship, adoration, and honoring elders/deities (पूजयति — pūjayati, Gaṇa 10P seṭ). In Bhagavad Gītā 2.4 Arjuna calls Bhīṣma and Droṇa `पूजार्हौ` ('worthy of worship'), and Gītā 17.14 opens bodily austerity with `देवद्विजगुरुप्राज्ञपूजनम्` (reverent worship of the Divine, the wise, and Gurus)."
+      },
+      {
         "quote_html": "देवद्विजगुरुप्राज्ञ<u>पूज</u>नं शौचमार्जवम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 17.14 (श्रीमद्भगवद्गीता १७.१४)",
         "translation": "Worship/reverence (pūjanam) of the Lord, brāhmaṇas, gurus, and the wise is austerity of the body."
@@ -32614,7 +33369,7 @@
     "derived_words": [
       {
         "word": "पूजा / पूजनम्",
-        "meaning": "devotional worship / ceremonial adoration"
+        "meaning": "sacred worship / loving adoration (Gītā 17.14)"
       },
       {
         "word": "पूज्यः / पूजनीयः",
@@ -32623,6 +33378,18 @@
       {
         "word": "पूजकः",
         "meaning": "worshipper / priest"
+      },
+      {
+        "word": "पूज्यः / पूजनीयः / पूजार्हः",
+        "meaning": "venerable / worthy of reverence (Gītā 2.4, 11.43)"
+      },
+      {
+        "word": "पूजकः / पूजारी",
+        "meaning": "worshipper / temple priest"
+      },
+      {
+        "word": "पूजितः",
+        "meaning": "worshipped / honored"
       }
     ],
     "iast": "pūj[a]",
@@ -32761,8 +33528,27 @@
     "artha_en": "to explain in detail, expand",
     "lat_3sg": "पञ्चयति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"प्रपञ्चयति शास्त्रार्थम्\" (माधवीयधातुवृत्तौ — \"पचि व्यक्तीकरणे चुरादिः; इदित्त्वान्नुमागमः — पञ्चयति; प्रपूर्वः प्रपञ्चयति = विस्तारयति; प्रपञ्चः = जगत् विस्तारश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Māṇḍūkya Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), pac[i] in Gaṇa 10 forms पञ्चयति / प्रपञ्चयति ('expands, elaborates, manifests clearly'). Yields the towering Vedāntic word प्रपञ्चः (the manifested universe / fivefold cosmic expansion — Māṇḍūkya Upaniṣad 7 `प्रपञ्चोपशमम्`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्रपञ्चः",
+        "meaning": "the manifested phenomenal universe / elaborate expanse (Māṇḍūkya 7)"
+      },
+      {
+        "word": "प्रपञ्चनम्",
+        "meaning": "detailed elaboration / exposition"
+      },
+      {
+        "word": "निष्प्रपञ्चः",
+        "meaning": "transcending the manifested world (epithet of Brahman)"
+      }
+    ],
     "iast": "pac[i]",
     "alpha_rank": 532,
     "alpha_aksara": "प"
@@ -35968,8 +36754,31 @@
     "artha_en": "to finish, accomplish, cross over, be able",
     "lat_3sg": "पारयति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"अशोकवनिकायां सीता... पारयति व्रतम्\" (वाल्मीकिरामायणे / महाभारते) (माधवीयधातुवृत्तौ — \"पार तीर कर्मसमाप्तौ चुरादिः — पारयति; पारं गच्छति कर्म समापयति वा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to carry through to completion, accomplish, or break a fast duly (पारयति — pārayati, Gaṇa 10P), this root yields पारणम् / पारणा (ritual breaking of an Ekādaśī fast), पारायणम् (complete reading of a scripture from start to finish), and पारङ्गतः (one who has reached the far shore of mastery)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पारायणम्",
+        "meaning": "complete ceremonial recitation of a sacred text (e.g. Gītā-pārāyaṇam)"
+      },
+      {
+        "word": "पारणम् / पारणा",
+        "meaning": "ritual conclusion/breaking of a fast (e.g. Ekādaśī pāraṇa)"
+      },
+      {
+        "word": "पारङ्गतः",
+        "meaning": "thoroughly accomplished master ('having reached the far shore')"
+      },
+      {
+        "word": "अपारः",
+        "meaning": "boundless / limitless / shoreless"
+      }
+    ],
     "iast": "pāra",
     "alpha_rank": 551,
     "alpha_aksara": "प"
