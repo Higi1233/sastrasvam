@@ -1,0 +1,1374 @@
+[
+  {
+    "id": "jg_0465",
+    "jg_num": 465,
+    "dhatu": "कस",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अथ तस्य विकसति हृदयकमलम्\" (माधवीयधातुवृत्तौ — \"कस गतौ भ्वादिः परस्मैपदी; विपूर्वः — विकसति, पुष्पं स्फुटति\") तथा च श्रीमद्भागवते १०.२०.३६ — \"विकसत्पङ्कजवनम्\" तथा च वाल्मीकिरामायणे ३.७५.२५ — \"पद्मानि विकसन्ति स्म।\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to go, move, or open out (कसति — kasati), this 1st-class root is most famous with the prefix वि (विकसति — vikasati, 'blossoms, expands'), describing blooming lotus ponds in the Rāmāyaṇa and Śrīmad Bhāgavatam, and the unfolding of the spiritual heart."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "विकासः",
+        "meaning": "blossoming / expansion / development"
+      },
+      {
+        "word": "विकसितः",
+        "meaning": "bloomed / fully opened (like a lotus)"
+      },
+      {
+        "word": "प्रकाशनम् / प्रकाशः",
+        "meaning": "manifestation (often paired with विकास)"
+      },
+      {
+        "word": "निकषः",
+        "meaning": "touchstone (semantically parallel in testing)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0365",
+    "jg_num": 365,
+    "dhatu": "काशृ",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"प्रकाशं च प्रवृत्तिं च मोहमेव च पाण्डव।\" (श्रीमद्भगवद्गीता १४.२२) तथा च गीतायाम् ५.१६ — \"तेषामादित्यवज्ज्ञानं प्रकाशयति तत्परम्।\" तथा च श्रीमद्भागवते १०.३.९ — \"तमद्भुतं बालकमम्बुजेक्षणं... प्रकाशमानम्\" (माधवीयधातुवृत्तौ — \"काशृ दीप्तौ भ्वादिः आत्मनेपदी; प्रपूर्वः — प्रकाशते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to shine or appear brilliantly (काशते — kāśate), this root with प्र (प्रकाशते — prakāśate) is central to Vedānta and the Bhagavad Gītā (5.16: 'Knowledge illuminates [prakāśayati] the Supreme like the sun') and gives आकाशः (ākāśaḥ — space/ether, that which shines everywhere)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्रकाशः",
+        "meaning": "light / illumination / clarity / chapter of a treatise"
+      },
+      {
+        "word": "आकाशः",
+        "meaning": "sky / ether / space — ā + kāś + ghañ"
+      },
+      {
+        "word": "संकाशः",
+        "meaning": "resembling / appearing like (at the end of compounds)"
+      },
+      {
+        "word": "काशी",
+        "meaning": "Kāśī (Vārāṇasī) — the luminous city of liberation"
+      },
+      {
+        "word": "अवकाशः",
+        "meaning": "space / opportunity / leisure"
+      }
+    ]
+  },
+  {
+    "id": "jg_0364",
+    "jg_num": 364,
+    "dhatu": "कासृ",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"कासते रोगी\" (माधवीयधातुवृत्तौ — \"कासृ शब्दकुत्सायां भ्वादिः आत्मनेपदी सेट्; लिटि 'कास्यनेकाच आमन्त्रे' ३.१.३५ इति आम् — कासाञ्चक्रे\") तथा च चरकसंहितायाम् (चिकित्सास्थाने १८) — \"कासचिकित्सितम्\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Caraka Saṁhitā",
+        "translation": "Meaning to cough or make an unpleasant sound (शब्दकुत्सायाम्), कासते (kāsate) is famous in Pāṇini 3.1.35 (kāsyanekācaḥ...) as the model root that obligatorily takes periphrastic perfect (kāsāñcakre) and gives कासः (kāsaḥ — cough) in Āyurveda."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "कासः",
+        "meaning": "cough / respiratory ailment in Āyurveda"
+      },
+      {
+        "word": "कासनम्",
+        "meaning": "coughing"
+      },
+      {
+        "word": "कासघ्नः",
+        "meaning": "cough-relieving herb"
+      }
+    ]
+  },
+  {
+    "id": "jg_0249",
+    "jg_num": 249,
+    "dhatu": "कित",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"चिकित्सति रोगं वैद्यः\" (पाणिनीयसूत्रे 'गुप्तिज्किद्भ्यः सन्' ३.१.५ — \"निग्रहे रोगप्रतीकारे च नित्यं सन् — चिकित्सति\") तथा च श्रीमद्भागवते १०.१.४ — \"निवृत्ततर्षैरुपगीयमानाद्भवौषधात्\" तथा च चरकसंहितायाम् — \"चिकित्सास्थानम्\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Caraka Saṁhitā",
+        "translation": "By Pāṇini 3.1.5 (guptijkidbhyaḥ san), this root obligatorily takes the desiderative suffix san in the sense of healing/curing to form चिकित्सति (cikitsati — treats/heals), giving चिकित्सा (cikitsā — medicine/therapy); without san, केतति means to dwell or know."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चिकित्सा",
+        "meaning": "medical treatment / healing / therapy"
+      },
+      {
+        "word": "चिकित्सकः",
+        "meaning": "physician / doctor"
+      },
+      {
+        "word": "चिकित्सालयः",
+        "meaning": "hospital / clinic"
+      },
+      {
+        "word": "चिकित्सितः",
+        "meaning": "cured / treated"
+      }
+    ]
+  },
+  {
+    "id": "jg_0462",
+    "jg_num": 462,
+    "dhatu": "कुच",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"सङ्कोचति कमलं रात्रौ\" (माधवीयधातुवृत्तौ — \"कुच सङ्कोचने भ्वादिः परस्मैपदी — कोचति; तुदादौ कुचति\") तथा च श्रीमद्भागवते १०.२९.२८ — \"सङ्कोचयन्ती...\" तथा च वाल्मीकिरामायणे — \"कुञ्चितकेशः\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to contract, shrink, or curve (कोचति / कुचति), this root forms सङ्कोचः (saṅkocaḥ — contraction, hesitation, shyness) and कुञ्चितः (kuñcitaḥ — curled, bent)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सङ्कोचः",
+        "meaning": "contraction / hesitation / shyness"
+      },
+      {
+        "word": "सङ्कुचितः",
+        "meaning": "contracted / narrow-minded"
+      },
+      {
+        "word": "कुञ्चितः",
+        "meaning": "curled / curved (as hair)"
+      },
+      {
+        "word": "कुञ्चिका",
+        "meaning": "key (curved instrument)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0788",
+    "jg_num": 788,
+    "dhatu": "कुट",
+    "gana": 6,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"कुटति कौटिल्यं भजति\" (माधवीयधातुवृत्तौ — \"कुट कौटिल्ये तुदादिः कुटादिः; कुटादित्वाद् ङित्त्वाद् गुणे प्रतिषिद्धे — कुटति, कुटितुम्\") तथा च श्रीमद्भागवते — \"कुटिलालकः\" तथा च महाभारते — \"कूटयुद्धम् / कूटस्थः\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "As the lead root of the kuṭādi subgroup (Gaṇa 6), कुट blocks guṇa before non-ñit/ṇit suffixes to form कुटति (kuṭati — bends, curves); it yields कुटिलः (kuṭilaḥ — curved, curly, or crooked) and कुटीरः (kuṭīraḥ — curved/thatched hermitage hut)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "कुटिलः",
+        "meaning": "curved / curly / crooked / deceitful"
+      },
+      {
+        "word": "कौटिल्यम्",
+        "meaning": "crookedness / statecraft (Kauṭilya)"
+      },
+      {
+        "word": "कुटी / कुटीरः",
+        "meaning": "hermitage hut / cottage"
+      },
+      {
+        "word": "कुटुम्बम्",
+        "meaning": "family / household"
+      }
+    ]
+  },
+  {
+    "id": "jg_0909",
+    "jg_num": 909,
+    "dhatu": "कुट्ट",
+    "gana": 10,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"धान्यं कुट्टयति\" (माधवीयधातुवृत्तौ — \"कुट्ट छेदनभर्त्सनयोः चुरादिः — कुट्टयति\") तथा च आयुर्वेदे — \"कुट्टितं चूर्णम्\" तथा च ज्योतिषशास्त्रे — \"कुट्टकगणितम्\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Classical Śāstra",
+        "translation": "Belonging to Gaṇa 10 (Curādi), कुट्टयति (kuṭṭayati) means to pound, crush, pulverize, or censure; in classical Indian mathematics (Āryabhaṭa & Brahmagupta), it gives कुट्टकः (kuṭṭakaḥ — the 'pulverizer' algorithm for linear Diophantine equations)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "कुट्टनम्",
+        "meaning": "pounding / crushing / pulverizing"
+      },
+      {
+        "word": "कुट्टकः",
+        "meaning": "the classical Indian mathematical 'pulverizer' algorithm"
+      },
+      {
+        "word": "कुट्टितः",
+        "meaning": "pounded / crushed / ground"
+      },
+      {
+        "word": "कुट्टिमम्",
+        "meaning": "inlaid mosaic pavement"
+      }
+    ]
+  },
+  {
+    "id": "jg_0654",
+    "jg_num": 654,
+    "dhatu": "कुप",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"क्रुधद्रुहेर्ष्यासूयार्थानां यं प्रति कोपः\" (पाणिनीयसूत्रम् १.४.३७ — \"पित्रे कुप्यति\" इति चतुर्थीविभक्तिः) तथा च श्रीमद्भागवते १.१८.३७ — \"कुपितः शृङ्गी\" तथा च वाल्मीकिरामायणे — \"प्रकुपितो राघवः\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Śrīmad Bhāgavatam · Vālmīki Rāmāyaṇa",
+        "translation": "In Gaṇa 4 (Divādi), कुप्यति (kupyati — becomes angry/agitated) governs the Dative (Chaturthī) of the person toward whom anger is directed (Pāṇini 1.4.37); in Āyurveda, प्रकोपः (prakopaḥ) denotes the aggravation of a bodily doṣa (vāta, pitta, kapha)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "कोपः",
+        "meaning": "anger / wrath / indignation"
+      },
+      {
+        "word": "प्रकोपः",
+        "meaning": "intense wrath / aggravation of doṣas in Āyurveda"
+      },
+      {
+        "word": "कुपितः",
+        "meaning": "angered / provoked"
+      },
+      {
+        "word": "अकुप्यम्",
+        "meaning": "precious metal other than gold/silver (copper, brass)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0264",
+    "jg_num": 264,
+    "dhatu": "कूर्द",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"कूर्दते बालकः\" (माधवीयधातुवृत्तौ — \"कूर्द क्रीडायामेव भ्वादिः आत्मनेपदी सेट् — कूर्दते\") तथा च श्रीमद्भागवते १०.१२.३ — \"कूर्दन्तो वत्सपालाः\" (वृन्दावने श्रीकृष्णेन सह गोपबालकानां क्रीडाप्रसङ्गे)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to leap, bound, or play joyfully (कूर्दते — kūrdate), this 1st-class Ātmanepada root vividly portrays the cowherd boys leaping and playing with Kṛṣṇa in Vṛndāvana in the Tenth Canto of the Śrīmad Bhāgavatam."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "कूर्दनम्",
+        "meaning": "leaping / jumping / playful bounding"
+      },
+      {
+        "word": "उत्कूर्दनम्",
+        "meaning": "leaping upward"
+      },
+      {
+        "word": "कूर्दः",
+        "meaning": "play / sport / jump"
+      }
+    ]
+  },
+  {
+    "id": "jg_0844",
+    "jg_num": 844,
+    "dhatu": "डुकृञ्",
+    "gana": 8,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"यत्करोषि यदश्नासि यज्जुहोषि ददासि यत्। यत्तपस्यसि कौन्तेय तत्कुरुष्व मदर्पणम्॥\" (श्रीमद्भगवद्गीता ९.२७) तथा च गीतायाम् २.४८ — \"योगस्थः कुरु कर्माणि\" (पाणिनीयसूत्रे 'अत उत्सार्वधातुके' ६.४.११० — करोति, कुरुतः, कुर्वन्ति / कुरुते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "The most versatile root in Sanskrit (Gaṇa 8 Ubhayapada), डुकृञ् forms करोति (P) and कुरुते (A); in Bhagavad Gītā 9.27, Lord Kṛṣṇa instructs: 'Whatever you do (karoṣi), eat, offer, give, or perform as austerity, do (kuruṣva) that as an offering unto Me.'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "कर्म / कर्मन्",
+        "meaning": "action / sacred duty / law of cause and effect"
+      },
+      {
+        "word": "कर्ता",
+        "meaning": "doer / agent / creator (tṛc)"
+      },
+      {
+        "word": "कृतिः / संस्कृतिः",
+        "meaning": "creation / work / culture & refinement"
+      },
+      {
+        "word": "संस्कारः",
+        "meaning": "sacrament / mental impression"
+      },
+      {
+        "word": "अधिकारः",
+        "meaning": "qualification / jurisdiction / right"
+      },
+      {
+        "word": "उपकारः / अपकारः",
+        "meaning": "benevolence / harm"
+      }
+    ]
+  },
+  {
+    "id": "jg_0743",
+    "jg_num": 743,
+    "dhatu": "कृती",
+    "gana": 6,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"कृन्तति छिनत्ति रज्जुम्\" (माधवीयधातुवृत्तौ — \"कृती छेदने तुदादिः मुचादिः; मुचादित्वात् शितो नुमागमः — कृन्तति\") तथा च श्रीमद्भागवते १.७.४९ — \"निकृन्तति\" तथा च महाभारते — \"विकृन्तन्तः शरैः\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to the mucādi subgroup of Gaṇa 6 (Tudādi), कृती inserts a nasal before śa to form कृन्तति (kṛntati — cuts, severs, slices); it yields कर्तनम् (cutting) and कर्तरी (scissors/shears)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "कर्तनम्",
+        "meaning": "cutting / severing / shearing"
+      },
+      {
+        "word": "कर्तरी",
+        "meaning": "scissors / shears"
+      },
+      {
+        "word": "निकृत्तः",
+        "meaning": "cut off / severed"
+      },
+      {
+        "word": "उत्कर्तनम्",
+        "meaning": "cutting out / uprooting"
+      }
+    ]
+  },
+  {
+    "id": "jg_0649",
+    "jg_num": 649,
+    "dhatu": "कृश",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"कृश्यति तपसा मुनिः\" (माधवीयधातुवृत्तौ — \"कृश तनूकरणे दिवादिः परस्मैपदी — कृश्यति\") तथा च श्रीमद्भागवते १०.८०.७ — \"कृशो धमनिसन्ततः\" (सुदामा ब्राह्मणः) तथा च वाल्मीकिरामायणे ५.१५.२० — \"उपवासकृशां दीनाम्\" (सीताम्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to become thin, lean, or emaciated (कृश्यति — kṛśyati), this 4th-class root forms कृशः (kṛśaḥ — slender/emaciated), used in Śrīmad Bhāgavatam 10.80.7 for the austere Sudāmā and in the Sundarakāṇḍa for Sītā emaciated by fasting (upavāsa-kṛśām)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "कृशः",
+        "meaning": "lean / slender / emaciated"
+      },
+      {
+        "word": "कार्श्यम्",
+        "meaning": "leanness / emaciation"
+      },
+      {
+        "word": "कृशानुः",
+        "meaning": "fire (Agni — that which reduces fuel to thinness)"
+      },
+      {
+        "word": "कृशाङ्गी",
+        "meaning": "slender-limbed woman"
+      }
+    ]
+  },
+  {
+    "id": "jg_0175",
+    "jg_num": 175,
+    "dhatu": "कृष",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"मनःषष्ठानीन्द्रियाणि प्रकृतिस्थानि कर्षति।\" (श्रीमद्भगवद्गीता १५.७) तथा च महाभारते उद्योगपर्वणि ७०.५ — \"कृषिर्भूवाचकः शब्दो णश्च निर्वृतिवाचकः। तयोरैक्यं परं ब्रह्म कृष्ण इत्यभिधीयते॥\" (माधवीयधातुवृत्तौ — \"भ्वादौ कर्षति, तुदादौ कृषति कृषते च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "In Gaṇa 1 (कर्षति) and Gaṇa 6 (कृषति/कृषते), this root means to draw, attract, or plough; in Bhagavad Gītā 15.7 the embodied soul draws/struggles with (karṣati) the six senses, and Mahābhārata Udyoga Parva 70.5 derives the supreme Name कृष्णः (Kṛṣṇa — the All-Attractive One) from कृष्."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "कृष्णः",
+        "meaning": "Lord Kṛṣṇa — the All-Attractive Supreme / dark-hued"
+      },
+      {
+        "word": "आकर्षणम्",
+        "meaning": "attraction / drawing near"
+      },
+      {
+        "word": "कृषिः / कृषकः",
+        "meaning": "agriculture / farmer (one who ploughs)"
+      },
+      {
+        "word": "उत्कर्षः / अपकर्षः",
+        "meaning": "elevation / decline"
+      },
+      {
+        "word": "सङ्कर्षणः",
+        "meaning": "Lord Balarāma / Saṅkarṣaṇa (He who draws all together)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0750",
+    "jg_num": 750,
+    "dhatu": "कॄ",
+    "gana": 6,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अवकिरति पुष्पाणि देवः\" (माधवीयधातुवृत्तौ — \"कॄ विक्षेपे तुदादिः; 'ऋत इद्धातोः' ७.१.१०० इति इत्त्वे रपरत्वे च — किरति\") तथा च श्रीमद्भागवते १०.३३.४ — \"विकिरन्तः प्रसूनैः\" तथा च महाभारते — \"अवकीर्णः / प्रकीर्णकम्\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "By Pāṇini 7.1.100 (ṛta id dhātoḥ), long ॠ becomes इर् to form किरति (kirati — scatters, pours forth); its kta-participle कीर्णः (kīrṇaḥ — scattered/filled with) is ubiquitous in compounds like विकीर्णः (dispersed) and आकीर्णः (crowded/strewn)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "विकीर्णः",
+        "meaning": "scattered / dispersed"
+      },
+      {
+        "word": "आकीर्णः",
+        "meaning": "filled with / strewn / crowded"
+      },
+      {
+        "word": "प्रकीर्णकम्",
+        "meaning": "miscellaneous collection / chowrie fan"
+      },
+      {
+        "word": "किरणः",
+        "meaning": "ray of light (that which scatters radiance)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0414",
+    "jg_num": 414,
+    "dhatu": "कृपू",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"समदुःखसुखं धीरं सोऽमृतत्वाय कल्पते।\" (श्रीमद्भगवद्गीता २.१५) तथा च गीतायाम् १८.५३ — \"शान्तो ब्रह्मभूयाय कल्पते।\" (पाणिनीयसूत्रे 'कृपो रो लः' ८.२.१८ इति रेफस्य लकारः — कल्पते; चतुर्थीविभक्तियोगः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "By Pāṇini 8.2.18 (kṛpo ro laḥ), the ऋ/र् of कृपू becomes ल् to form कल्पते (kalpate — is fit for, leads to, is capable of), governing the Dative case; in Bhagavad Gītā 2.15, the steady person equal in pain and pleasure becomes fit for immortality (amṛtatvāya kalpate)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "कल्पः",
+        "meaning": "cosmic day of Brahmā (4.32 billion years) / Vedic ritual manual (Kalpa-sūtra)"
+      },
+      {
+        "word": "सङ्कल्पः",
+        "meaning": "firm resolve / solemn vow / creative intention"
+      },
+      {
+        "word": "विकल्पः",
+        "meaning": "option / alternative / doubt"
+      },
+      {
+        "word": "कल्पना",
+        "meaning": "imagination / conceptual construction"
+      },
+      {
+        "word": "कल्पवृक्षः",
+        "meaning": "wish-fulfilling celestial tree"
+      }
+    ]
+  },
+  {
+    "id": "jg_0211",
+    "jg_num": 211,
+    "dhatu": "कै",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"कायति शब्दायते\" (माधवीयधातुवृत्तौ — \"कै शब्दे भ्वादिः परस्मैपदी अनिट् — कायति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ 1st-class root meaning to sound or croak (कायति — kāyati), preserved chiefly in the Pāṇinian Dhātuvṛtti alongside गै (gāyati, to sing)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "कायः",
+        "meaning": "body (traditionally from चि, though homophonous)"
+      },
+      {
+        "word": "काकः",
+        "meaning": "crow (onomatopoeic / sound-maker)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0021",
+    "jg_num": 21,
+    "dhatu": "क्रदि",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अथाक्रन्दत्सुदुःखिता\" (वाल्मीकिरामायणे ३.४९.२० — सीताहरणप्रसङ्गे) तथा च श्रीमद्भागवते १०.४.३० — \"आक्रन्दन्त्यः सुतहताः\" (माधवीयधातुवृत्तौ — \"क्रदि आह्वाने रोदने च भ्वादिः; इदित्त्वान्नुमागमः — क्रन्दति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), krad[i] forms क्रन्दति (krandati — weeps, cries out, calls in distress), frequent in the Rāmāyaṇa and Mahābhārata."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्रन्दनम्",
+        "meaning": "weeping / crying out"
+      },
+      {
+        "word": "आक्रन्दः",
+        "meaning": "loud lamentation / cry for help"
+      },
+      {
+        "word": "क्रन्दितः",
+        "meaning": "wept / cried out"
+      }
+    ]
+  },
+  {
+    "id": "jg_0117",
+    "jg_num": 117,
+    "dhatu": "क्रमु",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"इदं विष्णुर्विचक्रमे त्रेधा निदधे पदम्।\" (ऋग्वेदः १.२२.१७) तथा च श्रीमद्भगवद्गीतायाम् १४.२१ — \"कैर्लिङ्गैस्त्रीन्गुणानेतानतीतो भवति प्रभो... अतिक्रामति\" (पाणिनीयसूत्रे 'वा भ्राशभ्लाशभ्रमुक्रमु...' ३.१.७० तथा 'क्रमेः परस्मैपदेषु' ७.३.७६ इति दीर्घः — क्रामति, क्रमते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Ṛgveda · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "By Pāṇini 7.3.76, क्रमु lengthens its vowel in Parasmaipada (क्रामति) while keeping it short in Ātmanepada (क्रमते); in the famous Ṛgvedic hymn 1.22.17, Lord Viṣṇu strode across (vicakrame) the entire universe in three steps (Trivikrama)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्रमः",
+        "meaning": "order / sequence / step / method"
+      },
+      {
+        "word": "त्रिविक्रमः",
+        "meaning": "Lord Vāmana/Viṣṇu — of three cosmic strides"
+      },
+      {
+        "word": "पराक्रमः",
+        "meaning": "valor / heroism / prowess"
+      },
+      {
+        "word": "अतिक्रमः",
+        "meaning": "transgression / surpassing"
+      },
+      {
+        "word": "अनुक्रमः / उपक्रमः",
+        "meaning": "succession / commencement"
+      }
+    ]
+  },
+  {
+    "id": "jg_0847",
+    "jg_num": 847,
+    "dhatu": "डुक्रीञ्",
+    "gana": 9,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"आत्मना क्रीणीते धर्मम्\" (महाभारते शान्तिपर्वणि) तथा च श्रीमद्भागवते १०.११.११ — \"धान्येन फलानि क्रीणाति\" (माधवीयधातुवृत्तौ — \"डुक्रीञ् द्रव्यविनिमये क्र्यादिः उभयपदी — क्रीणाति, क्रीणीते; णत्वम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "The lead root of the 9th class (Kryādi — डुक्रीञ्), taking śnā to form क्रीणाति (P) / क्रीणीते (A, 'buys/exchanges'); in Śrīmad Bhāgavatam 10.11.11, young Kṛṣṇa trades handfuls of grain to buy (krīṇāti) fruits from the fruit-vendor."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्रयः",
+        "meaning": "buying / purchase"
+      },
+      {
+        "word": "विक्रयः",
+        "meaning": "selling / sale"
+      },
+      {
+        "word": "क्रेता / विक्रेता",
+        "meaning": "buyer / seller"
+      },
+      {
+        "word": "क्रीतः",
+        "meaning": "bought / purchased"
+      }
+    ]
+  },
+  {
+    "id": "jg_0092",
+    "jg_num": 92,
+    "dhatu": "क्रीडृ",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"क्रीडति वने गोपबालैः सह कृष्णः\" (श्रीमद्भागवतम् १०.१२) तथा च ब्रह्मसूत्रे २.१.३३ — \"लोकवत्तु लीलाकैवल्यम्\" (माधवीयधातुवृत्तौ — \"क्रीडृ विहारे भ्वादिः; अनु-सं-परि-आङ्पूर्वे आत्मनेपदम् १.३.२१ — संक्रीडते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to play, sport, or amuse oneself (क्रीडति — krīḍati), this root switches to Ātmanepada after अनु, सम्, परि, or आङ् (Pāṇini 1.3.21 — संक्रीडते, आक्रीडते)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्रीडा",
+        "meaning": "play / sport / divine pastime"
+      },
+      {
+        "word": "क्रीडनकम्",
+        "meaning": "toy / plaything"
+      },
+      {
+        "word": "क्रीडास्थलम्",
+        "meaning": "playground / arena"
+      },
+      {
+        "word": "आक्रीडः",
+        "meaning": "pleasure-garden / royal park"
+      }
+    ]
+  },
+  {
+    "id": "jg_0653",
+    "jg_num": 653,
+    "dhatu": "क्रुध",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः।\" (श्रीमद्भगवद्गीता २.६३) तथा च गीतायाम् १६.२ — \"अक्रोधस्त्यागः शान्तिरपैशुनम्।\" (पाणिनीयसूत्रे १.४.३७ — \"हरये क्रुध्यति\" इति चतुर्थी, सूपसर्गे तु द्वितीया १.४.३८ — \"हरिमभिक्रुध्यति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "In Gaṇa 4 (Divādi), क्रुध्यति (krudhyati — becomes angry) takes the Dative of the target (Pāṇini 1.4.37), but switches to Accusative when preceded by a prefix (1.4.38); Bhagavad Gītā 2.63 traces delusion (sammoha) directly to anger (krodhāt)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्रोधः",
+        "meaning": "anger / wrath — one of the six internal enemies (ṣaḍripu)"
+      },
+      {
+        "word": "क्रुद्धः",
+        "meaning": "enraged / angry"
+      },
+      {
+        "word": "अक्रोधः",
+        "meaning": "freedom from anger — divine quality in Gītā 16.2"
+      },
+      {
+        "word": "क्रोधनः",
+        "meaning": "hot-tempered person"
+      }
+    ]
+  },
+  {
+    "id": "jg_0461",
+    "jg_num": 461,
+    "dhatu": "क्रुश",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"आक्रोशति दुःखितः\" (वाल्मीकिरामायणे युद्धकाण्डे) तथा च श्रीमद्भागवते — \"क्रोशद्वयम्\" (माधवीयधातुवृत्तौ — \"क्रुश आह्वाने रोदने च भ्वादिः अनिट् — क्रोशति; क्रोशति शब्दायते यावता स क्रोशः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking guṇa in Gaṇa 1 (क्रोशति — krośati, 'cries out, calls aloud, laments'), this aniṭ root gives क्रोशः (krośaḥ — an ancient measure of distance, roughly 2 miles, originally how far a loud call carries) and आक्रोशः (reviling/outcry)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्रोशः",
+        "meaning": "a league / measure of distance (~2 miles, 1/4 yojana)"
+      },
+      {
+        "word": "आक्रोशः",
+        "meaning": "outcry / reviling / vehement reproach"
+      },
+      {
+        "word": "आक्रुष्टः",
+        "meaning": "reviled / called out to"
+      },
+      {
+        "word": "क्रोशनम्",
+        "meaning": "crying aloud / lamentation"
+      }
+    ]
+  },
+  {
+    "id": "jg_0638",
+    "jg_num": 638,
+    "dhatu": "क्लमु",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अक्लान्तः कर्म कुर्वीत\" (महाभारते उद्योगपर्वणि) तथा च वाल्मीकिरामायणे — \"श्रमक्लान्तः\" (पाणिनीयसूत्रे 'शमामष्टानां दीर्घः श्यनि' ७.३.७४ — क्लाम्यति; क्तप्रत्यये 'अनुनासिकस्य क्विझलोः क्ङिति' ६.४.१५ — क्लान्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Vālmīki Rāmāyaṇa · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the eight Śamādi roots (Gaṇa 4) that lengthen their vowel before śyan by Pāṇini 7.3.74 to form क्लाम्यति (klāmyati — grows weary, tires); its past participle is क्लान्तः (klāntaḥ — fatigued/exhausted)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्लमः",
+        "meaning": "fatigue / weariness / exhaustion"
+      },
+      {
+        "word": "क्लान्तः",
+        "meaning": "tired / weary / exhausted"
+      },
+      {
+        "word": "अक्लान्तः",
+        "meaning": "untiring / indefatigable"
+      },
+      {
+        "word": "क्लान्तिः",
+        "meaning": "languor / fatigue"
+      }
+    ]
+  },
+  {
+    "id": "jg_0686",
+    "jg_num": 686,
+    "dhatu": "क्लिश",
+    "gana": 4,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"क्लेशोऽधिकतरस्तेषामव्यक्तासक्तचेतसाम्।\" (श्रीमद्भगवद्गीता १२.५) तथा च योगसूत्रे २.३ — \"अविद्यास्मितारागद्वेषाभिनिवेशाः पञ्च क्लेशाः।\" तथा च श्रीमद्भागवते — \"अक्लिष्टकर्मा भगवान्\" (माधवीयधातुवृत्तौ — \"दिवादौ क्लिश्यते, क्र्यादौ क्लिश्नाति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Yoga Sūtra · Śrīmad Bhāgavatam",
+        "translation": "In Gaṇa 4 (क्लिश्यते — suffers distress) and Gaṇa 9 (क्लिश्नाति — afflicts/torments), this root gives क्लेशः (kleśaḥ — affliction/hardship, Gītā 12.5 & Patañjali's five kleśas in Yoga Sūtra 2.3) and Lord Kṛṣṇa's title अक्लिष्टकर्मा (He who performs cosmic deeds effortlessly)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्लेशः",
+        "meaning": "affliction / suffering / five root-afflictions in Yoga Sūtra"
+      },
+      {
+        "word": "क्लिष्टः",
+        "meaning": "afflicted / difficult / strained"
+      },
+      {
+        "word": "अक्लिष्टकर्मा",
+        "meaning": "Name of Lord Kṛṣṇa — effortless in all wondrous deeds"
+      },
+      {
+        "word": "निष्क्लेशः",
+        "meaning": "free from all affliction"
+      }
+    ]
+  },
+  {
+    "id": "jg_0659",
+    "jg_num": 659,
+    "dhatu": "क्लिदू",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः। न चैनं क्लेदयन्त्यापो न शोषयति मारुतः॥\" (श्रीमद्भगवद्गीता २.२३ — णिजन्तम् 'क्लेदयन्ति') (माधवीयधातुवृत्तौ — \"क्लिदू आर्द्रीभावे दिवादिः; ऊदित्त्वाद् वेट्; क्तप्रत्यये 'श्वीदितो निष्ठायाम्' ७.२.१४ — क्लिन्नः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "In Gaṇa 4 (क्लिद्यति — becomes wet/moist), its causative क्लेदयति ('wets/moistens') is immortalized in Bhagavad Gītā 2.23: 'Water cannot wet (na kledayanti) the eternal soul.' Its past participle is क्लिन्नः (klinnaḥ — drenched/moist)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्लेदः / क्लेदनम्",
+        "meaning": "moisture / wetness / dampening"
+      },
+      {
+        "word": "क्लिन्नः",
+        "meaning": "wet / moistened / softened"
+      },
+      {
+        "word": "प्रक्लिन्नः",
+        "meaning": "thoroughly soaked"
+      }
+    ]
+  },
+  {
+    "id": "jg_0107",
+    "jg_num": 107,
+    "dhatu": "क्वण",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"क्वणति वीणा / नूपुरः\" (काव्यप्रयोगे / माधवीयधातुवृत्तौ — \"क्वण शब्दे भ्वादिः परस्मैपदी — क्वणति; क्किणति वीणायाम्\") तथा च श्रीमद्भागवते १०.३३ — \"क्वणन्नूपुरकिङ्किणीकम्\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to jingle, tinkle, or resonate musically (क्वणति — kvaṇati), this root describes the sweet sound of vīṇās, ankle-bells (nūpura), and waist-bells during the Rāsa-līlā in the Śrīmad Bhāgavatam."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्वणः / क्वणितम्",
+        "meaning": "musical jingle / tinkling sound of a lute or ankle-bells"
+      },
+      {
+        "word": "निक्क्वणः / निक्वाणः",
+        "meaning": "melodious resonance"
+      },
+      {
+        "word": "क्वणत्",
+        "meaning": "tinkling / ringing softly"
+      }
+    ]
+  },
+  {
+    "id": "jg_0841",
+    "jg_num": 841,
+    "dhatu": "क्षणु",
+    "gana": 8,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"अक्षतैः पूजयेद्देवम्\" (धर्मशास्त्रे) तथा च वाल्मीकिरामायणे युद्धकाण्डे — \"अक्षतः शस्त्रपातैः\" (माधवीयधातुवृत्तौ — \"क्षणु हिंसायां तनादिः उभयपदी — क्षणोति, क्षणुते; क्तप्रत्यये 'अनुदात्तोपदेश...' ६.४.३७ इति नलोपः — क्षतः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 8 (Tanādi, Ubhayapada), क्षणु forms क्षणोति / क्षणुते ('wounds/injures'); its kta-participle drops the nasal to form क्षतः (kṣataḥ — wounded/broken), giving अक्षतः (akṣataḥ — unbroken sacred rice grains used in pūjā, and 'unharmed')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्षतम् / क्षतिः",
+        "meaning": "wound / injury / damage / loss"
+      },
+      {
+        "word": "अक्षतः / अक्षताः",
+        "meaning": "unwounded / unbroken sacred rice grains for worship"
+      },
+      {
+        "word": "विक्षतः",
+        "meaning": "severely wounded"
+      }
+    ]
+  },
+  {
+    "id": "jg_0338",
+    "jg_num": 338,
+    "dhatu": "क्षमूष्",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता।\" (श्रीमद्भगवद्गीता १६.३) तथा च गीतायाम् ११.४४ — \"अर्हसि देव सोढुम्\" (माधवीयधातुवृत्तौ — \"क्षमूष् सहने भ्वादिः आत्मनेपदी; ऊदित्त्वाद् वेट् — क्षमितुम् / क्षन्तुम्; दिवादौ तु क्षाम्यति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Marked with long ū (ūdit → Veṭ), क्षमूष् forms क्षमते (Gaṇa 1A) and क्षाम्यति (Gaṇa 4P, 'endures, forgives'); it gives क्षमा (kṣamā — forgiveness/forbearance, Gītā 16.3) and क्षमः (capable/fit)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्षमा",
+        "meaning": "forgiveness / forbearance / the patient Earth"
+      },
+      {
+        "word": "क्षमी",
+        "meaning": "forgiving person (Gītā 12.13)"
+      },
+      {
+        "word": "क्षमः / क्षमता",
+        "meaning": "capable / ability / competence"
+      },
+      {
+        "word": "अक्षमः",
+        "meaning": "incapable / impatient"
+      }
+    ]
+  },
+  {
+    "id": "jg_0456",
+    "jg_num": 456,
+    "dhatu": "क्षर",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"द्वाविमौ पुरुषौ लोके क्षरश्चाक्षर एव च। क्षरः सर्वाणि भूतानि कूटस्थोऽक्षर उच्यते॥\" (श्रीमद्भगवद्गीता १५.१६) तथा च गीतायाम् ८.३ — \"अक्षरं ब्रह्म परमम्\" (माधवीयधातुवृत्तौ — \"क्षर सञ्चलने भ्वादिः परस्मैपदी — क्षरति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to flow, glide away, or perish (क्षरति — kṣarati), this root powers one of the highest teachings of the Bhagavad Gītā (15.16 & 8.3): क्षरः (kṣaraḥ — the perishable material world) vs अक्षरम् (akṣaram — the imperishable Supreme Brahman and eternal sacred syllable)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अक्षरम्",
+        "meaning": "imperishable Brahman / syllable / letter of the alphabet"
+      },
+      {
+        "word": "क्षरः",
+        "meaning": "perishable / mutable"
+      },
+      {
+        "word": "क्षरणम्",
+        "meaning": "flowing / oozing / erosion"
+      },
+      {
+        "word": "निर्झरः",
+        "meaning": "mountain waterfall (parallel semantic field)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0921",
+    "jg_num": 921,
+    "dhatu": "क्षल",
+    "gana": 10,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"पादौ प्रक्षालयति\" (धर्मशास्त्रे / श्रीमद्भागवते १०.८०.२१ — सुदाम्नः पादप्रक्षालनम्) (माधवीयधातुवृत्तौ — \"क्षल शौचे चुरादिः परस्मैपदी — क्षालयति; प्रपूर्वः — प्रक्षालयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10 (Curādi), क्षालयति (kṣālayati) and especially प्रक्षालयति (prakṣālayati) mean to wash, rinse, or purify thoroughly—used in Śrīmad Bhāgavatam 10.80.21 where Lord Kṛṣṇa personally washes Sudāmā's feet."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्रक्षालनम्",
+        "meaning": "washing / rinsing / purification"
+      },
+      {
+        "word": "क्षालितः / प्रक्षालितः",
+        "meaning": "washed / cleansed"
+      },
+      {
+        "word": "क्षालनम्",
+        "meaning": "cleansing / washing away"
+      }
+    ]
+  },
+  {
+    "id": "jg_0067",
+    "jg_num": 67,
+    "dhatu": "क्षि",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"कालोऽस्मि लोकक्षयकृत्प्रवृद्धः।\" (श्रीमद्भगवद्गीता ११.३२) तथा च गीतायाम् १.३८ — \"कुलक्षयकृतं दोषम्\" (माधवीयधातुवृत्तौ — \"क्षि क्षये भ्वादिः अनिट् — क्षयति; क्षि निवासगत्योस्तु तुदादिः — क्षियति; क्र्यादौ क्षिणाति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to wane, decay, or perish (क्षयति — kṣayati), this aniṭ root gives क्षयः (kṣayaḥ — destruction/decline, Gītā 11.32: 'I am Time, the destroyer of worlds') and अक्षय्यः / अक्षयः (akṣayaḥ — undecaying, eternal); its kta-participle is क्षीणः (kṣīṇaḥ — exhausted/waned)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्षयः",
+        "meaning": "decay / destruction / waning of the moon"
+      },
+      {
+        "word": "अक्षयः / अक्षय्यः",
+        "meaning": "imperishable / inexhaustible (e.g. Akṣaya-tṛtīyā)"
+      },
+      {
+        "word": "क्षीणः",
+        "meaning": "waned / diminished / exhausted"
+      },
+      {
+        "word": "क्षितिः",
+        "meaning": "the Earth / dwelling (from क्षि निवासगत्योः)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0736",
+    "jg_num": 736,
+    "dhatu": "क्षिप",
+    "gana": 6,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"क्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु।\" (श्रीमद्भगवद्गीता १६.१९) तथा च वेदान्तसारे — \"विक्षेपशक्तिः\" (माधवीयधातुवृत्तौ — \"क्षिप प्रेरणे तुदादिः उभयपदी अनिट् — क्षिपति, क्षिपते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Vedāntasāra · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to throw, cast, or hurl (क्षिपति — kṣipati, Gaṇa 6U), this root appears in Bhagavad Gītā 16.19 ('I continually cast [kṣipāmi] the cruel and envious into demoniac wombs') and gives the key Vedānta and literary terms विक्षेपः (projection/distraction), संक्षेपः (summary), and आक्षेपः (objection)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "विक्षेपः",
+        "meaning": "distraction / projecting power of Māyā (vikṣepa-śakti)"
+      },
+      {
+        "word": "संक्षेपः",
+        "meaning": "concise summary / abridgment"
+      },
+      {
+        "word": "आक्षेपः",
+        "meaning": "objection / accusation / poetic figure"
+      },
+      {
+        "word": "क्षिप्रम्",
+        "meaning": "swiftly / immediately (Gītā 4.12)"
+      },
+      {
+        "word": "प्रक्षेपः",
+        "meaning": "interpolation / throwing forth"
+      }
+    ]
+  },
+  {
+    "id": "jg_0822",
+    "jg_num": 822,
+    "dhatu": "क्षुदिर्",
+    "gana": 7,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"क्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परन्तप।\" (श्रीमद्भगवद्गीता २.३) (माधवीयधातुवृत्तौ — \"क्षुदिर् सम्प्रेषणे/सम्पेषणे रुधादिः उभयपदी — क्षुणत्ति, क्षुन्त्ते; क्षुण्णः = चूर्णितः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 7 (Rudhādi, Ubhayapada), क्षुदिर् forms क्षुणत्ति / क्षुन्त्ते ('crushes, pounds into tiny pieces'); from it comes क्षुद्रम् (kṣudram — petty, mean, tiny), famously used by Lord Kṛṣṇa in Bhagavad Gītā 2.3: 'Cast off this petty (kṣudram) weakness of heart and arise!'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्षुद्रः",
+        "meaning": "petty / small / mean (Gītā 2.3)"
+      },
+      {
+        "word": "क्षुण्णः",
+        "meaning": "crushed / trodden / well-practiced (as in अकुण्ठ/अक्षुण्ण)"
+      },
+      {
+        "word": "क्षोदः",
+        "meaning": "powder / dust"
+      }
+    ]
+  },
+  {
+    "id": "jg_0620",
+    "jg_num": 620,
+    "dhatu": "क्षुध",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"क्षुधार्तः\" / \"क्षुत्पिपासातीतः\" (बृहदारण्यकोपनिषत् ३.५.१ संदर्भः / महाभारते) (माधवीयधातुवृत्तौ — \"क्षुध बुभुक्षायां दिवादिः परस्मैपदी अनिट् — क्षुध्यति; क्षुत् = बुभुक्षा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Bṛhadāraṇyaka Upaniṣad · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ 4th-class root meaning to be hungry (क्षुध्यति — kṣudhyati); it yields क्षुध् / क्षुधा (kṣudhā — hunger) and क्षुधितः (hungry), as in the Upaniṣadic description of the Self transcending hunger and thirst (kṣut-pipāsātītaḥ)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्षुधा / क्षुध्",
+        "meaning": "hunger / appetite"
+      },
+      {
+        "word": "क्षुधितः",
+        "meaning": "hungry"
+      },
+      {
+        "word": "क्षुधार्तः",
+        "meaning": "afflicted by hunger"
+      }
+    ]
+  },
+  {
+    "id": "jg_0658",
+    "jg_num": 658,
+    "dhatu": "क्षुभ",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अक्षोभ्यः सागर इव\" (वाल्मीकिरामायणे बालकाण्डे १.१७) तथा च श्रीमद्भागवते — \"सङ्क्षोभः / विक्षुब्धः\" (माधवीयधातुवृत्तौ — \"क्षुभ सञ्चलने भ्वादौ क्षोभते, दिवादौ क्षुभ्यति, क्र्यादौ क्षुभ्नाति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Conjugated across Gaṇas 1A (क्षोभते), 4P (क्षुभ्यति), and 9P (क्षुभ्नाति), this root means to shake, churn, or become agitated; Vālmīki praises Śrī Rāma as अक्षोभ्यः (akṣobhyaḥ — unshakeable/unagitated like the deep ocean)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्षोभः / सङ्क्षोभः",
+        "meaning": "agitation / turmoil / disturbance"
+      },
+      {
+        "word": "क्षुब्धः / विक्षुब्धः",
+        "meaning": "agitated / perturbed"
+      },
+      {
+        "word": "अक्षोभ्यः",
+        "meaning": "unshakeable / calm like the ocean (epithet of Śrī Rāma)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0215",
+    "jg_num": 215,
+    "dhatu": "क्षै",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"क्षायति वपुः शोकेन\" (माधवीयधातुवृत्तौ — \"क्षै क्षये भ्वादिः परस्मैपदी अनिट् — क्षायति; क्तप्रत्यये 'क्षायो मः' ८.२.५३ इति तस्य मकारः — क्षामः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to waste away or dwindle (क्षायति — kṣāyati), this root is famous for Pāṇini 8.2.53 (kṣāyo maḥ), which turns its kta-participle into क्षामः (kṣāmaḥ — wasted, slender, parched, as in क्षामोदरी)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्षामः",
+        "meaning": "wasted / emaciated / parched (Pāṇini 8.2.53)"
+      },
+      {
+        "word": "दुर्भिक्षामः",
+        "meaning": "famine-stricken / parched"
+      }
+    ]
+  },
+  {
+    "id": "jg_0512",
+    "jg_num": 512,
+    "dhatu": "क्ष्णु",
+    "gana": 2,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"क्ष्णौति शस्त्रम्\" (माधवीयधातुवृत्तौ — \"क्ष्णु तेजने अदादिः परस्मैपदी अनिट्; 'तुस्तुशम्यमः सार्वधातुके' ७.३.८९ इति वृद्धिः — क्ष्णौति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 2 (Adādi), क्ष्णु takes vṛddhi in strong active forms to give क्ष्णौति (kṣṇauti — sharpens, whets a blade); it yields क्ष्णुतः (sharpened)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्ष्णुतः",
+        "meaning": "sharpened / whetted"
+      },
+      {
+        "word": "संक्ष्णुतः",
+        "meaning": "finely honed"
+      }
+    ]
+  },
+  {
+    "id": "jg_0064",
+    "jg_num": 64,
+    "dhatu": "खजि",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"पादेन खञ्जति\" (काशिकावृत्तौ २.३.२० 'येनाङ्गविकारः' इति सूत्रे — \"पादेन खञ्जः\") (माधवीयधातुवृत्तौ — \"खजि गतिवैकल्ये भ्वादिः; इदित्त्वान्नुमागमः — खञ्जति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Kāśikāvṛtti · Pāṇini Aṣṭādhyāyī",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), khaj[i] forms खञ्जति (khañjati — limps, walks lamely); in Pāṇini 2.3.20 (yenāṅgavikāraḥ), पादेन खञ्जः ('lame in the foot') is the textbook example of the Instrumental of bodily defect."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "खञ्जः",
+        "meaning": "lame / limping"
+      },
+      {
+        "word": "खञ्जनः",
+        "meaning": "the wagtail bird (famous for its darting gait and bright eyes in poetry)"
+      },
+      {
+        "word": "खञ्जनम्",
+        "meaning": "limping"
+      }
+    ]
+  },
+  {
+    "id": "jg_0918",
+    "jg_num": 918,
+    "dhatu": "खडि",
+    "gana": 10,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अखण्डमण्डलाकारं व्याप्तं येन चराचरम्।\" (गुरुगीता) तथा च महाभारते — \"शत्रून् खण्डयति रणे\" (माधवीयधातुवृत्तौ — \"खडि भेदे चुरादिः — खण्डयति; भ्वादौ खण्डते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to break into pieces, divide, or refute (खण्डयति — khaṇḍayati), this root gives खण्डः (khaṇḍaḥ — piece, section, continent), अखण्डः (akhaṇḍaḥ — unbroken, indivisible, as in akhaṇḍa-brahma), and खण्डनम् (philosophical refutation)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "खण्डः / खण्डम्",
+        "meaning": "piece / fragment / chapter / region (e.g. भरतखण्डः)"
+      },
+      {
+        "word": "अखण्डः",
+        "meaning": "unbroken / whole / indivisible"
+      },
+      {
+        "word": "खण्डनम्",
+        "meaning": "breaking / logical refutation in Śāstra debate"
+      },
+      {
+        "word": "खण्डितः",
+        "meaning": "broken / refuted / interrupted"
+      }
+    ]
+  },
+  {
+    "id": "jg_0476",
+    "jg_num": 476,
+    "dhatu": "खनु",
+    "gana": 1,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"यथा खनन् खनित्रेण नरो वार्यधिगच्छति। तथा गुरुगतां विद्यां शुश्रूषुरधिगच्छति॥\" (मनुस्मृतिः २.२१८) (माधवीयधातुवृत्तौ — \"खनु अवदारणे भ्वादिः उभयपदी सेट् — खनति, खनते; क्तप्रत्यये खातः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Manu Smṛti · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to dig or excavate (खनति/खनते — khanati/khanate), this Ubhayapada root appears in Manusmṛti 2.218: 'Just as a person digging (khanan) with a spade (khanitreṇa) reaches water, so a devoted student attains the knowledge residing in the Guru.'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "खननम्",
+        "meaning": "digging / excavation / mining"
+      },
+      {
+        "word": "खनिः",
+        "meaning": "mine / quarry / treasury of gems"
+      },
+      {
+        "word": "खनित्रम्",
+        "meaning": "spade / shovel (Manu Smṛti 2.218)"
+      },
+      {
+        "word": "खातः / खातम्",
+        "meaning": "dug / ditch / moat / pond"
+      }
+    ]
+  },
+  {
+    "id": "jg_0010",
+    "jg_num": 10,
+    "dhatu": "खादृ",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"फलानि खादति\" (महाभारते / पञ्चतन्त्रे) तथा च श्रीमद्भगवद्गीतायाम् १७.८ — \"आहारः... खाद्यम्\" (माधवीयधातुवृत्तौ — \"खादृ भक्षणे भ्वादिः परस्मैपदी सेट् — खादति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "The standard Sanskrit verb for eating/chewing solid food (खादति — khādati, Gaṇa 1P seṭ), yielding खाद्यम् (edible solid food) and खादनम् (eating)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "खाद्यम्",
+        "meaning": "edible solid food"
+      },
+      {
+        "word": "खादनम्",
+        "meaning": "eating / chewing"
+      },
+      {
+        "word": "खादकः",
+        "meaning": "eater / consumer"
+      },
+      {
+        "word": "खादितः",
+        "meaning": "eaten"
+      }
+    ]
+  },
+  {
+    "id": "jg_0691",
+    "jg_num": 691,
+    "dhatu": "खिद",
+    "gana": 4,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"न खिद्यते कर्मसु धीरः\" (श्रीमद्भागवते) तथा च वाल्मीकिरामायणे — \"दुःखेन खिन्नः\" (माधवीयधातुवृत्तौ — \"खिद दैन्ये दिवादौ खिद्यते, रुधादौ खिन्त्ते, तुदादौ खिनत्ति; क्तप्रत्यये खिन्नः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "In Gaṇa 4A (खिद्यते — feels dejected/wearied), Gaṇa 6P (खिनत्ति — afflicts), and Gaṇa 7A (खिन्त्ते — suffers), this aniṭ root gives खेदः (khedaḥ — sorrow, regret, fatigue) and खिन्नः (khinnaḥ — dejected/exhausted)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "खेदः",
+        "meaning": "sorrow / regret / distress / fatigue"
+      },
+      {
+        "word": "खिन्नः",
+        "meaning": "dejected / weary / distressed"
+      },
+      {
+        "word": "परिखेदः",
+        "meaning": "deep exhaustion or dejection"
+      },
+      {
+        "word": "अखिन्नः",
+        "meaning": "unwearied / cheerful"
+      }
+    ]
+  },
+  {
+    "id": "jg_0139",
+    "jg_num": 139,
+    "dhatu": "खेलृ",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"खेलति बालो वने\" (श्रीमद्भागवते बाललीलाप्रसङ्गे / माधवीयधातुवृत्तौ — \"खेलृ चलने भ्वादिः परस्मैपदी सेट् — खेलति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to play, move playfully, or sway (खेलति — khelati, Gaṇa 1P seṭ), this root gives खेलः / खेला (play, sport, pastime) — the direct ancestor of Hindi 'khel'."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "खेलः / खेला",
+        "meaning": "play / sport / pastime"
+      },
+      {
+        "word": "खेलनम्",
+        "meaning": "playing / sporting"
+      },
+      {
+        "word": "खेलितः",
+        "meaning": "played / moved playfully"
+      }
+    ]
+  },
+  {
+    "id": "jg_0531",
+    "jg_num": 531,
+    "dhatu": "ख्या",
+    "gana": 2,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया।\" (श्रीमद्भगवद्गीता १८.६३) तथा च गीतायाम् ११.३१ — \"आख्याहि मे को भवानुग्ररूपः।\" तथा च गीतायाम् २.३९ — \"एषा तेऽभिहिता साङ्ख्ये\" (पाणिनीयसूत्रे 'चक्षिङः ख्याञ्' २.४.५४ — आख्याति, व्याख्याति, प्रख्यातः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "Meaning to tell, declare, or make known (ख्याति — khyāti, Gaṇa 2P), this root is everywhere in Śāstra: आख्यातम् (declared, Gītā 18.63; also 'finite verb' in Vyākaraṇa), व्याख्यानम् (commentary), संख्या (number), साङ्ख्यम् (Sāṅkhya philosophy), and ख्यातिः (fame/cognition)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ख्यातिः",
+        "meaning": "fame / renown / cognition (in Darśana)"
+      },
+      {
+        "word": "आख्यानम् / उपाख्यानम्",
+        "meaning": "epic narrative / episode"
+      },
+      {
+        "word": "आख्यातम्",
+        "meaning": "finite verb in Vyākaraṇa / declared (Gītā 18.63)"
+      },
+      {
+        "word": "व्याख्या / व्याख्यानम्",
+        "meaning": "detailed commentary / exposition"
+      },
+      {
+        "word": "प्रख्यातः / विख्यातः",
+        "meaning": "renowned / celebrated"
+      },
+      {
+        "word": "संख्या / साङ्ख्यम्",
+        "meaning": "number / Sāṅkhya philosophy of analytical enumeration"
+      }
+    ]
+  }
+]
