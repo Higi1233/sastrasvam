@@ -1,0 +1,17 @@
+{
+  "name": "Śāstrasvam — Pāṇinian Sanskrit Mastery",
+  "short_name": "Śāstrasvam",
+  "description": "Zero-cost Pāṇinian Sanskrit Dhātupāṭha, Avyaya, Śāstra Reading Comprehension & SM-2 Anti-Procrastination platform.",
+  "start_url": "/dhatu",
+  "display": "standalone",
+  "background_color": "#12141a",
+  "theme_color": "#e0a952",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

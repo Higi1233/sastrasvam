@@ -1203,3 +1203,368 @@ a.vocab-link:hover { background: var(--accent-soft); }
   .ap-grade-grid { grid-template-columns: repeat(2, 1fr); }
   .ap-q-main { font-size: 1.35rem; }
 }
+
+/* ==================== VakYatra Feature Parity Suite ==================== */
+
+/* Warm Ivory & Indigo Light Theme (Persistent Toggle) */
+html[data-theme="light"] {
+  --bg: #f8f5ee;
+  --surface: #ffffff;
+  --surface-2: #f1ece0;
+  --border: #dcd3c1;
+  --text: #1c1f2b;
+  --muted: #5a6072;
+  --accent: #313b72;
+  --accent-soft: rgba(49, 59, 114, 0.1);
+}
+html[data-theme="light"] body {
+  background: var(--bg) !important;
+  color: var(--text) !important;
+}
+html[data-theme="light"] header,
+html[data-theme="light"] .topbar {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border-color: var(--border) !important;
+}
+html[data-theme="light"] .ap-lock-overlay {
+  background: rgba(248, 245, 238, 0.92);
+}
+html[data-theme="light"] .ap-lock-box,
+html[data-theme="light"] .ap-modal,
+html[data-theme="light"] .vs-modal {
+  background: #ffffff;
+  box-shadow: 0 20px 50px rgba(28, 31, 43, 0.16);
+}
+html[data-theme="light"] .ap-gate-banner {
+  background: rgba(220, 38, 38, 0.08);
+  border-color: rgba(220, 38, 38, 0.35);
+}
+html[data-theme="light"] .ap-gate-banner-text { color: #7f1d1d; }
+html[data-theme="light"] .ap-gate-banner-text strong { color: #450a0a; }
+html[data-theme="light"] .ap-grade-btn.g-again { color: #b91c1c; }
+html[data-theme="light"] .ap-grade-btn.g-hard { color: #b45309; }
+html[data-theme="light"] .ap-grade-btn.g-good { color: #047857; }
+html[data-theme="light"] .ap-grade-btn.g-easy { color: #1d4ed8; }
+html[data-theme="light"] .ap-pill.alert-danger { color: #b91c1c; background: rgba(239, 68, 68, 0.1); }
+html[data-theme="light"] .ap-pill.alert-warn { color: #92400e; background: rgba(245, 158, 11, 0.12); }
+html[data-theme="light"] .ap-pill.alert-ok { color: #065f46; background: rgba(16, 185, 129, 0.12); }
+html[data-theme="light"] .ap-pill.alert-info { color: #1e40af; background: rgba(59, 130, 246, 0.12); }
+html[data-theme="light"] .avy-mode-btn.active,
+html[data-theme="light"] .mode-btn.active,
+html[data-theme="light"] .ap-cta-btn {
+  color: #ffffff !important;
+}
+
+/* Editorial Typography */
+.sa, .devanagari {
+  font-family: "Noto Serif Devanagari", "Siddhanta", "Kohinoor Devanagari", serif;
+}
+html[data-font-scale="sm"] main { font-size: 0.92rem; }
+html[data-font-scale="lg"] main { font-size: 1.09rem; }
+
+/* Custom Brand SVG Emblem */
+.vs-brand-logo {
+  width: 30px;
+  height: 30px;
+  vertical-align: middle;
+  margin-right: 0.45rem;
+  flex-shrink: 0;
+  display: inline-block;
+}
+.vs-brand-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* VakYatra Utility Bar */
+.vs-utility-bar {
+  max-width: 920px;
+  margin: 0.65rem auto 0.2rem;
+  padding: 0.55rem 0.9rem;
+  background: var(--surface, #16181d);
+  border: 1px solid var(--border, #2c2f38);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.vs-util-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+}
+
+.vs-btn {
+  background: var(--surface-2, #1c1e24);
+  color: var(--text, #e8e6e1);
+  border: 1px solid var(--border, #2c2f38);
+  border-radius: 8px;
+  padding: 0.34rem 0.7rem;
+  font-size: 0.79rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.1s ease;
+}
+.vs-btn:hover { border-color: var(--accent, #e0a952); }
+
+.vs-btn-gold {
+  border: 1.5px solid #e0a952 !important;
+  color: #e0a952 !important;
+  background: rgba(224, 169, 82, 0.12) !important;
+  box-shadow: 0 0 0 1px rgba(224, 169, 82, 0.18);
+}
+html[data-theme="light"] .vs-btn-gold {
+  border-color: #b7791f !important;
+  color: #975a16 !important;
+  background: rgba(214, 158, 46, 0.12) !important;
+}
+.vs-btn-gold:hover {
+  background: rgba(224, 169, 82, 0.24) !important;
+  transform: translateY(-1px);
+}
+
+/* 3-Way Script Mode Segmented Control */
+.vs-seg {
+  display: inline-flex;
+  background: var(--surface-2, #1c1e24);
+  border: 1px solid var(--border, #2c2f38);
+  border-radius: 8px;
+  padding: 2px;
+}
+.vs-seg-btn {
+  background: transparent;
+  border: none;
+  color: var(--muted, #9aa0ad);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.24rem 0.55rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.vs-seg-btn.active {
+  background: var(--accent, #e0a952);
+  color: #121316;
+}
+html[data-theme="light"] .vs-seg-btn.active { color: #ffffff; }
+
+/* Inline Audio Speak Button & IAST Subtitle */
+.vs-speak-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: var(--accent-soft, rgba(224, 169, 82, 0.14));
+  color: var(--accent, #e0a952);
+  border: 1px solid rgba(224, 169, 82, 0.38);
+  border-radius: 999px;
+  padding: 0.25rem 0.68rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 0.55rem;
+}
+.vs-speak-btn:hover { filter: brightness(1.12); }
+
+.vs-iast-sub {
+  font-size: 1.05rem;
+  color: var(--muted, #9aa0ad);
+  margin-top: 0.3rem;
+  font-style: italic;
+}
+
+/* Script Display Mode Visibility Helpers */
+html[data-script-mode="script"] .avy-front-iast,
+html[data-script-mode="script"] .avy-back-iast,
+html[data-script-mode="script"] .avy-core-sa-iast,
+html[data-script-mode="script"] .vs-iast-sub {
+  display: none !important;
+}
+html[data-script-mode="iast"] .vs-hide-in-iast {
+  display: none !important;
+}
+html[data-script-mode="iast"] .vs-iast-sub,
+html[data-script-mode="iast"] .avy-front-iast {
+  font-size: 2.2rem !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  color: var(--accent, #e0a952) !important;
+}
+
+/* Suite Modal (Placement / RC / Grand Mastery / Inspector / Guide / Settings) */
+.vs-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1050;
+  background: rgba(8, 9, 12, 0.84);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+.vs-backdrop.hidden { display: none !important; }
+
+.vs-modal {
+  background: var(--surface, #16181d);
+  border: 1px solid var(--border, #2c2f38);
+  border-radius: 18px;
+  width: 100%;
+  max-width: 840px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+}
+.vs-modal-head {
+  padding: 1rem 1.35rem;
+  border-bottom: 1px solid var(--border, #2c2f38);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+.vs-modal-title { font-size: 1.08rem; font-weight: 700; color: var(--accent, #e0a952); }
+.vs-modal-body {
+  padding: 1.25rem 1.35rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Reading Comprehension Interactive Word Tokens */
+.vs-rc-verse {
+  background: var(--surface-2, #1c1e24);
+  border: 1px solid var(--border, #2c2f38);
+  border-radius: 14px;
+  padding: 1.25rem;
+  line-height: 2;
+  margin-bottom: 0.9rem;
+}
+.vs-rc-words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.7rem;
+}
+.vs-word-chip {
+  background: var(--surface, #16181d);
+  border: 1px solid var(--border, #2c2f38);
+  color: var(--text, #e8e6e1);
+  border-radius: 8px;
+  padding: 0.3rem 0.65rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.vs-word-chip:hover,
+.vs-word-chip.active {
+  border-color: var(--accent, #e0a952);
+  background: var(--accent-soft, rgba(224, 169, 82, 0.14));
+}
+.vs-decoder-card {
+  background: var(--surface-2, #1c1e24);
+  border-left: 3px solid var(--accent, #e0a952);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+/* Varṇamālā & Māheśvara Sūtra Grid */
+.vs-sutra-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 0.55rem;
+  margin-bottom: 1.15rem;
+}
+.vs-sutra-card {
+  background: var(--surface-2, #1c1e24);
+  border: 1px solid var(--border, #2c2f38);
+  border-radius: 10px;
+  padding: 0.6rem 0.75rem;
+  cursor: pointer;
+}
+.vs-sutra-card:hover { border-color: var(--accent, #e0a952); }
+.vs-sutra-num { font-size: 0.72rem; color: var(--muted, #9aa0ad); }
+.vs-sutra-txt { font-size: 1.15rem; font-weight: 700; color: var(--accent, #e0a952); }
+.vs-sutra-iast { font-size: 0.78rem; color: var(--text, #e8e6e1); }
+
+.vs-varna-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+}
+.vs-varna-cell {
+  background: var(--surface-2, #1c1e24);
+  border: 1px solid var(--border, #2c2f38);
+  border-radius: 9px;
+  padding: 0.5rem 0.3rem;
+  text-align: center;
+  cursor: pointer;
+}
+.vs-varna-cell:hover { border-color: var(--accent, #e0a952); }
+.vs-varna-dev { font-size: 1.35rem; font-weight: 700; color: var(--accent, #e0a952); }
+.vs-varna-iast { font-size: 0.74rem; color: var(--muted, #9aa0ad); }
+
+/* Mastery Inspector Grid */
+.vs-mi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+.vs-mi-card {
+  background: var(--surface-2, #1c1e24);
+  border: 1px solid var(--border, #2c2f38);
+  border-radius: 11px;
+  padding: 0.8rem 0.9rem;
+}
+.vs-mi-title { font-size: 0.88rem; font-weight: 700; color: var(--accent, #e0a952); margin-bottom: 0.25rem; }
+.vs-mi-sub { font-size: 0.78rem; color: var(--muted, #9aa0ad); margin-bottom: 0.45rem; }
+.vs-mi-bar { height: 7px; background: var(--surface, #16181d); border-radius: 999px; overflow: hidden; }
+.vs-mi-fill { height: 100%; background: #42b983; border-radius: 999px; }
+
+.vs-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.83rem;
+}
+.vs-table th, .vs-table td {
+  border-bottom: 1px solid var(--border, #2c2f38);
+  padding: 0.5rem 0.55rem;
+  text-align: left;
+}
+.vs-table th { color: var(--accent, #e0a952); font-weight: 700; }
+
+/* Settings Rows */
+.vs-setting-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border, #2c2f38);
+}
+.vs-setting-label { font-size: 0.9rem; font-weight: 600; color: var(--text, #e8e6e1); }
+.vs-setting-desc { font-size: 0.78rem; color: var(--muted, #9aa0ad); }
+
+.vs-timer-pill {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  border-radius: 8px;
+  padding: 0.25rem 0.65rem;
+}

@@ -339,7 +339,7 @@ function navigateSection(slug, push = true) {
   const isAvyaya = key === "avyaya";
   const placeholder = el("section-placeholder");
   const avyayaSec = el("section-avyaya");
-  document.querySelectorAll("main > *:not(#section-placeholder):not(#section-avyaya):not(#ap-hud-root)").forEach((node) => {
+  document.querySelectorAll("main > *:not(#section-placeholder):not(#section-avyaya):not(#ap-hud-root):not(#vs-utility-root)").forEach((node) => {
     if (isDhatu) {
       if (node.classList.contains("view")) {
         node.classList.toggle("hidden", node.id !== `view-${currentMode}`);
