@@ -3177,8 +3177,27 @@
     "artha_en": "to heat, fumigate",
     "lat_3sg": "धूपायति",
     "panini_note": "Takes आय प्रत्यय (Pāṇini 3.1.28)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"धूपायति देवाय\" (पाणिनीयसूत्रे 'गुपूधूपविच्छिपणपनिभ्य आयः' ३.१.२८ — आयप्रत्यये धूपायति; भ्वादिः परस्मैपदी सेट्; चुरादौ धूपयति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "By Pāṇini 3.1.28, धूप takes the special present suffix -आय to form धूपायति (dhūpāyati — heats, perfumes with incense, offers fragrant smoke in worship; Gaṇa 10P धूपयति). Yields धूपः (sacred incense offered in pūjā alongside dīpa)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "धूपः",
+        "meaning": "fragrant incense offered in worship (dhūpa-dīpa)"
+      },
+      {
+        "word": "धूपनम्",
+        "meaning": "fumigating / perfuming with sacred incense"
+      },
+      {
+        "word": "धूपितः",
+        "meaning": "scented with incense"
+      }
+    ],
     "iast": "dhūp[a]",
     "alpha_rank": 509,
     "alpha_aksara": "ध"
@@ -3535,8 +3554,27 @@
     "artha_en": "to sound",
     "lat_3sg": "ध्वनति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"काव्यस्यात्मा ध्वनिः\" (आनन्दवर्धनस्य ध्वन्यालोकः १.१) (माधवीयधातुवृत्तौ — \"ध्वन शब्दे भ्वादिः घटादिः परस्मैपदी सेट् — ध्वनति; णिचि ध्वनयति; ध्वनिः = शब्दः व्यङ्ग्यार्थश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Dhvanyāloka · Mādhavīya Dhātuvṛtti",
+        "translation": "A ghaṭādi Gaṇa 1P seṭ root (short causative: ध्वनयति, 'sounds, echoes, resonates, suggests subtly'). Yields ध्वनिः (sound, echo — and in Ānandavardhana's landmark treatise Dhvanyāloka 1.1, 'suggested poetic resonance [dhvaniḥ] is the very soul of poetry!')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ध्वनिः",
+        "meaning": "sound / resonance / subtle poetic suggestion (Ānandavardhana's Dhvanyāloka)"
+      },
+      {
+        "word": "प्रतिध्वनिः",
+        "meaning": "echo / reverberation"
+      },
+      {
+        "word": "ध्वनितम्",
+        "meaning": "sounded / subtly implied or suggested"
+      }
+    ],
     "iast": "dhvan[a]",
     "alpha_rank": 520,
     "alpha_aksara": "ध"
@@ -4118,8 +4156,27 @@
     "artha_en": "to burst, split open",
     "lat_3sg": "दलति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"दलति कमलम् / नीलोत्पलदलश्यामम्\" (काव्येषु / ध्यानश्लोकेषु) (माधवीयधातुवृत्तौ — \"दल विशरणे भ्वादिः परस्मैपदी सेट् — दलति; चुरादौ विदारणे दलयति / दालयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Classical Kāvya",
+        "translation": "Meaning to burst open, split, blossom, or crush (दलति 1P / दलयति 10P), this root gives दलम् (a delicate flower petal, leaf, or army division — e.g. कमलदलम् / पद्मदलम्) and दलितः (crushed, split open, or blossomed)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "दलम्",
+        "meaning": "flower petal / leaf / detachment or group (e.g. कमलदलम्)"
+      },
+      {
+        "word": "दलनम्",
+        "meaning": "crushing / trampling / splitting"
+      },
+      {
+        "word": "दलितः",
+        "meaning": "crushed / split / blossomed / oppressed"
+      }
+    ],
     "iast": "dal[a]",
     "alpha_rank": 452,
     "alpha_aksara": "द"
@@ -4547,8 +4604,23 @@
     "artha_en": "to trot, run swiftly",
     "lat_3sg": "धोरति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"धोरति अश्वः\" (माधवीयधातुवृत्तौ — \"धोरृ गतिचातुर्ये भ्वादिः परस्मैपदी सेट् — धोरति; धोरणिः = अविच्छिन्ना धारा परम्परा वा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to trot gracefully or move with skillful swiftness (धोरति — dhorati, Gaṇa 1P seṭ), this root yields धोरणिः (unbroken flow, fluent stream of eloquence/poetry, or tradition) and धोरितम् (a horse's swift trot)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "धोरणिः / धोरणी",
+        "meaning": "unbroken stream / fluent style of speech / continuous tradition"
+      },
+      {
+        "word": "धोरितम्",
+        "meaning": "a horse's graceful trot"
+      }
+    ],
     "iast": "dhor[ṛ]",
     "alpha_rank": 515,
     "alpha_aksara": "ध"
@@ -6564,6 +6636,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः।\" (श्रीमद्भगवद्गीता २.२३) तथा च गीतायाम् ४.१९ — \"ज्ञानाग्निदग्धकर्माणं तमाहुः पण्डितं बुधाः॥\" (माधवीयधातुवृत्तौ — \"दह भस्मीकरणे भ्वादिः अनिट् — दहति; क्तप्रत्यये दग्धः ८.२.३२\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1P root meaning to burn to ashes or consume by fire (दहति — dahati; kta दग्धः by Pāṇini 8.2.32 `दादेर्धातोर्घः`). Immortalized in Bhagavad Gītā 2.23 ('Fire cannot burn [na dahati] the Self') and Gītā 4.19 ('whose karma has been burnt [dagdha] in the fire of wisdom')."
+      },
+      {
         "quote_html": "नैनं छिन्दन्ति शस्त्राणि नैनं <u>दह</u>ति पावकः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.23 (श्रीमद्भगवद्गीता २.२३)",
         "translation": "Weapons cannot cleave this Ātman, nor can fire burn (dahati) it."
@@ -6585,11 +6662,19 @@
       },
       {
         "word": "दग्धः",
-        "meaning": "burnt / consumed by fire"
+        "meaning": "burnt / consumed by fire / scorched (Gītā 4.19)"
       },
       {
         "word": "निदाघः",
-        "meaning": "summer / intense heat"
+        "meaning": "scorching summer heat / perspiration"
+      },
+      {
+        "word": "दाहः / दहनम्",
+        "meaning": "burning / combustion / cremation / feverish heat"
+      },
+      {
+        "word": "अदाह्यः",
+        "meaning": "incombustible / incapable of being burnt (Gītā 2.24)"
       }
     ],
     "iast": "dah[a]",
@@ -6650,8 +6735,31 @@
     "artha_en": "to grow, be firm",
     "lat_3sg": "दृंहति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"दृढव्रताः\" (श्रीमद्भगवद्गीता ७.२८, ९.१४) (माधवीयधातुवृत्तौ — \"दृहि वृद्धौ भ्वादिः; इदित्त्वान्नुमागमः — दृंहति; दृढः = स्थूलः स्थिरः, 'दृहः क्ते' ७.२.२० निपातनात्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), dṛh[i] forms दृंहति (dṛṁhati — grows strong, becomes firm, establishes). By Pāṇini 7.2.20 (`दृढः स्थूलबलयोः`), it gives the iconic adjective दृढः (firm, resolute, steadfast — Bhagavad Gītā 7.28 & 9.14 `दृढव्रताः`, 'of firm vow')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "दृढः / दृढता",
+        "meaning": "firm / steadfast / resolute / firmness (Gītā 7.28, 15.3)"
+      },
+      {
+        "word": "दृढव्रतः",
+        "meaning": "one of unwavering spiritual vow (Gītā 7.28, 9.14)"
+      },
+      {
+        "word": "दार्ढ्यम्",
+        "meaning": "steadiness / strength / solidity"
+      },
+      {
+        "word": "उपदृंहणम् / उपबृंहणम्",
+        "meaning": "reinforcing / elaborating (Itihāsa-Purāṇa amplifying the Veda)"
+      }
+    ],
     "iast": "dṛh[i]",
     "alpha_rank": 482,
     "alpha_aksara": "द"
@@ -7172,8 +7280,31 @@
     "artha_en": "to suck, drink",
     "lat_3sg": "धयति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"स्तनं धयति बालकः\" (श्रीमद्भागवते बाललीलासु) (माधवीयधातुवृत्तौ — \"धेट् पाने भ्वादिः परस्मैपदी अनिट्; घुसंज्ञकः १.१.२० — धयति; क्तप्रत्यये धीतः; णिचि धापयति; स्तनन्धयः = शिशुः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1P ghu-root (Pāṇini 1.1.20) meaning to suckle or drink milk (धयति — dhayati; kta धीतः). Gives the tender Sanskrit words स्तनन्धयः (nursing infant — Pāṇini 3.2.29), धात्री (wet-nurse / foster-mother / Āmalakī fruit / Mother Earth), and धेनुः (milch cow)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "धेनुः / कामधेनुः",
+        "meaning": "milch cow / wish-fulfilling celestial cow"
+      },
+      {
+        "word": "धात्री",
+        "meaning": "foster-mother / nurse / Earth / Āmalakī fruit (Āyurveda)"
+      },
+      {
+        "word": "स्तनन्धयः",
+        "meaning": "suckling infant (Pāṇini 3.2.29)"
+      },
+      {
+        "word": "धीतः",
+        "meaning": "suckled / drunk"
+      }
+    ],
     "iast": "dhe[ṭ]",
     "alpha_rank": 514,
     "alpha_aksara": "ध"
@@ -7302,8 +7433,27 @@
     "artha_en": "to blow; to melt",
     "lat_3sg": "धमति",
     "panini_note": "Substitutes धम in śit (Pāṇini 7.3.78)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पाञ्चजन्यं हृषीकेशो देवदत्तं धनञ्जयः। पौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः॥\" (श्रीमद्भगवद्गीता १.१५) (पाणिनीयसूत्रे 'पाघ्राध्मास्थाम्ना...' ७.३.७८ शिति धमादेशः — धमति; लिटि दध्मौ; क्तप्रत्यये ध्मातः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "By Pāṇini 7.3.78, ध्मा substitutes धम in the present system (`धमति` — 'blows a conch/bellows, kindles fire, inflates'), while returning to ध्मा in Liṭ (`दध्मौ`) and kta (`ध्मातः`). Rings out at the start of the Kurukṣetra war in Bhagavad Gītā 1.12–18 (`शङ्खं दध्मौ` — 'blew his mighty conch')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "दध्मौ",
+        "meaning": "blew loudly (Liṭ perfect — Gītā 1.12, 1.15, 1.18)"
+      },
+      {
+        "word": "धमनम् / धमनी",
+        "meaning": "blowing / fanning fire / pulsating artery or blood vessel (Āyurveda)"
+      },
+      {
+        "word": "ध्मातः / आध्मातः",
+        "meaning": "inflated / blown / puffed up with pride (Gītā 16.17 context)"
+      }
+    ],
     "iast": "dhmā",
     "alpha_rank": 516,
     "alpha_aksara": "ध"
@@ -7404,8 +7554,23 @@
     "artha_en": "to give",
     "lat_3sg": "यच्छति",
     "panini_note": "Substitutes यच्छ in śit (Pāṇini 7.3.78)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।\" (श्रीमद्भगवद्गीता ९.२६) (पाणिनीयसूत्रे 'पाघ्राध्मास्थाम्नादाण्दृश्यर्तिसर्तिशदसदां...' ७.३.७८ इति शिति यच्छादेशः — यच्छति, प्रयच्छति; लृटि दास्यति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "By Pāṇini 7.3.78, this Gaṇa 1P aniṭ root दाण् substitutes यच्छ in the present system to form यच्छति / प्रयच्छति ('gives, offers, hands over'), while returning to दा in Future (दास्यति) and participles (दातुम्). Immortalized in Bhagavad Gītā 9.26: 'Whoever offers (prayacchati) Me with devotion a leaf, a flower, a fruit, or water...'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्रयच्छन्",
+        "meaning": "offering / bestowing (śatṛ participle)"
+      },
+      {
+        "word": "प्रदानम्",
+        "meaning": "offering / giving (shared with डुदाञ्)"
+      }
+    ],
     "iast": "dā[ṇ]",
     "alpha_rank": 459,
     "alpha_aksara": "द"
@@ -7524,6 +7689,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते।\" (श्रीमद्भगवद्गीता २.६२) तथा च श्रीमद्भागवते १.१.१ — \"सत्यं परं धीमहि।\" तथा च बृहदारण्यकोपनिषदि २.४.५ — \"श्रोतव्यो मन्तव्यो निदिध्यासितव्यः।\" (माधवीयधातुवृत्तौ — \"ध्यै चिन्तायां भ्वादिः अनिट् — ध्यायति; क्तप्रत्यये ध्यातः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Śrīmad Bhāgavatam · Bṛhadāraṇyaka Upaniṣad",
+        "translation": "An aniṭ Gaṇa 1P root meaning to meditate deeply, contemplate, or fix one's mind upon (ध्यायति — dhyāyati). Anchors Yoga and Vedānta: Gītā 2.62 (brooding on sense objects vs meditating on the Divine), Bṛhadāraṇyaka Upaniṣad 2.4.5 (`निदिध्यासितव्यः` — deep contemplative assimilation), and Patañjali's 7th limb ध्यानम् (ancestor of Zen/Chan!)."
+      },
+      {
         "quote_html": "<u>ध्याय</u>तो विषयान्पुंसः सङ्गस्तेषूपजायते।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.62 (श्रीमद्भगवद्गीता २.६२)",
         "translation": "When a person dwells/meditates (dhyāyataḥ) on sense objects, attachment to them arises."
@@ -7542,7 +7712,7 @@
     "derived_words": [
       {
         "word": "ध्यानम्",
-        "meaning": "meditation / sustained contemplation"
+        "meaning": "unbroken meditation (7th limb of Aṣṭāṅga Yoga; origin of Chan/Zen)"
       },
       {
         "word": "ध्येयः",
@@ -7550,11 +7720,15 @@
       },
       {
         "word": "निदिध्यासनम्",
-        "meaning": "profound, unbroken Vedāntic meditation"
+        "meaning": "deep Vedāntic contemplation (Bṛhadāraṇyaka 2.4.5)"
       },
       {
         "word": "ध्याता",
-        "meaning": "meditator"
+        "meaning": "meditator / contemplative yogī (tṛc)"
+      },
+      {
+        "word": "ध्येयः / ध्येयम्",
+        "meaning": "object of meditation / highest ideal or goal"
       }
     ],
     "iast": "dhyai",
@@ -7818,6 +7992,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"यथा नदीनां बहवोऽम्बुवेगाः समुद्रमेवाभिमुखा द्रवन्ति।\" (श्रीमद्भगवद्गीता ११.२८) (माधवीयधातुवृत्तौ — \"द्रु गतौ भ्वादिः परस्मैपदी अनिट् — द्रवति; लुङि 'णिश्रिद्रुस्रुभ्यः कर्तरि चङ्' ३.१.४८ — अदुद्रुवत्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1P root meaning to run swiftly, flow, or melt (द्रवति — dravati; takes the special reduplicated aorist अदुद्रुवत् by Pāṇini 3.1.48). Shines in Bhagavad Gītā 11.28: 'As the many rushing currents of rivers flow (dravanti) headlong toward the ocean alone...'"
+      },
+      {
         "quote_html": "यथा नदीनां बहवोऽम्बुवेगाः समुद्रमेवाभिमुखा <u>द्रव</u>न्ति।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.28 (श्रीमद्भगवद्गीता ११.२८)",
         "translation": "Just as swift torrents of rivers rush/flow (dravanti) straight toward the ocean."
@@ -7839,7 +8018,23 @@
       },
       {
         "word": "द्रव्यम्",
-        "meaning": "substance / wealth / material offering (Gītā 4.28)"
+        "meaning": "substance / wealth / material offering (Gītā 4.28: द्रव्ययज्ञाः)"
+      },
+      {
+        "word": "द्रवः / द्रवम्",
+        "meaning": "liquid / fluid / flowing / melting (e.g. अमृतद्रवसंयुतम्, Bhāgavatam 1.1.3)"
+      },
+      {
+        "word": "द्रुतः / द्रुतम्",
+        "meaning": "swift / rapid / melted (e.g. द्रुतविलम्बित meter)"
+      },
+      {
+        "word": "उपद्रवः",
+        "meaning": "calamity / disturbance / affliction"
+      },
+      {
+        "word": "विद्रुतः / अभिद्रुतः",
+        "meaning": "melted / fled swiftly"
       }
     ],
     "iast": "dru",
@@ -8283,6 +8478,11 @@
     "panini_note": "Substitutes पश्य in śit (Pāṇini 7.3.78)",
     "examples": [
       {
+        "quote_html": "\"समं सर्वेषु भूतेषु तिष्ठन्तं परमेश्वरम्। विनश्यत्स्वविनश्यन्तं यः पश्यति स पश्यति॥\" (श्रीमद्भगवद्गीता १३.२७) (पाणिनीयसूत्रे 'पाघ्राध्मा... दृशि...' ७.३.७८ शिति पश्यादेशः — पश्यति; लृटि द्रक्ष्यति; क्तप्रत्यये दृष्टः; तुमुन् द्रष्टुम्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the supreme verbs of Sanskrit philosophy: by Pāṇini 7.3.78, दृशिर् substitutes पश्य in the present system (पश्यति — 'sees, beholds'), while reverting to दृश् in Future (द्रक्ष्यति), infinitive (द्रष्टुम्), and kta (दृष्टः). Immortalized in Bhagavad Gītā 13.27 ('He who sees [paśyati] the imperishable Supreme Lord equally in all perishable beings truly sees!')."
+      },
+      {
         "quote_html": "आत्मा वा अरे <u>द्रष्ट</u>व्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः।",
         "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 2.4.5 (बृहदारण्यकोपनिषत् २.४.५)",
         "translation": "Verily, O Maitreyī, the Self is to be realized/beheld (draṣṭavyaḥ), heard about, reflected upon, and meditated upon."
@@ -8306,19 +8506,27 @@
     "derived_words": [
       {
         "word": "दर्शनम्",
-        "meaning": "vision / sacred sight of the Deity / philosophical school"
+        "meaning": "direct vision / sacred audience of a deity / philosophical school (Ṣaḍ-darśana)"
       },
       {
         "word": "दृष्टिः",
-        "meaning": "sight / viewpoint / perception"
+        "meaning": "sight / gaze / worldview / perspective (Gītā 16.9)"
       },
       {
         "word": "द्रष्टा",
-        "meaning": "seer / witness"
+        "meaning": "the Seer / Witness-Consciousness (Yoga Sūtra 1.3: तदा द्रष्टुः स्वरूपेऽवस्थानम्)"
       },
       {
         "word": "दृष्टान्तः",
-        "meaning": "illustration / example"
+        "meaning": "illustrative example / analogy in Nyāya"
+      },
+      {
+        "word": "अदृष्टम्",
+        "meaning": "unseen karmic merit/demerit / destiny"
+      },
+      {
+        "word": "तत्त्वदर्शी",
+        "meaning": "realized seer of ultimate Truth (Gītā 2.16, 4.34)"
       }
     ],
     "iast": "dṛś[ir]",
@@ -8339,8 +8547,31 @@
     "artha_en": "to bite",
     "lat_3sg": "दशति",
     "panini_note": "Drops nasal in śap (Pāṇini 6.4.25)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"दशति सर्पः\" (पाणिनीयसूत्रे 'दंशसञ्जस्वञ्जां शपि' ६.४.२५ — शपि अनुस्वारलोपे दशति, अन्यत्र दंष्टा, दष्टः; भ्वादिः अनिट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1P root meaning to bite or sting: by Pāṇini 6.4.25, it drops its nasal before śap to form दशति (daśati — bites), while preserving it in दंशः (bite/gadfly) and दंष्ट्रा (fang/tusk, Gītā 11.25 `दंष्ट्राकरालानि`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "दंशः",
+        "meaning": "bite / sting / gadfly"
+      },
+      {
+        "word": "दंष्ट्रा",
+        "meaning": "fang / tusk / canine tooth (Gītā 11.25)"
+      },
+      {
+        "word": "दष्टः",
+        "meaning": "bitten / stung (e.g. सर्पदष्टः)"
+      },
+      {
+        "word": "दशनः",
+        "meaning": "tooth"
+      }
+    ],
     "iast": "daṁś[a]",
     "alpha_rank": 443,
     "alpha_aksara": "द"
@@ -8551,8 +8782,23 @@
     "artha_en": "to hold",
     "lat_3sg": "दधते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"दधते धारणे\" (माधवीयधातुवृत्तौ — \"दध धारणे भ्वादिः आत्मनेपदी सेट् — दधते; डुधाञ्-धातोर्भिन्नोऽयं भ्वादिः, यत्र लिटि ददधे, न तु देधे\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "A distinct Gaṇa 1A seṭ root meaning to hold, bear, or possess (दधते — dadhate; Liṭ ददधे), parallel to दद and carefully distinguished by Pāṇinian grammarians from the 3U root डुधाञ् (`दधाति/धत्ते`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "दधनम्",
+        "meaning": "holding / sustaining"
+      },
+      {
+        "word": "दधितः",
+        "meaning": "held / borne"
+      }
+    ],
     "iast": "dadh[a]",
     "alpha_rank": 447,
     "alpha_aksara": "द"
@@ -8703,8 +8949,23 @@
     "artha_en": "to give",
     "lat_3sg": "ददते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"ददते धनं विप्राय\" (माधवीयधातुवृत्तौ — \"दद दाने भ्वादिः आत्मनेपदी सेट् — ददते; 'दाने' इति तु डुदाञ्-धातोर्भिन्नोऽयं भ्वादिः, यत्र लिटि एत्वाभ्यासलोपौ न स्तः ६.४.१२६ — दददे\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "A distinct Gaṇa 1A seṭ root meaning to give (ददते — dadate, NOT to be confused with 3U डुदाञ् `ददाति/दत्ते`!). Famous in Pāṇini 6.4.126 (`न शसददवादिगुणानाम्`), which blocks एत्व and reduplicate-elision in Liṭ (`दददे`, never *देदे)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ददनम्",
+        "meaning": "giving / bestowing"
+      },
+      {
+        "word": "ददितः",
+        "meaning": "given / bestowed"
+      }
+    ],
     "iast": "dad[a]",
     "alpha_rank": 446,
     "alpha_aksara": "द"
@@ -10967,6 +11228,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"दया भूतेष्वलोलुप्त्वम्\" (श्रीमद्भगवद्गीता १६.२) तथा च बृहदारण्यकोपनिषदि ५.२.३ — \"दयध्वम्\" (माधवीयधातुवृत्तौ — \"दय दानगतिरक्षणहिंसादानेषु भ्वादिः आत्मनेपदी सेट् — दयते; लिटि दयाञ्चक्रे ३.१.३७\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Bṛhadāraṇyaka Upaniṣad · Pāṇini Aṣṭādhyāyī",
+        "translation": "Meaning to have compassion, protect, cherish, or impart (दयते — dayate, Gaṇa 1A seṭ; takes obligatory periphrastic perfect दयाञ्चक्रे by Pāṇini 3.1.37). Forms the third 'Da' of Bṛhadāraṇyaka Upaniṣad 5.2.3 (`दयध्वम्` — 'Be compassionate!') and Bhagavad Gītā 16.2 (`दया भूतेषु`)."
+      },
+      {
         "quote_html": "तदेतत्त्रयं शिक्षेद्दमं दानं <u>दया</u>मिति।",
         "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 5.2.3 (बृहदारण्यकोपनिषत् ५.२.३)",
         "translation": "One should cultivate these three virtues taught by Prajāpati: self-restraint (dama), charity (dāna), and compassion (dayā)."
@@ -10980,7 +11246,7 @@
     "derived_words": [
       {
         "word": "दया",
-        "meaning": "compassion / mercy / empathy"
+        "meaning": "compassion / mercy toward all beings (Gītā 16.2)"
       },
       {
         "word": "दयालुः",
@@ -10989,6 +11255,18 @@
       {
         "word": "दयितः",
         "meaning": "beloved / cherished"
+      },
+      {
+        "word": "दयालुः / दयानिधिः",
+        "meaning": "compassionate / ocean of mercy (epithet of the Lord)"
+      },
+      {
+        "word": "दयितः / दयिता",
+        "meaning": "beloved / cherished husband or wife"
+      },
+      {
+        "word": "निर्दयः",
+        "meaning": "merciless / cruel"
       }
     ],
     "iast": "day[a]",
@@ -11443,8 +11721,31 @@
     "artha_en": "to grow; to go quickly",
     "lat_3sg": "दक्षते",
     "panini_note": "Pāṇinian DP adds वृद्धौ",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"अनपेक्षः शुचिर्दक्ष उदासीनो गतव्यथः।\" (श्रीमद्भगवद्गीता १२.१६) (माधवीयधातुवृत्तौ — \"दक्ष वृद्धौ शीघ्रार्थे च भ्वादिः आत्मनेपदी सेट् — दक्षते; दक्षः = कुशलः समर्थः, प्रजापतिश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to grow, act swiftly, or be competent and skilled (दक्षते — dakṣate, Gaṇa 1A seṭ), this root yields दक्षः (expert, able, alert — praised by Lord Kṛṣṇa among the dear qualities of a devotee in Bhagavad Gītā 12.16) and दक्षिणः (right-hand / southern / generous / courteous)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "दक्षः / दक्षता",
+        "meaning": "skilled / competent / expert / Prajāpati Dakṣa (Gītā 12.16)"
+      },
+      {
+        "word": "दक्षिणः / दक्षिणा",
+        "meaning": "right-hand / south / sacred honorarium offered to a Guru or priest"
+      },
+      {
+        "word": "दाक्षिण्यम्",
+        "meaning": "courtesy / graciousness / kindness"
+      },
+      {
+        "word": "प्रदक्षिणा",
+        "meaning": "sacred clockwise circumambulation of a temple or deity"
+      }
+    ],
     "iast": "dakṣ[a]",
     "alpha_rank": 444,
     "alpha_aksara": "द"
@@ -11465,6 +11766,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"यज्ञाय दीक्षते यजमानः\" (श्रुति-स्मृतिपरम्परायाम्) तथा च श्रीमद्भागवते — \"दीक्षितः\" (माधवीयधातुवृत्तौ — \"दीक्ष मौण्ड्येज्योपनयननियमव्रतादेशेषु भ्वादिः आत्मनेपदी सेट् — दीक्षते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to consecrate oneself for a Vedic sacrifice, undertake a sacred vow, or receive spiritual initiation (दीक्षते — dīkṣate, Gaṇa 1A seṭ), this root yields दीक्षा (sacred initiation by a Guru — traditionally glossed as imparting divine knowledge `दा` and destroying past sins `क्षि`) and दीक्षितः (initiated/consecrated)."
+      },
+      {
         "quote_html": "<u>दीक्ष</u>या शममाप्नोति।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Dīkṣā (spiritual initiation — traditionally explained as divyaṁ jñānaṁ dadāti, kṣapayati pāpam) marks formal consecration into a sacred vow or mantra."
@@ -11483,6 +11789,10 @@
       {
         "word": "दीक्षितः",
         "meaning": "initiated / consecrated / dedicated to a vow"
+      },
+      {
+        "word": "दीक्षान्तसमारोहः",
+        "meaning": "convocation ceremony at the completion of Vedic study"
       }
     ],
     "iast": "dīkṣ[a]",
@@ -12412,8 +12722,23 @@
     "artha_en": "to protect",
     "lat_3sg": "दयते",
     "panini_note": "Pāṇinian DP: रक्षणे (Jīva Gosvāmī: पालने)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"दयते रक्षति\" (माधवीयधातुवृत्तौ — \"देङ् रक्षणे भ्वादिः आत्मनेपदी अनिट्; 'घुमास्थागापा...' ६.४.६६ इति ईत्वम्; लिटि दिग्ये ७.४.९\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1A root meaning to protect or guard (दयते — dayate), famous in Pāṇinian grammar for its unusual Liṭ perfect form दिग्ये (Pāṇini 7.4.9 `दयतेर्दिगि लिटि`, keeping it distinct from दय 'to pity', which takes periphrastic दयाञ्चक्रे)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "दातः / अवदातः",
+        "meaning": "protected / purified / radiant white"
+      },
+      {
+        "word": "देयम्",
+        "meaning": "to be protected (also 'to be given' from डुदाञ्)"
+      }
+    ],
     "iast": "de[ṅ]",
     "alpha_rank": 485,
     "alpha_aksara": "द"
@@ -12774,6 +13099,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"तेजोवृषो द्युतिधरः सर्वशस्त्रभृतां वरः।\" (श्रीविष्णुसहस्रनाम) तथा च केनोपनिषदि ४.४ — \"यदेतद्विद्युतो व्यद्युतदा\" (पाणिनीयसूत्रे 'पुषादिद्युताद्यृदितः' ३.१.५५ — द्युतादिगणस्यादिधातुः; द्योतते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrī Viṣṇu Sahasranāma · Kena Upaniṣad · Pāṇini Aṣṭādhyāyī",
+        "translation": "The eponymous lead root of the dyutādi subgroup (Gaṇa 1A, taking aṅ aorist in Parasmaipada by Pāṇini 3.1.55: `अद्युतत्`). Meaning to shine, flash, or gleam (द्योतते — dyotate), it illuminates Kena Upaniṣad 4.4 (comparing the flash of Brahman-realization to lightning `विद्युत्`) and yields द्युतिः (radiance) and द्योतकः (revealing/signifying)."
+      },
+      {
         "quote_html": "तस्य <u>द्युतिः</u> / वि<u>द्युत्</u>।",
         "source": "Śruti (श्रुतिः) · Kena Upaniṣad 4.4 (केनोपनिषत् ४.४)",
         "translation": "Brahman's sudden flash of revelation is compared to the brilliance of lightning (vidyut — vi + dyut)."
@@ -12787,15 +13117,23 @@
     "derived_words": [
       {
         "word": "द्युतिः",
-        "meaning": "splendor / luster / brilliance"
+        "meaning": "radiance / splendor / luster (Viṣṇu Sahasranāma: द्युतिधरः)"
       },
       {
         "word": "विद्युत्",
-        "meaning": "lightning"
+        "meaning": "lightning / electricity (Kena Upaniṣad 4.4)"
       },
       {
         "word": "द्योतनम्",
         "meaning": "illuminating / revealing / signifying"
+      },
+      {
+        "word": "द्योतनम् / द्योतकः",
+        "meaning": "illuminating / revealing / suggestive indicator (in Vyākaraṇa: upasargas are dyotaka)"
+      },
+      {
+        "word": "द्युतादिः",
+        "meaning": "the Bhvādi subgroup headed by द्युत"
       }
     ],
     "iast": "dyut[a]",
@@ -13099,8 +13437,27 @@
     "artha_en": "to fall down, perish, scatter",
     "lat_3sg": "ध्वंसते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"विध्वंसयति पापानि\" (महाभारते / न्यायशास्त्रे — \"प्रध्वंसाभावः\") (पाणिनीयसूत्रे 'अनिदितां हल उपधायाः क्ङिति' ६.४.२४ — क्तप्रत्यये ध्वस्तः; भ्वादिः आत्मनेपदी सेट् — ध्वंसते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Nyāya-Vaiśeṣika · Pāṇini Aṣṭādhyāyī",
+        "translation": "Meaning to fall to pieces, collapse, or be shattered/destroyed (ध्वंसते — dhvaṁsate, Gaṇa 1A seṭ; drops nasal in kta by Pāṇini 6.4.24 → ध्वस्तः). Yields ध्वंसः / विध्वंसः (destruction/ruin), प्रध्वंसाभावः (posterior non-existence after destruction in Nyāya-Vaiśeṣika), and ध्वस्तः (shattered/ruined)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ध्वंसः / विध्वंसः",
+        "meaning": "destruction / collapse / demolition"
+      },
+      {
+        "word": "ध्वस्तः / विध्वस्तः",
+        "meaning": "shattered / collapsed / destroyed (Pāṇini 6.4.24)"
+      },
+      {
+        "word": "प्रध्वंसाभावः",
+        "meaning": "post-destruction non-existence (one of the 4 abhāvas in Nyāya)"
+      }
+    ],
     "iast": "dhvaṁs[u]",
     "alpha_rank": 519,
     "alpha_aksara": "ध"
@@ -14875,6 +15232,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"तद्धावतोऽन्यानत्येति तिष्ठत्।\" (ईशावास्योपनिषत् ४) तथा च कठोपनिषदि २.३.३ — \"मृत्युर्धावति पञ्चमः।\" (माधवीयधातुवृत्तौ — \"धावु गतिशुद्ध्योः भ्वादिः उभयपदी सेट् — धावति, धावते; शुद्धौ क्तप्रत्यये धौतः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Īśāvāsya Upaniṣad · Kaṭha Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "A dual-sense Gaṇa 1U root meaning BOTH 'to run swiftly' (`धावति` — Īśāvāsya Upaniṣad 4: 'Standing still, Brahman outstrips all others who run [dhāvataḥ]') AND 'to wash/rinse clean' (`धावति/धावते`, giving धौतः 'washed spotless/bright' and धवलः 'dazzling white')."
+      },
+      {
         "quote_html": "त<u>द्धाव</u>तोऽन्यानत्येति तिष्ठत्।",
         "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 4 (ईशावास्योपनिषत् ४)",
         "translation": "Though abiding motionless, the Supreme Self outstrips all others that run (dhāvataḥ)."
@@ -14888,7 +15250,7 @@
     "derived_words": [
       {
         "word": "धावनम्",
-        "meaning": "running / cleansing, washing"
+        "meaning": "running / racing / washing clean"
       },
       {
         "word": "धौतः",
@@ -14896,7 +15258,15 @@
       },
       {
         "word": "धावकः",
-        "meaning": "runner / messenger"
+        "meaning": "runner / messenger / washerman"
+      },
+      {
+        "word": "धौतः / सुधौतः",
+        "meaning": "washed spotless / gleaming clean (kta in sense of शुद्धौ)"
+      },
+      {
+        "word": "धवलः",
+        "meaning": "dazzling white / spotless / pure"
       }
     ],
     "iast": "dhāv[u]",
@@ -15515,6 +15885,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"गामाविश्य च भूतानि धारयाम्यहमोजसा।\" (श्रीमद्भगवद्गीता १५.१३) तथा च महाभारते कर्णपर्वणि ६९.५८ — \"धारणाद्धर्ममित्याहुर्धर्मो धारयते प्रजाः।\" (माधवीयधातुवृत्तौ — \"धृञ् धारणे भ्वादिः उभयपदी अनिट् — धरति, धरते; णिचि धारयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the twin pillars of Sanātana civilization (Gaṇa 1U aniṭ: धरति/धरते; causative धारयति — 'upholds, sustains, bears, wears'). Mahābhārata Karṇa Parva 69.58 defines धर्मः directly from this root: 'Because it upholds (dhāraṇāt), it is called Dharma; Dharma sustains (dhārayate) all beings!' Also yields धरा (Earth), धारणा (concentration), and धृतिः (fortitude)."
+      },
+      {
         "quote_html": "एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ वि<u>धृ</u>तौ तिष्ठतः।",
         "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 3.8.9 (बृहदारण्यकोपनिषत् ३.८.९)",
         "translation": "Under the sovereign command of this Imperishable Reality, O Gārgī, the sun and moon stand upheld (vidhṛtau — vi + dhṛ) in their courses."
@@ -15538,15 +15913,15 @@
     "derived_words": [
       {
         "word": "धर्मः",
-        "meaning": "eternal law / duty / righteousness (that which upholds)"
+        "meaning": "eternal cosmic order / righteousness ('that which upholds the universe')"
       },
       {
         "word": "धृतिः",
-        "meaning": "fortitude / steadfastness / patience"
+        "meaning": "fortitude / steadfast resolve (Gītā 18.33–35)"
       },
       {
         "word": "धारणा",
-        "meaning": "focused concentration / retention / mental steadiness"
+        "meaning": "focused mental concentration (6th limb of Aṣṭāṅga Yoga)"
       },
       {
         "word": "धरा / धरणी",
@@ -15555,6 +15930,18 @@
       {
         "word": "आधारः",
         "meaning": "foundation / support / locus"
+      },
+      {
+        "word": "धरा / धरणी / धरित्री",
+        "meaning": "the Earth ('she who supports all beings')"
+      },
+      {
+        "word": "धरः / गिरिधरः / चक्रधरः",
+        "meaning": "upholder / Lord Kṛṣṇa holding Govardhana / Viṣṇu holding Sudarśana"
+      },
+      {
+        "word": "आधारः / निर्धारणम्",
+        "meaning": "foundation / support · decisive determination"
       }
     ],
     "iast": "dhṛ[ñ]",
@@ -17183,8 +17570,31 @@
     "artha_en": "to flee, run fast; to sleep",
     "lat_3sg": "द्राति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"निद्रयापहृतचेतसः\" (श्रीमद्भगवद्गीता १४.८ — \"प्रमादालस्यनिद्राभिः\") (माधवीयधातुवृत्तौ — \"द्रा कुत्सायां गतौ अदादिः परस्मैपदी अनिट् — द्राति; निपूर्वः निद्राति = स्वपिति; निद्रा = स्वापः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 2P root meaning to run away, flee, or sink into dullness (द्राति — drāti); prefixed with नि (`निद्राति` — nidrāti), it becomes one of the most familiar words in Sanskrit: निद्रा (sleep — Gītā 14.8, and Yoga-nidrā of Lord Viṣṇu) and तन्द्रा (drowsiness/sloth)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "निद्रा",
+        "meaning": "sleep / slumber (Gītā 14.8; योगनिद्रा)"
+      },
+      {
+        "word": "तन्द्रा",
+        "meaning": "drowsiness / lethargy / lassitude"
+      },
+      {
+        "word": "निद्रालुः / अनिद्रः",
+        "meaning": "sleepy vs sleepless / ever-vigilant"
+      },
+      {
+        "word": "द्राणः",
+        "meaning": "fled / run away / slept"
+      }
+    ],
     "iast": "drā",
     "alpha_rank": 491,
     "alpha_aksara": "द"
@@ -17287,8 +17697,27 @@
     "artha_en": "to cut, mow, reap",
     "lat_3sg": "दाति",
     "panini_note": "Pāṇinian: aniṭ (Jīva Gosvāmī table: seṭ)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"लवित्रैर्दाति सस्यम्\" (पाणिनीयसूत्रे 'अदाब्' १.१.२० — दाप्-धातोर्घूसंज्ञानिषेधः; अदादिः अनिट् — दाति; दात्रम् = लवित्रम्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Explicitly excluded from Pāṇini's ghu-category (`दाधा घ्वदाप्` 1.1.20), this Gaṇa 2P root दाति (dāti) means to cut, mow, or reap (NOT to give!). Its past participle is दातः (cut/reaped, unlike दत्तः) and it yields दात्रम् (sickle/reaping hook) and निदानम् (primary cause/diagnosis in Āyurveda)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "दात्रम्",
+        "meaning": "sickle / reaping hook (दाप् + ष्ट्रन्)"
+      },
+      {
+        "word": "दातः",
+        "meaning": "cut / reaped (kta of दाप्, contrasting with दत्तः)"
+      },
+      {
+        "word": "अवदानम्",
+        "meaning": "heroic deed / cutting off a sacrificial portion"
+      }
+    ],
     "iast": "dā[p]",
     "alpha_rank": 461,
     "alpha_aksara": "द"
@@ -17990,8 +18419,27 @@
     "artha_en": "to be poor, needy",
     "lat_3sg": "दरिद्राति",
     "panini_note": "Abhyasta-saṁjñā (6.1.6)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"दरिद्रान् भर कौन्तेय मा प्रयच्छेश्वरे धनम्।\" (हितोपदेशः / नीतिशास्त्रम्) (पाणिनीयसूत्रे 'जक्षित्यादयः षट्' ६.१.६ + 'इद्दरिद्रस्य' ६.४.११४ — दरिद्राति, दरिद्रितः, दरिद्रति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Hitopadeśa · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the 6 jakṣityādi Gaṇa 2 roots (Pāṇini 6.1.6): its final आ shortens to इ before weak consonantal endings (6.4.114 → दरिद्रितः) and drops before vowel endings (दरिद्रति — 'is poor, destitute, wanders in need'). Yields दरिद्रः (impoverished) and दारिद्र्यम् (poverty)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "दरिद्रः",
+        "meaning": "poor / needy / destitute"
+      },
+      {
+        "word": "दारिद्र्यम्",
+        "meaning": "poverty / destitution"
+      },
+      {
+        "word": "दरिद्रनारायणः",
+        "meaning": "seeing the Divine within the poor"
+      }
+    ],
     "iast": "daridrā",
     "alpha_rank": 451,
     "alpha_aksara": "द"
@@ -18856,6 +19304,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च।\" (श्रीमद्भगवद्गीता १२.१३) तथा च गीतायाम् ३.३४ — \"इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ।\" (माधवीयधातुवृत्तौ — \"द्विष अप्रीतौ अदादिः उभयपदी अनिट् — द्वेष्टि, द्विष्टः, द्विषन्ति / द्विष्टे\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 2 (Adādi, Ubhayapada) root meaning to hate, dislike, or feel aversion (द्वेष्टि P / द्विष्टे A — dveṣṭi / dviṣṭe). Central to the psychology of the Bhagavad Gītā: Gītā 3.34 warns of attachment and aversion (rāga-dveṣau) seated in every sense, while Gītā 12.13 opens the description of a true bhakta with अद्वेष्टा ('free from hatred toward any being')."
+      },
+      {
         "quote_html": "अ<u>द्वेष्टा</u> सर्वभूतानां मैत्रः करुण एव च।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.13 (श्रीमद्भगवद्गीता १२.१३)",
         "translation": "One who bears hatred (adveṣṭā — na + dveṣṭṛ) toward no living being, and is friendly and compassionate, is dear to Me."
@@ -18873,11 +19326,19 @@
       },
       {
         "word": "द्वेष्टा",
-        "meaning": "hater / enemy"
+        "meaning": "one who bears ill-will (tṛc)"
       },
       {
         "word": "अद्वेष्टा",
-        "meaning": "free from malice toward all beings"
+        "meaning": "free from hatred toward all living beings (Gītā 12.13)"
+      },
+      {
+        "word": "द्वेषः / विद्वेषः",
+        "meaning": "hatred / aversion / hostility (Gītā 3.34)"
+      },
+      {
+        "word": "द्विट् / द्विषन्",
+        "meaning": "enemy / foe / hater"
       }
     ],
     "iast": "dviṣ[a]",
@@ -18900,6 +19361,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"गां दोग्धि पयः\" (पाणिनीयसूत्रे 'अकथितं च' १.४.५१ — द्विकर्मकाणां प्रथमो धातुः) तथा च गीतामाहात्म्ये — \"सर्वोपनिषदो गावो दोग्धा गोपालनन्दनः। पार्थो वत्सः सुधीर्भोक्ता दुग्धं गीतामृतं महत्॥\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Gītā Dhyāna · Mādhavīya Dhātuvṛtti",
+        "translation": "The lead root of Pāṇini's 16 ditransitive (dvikarmaka) verbs (1.4.51 `गां दोग्धि पयः` — 'milks milk from the cow', taking two Accusatives!). Immortalized in the Gītā-dhyāna verse: 'All the Upaniṣads are the cows, Lord Kṛṣṇa is the Milker (dogdhā), Arjuna is the calf, and the nectar of the Gītā is the milk (dugdham)!'"
+      },
+      {
         "quote_html": "सर्वोपनिषदो गावो <u>दोग्धा</u> गोपालनन्दनः। पार्थो वत्सः सुधीर्भोक्ता <u>दुग्धं</u> गीतामृतं महत्॥",
         "source": "Itihāsa (इतिहासः) · Gītā Dhyānam 4 (गीताध्यानम् ४)",
         "translation": "All the Upaniṣads are the cows, the Milker (dogdhā — from duh) is Śrī Kṛṣṇa, Arjuna is the calf, the wise are the drinkers, and the supreme nectar of the Gītā is the milk (dugdham)."
@@ -18913,7 +19379,7 @@
     "derived_words": [
       {
         "word": "दुग्धम्",
-        "meaning": "milk (that which is milked)"
+        "meaning": "milk (Gītā-dhyāna; kta of दुह)"
       },
       {
         "word": "दोहनम्",
@@ -18922,6 +19388,18 @@
       {
         "word": "कामधुक्",
         "meaning": "wish-fulfilling cow (Kāmadhenu — Gītā 10.28)"
+      },
+      {
+        "word": "दोग्धा",
+        "meaning": "milker / one who draws forth essence (tṛc)"
+      },
+      {
+        "word": "कामधुक् / कामधेनुः",
+        "meaning": "wish-fulfilling cow of heaven (Gītā 3.10: एष वोऽस्त्विष्टकामधुक्)"
+      },
+      {
+        "word": "दुहिता",
+        "meaning": "daughter (traditionally linked to tending/milking or 'placed afar')"
       }
     ],
     "iast": "duh[a]",
@@ -18942,8 +19420,31 @@
     "artha_en": "to smear, anoint, accumulate",
     "lat_3sg": "देग्धि / दिग्धे",
     "panini_note": "Pāṇinian DP: उपचये (Jīva Gosvāmī: प्रलेपे)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"रुधिरप्रदिग्धान्\" (श्रीमद्भगवद्गीता २.५) (पाणिनीयसूत्रे 'दादेर्धातोर्घः' ८.२.३२ + 'एकाचो बशो भष्...' ८.२.३७ — देग्धि, दिग्धः, दिहन्ति / दिग्धे; देहः = शरीरम्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 2U root meaning to smear, anoint, plaster, or accumulate (देग्धि / दिग्धे; kta दिग्धः — 'smeared', as in Bhagavad Gītā 2.5 `रुधिरप्रदिग्धान्` 'stained with blood'). Traditional Vedānta derives देहः (the physical body — 'that which grows/accumulates nourishment') directly from दिह!"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "देहः / देही",
+        "meaning": "physical body / the embodied soul (Gītā 2.13, 2.22)"
+      },
+      {
+        "word": "दिग्धः / संदिग्धः",
+        "meaning": "smeared / poisoned arrow / doubtful or ambiguous"
+      },
+      {
+        "word": "सन्देहः",
+        "meaning": "doubt / uncertainty (सम् + दिह + घञ्)"
+      },
+      {
+        "word": "देहली",
+        "meaning": "threshold / doorstep (e.g. देहलीदीपन्यायः)"
+      }
+    ],
     "iast": "dih[a]",
     "alpha_rank": 468,
     "alpha_aksara": "द"
@@ -19609,6 +20110,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"ददामि बुद्धियोगं तं येन मामुपयान्ति ते।\" (श्रीमद्भगवद्गीता १०.१०) तथा च गीतायाम् १७.२० — \"दातव्यमिति यद्दानं दीयतेऽनुपकारिणे।\" (पाणिनीयसूत्रे 'श्नाभ्यस्तयोरातः' ६.४.११२ — ददाति, दत्तः, ददति / दत्ते; क्तप्रत्यये दत्तः ७.४.४६)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "The primary Sanskrit verb for giving (Gaṇa 3U aniṭ: ददाति P / दत्ते A, 'gives, bestows, grants'; with आङ् `आदत्ते` = 'receives/takes' by Pāṇini 1.3.20). Anchors Bhagavad Gītā 10.10 ('I give [dadāmi] them the yoga of wisdom') and Gītā 17.20 on pure sattvic charity (dānam)."
+      },
+      {
         "quote_html": "श्रद्धया <u>दे</u>यम्। अश्रद्धयाऽ<u>दे</u>यम्। श्रिया <u>दे</u>यम्। ह्रिया <u>दे</u>यम्।",
         "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 1.11.3 (तैत्तिरीयोपनिषत् १.११.३)",
         "translation": "Charity should be given (deyam) with faith, never without faith; it should be given with generosity and humility."
@@ -19645,6 +20151,26 @@
       {
         "word": "सम्प्रदायः",
         "meaning": "authentic disciplic tradition handed down (sam + pra + dā)"
+      },
+      {
+        "word": "दानम् / प्रदानम्",
+        "meaning": "charity / gift / bestowal (Gītā 17.20)"
+      },
+      {
+        "word": "दाता / प्रदाता",
+        "meaning": "giver / donor / generous benefactor (tṛc)"
+      },
+      {
+        "word": "दत्तः / प्रदत्तः",
+        "meaning": "given / granted (Pāṇini 7.4.46: देवदत्तः, यज्ञदत्तः)"
+      },
+      {
+        "word": "आदानम् / आदानप्रदानम्",
+        "meaning": "receiving / taking (आ + दा) / mutual exchange"
+      },
+      {
+        "word": "उपादानम्",
+        "meaning": "material cause in Vedānta & Sāṅkhya"
       }
     ],
     "iast": "[ḍu]dā[ñ]",
@@ -19666,6 +20192,11 @@
     "lat_3sg": "दधाति / धत्ते",
     "panini_note": "",
     "examples": [
+      {
+        "quote_html": "\"मय्येव मन आधत्स्व मयि बुद्धिं निवेशय।\" (श्रीमद्भगवद्गीता १२.८) तथा च गीतायाम् ७.२१ — \"तामेव विदधाम्यहम्।\" (पाणिनीयसूत्रे 'अभ्यासे चर्च' ८.४.५४ + 'दधस्तथोश्च' ८.२.३८ — दधाति, धत्तः, दधति / धत्ते; क्तप्रत्यये हितः ७.४.४२)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the most foundational roots in all of Sanskrit (Gaṇa 3U aniṭ: दधाति P / धत्ते A, 'places, holds, bestows, creates, ordains'; kta हितः by Pāṇini 7.4.42!). Powers Bhagavad Gītā 12.8 ('Fix [ādhatsva] your mind on Me alone'), Gītā 7.21 ('I make that very faith steady [vidadhāmi]'), and hundreds of vital compounds across every Śāstra."
+      },
       {
         "quote_html": "कविर्मनीषी परिभूः स्वयम्भूः याथातथ्यतोऽर्थान्व्य<u>दधा</u>च्छाश्वतीभ्यः समाभ्यः।",
         "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 8 (ईशावास्योपनिषत् ८)",
@@ -19690,7 +20221,7 @@
     "derived_words": [
       {
         "word": "श्रद्धा",
-        "meaning": "deep faith / spiritual conviction (śrat + dhā)"
+        "meaning": "deep spiritual faith ('placing the heart in Truth' — श्रत् + धा, Gītā 17.3)"
       },
       {
         "word": "विधिः",
@@ -19698,15 +20229,31 @@
       },
       {
         "word": "समाधिः",
-        "meaning": "deep meditative absorption (sam + ā + dhā)"
+        "meaning": "deep meditative absorption / equilibrium (सम् + आ + धा, Yoga Sūtra)"
       },
       {
         "word": "धाता / विधाता",
-        "meaning": "Sustainer / Ordainer / Creator"
+        "meaning": "Creator / Sustainer of the cosmos (Gītā 9.17, 10.33)"
       },
       {
         "word": "सन्धिः",
         "meaning": "euphonic junction / union (sam + dhā)"
+      },
+      {
+        "word": "विधिः / विधानम्",
+        "meaning": "sacred injunction / law / Creator Brahmā (वि + धा)"
+      },
+      {
+        "word": "निधिः / सन्निधिः",
+        "meaning": "treasury / sacred presence (नि / सम्+नि + धा)"
+      },
+      {
+        "word": "अभिधानम् / समाधानम्",
+        "meaning": "name / designation · resolution / answer"
+      },
+      {
+        "word": "हितम् / अहितम्",
+        "meaning": "beneficial / welfare vs harmful (kta of धा, Pāṇini 7.4.42)"
       }
     ],
     "iast": "[ḍu]dhā[ñ]",
@@ -19789,6 +20336,11 @@
     "panini_note": "Lengthens इ to ई (8.2.77)",
     "examples": [
       {
+        "quote_html": "\"अक्षैर्मा दीव्यः कृषिमित्कृषस्व।\" (ऋग्वेदः १०.३४.१३ — अक्षसूक्तम्) (पाणिनीयसूत्रे 'हलि च' ८.२.७७ इति दीर्घे दीव्यति; दिवादिगणस्यादिधातुः; 'दिवु क्रीडाविजिगीषाव्यवहारद्युतिस्तुतिमोदमदस्वप्नकान्तिगतिषु')",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Ṛgveda · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The eponymous lead root of Gaṇa 4 (Divādi-gaṇa), lengthening इ to ई by Pāṇini 8.2.77 (`दीव्यति` — 'shines brilliantly, sports, plays dice, praises, rejoices'). Appears in Ṛgveda 10.34.13 ('Do not gamble [mā dīvyaḥ] with dice; plough your field!') and gives देवः (shining Deva), दिव्यम् (divine), द्यौः (heaven), and द्यूतम् (gambling, Gītā 10.36)."
+      },
+      {
         "quote_html": "द्यौः / <u>देवः</u> / <u>दिव्य</u>म्।",
         "source": "Śruti (श्रुतिः) · Vedic Tradition (वैदिकपरम्परा)",
         "translation": "Deva (luminous divine being), Divya (transcendental/celestial), and Dyauḥ (heaven) all trace to div ('to shine, sport')."
@@ -19802,19 +20354,27 @@
     "derived_words": [
       {
         "word": "देवः / देवता",
-        "meaning": "God / luminous celestial being"
+        "meaning": "shining celestial deity / Supreme Lord"
       },
       {
         "word": "दिव्यम्",
-        "meaning": "divine / transcendental / celestial"
+        "meaning": "divine / heavenly / radiant (Gītā 4.9, 11.8)"
       },
       {
         "word": "दिवसः / दिनम्",
-        "meaning": "day (time of light)"
+        "meaning": "day / bright daylight"
       },
       {
         "word": "द्यूतम्",
         "meaning": "game of dice / gambling (Gītā 10.36)"
+      },
+      {
+        "word": "दिवादिः",
+        "meaning": "the 4th Pāṇinian verb class (Divādi-gaṇa)"
+      },
+      {
+        "word": "द्यौः / दिव्",
+        "meaning": "sky / luminous heaven"
       }
     ],
     "iast": "div[u]",
@@ -20406,8 +20966,27 @@
     "artha_en": "to cut, break into pieces, destroy",
     "lat_3sg": "द्यति",
     "panini_note": "Drops ओ before śyan (7.3.71)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"द्यति खण्डयति\" (पाणिनीयसूत्रे 'ओतः श्यनि' ७.३.७१ इति ओकारलोपे द्यति; 'दो दद् घोः' ७.४.४६ इति क्तप्रत्यये दितः, अवदितः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the four ओ-ending Gaṇa 4 roots (alongside शो, सो, छो) that drop final ओ before śyan by Pāṇini 7.3.71 to form द्यति (dyati — cuts off, divides, mows). Its kta-participle is दितः (cut/divided), yielding अदितिः ('the Indivisible / Boundless Mother of the Devas') and दितिः (Mother of the Daityas)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अदितिः",
+        "meaning": "Mother of the Ādityas / boundless Cosmic Infinity ('uncut, undivided')"
+      },
+      {
+        "word": "दितिः",
+        "meaning": "Mother of the Daityas ('division/limitation')"
+      },
+      {
+        "word": "अवदानम् / अवदितः",
+        "meaning": "cutting off / noble exploit / divided"
+      }
+    ],
     "iast": "do",
     "alpha_rank": 488,
     "alpha_aksara": "द"
@@ -20704,6 +21283,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"अधर्माभिभवात्कृष्ण प्रदुष्यन्ति कुलस्त्रियः।\" (श्रीमद्भगवद्गीता १.४१) तथा च गीतायाम् १८.४८ — \"सहजं कर्म कौन्तेय सदोषमपि न त्यजेत्।\" (पाणिनीयसूत्रे 'पुषादिद्युताद्यृदितः' ३.१.५५ + 'दुषो वा' ६.४.९१ — णिचि दूषयति / दोषयति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A Puṣādi Gaṇa 4P aniṭ root meaning to become impure, corrupt, or spoiled (दुष्यति — duṣyati; causative दूषयति 'contaminates, blames'; kta दुष्टः). Appears in Bhagavad Gītā 1.41 (`प्रदुष्यन्ति`) and gives दोषः (fault/blemish/the three Āyurvedic doṣas: vāta, pitta, kapha) and प्रदूषणम् (pollution)."
+      },
+      {
         "quote_html": "अधर्माभिभवात्कृष्ण प्र<u>दुष्य</u>न्ति कुलस्त्रियः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.41 (श्रीमद्भगवद्गीता १.४१)",
         "translation": "When adharma prevails, O Kṛṣṇa, family traditions become corrupted (praduṣyanti)."
@@ -20721,11 +21305,23 @@
       },
       {
         "word": "दुष्टः",
-        "meaning": "corrupt / wicked / spoiled"
+        "meaning": "wicked / corrupted / spoiled"
       },
       {
         "word": "प्रदूषणम्",
         "meaning": "pollution / contamination"
+      },
+      {
+        "word": "दोषः / निर्दोषः",
+        "meaning": "fault / flaw / Āyurvedic doṣa (Gītā 18.48) vs faultless"
+      },
+      {
+        "word": "दूषणम् / प्रदूषणम्",
+        "meaning": "blaming / defiling / environmental pollution"
+      },
+      {
+        "word": "अदूषितः",
+        "meaning": "pure / untainted"
       }
     ],
     "iast": "duṣ[a]",
@@ -21043,6 +21639,11 @@
     "panini_note": "Pāṇinian DP: हर्षमोहनयोः (Jīva Gosvāmī: गर्वे); radhādi veṭ (7.2.45)",
     "examples": [
       {
+        "quote_html": "\"दम्भो दर्पोऽभिमानश्च क्रोधः पारुष्यमेव च।\" (श्रीमद्भगवद्गीता १६.४) (पाणिनीयसूत्रे 'रधादिभ्यश्च' ७.२.४५ वेट् — दर्पिता / दर्प्ता / द्रप्ता; दिवादिः — दृप्यति; क्तप्रत्यये दृप्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A Radhādi Gaṇa 4P Veṭ root meaning to be proud, arrogant, or intoxicated with ego (दृप्यति — dṛpyati; kta दृप्तः). Appears in Bhagavad Gītā 16.4 listing arrogance (darpaḥ) among the demoniac traits, and gives दर्पणः (mirror — 'that which awakens pride/self-viewing')."
+      },
+      {
         "quote_html": "<u>दम्भो</u> <u>दर्पो</u>ऽभिमानश्च क्रोधः पारुष्यमेव च।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 16.4 (श्रीमद्भगवद्गीता १६.४)",
         "translation": "Hypocrisy, arrogance/haughtiness (darpaḥ — from dṛp), conceit, anger, and harshness mark the demoniac nature."
@@ -21056,11 +21657,23 @@
     "derived_words": [
       {
         "word": "दर्पः",
-        "meaning": "arrogance / pride / haughtiness"
+        "meaning": "arrogance / haughty pride (Gītā 16.4, 16.18)"
       },
       {
         "word": "दृप्तः",
         "meaning": "proud / arrogant / intoxicated with power"
+      },
+      {
+        "word": "दृप्तः / दर्पितः",
+        "meaning": "arrogant / proud / puffed up"
+      },
+      {
+        "word": "दर्पणः",
+        "meaning": "mirror (e.g. Sāhitya-darpaṇa — 'Mirror of Literature')"
+      },
+      {
+        "word": "कन्दर्पः",
+        "meaning": "Kāmadeva (Gītā 10.28: प्रजनश्चास्मि कन्दर्पः)"
       }
     ],
     "iast": "dṛp[a]",
@@ -21132,6 +21745,11 @@
     "panini_note": "Radhādi veṭ (7.2.45); governs dative (1.4.37); JG table: aniṭ, sak",
     "examples": [
       {
+        "quote_html": "\"अद्रोहो नातिमानिता\" (श्रीमद्भगवद्गीता १६.३) तथा च गीतायाम् १.३८ — \"मित्रद्रोहे च पातकम्\" (पाणिनीयसूत्रे 'क्रुधद्रुहेर्ष्यासूयार्थानाम्' १.४.३७ चतुर्थी; 'रधादिभ्यश्च' ७.२.४५ वेट् — द्रोहिता/द्रोग्धा/द्रोढा; 'वा द्रुहमुह...' ८.२.३३)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A Radhādi Gaṇa 4P Veṭ root meaning to bear malice, betray, or seek to harm (द्रुह्यति — druhyati; governs Dative of the target by Pāṇini 1.4.37, switching to Accusative with a prefix by 1.4.38). In Bhagavad Gītā 16.3, non-malice (adrohaḥ) is hailed as a divine virtue."
+      },
+      {
         "quote_html": "कुलक्षये प्रणश्यन्ति... मित्र<u>द्रोहे</u> च पातकम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.38 (श्रीमद्भगवद्गीता १.३८)",
         "translation": "Arjuna laments the sin incurred in betrayal/malice toward friends (mitradrohe — from druh)."
@@ -21149,11 +21767,23 @@
       },
       {
         "word": "अद्रोहः",
-        "meaning": "harmlessness / freedom from malice"
+        "meaning": "absence of malice / goodwill toward all (Gītā 16.3)"
       },
       {
         "word": "द्रोही",
         "meaning": "traitor / malicious enemy"
+      },
+      {
+        "word": "द्रोहः / मित्रद्रोहः",
+        "meaning": "treachery / malice / betrayal of a friend (Gītā 1.38)"
+      },
+      {
+        "word": "द्रोही / राजद्रोहः",
+        "meaning": "traitor / malicious person / treason"
+      },
+      {
+        "word": "द्रुग्धः / द्रूढः",
+        "meaning": "injured / betrayed (kta of द्रुह = द्रुग्धः / द्रूढः)"
       }
     ],
     "iast": "druh[a]",
@@ -21371,6 +22001,11 @@
     "panini_note": "Lengthens vowel before śyan (7.3.74)",
     "examples": [
       {
+        "quote_html": "\"तदेतत्त्रयं शिक्षेद्दमं दानं दयामिति।\" (बृहदारण्यकोपनिषत् ५.२.३) तथा च श्रीमद्भगवद्गीतायाम् १६.१ — \"दानं दमश्च यज्ञश्च\" (पाणिनीयसूत्रे 'शमामष्टानां दीर्घः श्यनि' ७.३.७४ — दाम्यति; क्तप्रत्यये दान्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Bṛhadāraṇyaka Upaniṣad · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the eight Śamādi roots (Gaṇa 4P) lengthening its vowel before śyan by Pāṇini 7.3.74 to form दाम्यति (dāmyati — becomes tamed, self-controlled, serene; causative दमयति 'subdues/tames'). Immortalized as the first 'Da' of Prajāpati's thunder in Bṛhadāraṇyaka Upaniṣad 5.2.3 (`दाम्यत` — 'Practice self-restraint!')."
+      },
+      {
         "quote_html": "तदेतत्त्रयं शिक्षे<u>द्दमं</u> दानं दयामिति।",
         "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 5.2.3 (बृहदारण्यकोपनिषत् ५.२.३)",
         "translation": "Learn these three virtues: sensory self-restraint (damam — from dam), charity, and compassion."
@@ -21389,7 +22024,7 @@
     "derived_words": [
       {
         "word": "दमः",
-        "meaning": "control of the external senses"
+        "meaning": "self-restraint / mastery of the external senses (Gītā 16.1, Bṛhadāraṇyaka 5.2.3)"
       },
       {
         "word": "दमनम्",
@@ -21397,7 +22032,15 @@
       },
       {
         "word": "दान्तः",
-        "meaning": "self-restrained / subdued"
+        "meaning": "self-controlled / tranquil sage (kta of दमु)"
+      },
+      {
+        "word": "दुर्दमः / अदम्यः",
+        "meaning": "hard to subdue / indomitable"
+      },
+      {
+        "word": "दमयन्ती",
+        "meaning": "Queen Damayantī ('subduing with grace')"
       }
     ],
     "iast": "dam[u]",
@@ -21774,8 +22417,23 @@
     "artha_en": "to perish, waste away",
     "lat_3sg": "दस्यति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"दस्यति उपक्षये\" (माधवीयधातुवृत्तौ — \"दसु उपक्षये दिवादिः परस्मैपदी सेट् — दस्यति; उपक्षयः क्षयः; दस्युः = तस्करः शत्रुश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Manu Smṛti",
+        "translation": "Meaning to waste away, exhaust, or plunder/deprive (दस्यति — dasyati, Gaṇa 4P seṭ), this root yields दस्युः (robber, outlaw, or Vedic adversary) and दासः (servant/devotee — in devotional etymology, one who surrenders all selfish ego)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "दस्युः",
+        "meaning": "robber / plunderer / outlaw"
+      },
+      {
+        "word": "दासः / दास्यम्",
+        "meaning": "servant / devotee / loving servitude to the Lord (e.g. हरिदासः, दास्यभक्तिः)"
+      }
+    ],
     "iast": "das[u]",
     "alpha_rank": 456,
     "alpha_aksara": "द"
@@ -22647,8 +23305,27 @@
     "artha_en": "to decay, perish",
     "lat_3sg": "दीयते",
     "panini_note": "Odit; Pāṇinian akarmaka (Jīva Gosvāmī table: sak)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"दीयते क्षीयते दुःखम्\" (माधवीयधातुवृत्तौ — \"दीङ् क्षये दिवादिः आत्मनेपदी अनिट् — दीयते; दीनः = दुःखितः कृपणो वा; क्तप्रत्यये दीनादेशः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 4A root meaning to waste away, perish, or become wretched (दीयते — dīyate, distinct from passive दीयते 'is given' of डुदाञ्!). Its kta-participle is दीनः (humble, distressed, pitiable), yielding दीनबन्धुः (Friend of the humble/distressed — epithet of the Lord) and दैन्यम् (humility/distress)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "दीनः / दीनबन्धुः",
+        "meaning": "humble / distressed / Friend of the helpless (epithet of Lord Kṛṣṇa)"
+      },
+      {
+        "word": "दैन्यम्",
+        "meaning": "humility / meekness / wretchedness"
+      },
+      {
+        "word": "उपादीनः",
+        "meaning": "wasted / afflicted"
+      }
+    ],
     "iast": "dī[ṅ]",
     "alpha_rank": 470,
     "alpha_aksara": "द"
@@ -22667,8 +23344,31 @@
     "artha_en": "to disrespect; to hold, prop",
     "lat_3sg": "धीयते",
     "panini_note": "Pāṇinian DP: आधारे / अनादरे; odit",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"धियो यो नः प्रचोदयात्\" (ऋग्वेदः ३.६२.१० — गायत्रीमन्त्रः) (माधवीयधातुवृत्तौ — \"धीङ् आधारे दिवादिः आत्मनेपदी अनिट् — धीयते; धीः = बुद्धिः प्रज्ञा; धीमान् = बुद्धिमान्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Ṛgveda (Gāyatrī) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 4A root meaning to hold in the mind, support, or contemplate (धीयते — dhīyate). Yields the luminous noun धीः (dhīḥ — contemplative intellect/insight, prayed for in the Gāyatrī Mantra `धियो यो नः प्रचोदयात्` and praised in Gītā 2.56 `स्थितधीः` 'sage of steady wisdom')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "धीः",
+        "meaning": "intellect / contemplative wisdom / meditation (Gāyatrī Mantra)"
+      },
+      {
+        "word": "धीमान् / सुधीः",
+        "meaning": "wise / intelligent person (Gītā 1.3)"
+      },
+      {
+        "word": "स्थितधीः",
+        "meaning": "sage of steady wisdom (Gītā 2.56)"
+      },
+      {
+        "word": "धीरः",
+        "meaning": "steadfast / heroic / wise person (Gītā 2.13, 2.15)"
+      }
+    ],
     "iast": "dhī[ṅ]",
     "alpha_rank": 502,
     "alpha_aksara": "ध"
@@ -23005,6 +23705,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता।\" (श्रीमद्भगवद्गीता ६.१९) तथा च गीतायाम् ११.२९ — \"यथा प्रदीप्तं ज्वलनं पतङ्गाः\" (माधवीयधातुवृत्तौ — \"दीपी दीप्तौ दिवादिः आत्मनेपदी सेट् — दीप्यते; णिचि दीपयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to shine, blaze, glow, or illuminate (दीप्यते — dīpyate, Gaṇa 4A seṭ; causative दीपयति 'lights a lamp, kindles'), this radiant root shines in Bhagavad Gītā 6.19 ('Like an unflickering lamp [dīpaḥ] in a windless place') and gives दीपावली (Dīpāvalī — Festival of Lights) and प्रदीपः (illuminating lamp/commentary)."
+      },
+      {
         "quote_html": "यथा <u>दीपो</u> निवातस्थो नेङ्गते सोपमा स्मृता।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.19 (श्रीमद्भगवद्गीता ६.१९)",
         "translation": "Just as a lamp (dīpaḥ — from dīp) in a windless place does not flicker."
@@ -23018,7 +23723,7 @@
     "derived_words": [
       {
         "word": "दीपः / प्रदीपः",
-        "meaning": "lamp / light"
+        "meaning": "lamp / light / illuminating treatise (Gītā 6.19)"
       },
       {
         "word": "दीप्तिः",
@@ -23027,6 +23732,18 @@
       {
         "word": "प्रदीप्तः",
         "meaning": "brightly blazing / kindled"
+      },
+      {
+        "word": "प्रदीप्तः / सन्दीप्तः",
+        "meaning": "blazing brightly / fully kindled (Gītā 11.29)"
+      },
+      {
+        "word": "दीपावली",
+        "meaning": "Festival of Lights ('row of lamps')"
+      },
+      {
+        "word": "उद्दीपनम्",
+        "meaning": "kindling / arousing emotion (in Rasa theory & Āyurveda Agni-dīpana)"
       }
     ],
     "iast": "dīp[ī]",
@@ -24219,6 +24936,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"विधूनोति पाप्मानम्\" (छान्दोग्योपनिषत् ८.१३.१ — \"अश्व इव रोमाणि विधूय पापम्\") (पाणिनीयसूत्रे 'स्वरतिसूतिसूयतिधूञूदितो वा' ७.२.४४ वेट्; स्वादिः उभयपदी — धूनोति, धूनुते; क्र्यादौ धुनाति, धुनीते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Chāndogya Upaniṣad · Pāṇini Aṣṭādhyāyī",
+        "translation": "Conjugated in Gaṇa 5U (`धूनोति/धूनुते`) and Gaṇa 9U (`धुनाति/धुनीते`, Veṭ by Pāṇini 7.2.44), धूञ् means to shake off, agitate, or fan. Immortalized in Chāndogya Upaniṣad 8.13.1 ('Shaking off [vidhūya] all evil as a horse shakes its mane') and gives अवधूतः (an enlightened renunciant who has shaken off all worldly bonds) and धूमः (smoke)."
+      },
+      {
         "quote_html": "हृद्यन्तःस्थो ह्यभद्राणि वि<u>धुनो</u>ति सुहृत्सताम्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.17 (श्रीमद्भागवतम् १.२.१७)",
         "translation": "Abiding in the heart as the well-wisher of the saintly, Śrī Kṛṣṇa shakes off and cleanses (vidhunoti — vi + dhū) all inauspicious desires."
@@ -24232,7 +24954,7 @@
     "derived_words": [
       {
         "word": "अवधूतः",
-        "meaning": "renounced sage who has shaken off worldly bondage"
+        "meaning": "enlightened ascetic who has shaken off all material duality (e.g. Dattātreya)"
       },
       {
         "word": "विधूननम्",
@@ -24241,6 +24963,18 @@
       {
         "word": "धूमः",
         "meaning": "smoke (traditional link to dhū)"
+      },
+      {
+        "word": "विधूननम् / धूननम्",
+        "meaning": "shaking off / waving / dispelling"
+      },
+      {
+        "word": "धूमः / धूमकेतुः",
+        "meaning": "smoke (Gītā 3.38) / fire or comet"
+      },
+      {
+        "word": "धूली",
+        "meaning": "dust (shaken up by wind or feet)"
       }
     ],
     "iast": "dhū[ñ]",
@@ -24563,6 +25297,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"धृष्टद्युम्नः\" (श्रीमद्भगवद्गीता १.३) तथा च महाभारते — \"अधृष्यः पर्वतो यथा\" (पाणिनीयसूत्रे 'ञीतः क्तः' ३.२.१८७ — वर्तमाने धृष्टः; स्वादिः परस्मैपदी सेट् — धृष्णोति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mahābhārata · Pāṇini Aṣṭādhyāyī",
+        "translation": "A ञि-marked Gaṇa 5P root (`धृष्णोति` — dhṛṣṇoti, 'dares, is bold, overpowers'); because of initial ञि (ñit), its kta-participle धृष्टः expresses a present state ('is bold/audacious', as in Pāṇḍava commander धृष्टद्युम्नः in Gītā 1.3), while अधृष्यः means 'invincible/unassailable'."
+      },
+      {
         "quote_html": "अ<u>धृष्यः</u> सर्वभूतानाम्।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Śrī Rāma is praised as adhṛṣyaḥ (unassailable, impossible to overpower)."
@@ -24580,11 +25319,19 @@
       },
       {
         "word": "अधृष्यः",
-        "meaning": "invincible / unassailable"
+        "meaning": "unassailable / invincible (epithet of great heroes)"
       },
       {
         "word": "धार्ष्ट्यम्",
-        "meaning": "boldness / audacity"
+        "meaning": "boldness / audacity / daring"
+      },
+      {
+        "word": "धृष्टः / धृष्टद्युम्नः",
+        "meaning": "bold / daring / impudent / Pāṇḍava commander Dhṛṣṭadyumna (Gītā 1.3)"
+      },
+      {
+        "word": "प्रधर्षणम्",
+        "meaning": "assault / overpowering / defiance"
       }
     ],
     "iast": "[ñi]dhṛṣ[ā]",
@@ -24938,6 +25685,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः।\" (श्रीमद्भगवद्गीता ४.३४) (माधवीयधातुवृत्तौ — \"दिश अतिसर्जने तुदादिः उभयपदी अनिट् — दिशति, दिशते; उपदिशति = शास्ति; क्तप्रत्यये दिष्टः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 6U root meaning to point out, direct, teach, or assign (दिशति / दिशते — diśati / diśate; future देक्ष्यति). Immortalized in Bhagavad Gītā 4.34 ('The wise seers of Truth will instruct [upadekṣyanti] you in knowledge'), giving उपदेशः (spiritual teaching), आदेशः (command/grammatical substitution), देशः (region/country), and दिक् (direction)."
+      },
+      {
         "quote_html": "उप<u>दे</u>क्ष्यन्ति ते ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.34 (श्रीमद्भगवद्गीता ४.३४)",
         "translation": "The realized seers of Truth will instruct/impart (upadekṣyanti — Lṛṭ of upa + diś) spiritual wisdom to you."
@@ -24951,11 +25703,11 @@
     "derived_words": [
       {
         "word": "उपदेशः",
-        "meaning": "spiritual instruction / teaching (upa + diś)"
+        "meaning": "spiritual instruction / counsel from a Guru (Gītā 4.34)"
       },
       {
         "word": "आदेशः",
-        "meaning": "command / grammatical substitution (ā + diś)"
+        "meaning": "command / decree / grammatical substitution in Pāṇini"
       },
       {
         "word": "देशः / दिशा",
@@ -24964,6 +25716,22 @@
       {
         "word": "उद्देशः",
         "meaning": "purpose / aim / statement"
+      },
+      {
+        "word": "देशः / प्रदेशः",
+        "meaning": "country / region / place (Gītā 17.20)"
+      },
+      {
+        "word": "दिक् / दिशा",
+        "meaning": "cardinal direction / quarter of space"
+      },
+      {
+        "word": "उद्देशः / निर्देशः",
+        "meaning": "purpose / objective / clear guideline"
+      },
+      {
+        "word": "दिष्ट्या",
+        "meaning": "by good fortune! / thankfully! (Avyaya from दिष्टम् 'destiny')"
       }
     ],
     "iast": "diś[a]",
@@ -25396,8 +26164,23 @@
     "artha_en": "to hold, sustain",
     "lat_3sg": "धियति",
     "panini_note": "Takes इयङ् before śa (6.4.77)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"धियं धिनोति\" (माधवीयधातुवृत्तौ — \"धि धारणे तुदादिः; धिवि प्रीणनार्थे भ्वादिः 'धिन्विकृण्व्योर च' ३.१.८० इति उ-प्रत्यये धिनोति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Closely tied to धिवि (`धिनोति` — dhinoti by Pāṇini 3.1.80, 'delights, satisfies, holds, nourishes'), this root is noted in Pāṇinian grammar for dropping its final व् before the -उ vikaraṇa (`धिन्व् + उ → धिनोति`), parallel to कृवि → कृणोति."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "धिनोति",
+        "meaning": "delights / gratifies / nourishes (Pāṇini 3.1.80)"
+      },
+      {
+        "word": "धिषणः / धिषणा",
+        "meaning": "Bṛhaspati / intellect / speech / Vedic bowl"
+      }
+    ],
     "iast": "dhi",
     "alpha_rank": 500,
     "alpha_aksara": "ध"
@@ -27453,6 +28236,11 @@
     "panini_note": "Takes रिङ् (7.4.28); usually with आ- (आद्रियते)",
     "examples": [
       {
+        "quote_html": "\"आद्रियते गुरुवचनम्\" (वाल्मीकिरामायणे महाभारते च — \"आदरः / सादरम्\") (पाणिनीयसूत्रे 'रिङ् शयग्लिङ्क्षु' ७.४.२८ — द्रियते; तुदादिः आत्मनेपदी अनिट्, नित्यमाङ्पूर्वः — आद्रियते, आदृतः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Pāṇini Aṣṭādhyāyī",
+        "translation": "Always used with the prefix आङ् (`आद्रियते` — ādriyate, 'respects, honors, esteems, pays careful attention'), undergoing रिङ् substitution before śa by Pāṇini 7.4.28. Gives the everyday words आदरः (respect), सादरम् (respectfully), अनादरः (disrespect), and आदृतः (honored)."
+      },
+      {
         "quote_html": "<u>आदरः</u> / सा<u>दर</u>म्।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Always preceded by ā-, ādriyate means to honor, esteem, or treat with deep respect (ādara)."
@@ -27475,6 +28263,18 @@
       {
         "word": "आदृतः",
         "meaning": "honored / respected"
+      },
+      {
+        "word": "आदरः / सादरम्",
+        "meaning": "respect / reverence / respectfully"
+      },
+      {
+        "word": "आदृतः / समादृतः",
+        "meaning": "honored / revered / esteemed"
+      },
+      {
+        "word": "आदरणीयः",
+        "meaning": "venerable / worthy of respect"
       }
     ],
     "iast": "dṛ[ṅ]",
@@ -27497,6 +28297,11 @@
     "panini_note": "Takes रिङ् (7.4.28)",
     "examples": [
       {
+        "quote_html": "\"कथं ध्रियते प्राणः\" (महाभारते / वाल्मीकिरामायणे) (पाणिनीयसूत्रे 'रिङ् शयग्लिङ्क्षु' ७.४.२८ — ध्रियते; तुदादिः आत्मनेपदी अनिट् — 'अवस्थाने' तिष्ठति जीवति वा)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Vālmīki Rāmāyaṇa · Pāṇini Aṣṭādhyāyī",
+        "translation": "Undergoing रिङ्-substitution before śa by Pāṇini 7.4.28 (`ध्रियते` — dhriyate, Gaṇa 6A aniṭ), this intransitive root means to remain alive, endure, stay firm, or be sustained — famously heard in epic laments (`अद्यापि ध्रियते प्राणः` — 'life still lingers')."
+      },
+      {
         "quote_html": "कथं <u>ध्रिय</u>न्ते प्राणाः।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "In separation from Śrī Rāma, Sītā and the citizens wonder how life still endures/remains (dhriyate — Laṭ 6A of dhṛṅ)."
@@ -27515,6 +28320,14 @@
       {
         "word": "धृतः",
         "meaning": "sustained / held"
+      },
+      {
+        "word": "ध्रियमाणः",
+        "meaning": "remaining alive / enduring / standing firm"
+      },
+      {
+        "word": "धृतिः",
+        "meaning": "fortitude / steadfastness / patience (Gītā 16.3, 18.33)"
       }
     ],
     "iast": "dhṛ[ṅ]",
@@ -29457,6 +30270,11 @@
     "panini_note": "Shortens ॠ (7.3.80)",
     "examples": [
       {
+        "quote_html": "\"स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत्।\" (श्रीमद्भगवद्गीता १.१९) (पाणिनीयसूत्रे 'प्वादीनां ह्रस्वः' ७.३.८० — दृणाति; णिचि दारयति, विदारयति; क्तप्रत्यये दीर्णः, विदीर्णः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Śrīmad Bhāgavatam · Pāṇini Aṣṭādhyāyī",
+        "translation": "In Gaṇa 9P (shortened by Pāṇini 7.3.80 → दृणाति, 'tears open, splits, rends'), its causative विदारयति is immortalized in Bhagavad Gītā 1.19 ('That thunderous conch-blast rent [vyadārayat] the hearts of Dhṛtarāṣṭra's sons') and in Lord Narasiṁha's pastime tearing open Hiraṇyakaśipu (Śrīmad Bhāgavatam 7.8)."
+      },
+      {
         "quote_html": "हृदयानि व्य<u>दार</u>यत्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.19 (श्रीमद्भगवद्गीता १.१९)",
         "translation": "That tumultuous roar of the Pāṇḍava conches rent/shattered (vyadārayat — causative of vi + dṝ) the hearts of Dhṛtarāṣṭra's sons."
@@ -29470,15 +30288,19 @@
     "derived_words": [
       {
         "word": "विदारणम्",
-        "meaning": "tearing apart / splitting / rending"
+        "meaning": "tearing apart / cleaving / splitting"
       },
       {
         "word": "दीर्णः / विदीर्णः",
-        "meaning": "torn / split / pierced"
+        "meaning": "torn / split open / cleft"
       },
       {
         "word": "दरी",
-        "meaning": "mountain cave / cleft"
+        "meaning": "mountain cave / cleft / valley"
+      },
+      {
+        "word": "दारुणः",
+        "meaning": "terrible / heart-rending / severe"
       }
     ],
     "iast": "dṝ",
@@ -35460,6 +36282,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"दण्डो दमयतामस्मि नीतिरस्मि जिगीषताम्।\" (श्रीमद्भगवद्गीता १०.३८) तथा च मनुस्मृतौ ७.१८ — \"दण्डः शास्ति प्रजाः सर्वाः\" (माधवीयधातुवृत्तौ — \"दण्ड दण्डनिपातने चुरादिः कथादिः — दण्डयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Manu Smṛti · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to the kathādi subgroup of Gaṇa 10 (no vṛddhi: दण्डयति — daṇḍayati, 'punishes, fines, disciplines'), this root underpins Bhagavad Gītā 10.38 ('Of subduing powers, I am the rod of justice [daṇḍaḥ]') and Manu Smṛti 7.18 ('Dharma's scepter alone governs all beings')."
+      },
+      {
         "quote_html": "<u>दण्डो</u> दमयतामस्मि नीतिरस्मि जिगीषताम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.38 (श्रीमद्भगवद्गीता १०.३८)",
         "translation": "Among subduers I am the rod of justice (daṇḍaḥ); among seekers of victory I am statesmanship."
@@ -35473,7 +36300,7 @@
     "derived_words": [
       {
         "word": "दण्डः",
-        "meaning": "staff / scepter of justice / punishment / sannyāsī's rod"
+        "meaning": "staff / scepter of justice / punishment / ascetic's staff (e.g. Tridaṇḍī)"
       },
       {
         "word": "दण्डनम्",
@@ -35481,7 +36308,15 @@
       },
       {
         "word": "दण्डवत्",
-        "meaning": "full prostration like a fallen staff"
+        "meaning": "full prostration straight like a staff (दण्डवत्प्रणामः)"
+      },
+      {
+        "word": "दण्डनम् / दण्डनीतिः",
+        "meaning": "punishing / royal science of governance and justice"
+      },
+      {
+        "word": "कोदण्डः",
+        "meaning": "Śrī Rāma's mighty bow"
       }
     ],
     "iast": "daṇḍa",
