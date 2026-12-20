@@ -2000,3 +2000,172 @@ input:focus-visible,
     border-color: #cccccc !important;
   }
 }
+
+/* ==================== Hovering Vyākaraṇa Sticky-Note Ticker ==================== */
+body.tk-active {
+  padding-bottom: 62px;
+}
+
+.tk-dock {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 900;
+  height: 48px;
+  background: rgba(18, 20, 28, 0.95);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(224, 169, 82, 0.42);
+  display: flex;
+  align-items: center;
+  box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.45);
+}
+html[data-theme="light"] .tk-dock {
+  background: rgba(255, 252, 245, 0.96);
+  border-top-color: rgba(49, 59, 114, 0.3);
+  box-shadow: 0 -6px 22px rgba(28, 31, 43, 0.12);
+}
+.tk-dock.hidden { display: none !important; }
+
+.tk-badge-left {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0 0.85rem;
+  height: 100%;
+  background: var(--accent, #e0a952);
+  color: #121316;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: none;
+}
+html[data-theme="light"] .tk-badge-left { color: #ffffff; }
+
+.tk-viewport {
+  flex: 1;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  position: relative;
+  mask-image: linear-gradient(to right, transparent, #000 18px, #000 calc(100% - 18px), transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 18px, #000 calc(100% - 18px), transparent);
+}
+
+.tk-track {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: max-content;
+  padding-left: 0.5rem;
+  animation: tkMarquee var(--tk-dur, 170s) linear infinite;
+}
+.tk-viewport:hover .tk-track,
+.tk-dock.paused .tk-track {
+  animation-play-state: paused;
+}
+
+@keyframes tkMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.tk-chip {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--surface-2, #1c1f29);
+  color: var(--text, #e8e6e1);
+  border: 1px solid var(--border, #2c2f38);
+  border-left: 3px solid var(--chip-col, #e0a952);
+  border-radius: 8px;
+  padding: 0.28rem 0.72rem;
+  font-size: 0.81rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.12s ease, border-color 0.15s ease;
+}
+.tk-chip:hover {
+  transform: translateY(-1px);
+  border-color: var(--chip-col, #e0a952);
+}
+.tk-chip-cat {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--chip-col, #e0a952);
+  letter-spacing: 0.03em;
+}
+html[data-theme="light"] .tk-chip-cat { filter: brightness(0.72); }
+
+.tk-controls {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.28rem;
+  padding: 0 0.55rem;
+  border-left: 1px solid var(--border, #2c2f38);
+  height: 100%;
+}
+.tk-ctrl-btn {
+  background: var(--surface-2, #1c1e24);
+  color: var(--text, #e8e6e1);
+  border: 1px solid var(--border, #2c2f38);
+  border-radius: 7px;
+  padding: 0.22rem 0.48rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.tk-ctrl-btn:hover { border-color: var(--accent, #e0a952); }
+
+/* Minimized Floating Pill */
+.tk-restore-pill {
+  position: fixed;
+  left: 0.85rem;
+  bottom: 0.85rem;
+  z-index: 900;
+  background: var(--surface, #16181d);
+  color: var(--accent, #e0a952);
+  border: 1.5px solid var(--accent, #e0a952);
+  border-radius: 999px;
+  padding: 0.36rem 0.8rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+.tk-restore-pill.hidden { display: none !important; }
+
+/* Sticky-Note Wall Grid inside Modal */
+.tk-wall-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 0.7rem;
+}
+.tk-sticky-card {
+  background: var(--surface-2, #1c1e24);
+  border: 1px solid var(--border, #2c2f38);
+  border-top: 3px solid var(--chip-col, #e0a952);
+  border-radius: 11px;
+  padding: 0.85rem 0.95rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  transition: transform 0.12s ease, border-color 0.15s ease;
+}
+.tk-sticky-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--chip-col, #e0a952);
+}
+
+@media print {
+  .tk-dock, .tk-restore-pill { display: none !important; }
+  body.tk-active { padding-bottom: 0 !important; }
+}

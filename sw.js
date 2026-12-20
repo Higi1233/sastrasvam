@@ -1,5 +1,5 @@
 /* Śāstrasvam Offline Service Worker (Network-first for code, SWR for datasets) */
-const CACHE_NAME = "sastrasvam-v7";
+const CACHE_NAME = "sastrasvam-v8";
 const CORE_ASSETS = [
   "/",
   "/dhatu",
@@ -13,10 +13,12 @@ const CORE_ASSETS = [
   "/vakyatra_suite.js",
   "/sastrasvam_peak.js",
   "/sastrasvam_public.js",
+  "/sastrasvam_ticker.js",
   "/favicon.svg",
   "/manifest.json",
   "/data/dhatus.json",
   "/data/avyayas.json",
+  "/data/vyakarana_rules.json",
   "/data/grammar_modules.json"
 ];
 
