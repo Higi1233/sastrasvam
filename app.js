@@ -76,7 +76,17 @@ function formatMeta(d) {
   return parts.join(" · ");
 }
 
+function resetRevealSections() {
+  el("sec-examples").classList.add("hidden");
+  el("sec-words").classList.add("hidden");
+  el("btn-toggle-examples").classList.remove("open");
+  el("btn-toggle-words").classList.remove("open");
+  el("btn-toggle-examples").textContent = "Show Scriptural Usage";
+  el("btn-toggle-words").textContent = "Show Derived Words";
+}
+
 function renderFlashcard() {
+  resetRevealSections();
   const badge = el("card-status-badge");
 
   if (!filteredDhatus.length) {
@@ -241,6 +251,20 @@ function renderBrowse() {
 
 function bindEvents() {
   el("flashcard").addEventListener("click", flipCard);
+  el("btn-toggle-examples").addEventListener("click", (e) => {
+    e.stopPropagation();
+    const sec = el("sec-examples");
+    const isOpen = !sec.classList.toggle("hidden");
+    e.currentTarget.classList.toggle("open", isOpen);
+    e.currentTarget.textContent = isOpen ? "Hide Scriptural Usage" : "Show Scriptural Usage";
+  });
+  el("btn-toggle-words").addEventListener("click", (e) => {
+    e.stopPropagation();
+    const sec = el("sec-words");
+    const isOpen = !sec.classList.toggle("hidden");
+    e.currentTarget.classList.toggle("open", isOpen);
+    e.currentTarget.textContent = isOpen ? "Hide Derived Words" : "Show Derived Words";
+  });
   el("btn-prev").addEventListener("click", prevCard);
   el("btn-next").addEventListener("click", nextCard);
   el("btn-mcq-next").addEventListener("click", renderMcq);

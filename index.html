@@ -86,12 +86,17 @@
 
           <div class="core-line" id="back-core"></div>
 
-          <div class="section-block">
+          <div class="reveal-bar">
+            <button type="button" class="reveal-btn" id="btn-toggle-examples">Show Scriptural Usage</button>
+            <button type="button" class="reveal-btn" id="btn-toggle-words">Show Derived Words</button>
+          </div>
+
+          <div class="section-block hidden" id="sec-examples">
             <div class="section-label">Scriptural Usage</div>
             <div id="back-examples" class="examples-list"></div>
           </div>
 
-          <div class="section-block">
+          <div class="section-block hidden" id="sec-words">
             <div class="section-label">Famous Derived Words</div>
             <div id="back-words" class="words-grid"></div>
           </div>
