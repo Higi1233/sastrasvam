@@ -295,15 +295,29 @@
     if (!ph || ph.classList.contains("hidden")) return;
     const slug = window.location.pathname.replace(/^\/|\/$/g, "");
     if (!["tin", "sup", "krt", "taddhita"].includes(slug)) return;
+
+    // Keep #placeholder-title & #placeholder-desc intact in DOM so app.js navigateSection() never throws!
+    const pTitle = document.getElementById("placeholder-title");
+    const pDesc = document.getElementById("placeholder-desc");
+    if (pTitle) pTitle.style.display = "none";
+    if (pDesc) pDesc.style.display = "none";
+
+    let mount = document.getElementById("pk-gram-mount");
+    if (!mount) {
+      mount = document.createElement("div");
+      mount.id = "pk-gram-mount";
+      ph.appendChild(mount);
+    }
+    ph.classList.add("pk-gram-host");
+
     if (!grammarData) {
-      ph.innerHTML = `<div class="pk-gram-panel"><p style="color:var(--muted)">Loading Pāṇinian ${slug} engine...</p></div>`;
+      mount.innerHTML = `<div class="pk-gram-panel"><p style="color:var(--muted)">Loading Pāṇinian ${slug} engine...</p></div>`;
       return;
     }
-    ph.className = "pk-gram-host";
-    if (slug === "tin") renderTinModule(ph);
-    else if (slug === "sup") renderSupModule(ph);
-    else if (slug === "krt") renderKrtModule(ph);
-    else if (slug === "taddhita") renderTaddhitaModule(ph);
+    if (slug === "tin") renderTinModule(mount);
+    else if (slug === "sup") renderSupModule(mount);
+    else if (slug === "krt") renderKrtModule(mount);
+    else if (slug === "taddhita") renderTaddhitaModule(mount);
   }
 
   function renderTinModule(host) {
@@ -827,7 +841,9 @@
           const dec = vsBody.querySelector(".vs-decoder-card");
           const spk = dec?.querySelector("#vs-rc-speak-word");
           if (dec && spk && !dec.querySelector("#pk-rc-lookup")) {
-            const rootText = (dec.textContent.match(/Root \/ Base:\s*([^\s·(]+)/) || [])[1] || "";
+            const rawRoot = (dec.textContent.match(/Root \/ Base:\s*([^·(]+)/) || [])[1] || "";
+            const rootParts = rawRoot.split("+").map((x) => x.trim()).filter(Boolean);
+            const rootText = rootParts.length ? rootParts[rootParts.length - 1] : rawRoot.trim();
             const btn = document.createElement("button");
             btn.type = "button";
             btn.id = "pk-rc-lookup";

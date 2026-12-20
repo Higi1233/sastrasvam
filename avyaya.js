@@ -401,9 +401,13 @@
     bindEvents();
     if (!loaded) {
       try {
-        const res = await fetch("/data/avyayas.json");
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        allAvyayas = await res.json();
+        if (window.SastrasvamCache) {
+          allAvyayas = await window.SastrasvamCache.getAvyayas();
+        } else {
+          const res = await fetch("/data/avyayas.json");
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          allAvyayas = await res.json();
+        }
         loaded = true;
         updateMasteryPill();
         applyFilters();

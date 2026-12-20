@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sastrasvam.pages.dev/sitemap.xml

@@ -1861,3 +1861,142 @@ html[data-theme="light"] .pk-hm-cell { background: #e8e2d5; border-color: #dcd3c
   font-size: 0.76rem;
   color: var(--muted, #9aa0ad);
 }
+
+/* ==================== Public Launch Polish, Mobile & Print ==================== */
+
+/* Accessible Keyboard Focus Rings */
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--accent, #e0a952) !important;
+  outline-offset: 2px;
+}
+
+/* First-Visit Public Welcome Banner */
+.pub-welcome {
+  max-width: 920px;
+  margin: 0.65rem auto 0.25rem;
+  padding: 0.85rem 1.05rem;
+  background: linear-gradient(135deg, rgba(224, 169, 82, 0.13), rgba(49, 59, 114, 0.14));
+  border: 1px solid rgba(224, 169, 82, 0.42);
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.pub-welcome.hidden { display: none !important; }
+.pub-welcome-text {
+  flex: 1;
+  min-width: 240px;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--text, #e8e6e1);
+}
+.pub-welcome-text strong { color: var(--accent, #e0a952); }
+.pub-welcome-actions {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* Mobile Compact Collapsible Tools Toggle (<680px) */
+.pub-mobile-toggle {
+  display: none;
+  max-width: 920px;
+  margin: 0.5rem auto 0.25rem;
+  width: calc(100% - 1rem);
+  justify-content: space-between;
+  align-items: center;
+  background: var(--surface, #16181d);
+  color: var(--text, #e8e6e1);
+  border: 1px solid var(--border, #2c2f38);
+  border-radius: 10px;
+  padding: 0.5rem 0.85rem;
+  font-size: 0.83rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+@media (max-width: 680px) {
+  .pub-mobile-toggle { display: flex; }
+  html.pub-mobile-collapsed #vs-utility-bar,
+  html.pub-mobile-collapsed #pk-order-bar {
+    display: none !important;
+  }
+  .ap-hud {
+    padding: 0.65rem 0.8rem;
+    margin: 0.45rem auto 0.65rem;
+  }
+  .ap-cp-segments { max-width: 170px; }
+}
+
+/* Public Scholarly Footer */
+.pub-footer {
+  max-width: 920px;
+  margin: 2.25rem auto 2rem;
+  padding: 1.15rem 1.2rem;
+  border-top: 1px solid var(--border, #2c2f38);
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  font-size: 0.8rem;
+  color: var(--muted, #9aa0ad);
+}
+.pub-footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.pub-footer-brand {
+  font-weight: 700;
+  color: var(--accent, #e0a952);
+  font-size: 0.88rem;
+}
+.pub-footer-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+}
+.pub-footer-sources {
+  line-height: 1.55;
+  opacity: 0.9;
+}
+
+/* Clean Print Stylesheet (for Conjugation/Declension Tables & Study Sheets) */
+@media print {
+  header,
+  .pub-welcome,
+  .pub-mobile-toggle,
+  #vs-utility-root,
+  #ap-hud-root,
+  .ap-grade-wrap,
+  .avy-controls,
+  .avy-filters,
+  .pub-footer,
+  .pk-toast-stack,
+  .ap-modal-backdrop,
+  .vs-backdrop,
+  .pk-cmd-backdrop,
+  button {
+    display: none !important;
+  }
+  body, main, .pk-gram-panel {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border: none !important;
+    box-shadow: none !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .vs-table th, .vs-table td {
+    color: #000000 !important;
+    border-color: #cccccc !important;
+  }
+}

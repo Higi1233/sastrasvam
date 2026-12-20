@@ -1016,7 +1016,11 @@
     };
   }
 
-  function openPlacementExam() {
+  async function openPlacementExam() {
+    if (!datasets.dhatu.length && window.SastrasvamCache) {
+      datasets.dhatu = await window.SastrasvamCache.getDhatus();
+      datasets.avyaya = await window.SastrasvamCache.getAvyayas();
+    }
     if (!datasets.dhatu.length) return;
     const dhQuoted = datasets.dhatu.filter((c) => c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>"));
     const avyQuoted = datasets.avyaya.filter((c) => c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>"));
@@ -1045,7 +1049,11 @@
   }
 
   /* -------------------- 2. Gold-Border 60-Minute Grand Mastery Exam -------------------- */
-  function openGrandMasteryExam() {
+  async function openGrandMasteryExam() {
+    if (!datasets.dhatu.length && window.SastrasvamCache) {
+      datasets.dhatu = await window.SastrasvamCache.getDhatus();
+      datasets.avyaya = await window.SastrasvamCache.getAvyayas();
+    }
     if (!datasets.dhatu.length) return;
     const dhQuoted = shuffle(datasets.dhatu.filter((c) => c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>")));
     const avyQuoted = shuffle(datasets.avyaya.filter((c) => c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>")));

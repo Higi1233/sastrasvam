@@ -1,1 +1,7 @@
-/* /index.html 200
+# Exact SPA deep-link rewrites (never shadows static assets)
+/dhatu /index.html 200
+/avyaya /index.html 200
+/tin /index.html 200
+/sup /index.html 200
+/krt /index.html 200
+/taddhita /index.html 200
