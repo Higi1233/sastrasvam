@@ -8181,6 +8181,2845 @@
     "derived_words": []
   },
   {
+    "id": "jg_0451",
+    "jg_num": 451,
+    "batch": 46,
+    "dhatu": "पथे",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "jvalādi",
+    "artha_sa": "गतौ",
+    "artha_en": "to go, move",
+    "lat_3sg": "पथति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0452",
+    "jg_num": 452,
+    "batch": 46,
+    "dhatu": "क्वथे",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "jvalādi",
+    "artha_sa": "निष्पाके",
+    "artha_en": "to boil, decoct",
+    "lat_3sg": "क्वथति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0453",
+    "jg_num": 453,
+    "batch": 46,
+    "dhatu": "मथे",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "jvalādi",
+    "artha_sa": "विलोडने",
+    "artha_en": "to churn, agitate, destroy",
+    "lat_3sg": "मथति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0454",
+    "jg_num": 454,
+    "batch": 46,
+    "dhatu": "टुवम",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "jvalādi, ghaṭādi (vā)",
+    "artha_sa": "उद्गिरणे",
+    "artha_en": "to vomit, emit",
+    "lat_3sg": "वमति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0455",
+    "jg_num": 455,
+    "batch": 46,
+    "dhatu": "भ्रमु",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "jvalādi, ghaṭādi",
+    "artha_sa": "चलने",
+    "artha_en": "to roam, wander",
+    "lat_3sg": "भ्रमति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0456",
+    "jg_num": 456,
+    "batch": 46,
+    "dhatu": "क्षर",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "jvalādi",
+    "artha_sa": "सञ्चलने",
+    "artha_en": "to flow, melt, perish",
+    "lat_3sg": "क्षरति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0457",
+    "jg_num": 457,
+    "batch": 46,
+    "dhatu": "षह",
+    "gana": 1,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "jvalādi",
+    "artha_sa": "मर्षणे",
+    "artha_en": "to tolerate, endure, conquer",
+    "lat_3sg": "सहते",
+    "panini_note": "Pāṇinian ṣopadeśa: षह",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0458",
+    "jg_num": 458,
+    "batch": 46,
+    "dhatu": "रमु",
+    "gana": 1,
+    "pada": "A",
+    "it_status": "aniṭ",
+    "karma": "ak",
+    "subgroup": "jvalādi, ghaṭādi",
+    "artha_sa": "क्रीडायाम्",
+    "artha_en": "to play, delight in",
+    "lat_3sg": "रमते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0459",
+    "jg_num": 459,
+    "batch": 46,
+    "dhatu": "षदॢ",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "jvalādi",
+    "artha_sa": "विशरणगत्यवसादनेषु",
+    "artha_en": "to sink, sit, go; to perish, be dejected",
+    "lat_3sg": "सीदति",
+    "panini_note": "Pāṇinian ṣopadeśa: षदॢ; substitutes सीद in śit (7.3.78)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0460",
+    "jg_num": 460,
+    "batch": 46,
+    "dhatu": "शदॢ",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "ak",
+    "subgroup": "jvalādi",
+    "artha_sa": "शातने",
+    "artha_en": "to fall, decay, perish",
+    "lat_3sg": "शीयते",
+    "panini_note": "Substitutes शीय + Ātmanepada in śit (1.3.60, 7.3.78); Pāṇinian akarmaka",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0461",
+    "jg_num": 461,
+    "batch": 47,
+    "dhatu": "क्रुश",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "jvalādi",
+    "artha_sa": "आह्वाने रोदने च",
+    "artha_en": "to call; to cry out, wail",
+    "lat_3sg": "क्रोशति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0462",
+    "jg_num": 462,
+    "batch": 47,
+    "dhatu": "कुच",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "jvalādi",
+    "artha_sa": "शब्दे तारे (कौटिल्ये)",
+    "artha_en": "to be crooked; to utter a shrill sound",
+    "lat_3sg": "कोचति",
+    "panini_note": "Pāṇinian DP: शब्दे तारे (Jīva Gosvāmī: कौटिल्ये)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0463",
+    "jg_num": 463,
+    "batch": 47,
+    "dhatu": "बुध",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "jvalādi",
+    "artha_sa": "अवगमने",
+    "artha_en": "to understand, know",
+    "lat_3sg": "बोधति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0464",
+    "jg_num": 464,
+    "batch": 47,
+    "dhatu": "रुह",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "ak",
+    "subgroup": "jvalādi",
+    "artha_sa": "बीजजन्मनि प्रादुर्भावे च",
+    "artha_en": "to grow, rise, ascend; to appear",
+    "lat_3sg": "रोहति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0465",
+    "jg_num": 465,
+    "batch": 47,
+    "dhatu": "कस",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "jvalādi",
+    "artha_sa": "गतौ",
+    "artha_en": "to go, move",
+    "lat_3sg": "कसति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0466",
+    "jg_num": 466,
+    "batch": 47,
+    "dhatu": "हिक्क",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "अव्यक्ते शब्दे (हिक्कायाम्)",
+    "artha_en": "to hiccup",
+    "lat_3sg": "हिक्कति / हिक्कते",
+    "panini_note": "Pāṇinian DP: अव्यक्ते शब्दे (Jīva Gosvāmī: हिक्कायाम्)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0467",
+    "jg_num": 467,
+    "batch": 47,
+    "dhatu": "धावु",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतिशुद्ध्योः",
+    "artha_en": "to run, move; to wash, purify",
+    "lat_3sg": "धावति / धावते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0468",
+    "jg_num": 468,
+    "batch": 47,
+    "dhatu": "अञ्चु",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतौ",
+    "artha_en": "to go, move",
+    "lat_3sg": "अञ्चति / अञ्चते",
+    "panini_note": "Pāṇinian DP primarily lists अञ्चु as 1P; Jīva Gosvāmī also lists 1U",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0469",
+    "jg_num": 469,
+    "batch": 47,
+    "dhatu": "अस",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतिदीप्त्यादानेषु",
+    "artha_en": "to go; to shine; to take",
+    "lat_3sg": "असति / असते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0470",
+    "jg_num": 470,
+    "batch": 47,
+    "dhatu": "टुयाचृ",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "याच्ञायाम्",
+    "artha_en": "to beg, ask for",
+    "lat_3sg": "याचति / याचते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0471",
+    "jg_num": 471,
+    "batch": 48,
+    "dhatu": "प्रोथृ",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "पर्याप्तौ",
+    "artha_en": "to be full, competent, equal to",
+    "lat_3sg": "प्रोथति / प्रोथते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0472",
+    "jg_num": 472,
+    "batch": 48,
+    "dhatu": "मेधृ",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "मेधाहिंसनयोः",
+    "artha_en": "to understand; to hurt; to meet",
+    "lat_3sg": "मेधति / मेधते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0473",
+    "jg_num": 473,
+    "batch": 48,
+    "dhatu": "णेदृ (णिदृ)",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "कुत्सासन्निकर्षयोः",
+    "artha_en": "to criticize; to approach",
+    "lat_3sg": "नेदति / नेदते",
+    "panini_note": "Pāṇinian DP lists णेदृ; Jīva Gosvāmī lists both निदृ and नेदृ",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0474",
+    "jg_num": 474,
+    "batch": 48,
+    "dhatu": "णेदृ",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "कुत्सासन्निकर्षयोः",
+    "artha_en": "to criticize; to approach",
+    "lat_3sg": "नेदति / नेदते",
+    "panini_note": "Pāṇinian ṇopadeśa: णेदृ",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0475",
+    "jg_num": 475,
+    "batch": 48,
+    "dhatu": "बुधिर्",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "बोधने",
+    "artha_en": "to understand, awaken",
+    "lat_3sg": "बोधति / बोधते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0476",
+    "jg_num": 476,
+    "batch": 48,
+    "dhatu": "खनु",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "अवदारणे",
+    "artha_en": "to dig, excavate",
+    "lat_3sg": "खनति / खनते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0477",
+    "jg_num": 477,
+    "batch": 48,
+    "dhatu": "चायृ",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "पूजानिशामनयोः",
+    "artha_en": "to worship; to perceive, observe",
+    "lat_3sg": "चायति / चायते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0478",
+    "jg_num": 478,
+    "batch": 48,
+    "dhatu": "स्पश",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "बाधनस्पर्शनयोः",
+    "artha_en": "to obstruct; to touch, perceive",
+    "lat_3sg": "स्पशति / स्पशते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0479",
+    "jg_num": 479,
+    "batch": 48,
+    "dhatu": "दाशृ",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "दाने",
+    "artha_en": "to give",
+    "lat_3sg": "दाशति / दाशते",
+    "panini_note": "Pāṇinian DP: दाशृ (long ā)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0480",
+    "jg_num": 480,
+    "batch": 48,
+    "dhatu": "दासृ",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "दाने",
+    "artha_en": "to give",
+    "lat_3sg": "दासति / दासते",
+    "panini_note": "Pāṇinian DP: दासृ (long ā)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0481",
+    "jg_num": 481,
+    "batch": 49,
+    "dhatu": "भ्रेषृ",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "गतौ (चलने)",
+    "artha_en": "to go, move, totter",
+    "lat_3sg": "भ्रेषति / भ्रेषते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0482",
+    "jg_num": 482,
+    "batch": 49,
+    "dhatu": "लष",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "कान्तौ",
+    "artha_en": "to desire, long for",
+    "lat_3sg": "लषति / लषते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0483",
+    "jg_num": 483,
+    "batch": 49,
+    "dhatu": "भक्ष",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "भक्षणे",
+    "artha_en": "to eat",
+    "lat_3sg": "भक्षति / भक्षते",
+    "panini_note": "Pāṇinian DP primarily lists भक्ष in Curādi 10P; Bhvādi 1U also attested",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0484",
+    "jg_num": 484,
+    "batch": 49,
+    "dhatu": "गुहू",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "veṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "संवरणे",
+    "artha_en": "to cover, hide, conceal",
+    "lat_3sg": "गूहति / गूहते",
+    "panini_note": "Lengthens उ to ऊ in śit (6.4.89)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0485",
+    "jg_num": 485,
+    "batch": 49,
+    "dhatu": "हृञ्",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "हरणे",
+    "artha_en": "to take, carry, remove, steal",
+    "lat_3sg": "हरति / हरते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0486",
+    "jg_num": 486,
+    "batch": 49,
+    "dhatu": "भृञ्",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "भरणे",
+    "artha_en": "to bear, hold, support, nourish",
+    "lat_3sg": "भरति / भरते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0487",
+    "jg_num": 487,
+    "batch": 49,
+    "dhatu": "धृञ्",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "धारणे",
+    "artha_en": "to hold, support, bear",
+    "lat_3sg": "धरति / धरते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0488",
+    "jg_num": 488,
+    "batch": 49,
+    "dhatu": "णीञ्",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "प्रापणे",
+    "artha_en": "to lead, guide, carry",
+    "lat_3sg": "नयति / नयते",
+    "panini_note": "Pāṇinian ṇopadeśa: णीञ्",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0489",
+    "jg_num": 489,
+    "batch": 49,
+    "dhatu": "दान",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "अवखण्डने (आर्जवे च)",
+    "artha_en": "to cut off; to straighten",
+    "lat_3sg": "दीदांसति / दीदांसते",
+    "panini_note": "Takes सन् (Pāṇini 3.1.6)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0490",
+    "jg_num": 490,
+    "batch": 49,
+    "dhatu": "शान",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "तेजने",
+    "artha_en": "to sharpen",
+    "lat_3sg": "शीशांसति / शीशांसते",
+    "panini_note": "Takes सन् (Pāṇini 3.1.6)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0491",
+    "jg_num": 491,
+    "batch": 50,
+    "dhatu": "डुपचष्",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "पाके",
+    "artha_en": "to cook, ripen",
+    "lat_3sg": "पचति / पचते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0492",
+    "jg_num": 492,
+    "batch": 50,
+    "dhatu": "भज",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "सेवायाम्",
+    "artha_en": "to serve, worship, resort to, share",
+    "lat_3sg": "भजति / भजते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0493",
+    "jg_num": 493,
+    "batch": 50,
+    "dhatu": "श्रिञ्",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "सेवायाम्",
+    "artha_en": "to serve, resort to, depend on",
+    "lat_3sg": "श्रयति / श्रयते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0494",
+    "jg_num": 494,
+    "batch": 50,
+    "dhatu": "रञ्ज",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "ghaṭādi",
+    "artha_sa": "रागे",
+    "artha_en": "to be colored, delighted, attached",
+    "lat_3sg": "रजति / रजते",
+    "panini_note": "Drops nasal in śap (6.4.26)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0495",
+    "jg_num": 495,
+    "batch": 50,
+    "dhatu": "शप",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "आक्रोशे",
+    "artha_en": "to swear, curse, revile",
+    "lat_3sg": "शपति / शपते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0496",
+    "jg_num": 496,
+    "batch": 50,
+    "dhatu": "त्विष",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "दीप्तौ",
+    "artha_en": "to shine, glitter",
+    "lat_3sg": "त्वेषति / त्वेषते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0497",
+    "jg_num": 497,
+    "batch": 50,
+    "dhatu": "यज",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "yajādi",
+    "artha_sa": "देवपूजासङ्गतिकरणदानेषु",
+    "artha_en": "to worship, sacrifice; to unite; to give",
+    "lat_3sg": "यजति / यजते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0498",
+    "jg_num": 498,
+    "batch": 50,
+    "dhatu": "डुवप",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "yajādi",
+    "artha_sa": "बीजसंताने छेदनेऽपि",
+    "artha_en": "to sow, weave, shear",
+    "lat_3sg": "वपति / वपते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0499",
+    "jg_num": 499,
+    "batch": 50,
+    "dhatu": "वह",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "yajādi",
+    "artha_sa": "प्रापणे",
+    "artha_en": "to bear, carry, flow, lead",
+    "lat_3sg": "वहति / वहते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0500",
+    "jg_num": 500,
+    "batch": 50,
+    "dhatu": "वेञ्",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "yajādi",
+    "artha_sa": "तन्तुसंताने",
+    "artha_en": "to weave, sew, compose",
+    "lat_3sg": "वयति / वयते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0501",
+    "jg_num": 501,
+    "batch": 51,
+    "dhatu": "व्येञ्",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "yajādi",
+    "artha_sa": "संवरणे",
+    "artha_en": "to cover, wrap, veil",
+    "lat_3sg": "व्ययति / व्ययते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0502",
+    "jg_num": 502,
+    "batch": 51,
+    "dhatu": "ह्वेञ्",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "yajādi",
+    "artha_sa": "स्पर्धायां शब्दे च",
+    "artha_en": "to call, invoke, challenge",
+    "lat_3sg": "ह्वयति / ह्वयते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0503",
+    "jg_num": 503,
+    "batch": 51,
+    "dhatu": "वस",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "ak",
+    "subgroup": "yajādi",
+    "artha_sa": "निवासे",
+    "artha_en": "to dwell, live, abide",
+    "lat_3sg": "वसति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0504",
+    "jg_num": 504,
+    "batch": 51,
+    "dhatu": "वद",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "yajādi",
+    "artha_sa": "व्यक्तायां वाचि",
+    "artha_en": "to speak, say, tell",
+    "lat_3sg": "वदति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0505",
+    "jg_num": 505,
+    "batch": 51,
+    "dhatu": "टुओश्वि",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "yajādi",
+    "artha_sa": "गतिवृद्ध्योः",
+    "artha_en": "to swell, grow; to go",
+    "lat_3sg": "श्वयति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0506",
+    "jg_num": 506,
+    "batch": 51,
+    "dhatu": "अद",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "भक्षणे",
+    "artha_en": "to eat",
+    "lat_3sg": "अत्ति",
+    "panini_note": "",
+    "examples": [
+      {
+        "quote_html": "तयोरन्यः पिप्पलं स्वाद्व<u>त्ति</u> अनश्नन्नन्यो अभिचाकशीति।",
+        "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.1.1 (मुण्डकोपनिषत् ३.१.१)",
+        "translation": "Of the two birds (Jīva and Paramātmā), one eats (atti) the sweet fruit of karma, while the other looks on without eating."
+      },
+      {
+        "quote_html": "अ<u>त्ता</u> चराचरग्रहणात्।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.2.9 (१.२.९)",
+        "translation": "The Eater/Devourer (attā) spoken of in the Kaṭha Upaniṣad is the Supreme Brahman, because both moving and unmoving beings are taken as His food."
+      },
+      {
+        "quote_html": "अ<u>न्ना</u>द्भवन्ति भूतानि पर्जन्याद<u>न्न</u>सम्भवः।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 3.14 (श्रीमद्भगवद्गीता ३.१४)",
+        "translation": "All living beings subsist on food (annāt — that which is eaten), and food is produced from rain."
+      },
+      {
+        "quote_html": "य एक ईशो जगदात्मलीलया सृजत्यवत्य<u>त्ति</u> न तत्र सज्जते।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.10.24 (श्रीमद्भागवतम् १.१०.२४)",
+        "translation": "The one Supreme Lord who by His own pastime creates, maintains, and withdraws/devours (atti) the universe, yet is never attached to it."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अन्नम्",
+        "meaning": "food / grain (that which is eaten)"
+      },
+      {
+        "word": "अत्ता",
+        "meaning": "eater / cosmic absorber (Brahman)"
+      },
+      {
+        "word": "अदितिः",
+        "meaning": "Mother of the Devas / the boundless"
+      },
+      {
+        "word": "अन्नादः",
+        "meaning": "consumer of food"
+      }
+    ]
+  },
+  {
+    "id": "jg_0507",
+    "jg_num": 507,
+    "batch": 51,
+    "dhatu": "प्सा",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "भक्षणे",
+    "artha_en": "to eat, devour",
+    "lat_3sg": "प्साति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0508",
+    "jg_num": 508,
+    "batch": 51,
+    "dhatu": "वश",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "कान्तौ",
+    "artha_en": "to desire, wish",
+    "lat_3sg": "वष्टि",
+    "panini_note": "Samprasāraṇa in weak forms (उश्मः, उशन्ति)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0509",
+    "jg_num": 509,
+    "batch": 51,
+    "dhatu": "हन",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "हिंसागत्योः",
+    "artha_en": "to strike, kill; to go",
+    "lat_3sg": "हन्ति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0510",
+    "jg_num": 510,
+    "batch": 51,
+    "dhatu": "यु",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "मिश्रणेऽमिश्रणे च",
+    "artha_en": "to mix, join; to separate",
+    "lat_3sg": "यौति",
+    "panini_note": "Vṛddhi in strong P forms (7.3.89)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0511",
+    "jg_num": 511,
+    "batch": 52,
+    "dhatu": "णु",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "स्तुतौ",
+    "artha_en": "to praise, laud",
+    "lat_3sg": "नौति",
+    "panini_note": "Pāṇinian ṇopadeśa: णु; vṛddhi in strong P (7.3.89)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0512",
+    "jg_num": 512,
+    "batch": 52,
+    "dhatu": "क्ष्णु",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "तेजने",
+    "artha_en": "to sharpen, whet",
+    "lat_3sg": "क्ष्णौति",
+    "panini_note": "Vṛddhi in strong P (7.3.89)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0513",
+    "jg_num": 513,
+    "batch": 52,
+    "dhatu": "ष्णु",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "प्रस्रवणे",
+    "artha_en": "to drip, trickle, flow",
+    "lat_3sg": "स्नौति",
+    "panini_note": "Pāṇinian ṣopadeśa: ष्णु; vṛddhi in strong P (7.3.89)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0514",
+    "jg_num": 514,
+    "batch": 52,
+    "dhatu": "टुक्षु",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "शब्दे",
+    "artha_en": "to sneeze, cough, sound",
+    "lat_3sg": "क्षौति",
+    "panini_note": "Vṛddhi in strong P (7.3.89)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0515",
+    "jg_num": 515,
+    "batch": 52,
+    "dhatu": "रु",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "शब्दे",
+    "artha_en": "to cry, roar, sound",
+    "lat_3sg": "रौति / रवीति",
+    "panini_note": "Optional ईट् (7.3.95)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0516",
+    "jg_num": 516,
+    "batch": 52,
+    "dhatu": "कु",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "शब्दे",
+    "artha_en": "to sound, hum",
+    "lat_3sg": "कौति",
+    "panini_note": "Pāṇinian: seṭ (Jīva Gosvāmī table: aniṭ)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0517",
+    "jg_num": 517,
+    "batch": 52,
+    "dhatu": "षु",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "प्रसवैश्वर्ययोः",
+    "artha_en": "to permit, impel; to rule",
+    "lat_3sg": "सौति",
+    "panini_note": "Pāṇinian ṣopadeśa: षु; vṛddhi in strong P (7.3.89)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0518",
+    "jg_num": 518,
+    "batch": 52,
+    "dhatu": "इक्",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "स्मरणे (अधिपूर्वकः)",
+    "artha_en": "to remember, think of (with adhi-)",
+    "lat_3sg": "अध्येति",
+    "panini_note": "Always with अधि-उपसर्ग",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0519",
+    "jg_num": 519,
+    "batch": 52,
+    "dhatu": "इण्",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतौ",
+    "artha_en": "to go, move, attain",
+    "lat_3sg": "एति",
+    "panini_note": "",
+    "examples": [
+      {
+        "quote_html": "सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः। येनाक्रमन्त्यृषयो ह्याप्तकामा यत्र तत्सत्यस्य परमं निधानम्... उप<u>ैति</u>।",
+        "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.1.3 & 3.1.6 (मुण्डकोपनिषत् ३.१.३ / ३.१.६)",
+        "translation": "In Muṇḍaka 3.1.3, the wise seer attains (upaiti — upa + eti) supreme likeness with the Lord."
+      },
+      {
+        "quote_html": "जन्म कर्म च मे दिव्यमेवं यो वेत्ति तत्त्वतः। त्यक्त्वा देहं पुनर्जन्म न<u>ैति</u> मामेति सोऽर्जुन॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.9 (श्रीमद्भगवद्गीता ४.९)",
+        "translation": "One who truly knows My divine birth and deeds does not go (na eti) to rebirth upon leaving the body, but comes (eti) to Me, O Arjuna."
+      },
+      {
+        "quote_html": "न च पुनरावर्तते... परं पदम<u>ेति</u>।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.4.22 (Context) (४.४.२२ (प्रसङ्गः))",
+        "translation": "Eti and upaiti are standard Vedāntic verbs for the liberated soul attaining Brahman."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "इतिहासः",
+        "meaning": "sacred history (Rāmāyaṇa & Mahābhārata)"
+      },
+      {
+        "word": "उदयः / अस्तमयः",
+        "meaning": "rising / setting (from ud/asta + i)"
+      },
+      {
+        "word": "प्रत्ययः",
+        "meaning": "grammatical suffix / conviction (prati + i)"
+      },
+      {
+        "word": "अन्वयः",
+        "meaning": "logical connection / syntax / lineage (anu + i)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0520",
+    "jg_num": 520,
+    "batch": 52,
+    "dhatu": "वी",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतिव्याप्तिप्रजनकान्त्यसनखादनेषु",
+    "artha_en": "to go, pervade, conceive, shine, cast, eat",
+    "lat_3sg": "वेति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0521",
+    "jg_num": 521,
+    "batch": 53,
+    "dhatu": "भा",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "दीप्तौ",
+    "artha_en": "to shine, appear, seem",
+    "lat_3sg": "भाति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0522",
+    "jg_num": 522,
+    "batch": 53,
+    "dhatu": "या",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "प्रापणे",
+    "artha_en": "to go, move, attain",
+    "lat_3sg": "याति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0523",
+    "jg_num": 523,
+    "batch": 53,
+    "dhatu": "वा",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतिगन्धनयोः",
+    "artha_en": "to blow; to go; to hurt, expose faults",
+    "lat_3sg": "वाति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0524",
+    "jg_num": 524,
+    "batch": 53,
+    "dhatu": "ष्णा",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "ak",
+    "subgroup": "ghaṭādi (vā)",
+    "artha_sa": "शौचे",
+    "artha_en": "to bathe, purify",
+    "lat_3sg": "स्नाति",
+    "panini_note": "Pāṇinian ṣopadeśa: ष्णा",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0525",
+    "jg_num": 525,
+    "batch": 53,
+    "dhatu": "श्रा",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "पाके",
+    "artha_en": "to cook, boil",
+    "lat_3sg": "श्राति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0526",
+    "jg_num": 526,
+    "batch": 53,
+    "dhatu": "द्रा",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "कुत्सायां गतौ",
+    "artha_en": "to flee, run fast; to sleep",
+    "lat_3sg": "द्राति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0527",
+    "jg_num": 527,
+    "batch": 53,
+    "dhatu": "पा",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "रक्षणे",
+    "artha_en": "to protect, guard",
+    "lat_3sg": "पाति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0528",
+    "jg_num": 528,
+    "batch": 53,
+    "dhatu": "रा",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "दाने",
+    "artha_en": "to give, bestow",
+    "lat_3sg": "राति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0529",
+    "jg_num": 529,
+    "batch": 53,
+    "dhatu": "ला",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "आदाने (दाने)",
+    "artha_en": "to take, receive; to give",
+    "lat_3sg": "लाति",
+    "panini_note": "Pāṇinian DP: आदाने (Jīva Gosvāmī: दाने)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0530",
+    "jg_num": 530,
+    "batch": 53,
+    "dhatu": "दाप्",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "लवने",
+    "artha_en": "to cut, mow, reap",
+    "lat_3sg": "दाति",
+    "panini_note": "Pāṇinian: aniṭ (Jīva Gosvāmī table: seṭ)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0531",
+    "jg_num": 531,
+    "batch": 54,
+    "dhatu": "ख्या",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "प्रकथने",
+    "artha_en": "to declare, tell, be renowned",
+    "lat_3sg": "ख्याति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0532",
+    "jg_num": 532,
+    "batch": 54,
+    "dhatu": "प्रा",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "पूरणे",
+    "artha_en": "to fill",
+    "lat_3sg": "प्राति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0533",
+    "jg_num": 533,
+    "batch": 54,
+    "dhatu": "मा",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "माने",
+    "artha_en": "to measure",
+    "lat_3sg": "माति",
+    "panini_note": "Pāṇinian: sakarmaka (Jīva Gosvāmī table: ak)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0534",
+    "jg_num": 534,
+    "batch": 54,
+    "dhatu": "विद",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "ज्ञाने",
+    "artha_en": "to know",
+    "lat_3sg": "वेत्ति / वेद",
+    "panini_note": "Optional Liṭ endings in Laṭ (3.4.83)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0535",
+    "jg_num": 535,
+    "batch": 54,
+    "dhatu": "अस",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "भुवि (सत्तायाम्)",
+    "artha_en": "to be, exist",
+    "lat_3sg": "अस्ति",
+    "panini_note": "",
+    "examples": [
+      {
+        "quote_html": "अ<u>स्ती</u>त्येवोपलब्धव्यस्तत्त्वभावेन चोभयोः।",
+        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 2.3.13 (कठोपनिषत् २.३.१३)",
+        "translation": "He is to be apprehended simply as 'He exists' (asti), and in His true essential nature."
+      },
+      {
+        "quote_html": "स<u>त्त्वा</u>च्चावरस्य।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 2.1.16 (२.१.१६)",
+        "translation": "And because of the pre-existence (sattvāt — from as) of the effect (the universe) within its cause (Brahman)."
+      },
+      {
+        "quote_html": "मत्तः परतरं नान्यत्किञ्चिद<u>स्ति</u> धनञ्जय।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 7.7 (श्रीमद्भगवद्गीता ७.७)",
+        "translation": "O Dhanañjaya, there exists (asti) nothing whatsoever higher than Me."
+      },
+      {
+        "quote_html": "अहमेवा<u>स</u>मेवाग्रे नान्यद्यत्सदसत्परम्।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 2.9.33 (श्रीमद्भागवतम् २.९.३३)",
+        "translation": "Before creation, I alone existed (āsam); there was nothing else—neither gross (sat) nor subtle (asat)—other than Me."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सत्",
+        "meaning": "eternal existence / Ultimate Reality"
+      },
+      {
+        "word": "सत्यम्",
+        "meaning": "truth / Supreme Brahman"
+      },
+      {
+        "word": "सत्त्वम्",
+        "meaning": "goodness / purity / essence"
+      },
+      {
+        "word": "अस्तित्वम्",
+        "meaning": "existence / being"
+      }
+    ]
+  },
+  {
+    "id": "jg_0536",
+    "jg_num": 536,
+    "batch": 54,
+    "dhatu": "मृजूष्",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "veṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "शुद्धौ",
+    "artha_en": "to wipe, clean, purify",
+    "lat_3sg": "मार्ष्टि",
+    "panini_note": "Vṛddhi instead of guṇa (7.2.114)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0537",
+    "jg_num": 537,
+    "batch": 54,
+    "dhatu": "वच",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "परिभाषणे",
+    "artha_en": "to speak, say, tell",
+    "lat_3sg": "वक्ति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0538",
+    "jg_num": 538,
+    "batch": 54,
+    "dhatu": "रुदिर्",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "rudādi",
+    "artha_sa": "अश्रुविमोचने",
+    "artha_en": "to weep, cry",
+    "lat_3sg": "रोदिति",
+    "panini_note": "Takes इट् before consonant-initial sārvadhātuka (7.2.76)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0539",
+    "jg_num": 539,
+    "batch": 54,
+    "dhatu": "ञिष्वप",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "ak",
+    "subgroup": "rudādi",
+    "artha_sa": "शये",
+    "artha_en": "to sleep, lie down",
+    "lat_3sg": "स्वपिति",
+    "panini_note": "Pāṇinian ṣopadeśa: ञिष्वप; takes इट् (7.2.76)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0540",
+    "jg_num": 540,
+    "batch": 54,
+    "dhatu": "श्वस",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "rudādi",
+    "artha_sa": "प्राणने",
+    "artha_en": "to breathe, sigh",
+    "lat_3sg": "श्वसिति",
+    "panini_note": "Takes इट् (7.2.76)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0541",
+    "jg_num": 541,
+    "batch": 55,
+    "dhatu": "अन",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "rudādi",
+    "artha_sa": "प्राणने",
+    "artha_en": "to breathe, live",
+    "lat_3sg": "अनिति",
+    "panini_note": "Takes इट् (7.2.76)",
+    "examples": [
+      {
+        "quote_html": "को ह्येवान्यात् कः प्रा<u>ण्या</u>त् यदेष आकाश आनन्दो न स्यात्।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.7.1 (तैत्तिरीयोपनिषत् २.७.१)",
+        "translation": "Who indeed could breathe (prāṇyāt — from pra + an) or live, if this blissful Supreme Reality did not exist in the space of the heart?"
+      },
+      {
+        "quote_html": "अत एव प्रा<u>ण</u>ः।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.1.23 (१.१.२३)",
+        "translation": "For the very same reason, the term Prāṇa (vital breath/life-force, from pra + an) refers to the Supreme Brahman."
+      },
+      {
+        "quote_html": "प्रा<u>ण</u>दः प्रा<u>ण</u>ः प्रा<u>ण</u>भृत्प्रा<u>ण</u>जीवनः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Lord Viṣṇu is praised as Prāṇadaḥ (giver of life-breath), Prāṇaḥ (the vital force itself), and Prāṇajīvanaḥ (the sustainer of all breathing beings)."
+      },
+      {
+        "quote_html": "मद्गतप्रा<u>णा</u> बोधयन्तः परस्परम्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.9 (श्रीमद्भगवद्गीता १०.९)",
+        "translation": "With their very lives/vital breaths (prāṇāḥ) dedicated to Me, devotees enlighten one another."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्राणः",
+        "meaning": "vital breath / life-force / Name of Viṣṇu"
+      },
+      {
+        "word": "अपानः",
+        "meaning": "downward-moving vital air"
+      },
+      {
+        "word": "अनिलः",
+        "meaning": "wind / Vāyu (that which breathes/moves)"
+      },
+      {
+        "word": "प्राणी",
+        "meaning": "living, breathing creature"
+      },
+      {
+        "word": "प्राणायामः",
+        "meaning": "regulation of the vital breath"
+      }
+    ]
+  },
+  {
+    "id": "jg_0542",
+    "jg_num": 542,
+    "batch": 55,
+    "dhatu": "जक्ष",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "rudādi, jakṣādi",
+    "artha_sa": "भक्षहसनयोः",
+    "artha_en": "to eat; to laugh",
+    "lat_3sg": "जक्षिति",
+    "panini_note": "Abhyasta-saṁjñā (6.1.6); takes इट् (7.2.76)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0543",
+    "jg_num": 543,
+    "batch": 55,
+    "dhatu": "जागृ",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "jakṣādi",
+    "artha_sa": "निद्राक्षये",
+    "artha_en": "to be awake, watch",
+    "lat_3sg": "जागर्ति",
+    "panini_note": "Abhyasta-saṁjñā (6.1.6)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0544",
+    "jg_num": 544,
+    "batch": 55,
+    "dhatu": "दरिद्रा",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "jakṣādi",
+    "artha_sa": "दुर्गतौ",
+    "artha_en": "to be poor, needy",
+    "lat_3sg": "दरिद्राति",
+    "panini_note": "Abhyasta-saṁjñā (6.1.6)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0545",
+    "jg_num": 545,
+    "batch": 55,
+    "dhatu": "चकासृ",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "jakṣādi",
+    "artha_sa": "दीप्तौ",
+    "artha_en": "to shine, gleam",
+    "lat_3sg": "चकास्ति",
+    "panini_note": "Abhyasta-saṁjñā (6.1.6)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0546",
+    "jg_num": 546,
+    "batch": 55,
+    "dhatu": "शासु",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "jakṣādi",
+    "artha_sa": "अनुशिष्टौ",
+    "artha_en": "to instruct, rule, chastise",
+    "lat_3sg": "शास्ति",
+    "panini_note": "Abhyasta-saṁjñā (6.1.6)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0547",
+    "jg_num": 547,
+    "batch": 55,
+    "dhatu": "चक्षिङ्",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "व्यक्तायां वाचि",
+    "artha_en": "to speak, tell, see",
+    "lat_3sg": "चष्टे",
+    "panini_note": "Replaced by ख्याञ् in ārdhadhātuka (2.4.54); Jīva Gosvāmī table: seṭ",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0548",
+    "jg_num": 548,
+    "batch": 55,
+    "dhatu": "ईर",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतौ कम्पने च",
+    "artha_en": "to go, move; to shake, rise",
+    "lat_3sg": "ईर्ते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0549",
+    "jg_num": 549,
+    "batch": 55,
+    "dhatu": "ईड",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "स्तुतौ",
+    "artha_en": "to praise, adore",
+    "lat_3sg": "ईट्टे",
+    "panini_note": "",
+    "examples": [
+      {
+        "quote_html": "अग्निम<u>ीळे</u> पुरोहितं यज्ञस्य देवमृत्विजम्।",
+        "source": "Śruti (श्रुतिः) · Ṛgveda 1.1.1 (ऋग्वेदः १.१.१)",
+        "translation": "I praise/adore (īḷe — Vedic form of īḍe, 1st sg. of īḍ) Agni, the foremost priest and divine minister of the sacrifice."
+      },
+      {
+        "quote_html": "तस्मात्प्रणम्य प्रणिधाय कायं प्रसादये त्वामह<u>मीश</u>म<u>ीड्य</u>म्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.44 (श्रीमद्भगवद्गीता ११.४४)",
+        "translation": "Therefore, bowing down and prostrating my body, I seek Your grace, O adorable/praiseworthy (īḍyam) Lord!"
+      },
+      {
+        "quote_html": "नमो भगवते तुभ्यं वासुदेवाय धीमहि... <u>ईड्य</u>म्।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 8.3.26 (श्रीमद्भागवतम् ८.३.२६)",
+        "translation": "In Gajendra's prayer and throughout the Bhāgavatam, the Lord is extolled as īḍya — supremely worthy of praise."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ईड्यः",
+        "meaning": "praiseworthy / adorable (Gītā 11.44)"
+      },
+      {
+        "word": "ईडनम्",
+        "meaning": "praising / glorification"
+      },
+      {
+        "word": "ईडितः",
+        "meaning": "praised / glorified"
+      }
+    ]
+  },
+  {
+    "id": "jg_0550",
+    "jg_num": 550,
+    "batch": 55,
+    "dhatu": "ईश",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "ऐश्वर्ये",
+    "artha_en": "to rule, govern, be master of",
+    "lat_3sg": "ईष्टे",
+    "panini_note": "Pāṇinian: akarmaka (governs genitive)",
+    "examples": [
+      {
+        "quote_html": "<u>ईशा</u>वास्यमिदं सर्वं यत्किञ्च जगत्यां जगत्।",
+        "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 1 (ईशावास्योपनिषत् १)",
+        "translation": "All this—whatever moves in this moving universe—is pervaded and indwelt by the Supreme Ruler (Īśā)."
+      },
+      {
+        "quote_html": "<u>ईश्व</u>रः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.61 (श्रीमद्भगवद्गीता १८.६१)",
+        "translation": "O Arjuna, the Supreme Lord (Īśvaraḥ) dwells in the heart-region of all living beings."
+      },
+      {
+        "quote_html": "<u>ईशा</u>नः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Lord Viṣṇu is praised as Īśānaḥ — the Sovereign Controller of all worlds and beings."
+      },
+      {
+        "quote_html": "य एक <u>ईशो</u> जगदात्मलीलया सृजत्यवत्यत्ति न तत्र सज्जते।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.10.24 (श्रीमद्भागवतम् १.१०.२४)",
+        "translation": "The one Supreme Sovereign (Īśaḥ) who by His own pastime creates, maintains, and withdraws the universe."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ईशः / ईश्वरः",
+        "meaning": "the Supreme Lord / Controller"
+      },
+      {
+        "word": "ऐश्वर्यम्",
+        "meaning": "sovereignty / divine opulence / majesty"
+      },
+      {
+        "word": "ईशानः",
+        "meaning": "Ruler / Controller / Northeast direction"
+      },
+      {
+        "word": "परमेश्वरः",
+        "meaning": "the Supreme Sovereign Lord"
+      }
+    ]
+  },
+  {
+    "id": "jg_0551",
+    "jg_num": 551,
+    "batch": 56,
+    "dhatu": "आस",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "उपवेशने",
+    "artha_en": "to sit, remain, abide",
+    "lat_3sg": "आस्ते",
+    "panini_note": "Pāṇinian DP: उपवेशने (Jīva Gosvāmī adds विद्यमानतायाम्)",
+    "examples": [
+      {
+        "quote_html": "<u>आसी</u>नो दूरं व्रजति शयानो याति सर्वतः।",
+        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.2.21 (कठोपनिषत् १.२.२१)",
+        "translation": "Though sitting still (āsīnaḥ), He travels far; though reclining, He goes everywhere."
+      },
+      {
+        "quote_html": "<u>आसी</u>नः सम्भवात्।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.1.7 (४.१.७)",
+        "translation": "One should practice meditation while seated (āsīnaḥ), because deep concentration is possible in that posture."
+      },
+      {
+        "quote_html": "तत्रैकाग्रं मनः कृत्वा... युञ्ज्याद्योगमात्मविशुद्धये... शुचौ देशे प्रतिष्ठाप्य स्थिरम<u>ास</u>नमात्मनः।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.11–12 (श्रीमद्भगवद्गीता ६.११–१२)",
+        "translation": "Establishing a firm seat (āsanam) in a clean place, one should practice yoga for self-purification."
+      },
+      {
+        "quote_html": "ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः। अनन्येनैव योगेन मां ध्यायन्त उप<u>ास</u>ते॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.6 (श्रीमद्भगवद्गीता १२.६)",
+        "translation": "Those who, renouncing all actions in Me and intent on Me, worship/meditate upon (upāsate — upa + ās) Me with exclusive devotion."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "आसनम्",
+        "meaning": "seat / yogic posture"
+      },
+      {
+        "word": "उपासना",
+        "meaning": "meditation / devotional worship (sitting near the Lord)"
+      },
+      {
+        "word": "उपासकः",
+        "meaning": "worshipper / meditator"
+      },
+      {
+        "word": "आसीनः",
+        "meaning": "seated / abiding"
+      }
+    ]
+  },
+  {
+    "id": "jg_0552",
+    "jg_num": 552,
+    "batch": 56,
+    "dhatu": "आङ्+शासु",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "इच्छायाम्",
+    "artha_en": "to wish, bless, hope for",
+    "lat_3sg": "आशास्ते",
+    "panini_note": "Ātmanepada with आङ्-उपसर्ग",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0553",
+    "jg_num": 553,
+    "batch": 56,
+    "dhatu": "वस",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "आच्छादने",
+    "artha_en": "to wear, dress, cover",
+    "lat_3sg": "वस्ते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0554",
+    "jg_num": 554,
+    "batch": 56,
+    "dhatu": "कसि",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतिशासनयोः",
+    "artha_en": "to go, move; to destroy",
+    "lat_3sg": "कंस्ते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0555",
+    "jg_num": 555,
+    "batch": 56,
+    "dhatu": "णिसि",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "चुम्बने",
+    "artha_en": "to kiss",
+    "lat_3sg": "निंस्ते",
+    "panini_note": "Pāṇinian ṇopadeśa: णिसि",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0556",
+    "jg_num": 556,
+    "batch": 56,
+    "dhatu": "णिजि",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "शुद्धौ",
+    "artha_en": "to wash, purify",
+    "lat_3sg": "निङ्क्ते",
+    "panini_note": "Pāṇinian ṇopadeśa: णिजि",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0557",
+    "jg_num": 557,
+    "batch": 56,
+    "dhatu": "शिजि",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "अव्यक्ते शब्दे (भूषणध्वनौ)",
+    "artha_en": "to tinkle, jingle",
+    "lat_3sg": "शिङ्क्ते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0558",
+    "jg_num": 558,
+    "batch": 56,
+    "dhatu": "वृजी",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "वर्जने",
+    "artha_en": "to avoid, exclude, abandon",
+    "lat_3sg": "वृक्ते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0559",
+    "jg_num": 559,
+    "batch": 56,
+    "dhatu": "पृची",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "सम्पर्के",
+    "artha_en": "to join, come into contact",
+    "lat_3sg": "पृक्ते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0560",
+    "jg_num": 560,
+    "batch": 56,
+    "dhatu": "षूङ्",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "veṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "प्राणिगर्भविमोचने",
+    "artha_en": "to give birth, produce",
+    "lat_3sg": "सूते",
+    "panini_note": "Pāṇinian ṣopadeśa: षूङ्; veṭ by 7.2.44",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0561",
+    "jg_num": 561,
+    "batch": 57,
+    "dhatu": "शीङ्",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "स्वप्ने",
+    "artha_en": "to lie down, sleep, rest",
+    "lat_3sg": "शेते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0562",
+    "jg_num": 562,
+    "batch": 57,
+    "dhatu": "इङ्",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "अध्ययने (अधिपूर्वकः)",
+    "artha_en": "to study, recite",
+    "lat_3sg": "अधीते",
+    "panini_note": "Always with अधि-उपसर्ग",
+    "examples": [
+      {
+        "quote_html": "स्वाध्यायान्मा प्रमदः... वेदम<u>धी</u>त्य।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 1.11.1 (तैत्तिरीयोपनिषत् १.११.१)",
+        "translation": "Having studied (adhītya — adhi + iṅ) the Veda, the teacher instructs the disciple: do not neglect daily scriptural study (svādhyāya)."
+      },
+      {
+        "quote_html": "अ<u>ध्ये</u>ष्यते च य इमं धर्म्यं संवादमावयोः। ज्ञानयज्ञेन तेनाहमिष्टः स्यामिति मे मतिः॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.70 (श्रीमद्भगवद्गीता १८.७०)",
+        "translation": "Whoever shall study (adhyeṣyate — future of adhi + iṅ) this sacred dialogue of ours, by him I shall be worshipped through the sacrifice of knowledge."
+      },
+      {
+        "quote_html": "वेदम<u>धी</u>ते / अ<u>ध्य</u>यनम्।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.11.14 (श्रीमद्भागवतम् ७.११.१४)",
+        "translation": "Adhyayanam (studying the Vedas) and adhyāpanam (teaching) are primary dharmas of a scholar."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अध्ययनम्",
+        "meaning": "study / Vedic recitation"
+      },
+      {
+        "word": "अध्यायः",
+        "meaning": "chapter / section of a scripture"
+      },
+      {
+        "word": "स्वाध्यायः",
+        "meaning": "self-study of sacred scriptures"
+      },
+      {
+        "word": "अध्यापकः",
+        "meaning": "teacher / preceptor"
+      }
+    ]
+  },
+  {
+    "id": "jg_0563",
+    "jg_num": 563,
+    "batch": 57,
+    "dhatu": "ह्नुङ्",
+    "gana": 2,
+    "pada": "A",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "अपनयने",
+    "artha_en": "to conceal, hide, deny",
+    "lat_3sg": "ह्नुते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0564",
+    "jg_num": 564,
+    "batch": 57,
+    "dhatu": "द्विष",
+    "gana": 2,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "अप्रीतौ",
+    "artha_en": "to hate, be hostile to",
+    "lat_3sg": "द्वेष्टि / द्विष्टे",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0565",
+    "jg_num": 565,
+    "batch": 57,
+    "dhatu": "दुह",
+    "gana": 2,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "प्रपूरणे",
+    "artha_en": "to milk, draw out, yield",
+    "lat_3sg": "दोग्धि / दुग्धे",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0566",
+    "jg_num": 566,
+    "batch": 57,
+    "dhatu": "दिह",
+    "gana": 2,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "उपचये (प्रलेपे)",
+    "artha_en": "to smear, anoint, accumulate",
+    "lat_3sg": "देग्धि / दिग्धे",
+    "panini_note": "Pāṇinian DP: उपचये (Jīva Gosvāmī: प्रलेपे)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0567",
+    "jg_num": 567,
+    "batch": 57,
+    "dhatu": "लिह",
+    "gana": 2,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "आस्वादने",
+    "artha_en": "to lick, taste",
+    "lat_3sg": "लेढि / लीढे",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0568",
+    "jg_num": 568,
+    "batch": 57,
+    "dhatu": "ऊर्णुञ्",
+    "gana": 2,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "आच्छादने",
+    "artha_en": "to cover, surround",
+    "lat_3sg": "ऊर्णौति / ऊर्णोति / ऊर्णुते",
+    "panini_note": "Optional vṛddhi (7.3.90)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0569",
+    "jg_num": 569,
+    "batch": 57,
+    "dhatu": "ष्टुञ्",
+    "gana": 2,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "स्तुतौ",
+    "artha_en": "to praise, extol",
+    "lat_3sg": "स्तौति / स्तवीति / स्तुते",
+    "panini_note": "Pāṇinian ṣopadeśa: ष्टुञ्; optional ईट् (7.3.95)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0570",
+    "jg_num": 570,
+    "batch": 57,
+    "dhatu": "ब्रूञ्",
+    "gana": 2,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "व्यक्तायां वाचि",
+    "artha_en": "to speak, say, declare",
+    "lat_3sg": "ब्रवीति / ब्रूते",
+    "panini_note": "Replaced by वच् in ārdhadhātuka (2.4.53); takes ईट् (7.3.93)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0571",
+    "jg_num": 571,
+    "batch": 58,
+    "dhatu": "हु",
+    "gana": 3,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "दानादनयोः (वह्नौ दाने)",
+    "artha_en": "to offer into fire, sacrifice; to eat",
+    "lat_3sg": "जुहोति",
+    "panini_note": "Pāṇinian Gaṇa 3 (जुहोत्यादि); DP: दानादनयोः",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0572",
+    "jg_num": 572,
+    "batch": 58,
+    "dhatu": "ञिभी",
+    "gana": 3,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "भये",
+    "artha_en": "to fear, be afraid",
+    "lat_3sg": "बिभेति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0573",
+    "jg_num": 573,
+    "batch": 58,
+    "dhatu": "ह्री",
+    "gana": 3,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "लज्जायाम्",
+    "artha_en": "to be shy, ashamed",
+    "lat_3sg": "जिह्रेति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0574",
+    "jg_num": 574,
+    "batch": 58,
+    "dhatu": "पॄ",
+    "gana": 3,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "पालनपूरणयोः",
+    "artha_en": "to nourish, protect; to fill",
+    "lat_3sg": "पिपर्ति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0575",
+    "jg_num": 575,
+    "batch": 58,
+    "dhatu": "पृ",
+    "gana": 3,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "पालनपूरणयोः",
+    "artha_en": "to nourish, protect; to fill",
+    "lat_3sg": "पिपर्ति",
+    "panini_note": "Pāṇinian DP primarily lists पॄ (3P); short पृ is a variant",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0576",
+    "jg_num": 576,
+    "batch": 58,
+    "dhatu": "ओहाक्",
+    "gana": 3,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "त्यागे",
+    "artha_en": "to abandon, forsake",
+    "lat_3sg": "जहाति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0577",
+    "jg_num": 577,
+    "batch": 58,
+    "dhatu": "ऋ",
+    "gana": 3,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतौ",
+    "artha_en": "to go, move",
+    "lat_3sg": "इयर्ति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0578",
+    "jg_num": 578,
+    "batch": 58,
+    "dhatu": "सृ",
+    "gana": 3,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतौ",
+    "artha_en": "to go, move, run, flow",
+    "lat_3sg": "सिसर्ति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0579",
+    "jg_num": 579,
+    "batch": 58,
+    "dhatu": "जन",
+    "gana": 3,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "जनने",
+    "artha_en": "to be born, produce",
+    "lat_3sg": "जजन्ति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0580",
+    "jg_num": 580,
+    "batch": 58,
+    "dhatu": "णिजिर्",
+    "gana": 3,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "शौचपोषणयोः",
+    "artha_en": "to wash, purify; to nourish",
+    "lat_3sg": "नेनेक्ति / नेनिक्ते",
+    "panini_note": "Pāṇinian ṇopadeśa: णिजिर्",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0581",
+    "jg_num": 581,
+    "batch": 59,
+    "dhatu": "विजिर्",
+    "gana": 3,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "पृथग्भावे",
+    "artha_en": "to separate, discriminate",
+    "lat_3sg": "वेवेक्ति / वेविक्ते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0582",
+    "jg_num": 582,
+    "batch": 59,
+    "dhatu": "विषॢ",
+    "gana": 3,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "व्याप्तौ",
+    "artha_en": "to pervade, encompass",
+    "lat_3sg": "वेवेष्टि / वेविष्टे",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0583",
+    "jg_num": 583,
+    "batch": 59,
+    "dhatu": "डुदाञ्",
+    "gana": 3,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "दाने",
+    "artha_en": "to give, bestow",
+    "lat_3sg": "ददाति / दत्ते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0584",
+    "jg_num": 584,
+    "batch": 59,
+    "dhatu": "डुधाञ्",
+    "gana": 3,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "धारणपोषणयोः",
+    "artha_en": "to hold, place, sustain, bestow",
+    "lat_3sg": "दधाति / धत्ते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0585",
+    "jg_num": 585,
+    "batch": 59,
+    "dhatu": "डुभृञ्",
+    "gana": 3,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "धारणपोषणयोः",
+    "artha_en": "to hold, bear, support, nourish",
+    "lat_3sg": "बिभर्ति / बिभृते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0586",
+    "jg_num": 586,
+    "batch": 59,
+    "dhatu": "माङ्",
+    "gana": 3,
+    "pada": "A",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "माने",
+    "artha_en": "to measure",
+    "lat_3sg": "मिमीते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0587",
+    "jg_num": 587,
+    "batch": 59,
+    "dhatu": "ओहाङ्",
+    "gana": 3,
+    "pada": "A",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतौ",
+    "artha_en": "to go, move",
+    "lat_3sg": "जिहीते",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0588",
+    "jg_num": 588,
+    "batch": 59,
+    "dhatu": "दिवु",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "क्रीडाविजिगीषाव्यवहारद्युतिस्तुतिमोदमदस्वप्नकान्तिगतिषु",
+    "artha_en": "to play, gamble, shine, praise, wish, go",
+    "lat_3sg": "दीव्यति",
+    "panini_note": "Lengthens इ to ई (8.2.77)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0589",
+    "jg_num": 589,
+    "batch": 59,
+    "dhatu": "षिवु",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "तन्तुसंताने",
+    "artha_en": "to sew, stitch",
+    "lat_3sg": "सीव्यति",
+    "panini_note": "Pāṇinian ṣopadeśa: षिवु; lengthens इ (8.2.77)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0590",
+    "jg_num": 590,
+    "batch": 59,
+    "dhatu": "स्रिवु",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतिशोषणयोः",
+    "artha_en": "to go; to become dry",
+    "lat_3sg": "स्रीव्यति",
+    "panini_note": "Lengthens इ (8.2.77)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0591",
+    "jg_num": 591,
+    "batch": 60,
+    "dhatu": "ष्ठिवु",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "निरसने",
+    "artha_en": "to spit",
+    "lat_3sg": "ष्ठीव्यति",
+    "panini_note": "Pāṇinian ṣopadeśa: ष्ठिवु; lengthens इ (8.2.77)",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0592",
+    "jg_num": 592,
+    "batch": 60,
+    "dhatu": "नृती",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "गात्रविक्षेपे",
+    "artha_en": "to dance",
+    "lat_3sg": "नृत्यति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0593",
+    "jg_num": 593,
+    "batch": 60,
+    "dhatu": "त्रसी",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "उद्वेगे",
+    "artha_en": "to fear, tremble",
+    "lat_3sg": "त्रस्यति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0594",
+    "jg_num": 594,
+    "batch": 60,
+    "dhatu": "कुथ",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "पूतीभावे",
+    "artha_en": "to putrefy, stink",
+    "lat_3sg": "कुथ्यति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0595",
+    "jg_num": 595,
+    "batch": 60,
+    "dhatu": "पुथ",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "हिंसायाम्",
+    "artha_en": "to hurt, crush",
+    "lat_3sg": "पुथ्यति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0596",
+    "jg_num": 596,
+    "batch": 60,
+    "dhatu": "क्षिप",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "प्रेरणे",
+    "artha_en": "to throw, cast",
+    "lat_3sg": "क्षिप्यति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0597",
+    "jg_num": 597,
+    "batch": 60,
+    "dhatu": "पुष्प",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "विकसने",
+    "artha_en": "to bloom, blossom",
+    "lat_3sg": "पुष्प्यति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0598",
+    "jg_num": 598,
+    "batch": 60,
+    "dhatu": "तिम",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "आर्द्रीभावे",
+    "artha_en": "to become wet",
+    "lat_3sg": "तिम्यति",
+    "panini_note": "",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0599",
+    "jg_num": 599,
+    "batch": 60,
+    "dhatu": "ष्टिम",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "आर्द्रीभावे",
+    "artha_en": "to become wet",
+    "lat_3sg": "स्तिम्यति",
+    "panini_note": "Pāṇinian ṣopadeśa: ष्टिम",
+    "examples": [],
+    "derived_words": []
+  },
+  {
+    "id": "jg_0600",
+    "jg_num": 600,
+    "batch": 60,
+    "dhatu": "ष्टीम",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "आर्द्रीभावे",
+    "artha_en": "to become wet",
+    "lat_3sg": "स्तीम्यति",
+    "panini_note": "Pāṇinian ṣopadeśa: ष्टीम",
+    "examples": [],
+    "derived_words": []
+  },
+  {
     "id": "dhatu_004",
     "batch": 1,
     "dhatu": "अघ",
@@ -8236,120 +11075,6 @@
     "jg_num": 9000
   },
   {
-    "id": "dhatu_015",
-    "batch": 2,
-    "dhatu": "अद",
-    "gana": 2,
-    "pada": "P",
-    "it_status": "aniṭ",
-    "karma": "sak",
-    "subgroup": "",
-    "artha_sa": "भक्षणे",
-    "artha_en": "to eat",
-    "lat_3sg": "अत्ति",
-    "examples": [
-      {
-        "quote_html": "तयोरन्यः पिप्पलं स्वाद्व<u>त्ति</u> अनश्नन्नन्यो अभिचाकशीति।",
-        "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.1.1 (मुण्डकोपनिषत् ३.१.१)",
-        "translation": "Of the two birds (Jīva and Paramātmā), one eats (atti) the sweet fruit of karma, while the other looks on without eating."
-      },
-      {
-        "quote_html": "अ<u>त्ता</u> चराचरग्रहणात्।",
-        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.2.9 (१.२.९)",
-        "translation": "The Eater/Devourer (attā) spoken of in the Kaṭha Upaniṣad is the Supreme Brahman, because both moving and unmoving beings are taken as His food."
-      },
-      {
-        "quote_html": "अ<u>न्ना</u>द्भवन्ति भूतानि पर्जन्याद<u>न्न</u>सम्भवः।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 3.14 (श्रीमद्भगवद्गीता ३.१४)",
-        "translation": "All living beings subsist on food (annāt — that which is eaten), and food is produced from rain."
-      },
-      {
-        "quote_html": "य एक ईशो जगदात्मलीलया सृजत्यवत्य<u>त्ति</u> न तत्र सज्जते।",
-        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.10.24 (श्रीमद्भागवतम् १.१०.२४)",
-        "translation": "The one Supreme Lord who by His own pastime creates, maintains, and withdraws/devours (atti) the universe, yet is never attached to it."
-      }
-    ],
-    "derived_words": [
-      {
-        "word": "अन्नम्",
-        "meaning": "food / grain (that which is eaten)"
-      },
-      {
-        "word": "अत्ता",
-        "meaning": "eater / cosmic absorber (Brahman)"
-      },
-      {
-        "word": "अदितिः",
-        "meaning": "Mother of the Devas / the boundless"
-      },
-      {
-        "word": "अन्नादः",
-        "meaning": "consumer of food"
-      }
-    ],
-    "panini_note": "",
-    "jg_num": 9001
-  },
-  {
-    "id": "dhatu_037",
-    "batch": 4,
-    "dhatu": "अस",
-    "gana": 2,
-    "pada": "P",
-    "it_status": "seṭ",
-    "karma": "ak",
-    "subgroup": "",
-    "artha_sa": "भुवि (सत्तायामित्यर्थः)",
-    "artha_en": "to be, become, exist",
-    "lat_3sg": "अस्ति",
-    "examples": [
-      {
-        "quote_html": "अ<u>स्ती</u>त्येवोपलब्धव्यस्तत्त्वभावेन चोभयोः।",
-        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 2.3.13 (कठोपनिषत् २.३.१३)",
-        "translation": "He is to be apprehended simply as 'He exists' (asti), and in His true essential nature."
-      },
-      {
-        "quote_html": "स<u>त्त्वा</u>च्चावरस्य।",
-        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 2.1.16 (२.१.१६)",
-        "translation": "And because of the pre-existence (sattvāt — from as) of the effect (the universe) within its cause (Brahman)."
-      },
-      {
-        "quote_html": "मत्तः परतरं नान्यत्किञ्चिद<u>स्ति</u> धनञ्जय।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 7.7 (श्रीमद्भगवद्गीता ७.७)",
-        "translation": "O Dhanañjaya, there exists (asti) nothing whatsoever higher than Me."
-      },
-      {
-        "quote_html": "अहमेवा<u>स</u>मेवाग्रे नान्यद्यत्सदसत्परम्।",
-        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 2.9.33 (श्रीमद्भागवतम् २.९.३३)",
-        "translation": "Before creation, I alone existed (āsam); there was nothing else—neither gross (sat) nor subtle (asat)—other than Me."
-      }
-    ],
-    "derived_words": [
-      {
-        "word": "सत्",
-        "meaning": "eternal existence / Ultimate Reality"
-      },
-      {
-        "word": "सत्यम्",
-        "meaning": "truth / Supreme Brahman"
-      },
-      {
-        "word": "सत्त्वम्",
-        "meaning": "goodness / purity / essence"
-      },
-      {
-        "word": "अस्तित्वम्",
-        "meaning": "existence / being"
-      },
-      {
-        "word": "सती",
-        "meaning": "virtuous woman / chaste"
-      }
-    ],
-    "panini_note": "",
-    "jg_num": 9002
-  },
-  {
     "id": "dhatu_011",
     "batch": 2,
     "dhatu": "अठि",
@@ -8379,7 +11104,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9003
+    "jg_num": 9001
   },
   {
     "id": "dhatu_012",
@@ -8411,7 +11136,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9004
+    "jg_num": 9002
   },
   {
     "id": "dhatu_013",
@@ -8457,121 +11182,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9005
-  },
-  {
-    "id": "dhatu_015",
-    "batch": 2,
-    "dhatu": "अद",
-    "gana": 2,
-    "pada": "P",
-    "it_status": "aniṭ",
-    "karma": "sak",
-    "subgroup": "",
-    "artha_sa": "भक्षणे",
-    "artha_en": "to eat",
-    "lat_3sg": "अत्ति",
-    "examples": [
-      {
-        "quote_html": "तयोरन्यः पिप्पलं स्वाद्व<u>त्ति</u> अनश्नन्नन्यो अभिचाकशीति।",
-        "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.1.1 (मुण्डकोपनिषत् ३.१.१)",
-        "translation": "Of the two birds (Jīva and Paramātmā), one eats (atti) the sweet fruit of karma, while the other looks on without eating."
-      },
-      {
-        "quote_html": "अ<u>त्ता</u> चराचरग्रहणात्।",
-        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.2.9 (१.२.९)",
-        "translation": "The Eater/Devourer (attā) spoken of in the Kaṭha Upaniṣad is the Supreme Brahman, because both moving and unmoving beings are taken as His food."
-      },
-      {
-        "quote_html": "अ<u>न्ना</u>द्भवन्ति भूतानि पर्जन्याद<u>न्न</u>सम्भवः।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 3.14 (श्रीमद्भगवद्गीता ३.१४)",
-        "translation": "All living beings subsist on food (annāt — that which is eaten), and food is produced from rain."
-      },
-      {
-        "quote_html": "य एक ईशो जगदात्मलीलया सृजत्यवत्य<u>त्ति</u> न तत्र सज्जते।",
-        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.10.24 (श्रीमद्भागवतम् १.१०.२४)",
-        "translation": "The one Supreme Lord who by His own pastime creates, maintains, and withdraws/devours (atti) the universe, yet is never attached to it."
-      }
-    ],
-    "derived_words": [
-      {
-        "word": "अन्नम्",
-        "meaning": "food / grain (that which is eaten)"
-      },
-      {
-        "word": "अत्ता",
-        "meaning": "eater / cosmic absorber (Brahman)"
-      },
-      {
-        "word": "अदितिः",
-        "meaning": "Mother of the Devas / the boundless"
-      },
-      {
-        "word": "अन्नादः",
-        "meaning": "consumer of food"
-      }
-    ],
-    "panini_note": "",
-    "jg_num": 9006
-  },
-  {
-    "id": "dhatu_016",
-    "batch": 2,
-    "dhatu": "अन",
-    "gana": 2,
-    "pada": "P",
-    "it_status": "seṭ",
-    "karma": "ak",
-    "subgroup": "rud-ādi",
-    "artha_sa": "प्राणने",
-    "artha_en": "to breathe, live",
-    "lat_3sg": "अनिति",
-    "examples": [
-      {
-        "quote_html": "को ह्येवान्यात् कः प्रा<u>ण्या</u>त् यदेष आकाश आनन्दो न स्यात्।",
-        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.7.1 (तैत्तिरीयोपनिषत् २.७.१)",
-        "translation": "Who indeed could breathe (prāṇyāt — from pra + an) or live, if this blissful Supreme Reality did not exist in the space of the heart?"
-      },
-      {
-        "quote_html": "अत एव प्रा<u>ण</u>ः।",
-        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.1.23 (१.१.२३)",
-        "translation": "For the very same reason, the term Prāṇa (vital breath/life-force, from pra + an) refers to the Supreme Brahman."
-      },
-      {
-        "quote_html": "प्रा<u>ण</u>दः प्रा<u>ण</u>ः प्रा<u>ण</u>भृत्प्रा<u>ण</u>जीवनः।",
-        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
-        "translation": "Lord Viṣṇu is praised as Prāṇadaḥ (giver of life-breath), Prāṇaḥ (the vital force itself), and Prāṇajīvanaḥ (the sustainer of all breathing beings)."
-      },
-      {
-        "quote_html": "मद्गतप्रा<u>णा</u> बोधयन्तः परस्परम्।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.9 (श्रीमद्भगवद्गीता १०.९)",
-        "translation": "With their very lives/vital breaths (prāṇāḥ) dedicated to Me, devotees enlighten one another."
-      }
-    ],
-    "derived_words": [
-      {
-        "word": "प्राणः",
-        "meaning": "vital breath / life-force / Name of Viṣṇu"
-      },
-      {
-        "word": "अपानः",
-        "meaning": "downward-moving vital air"
-      },
-      {
-        "word": "अनिलः",
-        "meaning": "wind / Vāyu (that which breathes/moves)"
-      },
-      {
-        "word": "प्राणी",
-        "meaning": "living, breathing creature"
-      },
-      {
-        "word": "प्राणायामः",
-        "meaning": "regulation of the vital breath"
-      }
-    ],
-    "panini_note": "",
-    "jg_num": 9007
+    "jg_num": 9003
   },
   {
     "id": "dhatu_017",
@@ -8630,7 +11241,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9008
+    "jg_num": 9004
   },
   {
     "id": "dhatu_018",
@@ -8680,7 +11291,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9009
+    "jg_num": 9005
   },
   {
     "id": "dhatu_024",
@@ -8739,7 +11350,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9010
+    "jg_num": 9006
   },
   {
     "id": "dhatu_026",
@@ -8785,7 +11396,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9011
+    "jg_num": 9007
   },
   {
     "id": "dhatu_028",
@@ -8835,7 +11446,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9012
+    "jg_num": 9008
   },
   {
     "id": "dhatu_029",
@@ -8885,7 +11496,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9013
+    "jg_num": 9009
   },
   {
     "id": "dhatu_030",
@@ -8944,62 +11555,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9014
-  },
-  {
-    "id": "dhatu_031",
-    "batch": 4,
-    "dhatu": "अस",
-    "gana": 2,
-    "pada": "P",
-    "it_status": "seṭ",
-    "karma": "ak",
-    "subgroup": "",
-    "artha_sa": "भुवि (सत्तायाम्)",
-    "artha_en": "to be, exist",
-    "lat_3sg": "अस्ति",
-    "examples": [
-      {
-        "quote_html": "अ<u>स्ती</u>त्येवोपलब्धव्यस्तत्त्वभावेन चोभयोः।",
-        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 2.3.13 (कठोपनिषत् २.३.१३)",
-        "translation": "He is to be apprehended simply as 'He exists' (asti), and in His true essential nature."
-      },
-      {
-        "quote_html": "स<u>त्त्वा</u>च्चावरस्य।",
-        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 2.1.16 (२.१.१६)",
-        "translation": "And because of the pre-existence (sattvāt — from as) of the effect (the universe) within its cause (Brahman)."
-      },
-      {
-        "quote_html": "मत्तः परतरं नान्यत्किञ्चिद<u>स्ति</u> धनञ्जय।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 7.7 (श्रीमद्भगवद्गीता ७.७)",
-        "translation": "O Dhanañjaya, there exists (asti) nothing whatsoever higher than Me."
-      },
-      {
-        "quote_html": "अहमेवा<u>स</u>मेवाग्रे नान्यद्यत्सदसत्परम्।",
-        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 2.9.33 (श्रीमद्भागवतम् २.९.३३)",
-        "translation": "Before creation, I alone existed (āsam); there was nothing else—neither gross (sat) nor subtle (asat)—other than Me."
-      }
-    ],
-    "derived_words": [
-      {
-        "word": "सत्",
-        "meaning": "eternal existence / Ultimate Reality"
-      },
-      {
-        "word": "सत्यम्",
-        "meaning": "truth / Supreme Brahman"
-      },
-      {
-        "word": "सत्त्वम्",
-        "meaning": "goodness / purity / essence"
-      },
-      {
-        "word": "अस्तित्वम्",
-        "meaning": "existence / being"
-      }
-    ],
-    "panini_note": "",
-    "jg_num": 9015
+    "jg_num": 9010
   },
   {
     "id": "dhatu_032",
@@ -9058,162 +11614,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9016
-  },
-  {
-    "id": "dhatu_033",
-    "batch": 4,
-    "dhatu": "आस",
-    "gana": 2,
-    "pada": "A",
-    "it_status": "seṭ",
-    "karma": "ak",
-    "subgroup": "",
-    "artha_sa": "उपवेशने",
-    "artha_en": "to sit, dwell, remain; (with upa-) to worship, meditate",
-    "lat_3sg": "आस्ते",
-    "examples": [
-      {
-        "quote_html": "<u>आसी</u>नो दूरं व्रजति शयानो याति सर्वतः।",
-        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.2.21 (कठोपनिषत् १.२.२१)",
-        "translation": "Though sitting still (āsīnaḥ), He travels far; though reclining, He goes everywhere."
-      },
-      {
-        "quote_html": "<u>आसी</u>नः सम्भवात्।",
-        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.1.7 (४.१.७)",
-        "translation": "One should practice meditation while seated (āsīnaḥ), because deep concentration is possible in that posture."
-      },
-      {
-        "quote_html": "तत्रैकाग्रं मनः कृत्वा... युञ्ज्याद्योगमात्मविशुद्धये... शुचौ देशे प्रतिष्ठाप्य स्थिरम<u>ास</u>नमात्मनः।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.11–12 (श्रीमद्भगवद्गीता ६.११–१२)",
-        "translation": "Establishing a firm seat (āsanam) in a clean place, one should practice yoga for self-purification."
-      },
-      {
-        "quote_html": "ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः। अनन्येनैव योगेन मां ध्यायन्त उप<u>ास</u>ते॥",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.6 (श्रीमद्भगवद्गीता १२.६)",
-        "translation": "Those who, renouncing all actions in Me and intent on Me, worship/meditate upon (upāsate — upa + ās) Me with exclusive devotion."
-      }
-    ],
-    "derived_words": [
-      {
-        "word": "आसनम्",
-        "meaning": "seat / yogic posture"
-      },
-      {
-        "word": "उपासना",
-        "meaning": "meditation / devotional worship (sitting near the Lord)"
-      },
-      {
-        "word": "उपासकः",
-        "meaning": "worshipper / meditator"
-      },
-      {
-        "word": "आसीनः",
-        "meaning": "seated / abiding"
-      }
-    ],
-    "panini_note": "",
-    "jg_num": 9017
-  },
-  {
-    "id": "dhatu_034",
-    "batch": 4,
-    "dhatu": "इण्",
-    "gana": 2,
-    "pada": "P",
-    "it_status": "aniṭ",
-    "karma": "sak",
-    "subgroup": "",
-    "artha_sa": "गतौ",
-    "artha_en": "to go, reach, attain",
-    "lat_3sg": "एति",
-    "examples": [
-      {
-        "quote_html": "सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः। येनाक्रमन्त्यृषयो ह्याप्तकामा यत्र तत्सत्यस्य परमं निधानम्... उप<u>ैति</u>।",
-        "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.1.3 & 3.1.6 (मुण्डकोपनिषत् ३.१.३ / ३.१.६)",
-        "translation": "In Muṇḍaka 3.1.3, the wise seer attains (upaiti — upa + eti) supreme likeness with the Lord."
-      },
-      {
-        "quote_html": "जन्म कर्म च मे दिव्यमेवं यो वेत्ति तत्त्वतः। त्यक्त्वा देहं पुनर्जन्म न<u>ैति</u> मामेति सोऽर्जुन॥",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.9 (श्रीमद्भगवद्गीता ४.९)",
-        "translation": "One who truly knows My divine birth and deeds does not go (na eti) to rebirth upon leaving the body, but comes (eti) to Me, O Arjuna."
-      },
-      {
-        "quote_html": "न च पुनरावर्तते... परं पदम<u>ेति</u>।",
-        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.4.22 (Context) (४.४.२२ (प्रसङ्गः))",
-        "translation": "Eti and upaiti are standard Vedāntic verbs for the liberated soul attaining Brahman."
-      }
-    ],
-    "derived_words": [
-      {
-        "word": "इतिहासः",
-        "meaning": "sacred history (Rāmāyaṇa & Mahābhārata)"
-      },
-      {
-        "word": "उदयः / अस्तमयः",
-        "meaning": "rising / setting (from ud/asta + i)"
-      },
-      {
-        "word": "प्रत्ययः",
-        "meaning": "grammatical suffix / conviction (prati + i)"
-      },
-      {
-        "word": "अन्वयः",
-        "meaning": "logical connection / syntax / lineage (anu + i)"
-      }
-    ],
-    "panini_note": "",
-    "jg_num": 9018
-  },
-  {
-    "id": "dhatu_035",
-    "batch": 4,
-    "dhatu": "इङ्",
-    "gana": 2,
-    "pada": "A",
-    "it_status": "aniṭ",
-    "karma": "sak",
-    "subgroup": "",
-    "artha_sa": "अध्ययने (अधिपूर्वकः)",
-    "artha_en": "to study, recite, learn (always with prefix adhi-)",
-    "lat_3sg": "अधीते",
-    "examples": [
-      {
-        "quote_html": "स्वाध्यायान्मा प्रमदः... वेदम<u>धी</u>त्य।",
-        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 1.11.1 (तैत्तिरीयोपनिषत् १.११.१)",
-        "translation": "Having studied (adhītya — adhi + iṅ) the Veda, the teacher instructs the disciple: do not neglect daily scriptural study (svādhyāya)."
-      },
-      {
-        "quote_html": "अ<u>ध्ये</u>ष्यते च य इमं धर्म्यं संवादमावयोः। ज्ञानयज्ञेन तेनाहमिष्टः स्यामिति मे मतिः॥",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.70 (श्रीमद्भगवद्गीता १८.७०)",
-        "translation": "Whoever shall study (adhyeṣyate — future of adhi + iṅ) this sacred dialogue of ours, by him I shall be worshipped through the sacrifice of knowledge."
-      },
-      {
-        "quote_html": "वेदम<u>धी</u>ते / अ<u>ध्य</u>यनम्।",
-        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.11.14 (श्रीमद्भागवतम् ७.११.१४)",
-        "translation": "Adhyayanam (studying the Vedas) and adhyāpanam (teaching) are primary dharmas of a scholar."
-      }
-    ],
-    "derived_words": [
-      {
-        "word": "अध्ययनम्",
-        "meaning": "study / Vedic recitation"
-      },
-      {
-        "word": "अध्यायः",
-        "meaning": "chapter / section of a scripture"
-      },
-      {
-        "word": "स्वाध्यायः",
-        "meaning": "self-study of sacred scriptures"
-      },
-      {
-        "word": "अध्यापकः",
-        "meaning": "teacher / preceptor"
-      }
-    ],
-    "panini_note": "",
-    "jg_num": 9019
+    "jg_num": 9011
   },
   {
     "id": "dhatu_036",
@@ -9263,7 +11664,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9020
+    "jg_num": 9012
   },
   {
     "id": "dhatu_037",
@@ -9318,108 +11719,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9021
-  },
-  {
-    "id": "dhatu_039",
-    "batch": 4,
-    "dhatu": "ईड",
-    "gana": 2,
-    "pada": "A",
-    "it_status": "seṭ",
-    "karma": "sak",
-    "subgroup": "",
-    "artha_sa": "स्तुतौ",
-    "artha_en": "to praise, laud, glorify, adore",
-    "lat_3sg": "ईट्टे",
-    "examples": [
-      {
-        "quote_html": "अग्निम<u>ीळे</u> पुरोहितं यज्ञस्य देवमृत्विजम्।",
-        "source": "Śruti (श्रुतिः) · Ṛgveda 1.1.1 (ऋग्वेदः १.१.१)",
-        "translation": "I praise/adore (īḷe — Vedic form of īḍe, 1st sg. of īḍ) Agni, the foremost priest and divine minister of the sacrifice."
-      },
-      {
-        "quote_html": "तस्मात्प्रणम्य प्रणिधाय कायं प्रसादये त्वामह<u>मीश</u>म<u>ीड्य</u>म्।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.44 (श्रीमद्भगवद्गीता ११.४४)",
-        "translation": "Therefore, bowing down and prostrating my body, I seek Your grace, O adorable/praiseworthy (īḍyam) Lord!"
-      },
-      {
-        "quote_html": "नमो भगवते तुभ्यं वासुदेवाय धीमहि... <u>ईड्य</u>म्।",
-        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 8.3.26 (श्रीमद्भागवतम् ८.३.२६)",
-        "translation": "In Gajendra's prayer and throughout the Bhāgavatam, the Lord is extolled as īḍya — supremely worthy of praise."
-      }
-    ],
-    "derived_words": [
-      {
-        "word": "ईड्यः",
-        "meaning": "praiseworthy / adorable (Gītā 11.44)"
-      },
-      {
-        "word": "ईडनम्",
-        "meaning": "praising / glorification"
-      },
-      {
-        "word": "ईडितः",
-        "meaning": "praised / glorified"
-      }
-    ],
-    "panini_note": "",
-    "jg_num": 9022
-  },
-  {
-    "id": "dhatu_040",
-    "batch": 4,
-    "dhatu": "ईश",
-    "gana": 2,
-    "pada": "A",
-    "it_status": "seṭ",
-    "karma": "ak",
-    "subgroup": "",
-    "artha_sa": "ऐश्वर्ये",
-    "artha_en": "to rule, govern, be master of, have power over",
-    "lat_3sg": "ईष्टे",
-    "examples": [
-      {
-        "quote_html": "<u>ईशा</u>वास्यमिदं सर्वं यत्किञ्च जगत्यां जगत्।",
-        "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 1 (ईशावास्योपनिषत् १)",
-        "translation": "All this—whatever moves in this moving universe—is pervaded and indwelt by the Supreme Ruler (Īśā)."
-      },
-      {
-        "quote_html": "<u>ईश्व</u>रः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.61 (श्रीमद्भगवद्गीता १८.६१)",
-        "translation": "O Arjuna, the Supreme Lord (Īśvaraḥ) dwells in the heart-region of all living beings."
-      },
-      {
-        "quote_html": "<u>ईशा</u>नः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः।",
-        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
-        "translation": "Lord Viṣṇu is praised as Īśānaḥ — the Sovereign Controller of all worlds and beings."
-      },
-      {
-        "quote_html": "य एक <u>ईशो</u> जगदात्मलीलया सृजत्यवत्यत्ति न तत्र सज्जते।",
-        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.10.24 (श्रीमद्भागवतम् १.१०.२४)",
-        "translation": "The one Supreme Sovereign (Īśaḥ) who by His own pastime creates, maintains, and withdraws the universe."
-      }
-    ],
-    "derived_words": [
-      {
-        "word": "ईशः / ईश्वरः",
-        "meaning": "the Supreme Lord / Controller"
-      },
-      {
-        "word": "ऐश्वर्यम्",
-        "meaning": "sovereignty / divine opulence / majesty"
-      },
-      {
-        "word": "ईशानः",
-        "meaning": "Ruler / Controller / Northeast direction"
-      },
-      {
-        "word": "परमेश्वरः",
-        "meaning": "the Supreme Sovereign Lord"
-      }
-    ],
-    "panini_note": "",
-    "jg_num": 9023
+    "jg_num": 9013
   },
   {
     "id": "dhatu_043",
@@ -9464,7 +11764,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9024
+    "jg_num": 9014
   },
   {
     "id": "dhatu_044",
@@ -9505,7 +11805,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9025
+    "jg_num": 9015
   },
   {
     "id": "dhatu_045",
@@ -9555,7 +11855,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9026
+    "jg_num": 9016
   },
   {
     "id": "dhatu_049",
@@ -9601,6 +11901,6 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9027
+    "jg_num": 9017
   }
 ]
