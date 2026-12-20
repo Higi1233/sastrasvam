@@ -20,17 +20,17 @@
         "translation": "He who truly knows that Supreme Brahman becomes (bhavati) Brahman-like in spiritual realization."
       },
       {
-        "quote_html": "यदा यदा हि धर्मस्य ग्लानिर्<u>भव</u>ति भारत। अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥",
+        "quote_html": "यदा यदा हि धर्मस्य ग्लानि<u>र्भव</u>ति भारत। अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.7 (श्रीमद्भगवद्गीता ४.७)",
         "translation": "Whenever there occurs (bhavati) a decline in dharma, O Bhārata, and a rise of adharma, then I manifest Myself."
       },
       {
-        "quote_html": "<u>भू</u>तकृद्<u>भू</u>तभृद्<u>भा</u>वो <u>भू</u>तात्मा <u>भू</u>त<u>भा</u>वनः।",
+        "quote_html": "<u>भू</u>तकृ<u>द्भू</u>तभृ<u>द्भा</u>वो <u>भू</u>तात्मा <u>भू</u>त<u>भा</u>वनः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as the Creator of beings (Bhūtakṛt), Sustainer of beings (Bhūtabhṛt), Pure Existence (Bhāvaḥ), Self of all beings (Bhūtātmā), and Nourisher of all beings (Bhūtabhāvanaḥ)."
       },
       {
-        "quote_html": "नष्टप्रायेष्वभद्रेषु नित्यं भागवतसेवया। भगवत्युत्तमश्लोके भक्तिर्<u>भव</u>ति नैष्ठिकी॥",
+        "quote_html": "नष्टप्रायेष्वभद्रेषु नित्यं भागवतसेवया। भगवत्युत्तमश्लोके भक्ति<u>र्भव</u>ति नैष्ठिकी॥",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.18 (श्रीमद्भागवतम् १.२.१८)",
         "translation": "By regular service to the Bhāgavatam and devotees, all inauspiciousness is nearly destroyed, and unwavering devotion arises (bhavati) toward the Supreme Lord."
       }
@@ -121,33 +121,46 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "अ<u>ति</u>थिदेवो भव।",
-        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 1.11.2 (तैत्तिरीयोपनिषत् १.११.२)",
-        "translation": "Regard the guest (atithi — one who travels/comes constantly without a fixed date, from atati) as God."
+        "quote_html": "सत्यं ज्ञानमन<u>न्तं</u> ब्रह्म।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.1.1 (तैत्तिरीयोपनिषत् २.१.१)",
+        "translation": "Brahman is Truth, Consciousness, and Infinite (anantam — without boundary or end, anta)."
       },
       {
-        "quote_html": "<u>आत्मा</u> वा इदमेक एवाग्र आसीत्।",
-        "source": "Śruti (श्रुतिः) · Aitareya Upaniṣad 1.1.1 (ऐतरेयोपनिषत् १.१.१)",
-        "translation": "In the beginning, the Self (Ātmā — classically derived in Nirukta/Uṇādi from atati, 'that which pervades and moves continuously') alone existed."
+        "quote_html": "अ<u>न्त</u>स्तद्धर्मोपदेशात्।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.1.20 (१.१.२०)",
+        "translation": "The Golden Person within (antaḥ) the sun and the eye is the Supreme Brahman, because His unique attributes are taught there."
       },
       {
-        "quote_html": "नैनं छिन्दन्ति शस्त्राणि... अ<u>ज</u>ो नित्यः शाश्वतोऽयं पुराणः... <u>आत्मा</u>।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.20–23 (श्रीमद्भगवद्गीता २.२०–२३)",
-        "translation": "Ātmā (the eternal, all-pervading Self) is linked by Yāska and Pāṇinian commentators to atati (continuous pervasion)."
+        "quote_html": "अनादिमध्या<u>न्त</u>मन<u>न्त</u>वीर्यमन<u>न्त</u>बाहुं शशिसूर्यनेत्रम्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.19 (श्रीमद्भगवद्गीता ११.१९)",
+        "translation": "I behold You without beginning, middle, or end (anta), of infinite (ananta) power and infinite arms."
+      },
+      {
+        "quote_html": "अ<u>न्त</u>कः सर्वभूतानाम्... अन<u>न्तः</u>।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 10.3.13 (श्रीमद्भागवतम् १०.३.१३)",
+        "translation": "The Lord is Ananta (the Infinite One, also Śeṣa) and Antaka (the ultimate terminator/limit of all beings)."
       }
     ],
     "derived_words": [
       {
-        "word": "अतिथिः",
-        "meaning": "guest (one who arrives without a fixed tithi)"
+        "word": "अन्तः",
+        "meaning": "end / boundary / conclusion / death"
       },
       {
-        "word": "आत्मा",
-        "meaning": "the Self / Soul / Supreme Brahman (Uṇādi derivation)"
+        "word": "अनन्तः",
+        "meaning": "infinite / eternal — Name of Viṣṇu and Ādiśeṣa"
       },
       {
-        "word": "अतनम्",
-        "meaning": "continuous wandering / going"
+        "word": "वेदान्तः",
+        "meaning": "the culmination of the Vedas (Upaniṣads)"
+      },
+      {
+        "word": "अन्तकः",
+        "meaning": "Yama / Time, the ender of all"
+      },
+      {
+        "word": "अन्तिमः",
+        "meaning": "final / last"
       }
     ],
     "iast": "at[a]"
@@ -204,7 +217,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "समुद्र<u>मन्थ</u>नम् / <u>ममन्थु</u>ः।",
+        "quote_html": "समुद्र<u>मन्थ</u>नम् / <u>ममन्थुः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 8.7 (श्रीमद्भागवतम् ८.७)",
         "translation": "Using Mount Mandara as the churning rod and Lord Kūrma as pivot, the devas and asuras churned (mamanthuḥ) the Ocean of Milk for nectar."
       },
@@ -343,7 +356,7 @@
         "translation": "With ni-, nigadati ('declares clearly, expounds') is a favorite narrative verb across the Purāṇas and epics."
       },
       {
-        "quote_html": "<u>गद्य</u>म् / <u>गद</u>ः।",
+        "quote_html": "<u>गद्य</u>म् / <u>गदः</u>।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Sanskrit Literary Tradition (साहित्यशास्त्रम्)",
         "translation": "Gadyam (prose — spoken without metrical verse) derives from gad ('to speak distinctly')."
       }
@@ -398,28 +411,28 @@
     "panini_note": "Pāṇinian ṇopadeśa: णद (becomes नदति)",
     "examples": [
       {
-        "quote_html": "आ<u>नन्द</u>ं ब्रह्मणो विद्वान् न बिभेति कुतश्चन।",
-        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.4.1 (तैत्तिरीयोपनिषत् २.४.१)",
-        "translation": "Knowing the infinite Bliss (ānandam — ā + nadi) of Brahman, the sage fears nothing at all."
+        "quote_html": "<u>नाद</u>ब्रह्म / सिंह<u>नाद</u>म्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.12 (श्रीमद्भगवद्गीता १.१२)",
+        "translation": "To cheer Duryodhana, mighty Bhīṣma roared a lion's roar (siṁhanādam — from ṇad) and blew his conch."
       },
       {
-        "quote_html": "सच्चिदा<u>नन्द</u>विग्रहः / गोपाल<u>नन्द</u>नः।",
-        "source": "Purāṇa (पुराणम्) · Brahma Saṁhitā 5.1 & Bhāgavatam (ब्रह्मसंहिता ५.१ / श्रीमद्भागवतम्)",
-        "translation": "Śrī Kṛṣṇa's eternal form is embodiment of Existence, Consciousness, and Bliss (Ānanda), and He is Nanda-nandana (delighter of Nanda)."
+        "quote_html": "<u>नदी</u> (<u>नद</u>ति शब्दायते इति <u>नदी</u>)।",
+        "source": "Śruti (श्रुतिः) · Nirukta / Vedic Etymology (निरुक्तम्)",
+        "translation": "Nadī (river — literally 'the roaring/murmuring flowing water') derives from ṇad."
       }
     ],
     "derived_words": [
       {
-        "word": "आनन्दः",
-        "meaning": "transcendental bliss / supreme joy"
+        "word": "नादः",
+        "meaning": "resonant sound / primordial sacred vibration (Nādabrahma)"
       },
       {
-        "word": "नन्दनः",
-        "meaning": "delighter / son (e.g., Yaśodānandana)"
+        "word": "नदी / नदः",
+        "meaning": "river (flowing, murmuring stream)"
       },
       {
-        "word": "अभिनन्दनम्",
-        "meaning": "joyful greeting / congratulation / welcoming"
+        "word": "निनादः",
+        "meaning": "echoing roar / loud resonance"
       }
     ],
     "iast": "ṇad[a]"
@@ -528,8 +541,32 @@
     "artha_en": "to be pleased, glad, prosper",
     "lat_3sg": "नन्दति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "आ<u>नन्दं</u> ब्रह्मणो विद्वान् न बिभेति कुतश्चन।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.4.1 (तैत्तिरीयोपनिषत् २.४.१)",
+        "translation": "Knowing the infinite Bliss (ānandam — ā + nadi) of Brahman, the sage fears nothing at all."
+      },
+      {
+        "quote_html": "सच्चिदा<u>नन्द</u>विग्रहः / गोपाल<u>नन्द</u>नः।",
+        "source": "Purāṇa (पुराणम्) · Brahma Saṁhitā 5.1 & Bhāgavatam (ब्रह्मसंहिता ५.१ / श्रीमद्भागवतम्)",
+        "translation": "Śrī Kṛṣṇa's eternal form is embodiment of Existence, Consciousness, and Bliss (Ānanda), and He is Nanda-nandana (delighter of Nanda)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "आनन्दः",
+        "meaning": "transcendental bliss / supreme joy"
+      },
+      {
+        "word": "नन्दनः",
+        "meaning": "delighter / son (e.g., Yaśodānandana)"
+      },
+      {
+        "word": "अभिनन्दनम्",
+        "meaning": "joyful greeting / congratulation / welcoming"
+      }
+    ],
     "iast": "[ṭu]nad[i]"
   },
   {
@@ -823,12 +860,12 @@
         "translation": "You have grieved (anvaśocaḥ) for those who should not be grieved for (aśocyān); the truly wise do not grieve (na anuśocanti) for either the living or the dead."
       },
       {
-        "quote_html": "मा <u>शुच</u>ः।",
+        "quote_html": "मा <u>शुचः</u>।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.66 (श्रीमद्भगवद्गीता १८.६६)",
         "translation": "Do not grieve (mā śucaḥ — mā + aorist of śuc) — Lord Kṛṣṇa's final reassuring words of the Carama Śloka."
       },
       {
-        "quote_html": "<u>शोक</u>ो मा भूत् / तरति <u>शोक</u>मात्मवित्।",
+        "quote_html": "<u>शोको</u> मा भूत् / तरति <u>शोक</u>मात्मवित्।",
         "source": "Śruti (श्रुतिः) · Chāndogya Upaniṣad 7.1.3 (छान्दोग्योपनिषत् ७.१.३)",
         "translation": "The knower of the Self crosses beyond all grief (śokam — from śuc)."
       }
@@ -1427,12 +1464,12 @@
         "translation": "Arjita (acquired/earned through one's actions) is a standard epic term for accumulated merit, wealth, or karma."
       },
       {
-        "quote_html": "एवमुक्त्व<u>ार्जु</u>नः संख्ये रथोपस्थ उपाविशत्।",
+        "quote_html": "एवमु<u>क्त्वार्जु</u>नः संख्ये रथोपस्थ उपाविशत्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.47 (श्रीमद्भगवद्गीता १.४७)",
         "translation": "Having spoken thus on the battlefield, Arjuna (etymologically linked to arj — bright, pure, and acquirer of glory) sank down on the seat of his chariot."
       },
       {
-        "quote_html": "उप<u>ार्जि</u>तानां वित्तानां त्याग एव हि रक्षणम्।",
+        "quote_html": "उ<u>पार्जि</u>तानां वित्तानां त्याग एव हि रक्षणम्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam Tradition (श्रीमद्भागवतप्रसङ्गः)",
         "translation": "With upa-, upārjana means earning or acquiring; true protection of acquired wealth (upārjita) lies in charity."
       }
@@ -1893,7 +1930,7 @@
         "translation": "The wise person should recite (paṭhet — Vidhiliṅ of paṭh) this Rāmarakṣā hymn, which destroys all sins and fulfills all auspicious aspirations."
       },
       {
-        "quote_html": "धातु<u>पाठ</u>ः / गण<u>पाठ</u>ः / पद<u>पाठ</u>ः।",
+        "quote_html": "धातु<u>पाठः</u> / गण<u>पाठः</u> / पद<u>पाठः</u>।",
         "source": "Vyākaraṇa (व्याकरणम्) · Pāṇinian Tradition (पाणिनीयपरम्परा)",
         "translation": "Pāṭha (recitation/text-list, from paṭh) designates the canonical Vedic recitation modes (Padapāṭha, Kramapāṭha) and Pāṇini's authoritative root-list (Dhātupāṭha)."
       }
@@ -2084,12 +2121,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "स <u>तप</u>ोऽ<u>तप</u>्यत। स <u>तप</u>स्<u>त</u>प्त्वा इदं सर्वमसृजत।",
+        "quote_html": "स <u>तपो</u>ऽ<u>तप्य</u>त। स <u>तपस्त</u>प्त्वा इदं सर्वमसृजत।",
         "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.6.1 (तैत्तिरीयोपनिषत् २.६.१)",
         "translation": "He performed contemplative resolve/austerity (tapas); having practiced austerity (taptvā), He created all this."
       },
       {
-        "quote_html": "भयादस्याग्निस्<u>तप</u>ति भयात्<u>तप</u>ति सूर्यः।",
+        "quote_html": "भयादस्याग्नि<u>स्तप</u>ति भया<u>त्तप</u>ति सूर्यः।",
         "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 2.3.3 (कठोपनिषत् २.३.३)",
         "translation": "Out of awe of Him fire burns (tapati); out of awe of Him the sun shines/heats (tapati)."
       },
@@ -2212,7 +2249,7 @@
         "translation": "Among all sacrifices, I am the sacrifice of sacred chanting (japa-yajñaḥ); among immovable things, the Himālaya."
       },
       {
-        "quote_html": "<u>जप</u>ेत्प्रणवमात्मानं ध्यायन् परममीश्वरम्।",
+        "quote_html": "<u>जपे</u>त्प्रणवमात्मानं ध्यायन् परममीश्वरम्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Meditating upon the Supreme Lord, the devotee should softly chant (japet) the sacred Praṇava (Oṁ) and His holy names."
       }
@@ -2542,7 +2579,7 @@
         "translation": "Trivikrama (Lord Vāmana) measured the three worlds with three cosmic strides (vi + kram)."
       },
       {
-        "quote_html": "परा<u>क्रम</u>ः / अ<u>तिक्रम</u>ः / अनु<u>क्रम</u>ः।",
+        "quote_html": "परा<u>क्रमः</u> / अ<u>तिक्रमः</u> / अनु<u>क्रमः</u>।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.6 (श्रीमद्भगवद्गीता १.६)",
         "translation": "Vikrānta (valorous), parākrama (heroic prowess), and krama (orderly progression) all come from kramu."
       }
@@ -2601,12 +2638,12 @@
     "panini_note": "Substitutes छ in śit (Pāṇini 7.3.77)",
     "examples": [
       {
-        "quote_html": "ततस्ततो नि<u>यम्य</u>ैतदात्मन्येव वशं नयेत्।",
+        "quote_html": "ततस्ततो नि<u>यम्यै</u>तदात्मन्येव वशं नयेत्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.26 (श्रीमद्भगवद्गीता ६.२६)",
         "translation": "Restraining (niyamya — ni + yam + lyap) the restless mind from wherever it wanders, bring it back under the Self's control."
       },
       {
-        "quote_html": "<u>यम</u>ः संयमतामहम्।",
+        "quote_html": "<u>यमः</u> संयमतामहम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.29 (श्रीमद्भगवद्गीता १०.२९)",
         "translation": "Among regulators/controllers (saṁyamatām — sam + yam) I am Yama (the Lord of Dharma and restraint)."
       },
@@ -2652,7 +2689,7 @@
     "panini_note": "Pāṇinian: aniṭ & ṇopadeśa (Jīva Gosvāmī table: seṭ)",
     "examples": [
       {
-        "quote_html": "<u>नम</u>ो ब्रह्मण्यदेवाय गोब्राह्मणहिताय च।",
+        "quote_html": "<u>नमो</u> ब्रह्मण्यदेवाय गोब्राह्मणहिताय च।",
         "source": "Purāṇa (पुराणम्) · Viṣṇu Purāṇa 1.19.65 (विष्णुपुराणम् १.१९.६५)",
         "translation": "Obeisances (namaḥ — from nam) unto the Supreme Lord, the well-wisher of cows, brāhmaṇas, and the whole universe."
       },
@@ -2662,7 +2699,7 @@
         "translation": "Fix your mind on Me, be devoted to Me, worship Me, and bow down (namaskuru) to Me."
       },
       {
-        "quote_html": "तस्मात्प्र<u>णम</u>्य प्रणिधाय कायं प्रसादये त्वामहमीशमीड्यम्।",
+        "quote_html": "तस्मात्प्र<u>णम्य</u> प्रणिधाय कायं प्रसादये त्वामहमीशमीड्यम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.44 (श्रीमद्भगवद्गीता ११.४४)",
         "translation": "Therefore, bowing down (praṇamya — pra + nam) and prostrating my body, I seek Your grace, O adorable Lord!"
       }
@@ -2962,7 +2999,7 @@
         "translation": "From the Supreme Lord alone comes the fruit (phalam) of all actions, because that alone is logically tenable."
       },
       {
-        "quote_html": "निगमकल्पतरोर्गलितं <u>फल</u>ं शुकमुखादमृतद्रवसंयुतम्।",
+        "quote_html": "निगमकल्पतरोर्गलितं <u>फलं</u> शुकमुखादमृतद्रवसंयुतम्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.1.3 (श्रीमद्भागवतम् १.१.३)",
         "translation": "The Śrīmad Bhāgavatam is the ripened fruit (phalam) dropped from the wish-fulfilling tree of the Vedas."
       }
@@ -3282,7 +3319,7 @@
         "translation": "Treating pleasure and pain, gain and loss, victory and defeat (jayājayau) alike, engage in battle."
       },
       {
-        "quote_html": "अ<u>जित</u>ो <u>विज</u>यो <u>जे</u>ता योनिर्वसुमना वसुः।",
+        "quote_html": "अ<u>जितो</u> <u>विज</u>यो <u>जे</u>ता योनिर्वसुमना वसुः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Ajitaḥ (the Unconquered), Vijayaḥ (Ever-Victorious), and Jetā (the Conqueror of all)."
       }
@@ -3620,7 +3657,7 @@
         "translation": "Lord Viṣṇu is praised as Rakṣaṇaḥ — the universal Protector of the three worlds through His sattva potency."
       },
       {
-        "quote_html": "हरिर्विदध्यान्मम सर्व<u>रक्षा</u>ं न्यस्ताङ्घ्रिपद्मः पतगेन्द्रपृष्ठे।",
+        "quote_html": "हरिर्विदध्यान्मम सर्व<u>रक्षां</u> न्यस्ताङ्घ्रिपद्मः पतगेन्द्रपृष्ठे।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 6.8.12 (श्रीमद्भागवतम् ६.८.१२)",
         "translation": "May Lord Hari, whose lotus feet rest upon the back of Garuḍa, grant me complete protection (sarvarakṣām)."
       }
@@ -3978,12 +4015,12 @@
         "translation": "The embodied jīva draws/attracts (karṣati) to itself the six senses, including the mind, abiding in material nature."
       },
       {
-        "quote_html": "<u>कृष्</u>णः (<u>कृष्</u> भुवाचकः शब्दो णश्च निर्वृतिवाचकः)।",
+        "quote_html": "<u>कृष्णः</u> (<u>कृष्</u> भुवाचकः शब्दो णश्च निर्वृतिवाचकः)।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Udyoga Parva 70.5 (महाभारतम् · उद्योगपर्व ७०.५)",
         "translation": "Traditional Vaiṣṇava etymology links Kṛṣṇa to kṛṣ (both eternal existence and the all-attractive One who draws all hearts)."
       },
       {
-        "quote_html": "सङ्<u>कर्ष</u>णो ह्यनन्तोऽयं भगवान्।",
+        "quote_html": "स<u>ङ्कर्ष</u>णो ह्यनन्तोऽयं भगवान्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Saṅkarṣaṇa (sam + kṛṣ — He who holds and draws together the entire cosmos) is a primary Vyūha expansion of Lord Viṣṇu."
       }
@@ -4096,7 +4133,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "तपाम्यहमहं <u>वर्ष</u>ं निगृह्णाम्युत्सृजामि च।",
+        "quote_html": "तपाम्यहमहं <u>वर्षं</u> निगृह्णाम्युत्सृजामि च।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.19 (श्रीमद्भगवद्गीता ९.१९)",
         "translation": "I give heat, and I withhold as well as send forth the rain (varṣam)."
       },
@@ -4138,12 +4175,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "तं यज्ञं बर्हिषि प्र<u>ौक्ष</u>न् पुरुषं जातमग्रतः।",
+        "quote_html": "तं यज्ञं बर्हिषि <u>प्रौक्ष</u>न् पुरुषं जातमग्रतः।",
         "source": "Śruti (श्रुतिः) · Puruṣa Sūktam · Ṛgveda 10.90.7 (पुरुषसूक्तम् · ऋग्वेदः १०.९०.७)",
         "translation": "They consecrated/sprinkled (praukṣan — pra + ukṣ) the Cosmic Puruṣa upon the sacred grass as the primeval sacrifice."
       },
       {
-        "quote_html": "प्र<u>ोक्ष</u>णम् / अभ्यु<u>क्ष</u>णम्।",
+        "quote_html": "<u>प्रोक्ष</u>णम् / अभ्यु<u>क्ष</u>णम्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 11.27.20 (श्रीमद्भागवतम् ११.२७.२०)",
         "translation": "In Vaiṣṇava arcana (deity worship), prokṣaṇam (pra + ukṣ) is the ritual sprinkling of sanctified water to purify offerings."
       }
@@ -4257,12 +4294,12 @@
         "translation": "Verily, the Dawn (Uṣāḥ — the glowing one, from uṣ) is the head of the cosmic sacrificial horse."
       },
       {
-        "quote_html": "पुष्णामि च<u>ौष</u>धीः सर्वाः सोमो भूत्वा रसात्मकः।",
+        "quote_html": "पुष्णामि <u>चौष</u>धीः सर्वाः सोमो भूत्वा रसात्मकः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 15.13 (श्रीमद्भगवद्गीता १५.१३)",
         "translation": "Becoming the ambrosial Moon, I nourish all medicinal herbs and plants (auṣadhīḥ — from oṣadhi, that which holds vital heat/uṣ)."
       },
       {
-        "quote_html": "<u>उष्ण</u>ं शीतं तथा।",
+        "quote_html": "<u>उष्णं</u> शीतं तथा।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.14 (श्रीमद्भगवद्गीता २.१४)",
         "translation": "Sensory contacts give rise to cold and heat (uṣṇa — from uṣ), pleasure and pain; endure them, O Bhārata."
       }
@@ -4398,7 +4435,7 @@
         "translation": "To Arjuna grieving between the two armies, Lord Hṛṣīkeśa spoke as if gently smiling/laughing (prahasanniva — pra + has)."
       },
       {
-        "quote_html": "उ<u>पहास</u>ः / अ<u>ट्टहास</u>ः।",
+        "quote_html": "उ<u>पहासः</u> / अ<u>ट्टहासः</u>।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "Hāsa (laughter/cheerful smile) and upahāsa (mockery/ridicule) derive from hase."
       }
@@ -4590,7 +4627,7 @@
         "translation": "Weapons cannot cleave this Ātman, nor can fire burn (dahati) it."
       },
       {
-        "quote_html": "ज्ञानाग्निः सर्वकर्माणि भस्मसात्कुरुते... ज्ञान<u>दग्ध</u>कर्माणम्।",
+        "quote_html": "यस्य सर्वे समारम्भाः कामसङ्कल्पवर्जिताः। ज्ञानाग्नि<u>दग्ध</u>कर्माणं तमाहुः पण्डितं बुधाः॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.19 (श्रीमद्भगवद्गीता ४.१९)",
         "translation": "The wise call him a paṇḍita whose karmas have been completely burned (dagdha — dah + kta) in the fire of spiritual knowledge."
       }
@@ -4731,7 +4768,7 @@
         "translation": "Therefore, you ought not (na... arhasi) to grieve over that which is inevitable."
       },
       {
-        "quote_html": "अ<u>र्ह</u>ः प्रियकृत्प्रीतिवर्धनः।",
+        "quote_html": "अ<u>र्हः</u> प्रियकृत्प्रीतिवर्धनः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Arhaḥ — the supremely worthy recipient of all worship and offerings."
       },
@@ -5103,7 +5140,7 @@
         "translation": "The two (Jīva and Paramātmā), entered into the cave of the heart in the supreme abode, partake of / drink (pibantau) the fruits of righteous deeds."
       },
       {
-        "quote_html": "त्रैविद्या मां सोम<u>पा</u>ः पूतपापा यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते।",
+        "quote_html": "त्रैविद्या मां सोम<u>पाः</u> पूतपापा यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.20 (श्रीमद्भगवद्गीता ९.२०)",
         "translation": "The knowers of the three Vedas, drinkers of Soma (somapāḥ — soma + pā), purified of sin, worship Me through sacrifices and pray for the path to heaven."
       },
@@ -5149,7 +5186,7 @@
     "panini_note": "Substitutes जिघ्र in śit (Pāṇini 7.3.78)",
     "examples": [
       {
-        "quote_html": "अश्नुते... पश्यन् शृण्वन् स्पृशन् <u>जिघ्र</u>न्नश्नन् गच्छन् स्वपन् श्वसन्।",
+        "quote_html": "नैव किञ्चित्करोमीति युक्तो मन्येत तत्त्ववित्। पश्यञ्शृण्वन्स्पृश<u>ञ्जिघ्र</u>न्नश्नन्गच्छन्स्वपञ्श्वसन्॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 5.8 (श्रीमद्भगवद्गीता ५.८)",
         "translation": "Seeing, hearing, touching, smelling (jighran — śatṛ of ghrā), eating, walking, sleeping, and breathing—the knower of truth realizes 'I do nothing at all.'"
       },
@@ -5209,7 +5246,7 @@
     "panini_note": "Pāṇinian ṣopadeśa: ष्ठा; substitutes तिष्ठ in śit (7.3.78)",
     "examples": [
       {
-        "quote_html": "उत्<u>तिष्ठ</u>त जाग्रत प्राप्य वरान्निबोधत।",
+        "quote_html": "उ<u>त्तिष्ठ</u>त जाग्रत प्राप्य वरान्निबोधत।",
         "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.3.14 (कठोपनिषत् १.३.१४)",
         "translation": "Arise (uttiṣṭhata — ud + sthā), awake, and approaching the great preceptors, realize the Truth."
       },
@@ -5504,12 +5541,12 @@
         "translation": "The two (Jīva and Paramātmā) dwelling in the cave of the heart, experiencing the fruits of karma (ṛtam)."
       },
       {
-        "quote_html": "गुहां प्रविष्टावात्मानौ हि तद्दर्शनात्। (<u>ऋत</u>म्)",
+        "quote_html": "<u>गुहां</u> प्रविष्टावात्मानौ हि तद्दर्शनात्। (<u>ऋत</u>म्)",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.2.11 (१.२.११)",
         "translation": "Discusses the Kaṭha Upaniṣad passage (ṛtaṁ pibantau), establishing that the two seated in the heart are the individual soul and the Supreme Self."
       },
       {
-        "quote_html": "अन<u>ार्य</u>जुष्टमस्वर्ग्यमकीर्तिकरमर्जुन।",
+        "quote_html": "अ<u>नार्य</u>जुष्टमस्वर्ग्यमकीर्तिकरमर्जुन।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.2 (श्रीमद्भगवद्गीता २.२)",
         "translation": "Whence has this dejection come upon you, unbecoming of the noble (anārya — from ārya, derived from ṛ)?"
       }
@@ -5615,7 +5652,7 @@
         "translation": "Sravati describes rivers, tears of joy, or sacred waters flowing continuously."
       },
       {
-        "quote_html": "आ<u>स्रव</u>ः / <u>स्रोत</u>ः।",
+        "quote_html": "आ<u>स्रवः</u> / <u>स्रोतः</u>।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.31 (श्रीमद्भगवद्गीता १०.३१)",
         "translation": "Srotas (stream/river, from sru): srotasām asmi jāhnavī — among flowing rivers, I am the sacred Gaṅgā."
       }
@@ -5712,7 +5749,7 @@
     "panini_note": "Substitutes गच्छ in śit (Pāṇini 7.3.77)",
     "examples": [
       {
-        "quote_html": "असतो मा सद्<u>गम</u>य। तमसो मा ज्योतिर्<u>गम</u>य।",
+        "quote_html": "असतो मा स<u>द्गम</u>य। तमसो मा ज्योति<u>र्गम</u>य।",
         "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 1.3.28 (बृहदारण्यकोपनिषत् १.३.२८)",
         "translation": "Lead me (gamaya — causative of gam) from the unreal to the Real; lead me from darkness to Light."
       },
@@ -5727,7 +5764,7 @@
         "translation": "The person who abandons all desires and lives free from longing, possessiveness, and ego attains (adhigacchati) peace."
       },
       {
-        "quote_html": "न तद्भासयते सूर्यो न शशाङ्को न पावकः। यद्<u>ग</u>त्वा न निवर्तन्ते तद्धाम परमं मम॥",
+        "quote_html": "न तद्भासयते सूर्यो न शशाङ्को न पावकः। य<u>द्ग</u>त्वा न निवर्तन्ते तद्धाम परमं मम॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 15.6 (श्रीमद्भगवद्गीता १५.६)",
         "translation": "Neither the sun, nor the moon, nor fire illumines That; having gone (gatvā) there, souls never return—that is My supreme abode."
       }
@@ -5772,7 +5809,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "<u>सर्प</u>ाणामस्मि वासुकिः।",
+        "quote_html": "<u>सर्पा</u>णामस्मि वासुकिः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.28 (श्रीमद्भगवद्गीता १०.२८)",
         "translation": "Among serpents (sarpāṇām — from sṛp, 'that which glides/crawls'), I am Vāsuki."
       },
@@ -5860,7 +5897,7 @@
         "translation": "This divine Māyā of Mine is exceedingly hard to overcome; yet those who surrender unto Me alone cross over (taranti) this illusion."
       },
       {
-        "quote_html": "अव<u>तार</u>ा ह्यसङ्ख्येया हरेः सत्त्वनिधेर्द्विजाः।",
+        "quote_html": "अव<u>तारा</u> ह्यसङ्ख्येया हरेः सत्त्वनिधेर्द्विजाः।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.3.26 (श्रीमद्भागवतम् १.३.२६)",
         "translation": "Countless indeed are the divine descents (avatārāḥ — ava + tṛ) of Lord Hari, the ocean of pure sattva."
       }
@@ -5929,7 +5966,7 @@
         "translation": "Not by rituals, progeny, or wealth—only by renunciation (tyāgena) have the wise attained immortality."
       },
       {
-        "quote_html": "सर्वधर्मान्परि<u>त्यज</u>्य मामेकं शरणं व्रज।",
+        "quote_html": "सर्वधर्मान्परि<u>त्यज्य</u> मामेकं शरणं व्रज।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.66 (श्रीमद्भगवद्गीता १८.६६)",
         "translation": "Abandoning (parityajya — pari + tyaj) all varieties of self-reliant dharma, take refuge in Me alone."
       },
@@ -5975,7 +6012,7 @@
     "panini_note": "Pāṇinian ṣopadeśa: षञ्ज; drops nasal in śap (Pāṇini 6.4.25)",
     "examples": [
       {
-        "quote_html": "<u>सङ्ग</u>ात्सञ्जायते कामः कामात्क्रोधोऽभिजायते।",
+        "quote_html": "<u>सङ्गा</u>त्सञ्जायते कामः कामात्क्रोधोऽभिजायते।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.62 (श्रीमद्भगवद्गीता २.६२)",
         "translation": "From attachment (saṅgāt — from sañj) springs craving, and from craving arises anger."
       },
@@ -6123,12 +6160,12 @@
         "translation": "Edhate (the very first Ātmanepada root in the Pāṇinian Dhātupāṭha after bhū) signifies steady growth and flourishing."
       },
       {
-        "quote_html": "यथ<u>ैधा</u>ंसि समिद्धोऽग्निर्भस्मसात्कुरुतेऽर्जुन।",
+        "quote_html": "य<u>थैधां</u>सि समिद्धोऽग्निर्भस्मसात्कुरुतेऽर्जुन।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.37 (श्रीमद्भगवद्गीता ४.३७)",
         "translation": "Just as a blazing fire reduces fuel/firewood (edhāṁsi — that which makes fire grow) to ashes, so does the fire of knowledge consume all karmas."
       },
       {
-        "quote_html": "सत्येन<u>ैध</u>ते धर्मः।",
+        "quote_html": "सत्ये<u>नैध</u>ते धर्मः।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (Udyoga Parva) (महाभारतम् (उद्योगपर्व))",
         "translation": "Dharma grows and flourishes (edhate) through truthfulness."
       }
@@ -6315,14 +6352,14 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "कथयन्तश्च मां नित्यं तुष्यन्ति च रमन्ति च... <u>मोद</u>न्ते।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.9 (Context) (श्रीमद्भगवद्गीता १०.९ (प्रसङ्गः))",
-        "translation": "In Vedānta and Bhakti literature, modate expresses pure inner gladness and spiritual joy."
+        "quote_html": "तस्य प्रियमेव शिरः। <u>मोदो</u> दक्षिणः पक्षः। प्र<u>मोद</u> उत्तरः पक्षः।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.5.1 (तैत्तिरीयोपनिषत् २.५.१)",
+        "translation": "In the Ānandamaya-kośa description, affection is its head, joy (modaḥ) its right wing, and intense delight (pramodaḥ) its left wing."
       },
       {
-        "quote_html": "तस्यैषा <u>मोद</u>ः / प्र<u>मोद</u>ः।",
-        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.5.1 (तैत्तिरीयोपनिषत् २.५.१)",
-        "translation": "In the Ānandamaya-kośa description, Moda (joy upon attaining a beloved object) and Pramoda (intense delight) form the wings of bliss."
+        "quote_html": "<u>मोद</u>न्ते साधवः सत्सङ्गे।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam Tradition (श्रीमद्भागवतपरम्परा)",
+        "translation": "Saintly devotees rejoice (modante — Laṭ 1A of mud) in the association of pure souls."
       }
     ],
     "derived_words": [
@@ -6546,7 +6583,7 @@
         "translation": "Even of a wise person who strives earnestly (yatataḥ — śānac/śatṛ sense of yat), the turbulent senses forcibly pull the mind."
       },
       {
-        "quote_html": "मनुष्याणां सहस्रेषु कश्चिद्<u>यत</u>ति सिद्धये। <u>यत</u>तामपि सिद्धानां कश्चिन्मां वेत्ति तत्त्वतः॥",
+        "quote_html": "मनुष्याणां सहस्रेषु कश्चि<u>द्यत</u>ति सिद्धये। <u>यत</u>तामपि सिद्धानां कश्चिन्मां वेत्ति तत्त्वतः॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 7.3 (श्रीमद्भगवद्गीता ७.३)",
         "translation": "Among thousands of human beings, scarcely one strives (yatati) for perfection; and even among striving perfected souls, scarcely one knows Me in truth."
       }
@@ -7411,9 +7448,9 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "गाण्डीवं स्रंसते हस्तात्... न च शक्नोम्यवस्थातुं... प्र<u>कम्प</u>ते।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.29–30 (Context) (श्रीमद्भगवद्गीता १.२९–३० (प्रसङ्गः))",
-        "translation": "In the opening of the Gītā, Arjuna describes his limbs trembling (vepathu / kampa) in distress."
+        "quote_html": "स्वधर्ममपि चावेक्ष्य न वि<u>कम्पितु</u>मर्हसि।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.31 (श्रीमद्भगवद्गीता २.३१)",
+        "translation": "Considering your own svadharma as well, you ought not to waver or tremble (na vikampitum arhasi)."
       },
       {
         "quote_html": "न <u>कम्प</u>ते हि स धीरः।",
@@ -7559,32 +7596,8 @@
     "artha_en": "to sound, moo",
     "lat_3sg": "रम्भते",
     "panini_note": "Pāṇinian DP: शब्दे (Jīva Gosvāmī: गवां शब्दे)",
-    "examples": [
-      {
-        "quote_html": "न कर्मणामनारम्भात्रैष्कर्म्यं पुरुषोऽश्नुते।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 3.4 (श्रीमद्भगवद्गीता ३.४)",
-        "translation": "A person does not attain freedom from karma merely by non-commencement (anārambhāt — ā + rabh) of action."
-      },
-      {
-        "quote_html": "सर्वारम्भपरित्यागी यो मद्भक्तः स मे प्रियः।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.16 (श्रीमद्भगवद्गीता १२.१६)",
-        "translation": "My devotee who renounces all ego-driven undertakings (sarvārambha) is very dear to Me."
-      }
-    ],
-    "derived_words": [
-      {
-        "word": "आरम्भः",
-        "meaning": "beginning / commencement / undertaking"
-      },
-      {
-        "word": "प्रारब्धम्",
-        "meaning": "karma already set in motion for the present life"
-      },
-      {
-        "word": "संरम्भः",
-        "meaning": "agitation / intense zeal / wrath"
-      }
-    ],
+    "examples": [],
+    "derived_words": [],
     "iast": "rabh[i]"
   },
   {
@@ -7855,9 +7868,9 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "पितासि लोकस्य चराचरस्य... अर्हस्यशेषेण <u>क्ष</u>न्तुं देव।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.44 (श्रीमद्भगवद्गीता ११.४४)",
-        "translation": "As a father bears with a son, a friend with a friend, so please forgive/forbear (soḍhum / kṣantum) my offenses, O Lord!"
+        "quote_html": "तेजः <u>क्षमा</u> धृतिः शौचमद्रोहो नातिमानिता।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 16.3 (श्रीमद्भगवद्गीता १६.३)",
+        "translation": "Vigor, forgiveness/forbearance (kṣamā — from kṣam), fortitude, purity, non-malice, and freedom from excessive pride belong to the divine nature."
       },
       {
         "quote_html": "<u>क्षमा</u> सत्यं दमः शमः।",
@@ -7865,7 +7878,7 @@
         "translation": "Forbearance/forgiveness (kṣamā — from kṣam), truthfulness, sensory control, and mental tranquility arise from Me alone."
       },
       {
-        "quote_html": "<u>क्षम</u>िणां वरः / अ<u>क्षो</u>भ्यः।",
+        "quote_html": "<u>क्षमि</u>णां वरः / अ<u>क्षो</u>भ्यः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Kṣamiṇāṁ varaḥ — the foremost among the forgiving and patient."
       }
@@ -7912,7 +7925,7 @@
         "translation": "It is selfish desire (kāmaḥ), it is anger, born of the mode of rajas—know this as the all-devouring enemy here."
       },
       {
-        "quote_html": "धर्माविरुद्धो भूतेषु <u>काम</u>ोऽस्मि भरतर्षभ।",
+        "quote_html": "धर्माविरुद्धो भूतेषु <u>कामो</u>ऽस्मि भरतर्षभ।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 7.11 (श्रीमद्भगवद्गीता ७.११)",
         "translation": "In beings I am desire (kāmaḥ) that is not contrary to dharma, O best of the Bharatas."
       }
@@ -7958,17 +7971,17 @@
         "translation": "There is no other path for going (ayanāya — attaining liberation) than knowing the Supreme Person."
       },
       {
-        "quote_html": "अग्निज्योतिरहः शुक्लः षण्मासा उत्तर<u>ाय</u>णम्।",
+        "quote_html": "अग्निज्योतिरहः शुक्लः षण्मासा उत्त<u>राय</u>णम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.24 (श्रीमद्भगवद्गीता ८.२४)",
         "translation": "Fire, light, daytime, the bright fortnight, and the six months of the northern course (uttarāyaṇam — uttara + ayanam)."
       },
       {
-        "quote_html": "नार<u>ाय</u>णो नरोऽसंख्येयोऽप्रमेयात्मा विशिष्टः।",
+        "quote_html": "ना<u>राय</u>णो नरोऽसंख्येयोऽप्रमेयात्मा विशिष्टः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Nārāyaṇa — the ultimate refuge and abode (ayana) of all beings (nārāḥ), and the One who moves upon the cosmic waters."
       },
       {
-        "quote_html": "चरितं रघुनाथस्य शतकोटिप्रविस्तरम्... राम<u>ाय</u>णम्।",
+        "quote_html": "चरितं रघुनाथस्य शतकोटिप्रविस्तरम्... रा<u>माय</u>णम्।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Rāmāyaṇa literally means the sacred journey, path, or refuge (ayana) of Śrī Rāma."
       }
@@ -8363,7 +8376,7 @@
         "translation": "One should learn and practice (śikṣet) these three: self-control, charity, and compassion."
       },
       {
-        "quote_html": "<u>शिक्षा</u>ं व्याख्यास्यामः। वर्णः स्वरः मात्रा बलम्।",
+        "quote_html": "<u>शिक्षां</u> व्याख्यास्यामः। वर्णः स्वरः मात्रा बलम्।",
         "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 1.2.1 (तैत्तिरीयोपनिषत् १.२.१)",
         "translation": "We shall now expound Śikṣā (the Vedic science of phonetics and pronunciation): sounds, pitch accent, duration, and effort."
       }
@@ -8498,7 +8511,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "तद<u>ैक्ष</u>त बहु स्यां प्रजायेयेति।",
+        "quote_html": "त<u>दैक्ष</u>त बहु स्यां प्रजायेयेति।",
         "source": "Śruti (श्रुतिः) · Chāndogya Upaniṣad 6.2.3 (छान्दोग्योपनिषत् ६.२.३)",
         "translation": "That Supreme Being (Sat) willed/contemplated (aikṣata — imperfect of īkṣ): 'May I become many; may I bring forth creation.'"
       },
@@ -8663,7 +8676,7 @@
         "translation": "By His radiance (bhāsā) alone does this entire universe shine forth."
       },
       {
-        "quote_html": "न तद्<u>भास</u>यते सूर्यो न शशाङ्को न पावकः।",
+        "quote_html": "न त<u>द्भास</u>यते सूर्यो न शशाङ्को न पावकः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 15.6 (श्रीमद्भगवद्गीता १५.६)",
         "translation": "Neither the sun, nor the moon, nor fire illuminates (bhāsayate — causative of bhās) that supreme abode."
       }
@@ -8754,7 +8767,7 @@
     "panini_note": "Pāṇinian DP: चेष्टायाम् (Jīva Gosvāmī: चेष्टावाञ्छयोः)",
     "examples": [
       {
-        "quote_html": "<u>ईहा</u>मृग / अन<u>ीह</u>ः",
+        "quote_html": "<u>ईहा</u>मृग / अ<u>नीहः</u>",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (Śānti Parva) (महाभारतम् (शान्तिपर्व))",
         "translation": "In the Mahābhārata, the sage established in the Self is described as anīhaḥ — free from worldly striving (īhā)."
       },
@@ -8764,7 +8777,7 @@
         "translation": "In the Bhāgavatam, īhā denotes eager endeavor or spiritual aspiration; a devotee's entire īhā is directed toward Lord Hari."
       },
       {
-        "quote_html": "निःस्पृहः शान्तमानसः अन<u>ीह</u>ः।",
+        "quote_html": "निःस्पृहः शान्तमानसः अ<u>नीहः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 11.8.6 (श्रीमद्भागवतम् ११.८.६)",
         "translation": "The Avadhūta praises the python-like sage who remains peaceful and free from anxious striving (anīhaḥ)."
       }
@@ -8873,7 +8886,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "रक्षोहागमलघ्वसन्देहाः प्रयोजनम्। (<u>ऊह</u>ः = विभक्तिपरिणामः)",
+        "quote_html": "रक्षोहागमलघ्वसन्देहाः प्रयोजनम्। (<u>ऊहः</u> = विभक्तिपरिणामः)",
         "source": "Vyākaraṇa (व्याकरणम्) · Mahābhāṣya (Paspaśāhnika) (महाभाष्यम् (पस्पशाह्निकम्))",
         "translation": "Patañjali lists Ūha (reasoned adaptation of Vedic mantras in rituals) as one of the five primary purposes of studying Vyākaraṇa."
       },
@@ -8933,9 +8946,9 @@
     "panini_note": "Pāṇinian ṣopadeśa: ष्मिङ्",
     "examples": [
       {
-        "quote_html": "तमुवाच हृषीकेशः प्रहसन्निव भारत... <u>स्मित</u>पूर्वम्।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.10 (Context) (श्रीमद्भगवद्गीता २.१० (प्रसङ्गः))",
-        "translation": "Throughout the epics and Bhāgavatam, the Lord speaks with a gentle, compassionate smile (smita — from smi)."
+        "quote_html": "तासामाविरभूच्छौरिः <u>स्मयमान</u>मुखाम्बुजः।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 10.32.2 (श्रीमद्भागवतम् १०.३२.२)",
+        "translation": "Śrī Kṛṣṇa reappeared amidst the Gopīs with His lotus face gently smiling (smayamāna — śānac of ṣmiṅ)."
       },
       {
         "quote_html": "ततो वि<u>स्मय</u>माविष्टो हृष्टरोमा धनञ्जयः।",
@@ -9142,7 +9155,7 @@
         "translation": "Even a little practice of this dharma protects/saves (trāyate) one from great fear."
       },
       {
-        "quote_html": "परित्राणाय साधूनां विनाशाय च दुष्कृताम्।",
+        "quote_html": "परि<u>त्राणाय</u> साधूनां विनाशाय च दुष्कृताम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.8 (श्रीमद्भगवद्गीता ४.८)",
         "translation": "For the complete protection (paritrāṇāya — pari + trai) of the virtuous and destruction of evil, I appear age after age."
       }
@@ -9313,8 +9326,32 @@
     "artha_en": "to begin eagerly, long for, embrace",
     "lat_3sg": "रभते",
     "panini_note": "With आङ्: आरभते",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "न कर्मणाम<u>नारम्भान्नै</u>ष्कर्म्यं पुरुषोऽश्नुते।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 3.4 (श्रीमद्भगवद्गीता ३.४)",
+        "translation": "A person does not attain freedom from karma merely by non-commencement (anārambhāt — ā + rabh) of action."
+      },
+      {
+        "quote_html": "स<u>र्वारम्भ</u>परित्यागी यो मद्भक्तः स मे प्रियः।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.16 (श्रीमद्भगवद्गीता १२.१६)",
+        "translation": "My devotee who renounces all ego-driven undertakings (sarvārambha) is very dear to Me."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "आरम्भः",
+        "meaning": "beginning / commencement / undertaking"
+      },
+      {
+        "word": "प्रारब्धम्",
+        "meaning": "karma already set in motion for the present life"
+      },
+      {
+        "word": "संरम्भः",
+        "meaning": "agitation / intense zeal / wrath"
+      }
+    ],
     "iast": "rabh[a]"
   },
   {
@@ -9333,17 +9370,17 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "नायमात्मा प्रवचनेन <u>लभ्य</u>ो न मेधया न बहुना श्रुतेन।",
+        "quote_html": "नायमात्मा प्रवचनेन <u>लभ्यो</u> न मेधया न बहुना श्रुतेन।",
         "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.2.23 (कठोपनिषत् १.२.२३)",
         "translation": "This Supreme Self is not to be attained (labhyaḥ) by discourses, nor by intellect, nor by much hearing alone."
       },
       {
-        "quote_html": "श्रद्धावाँल्<u>लभ</u>ते ज्ञानं तत्परः संयतेन्द्रियः।",
+        "quote_html": "श्रद्धावाँ<u>ल्लभ</u>ते ज्ञानं तत्परः संयतेन्द्रियः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.39 (श्रीमद्भगवद्गीता ४.३९)",
         "translation": "The person full of faith, devoted, and with senses subdued attains (labhate) spiritual knowledge."
       },
       {
-        "quote_html": "यं <u>लब्ध्वा</u> चापरं <u>लाभ</u>ं मन्यते नाधिकं ततः।",
+        "quote_html": "यं <u>लब्ध्वा</u> चापरं <u>लाभं</u> मन्यते नाधिकं ततः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.22 (श्रीमद्भगवद्गीता ६.२२)",
         "translation": "Having attained (labdhvā) which, one considers no other gain (lābham) greater than it."
       }
@@ -9384,14 +9421,14 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "तस्य <u>द्युति</u>ः / वि<u>द्युत्</u>।",
+        "quote_html": "तस्य <u>द्युतिः</u> / वि<u>द्युत्</u>।",
         "source": "Śruti (श्रुतिः) · Kena Upaniṣad 4.4 (केनोपनिषत् ४.४)",
         "translation": "Brahman's sudden flash of revelation is compared to the brilliance of lightning (vidyut — vi + dyut)."
       },
       {
-        "quote_html": "तेजोऽसि तेजो मयि धेहि... <u>द्युति</u>मान्।",
+        "quote_html": "तेजोवृषो <u>द्युति</u>धरः सर्वशस्त्रभृतां वरः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
-        "translation": "Lord Viṣṇu is praised as Dyutimān — eternally radiant with inner and outer spiritual effulgence."
+        "translation": "Lord Viṣṇu is praised as Dyutidharaḥ — the eternal Bearer of transcendental radiance (dyuti from dyut)."
       }
     ],
     "derived_words": [
@@ -9431,7 +9468,7 @@
         "translation": "Thus you shall be freed from the bonds of karma yielding pleasant (śubha) and unpleasant (aśubha) fruits."
       },
       {
-        "quote_html": "<u>शुभ</u>ाङ्गः / लोकसारङ्गः।",
+        "quote_html": "<u>शुभा</u>ङ्गः / लोकसारङ्गः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Śubhāṅgaḥ — the One of supremely auspicious, radiant transcendental form."
       }
@@ -9468,9 +9505,9 @@
     "panini_note": "Pāṇinian DP: दीप्तावभिप्रीतौ च (Jīva Gosvāmī: दीप्तौ)",
     "examples": [
       {
-        "quote_html": "तज्जोषणादाश्वपवर्गवर्त्मनि श्रद्धा रतिर्भक्तिरनुक्रमिष्यति... <u>रुचि</u>ः।",
-        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.8 (श्रीमद्भागवतम् १.२.८)",
-        "translation": "Bhāgavatam 1.2.8 declares that well-performed dharma is mere labor if it fails to awaken spiritual taste/relish (rati/ruci) for narrations of Lord Viṣṇu."
+        "quote_html": "<u>रुचि</u>राङ्गदः / <u>रोच</u>मानः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Lord Viṣṇu is praised as Rucirāṅgadaḥ — adorned with radiant, charming armlets (rucira from ruc, 'to shine, please')."
       },
       {
         "quote_html": "अ<u>रोच</u>त / <u>रोच</u>ते।",
@@ -9708,9 +9745,9 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "यतो वा इमानि भूतानि जायन्ते... यत्प्रयन्त्यभिसंविशन्ति। (प्र<u>वर्त</u>ते)",
-        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 3.1.1 (तैत्तिरीयोपनिषत् ३.१.१)",
-        "translation": "Brahman is the source from which cosmic existence proceeds (pravartate) and returns (nivartate)."
+        "quote_html": "यदि ह्यहं न <u>वर्तेयं</u> जातु कर्मण्यतन्द्रितः। मम <u>वर्त्मानुवर्तन्ते</u> मनुष्याः पार्थ सर्वशः॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 3.23 (श्रीमद्भगवद्गीता ३.२३)",
+        "translation": "For if I were ever to cease engaging (na varteyam) tirelessly in action, humanity everywhere would follow (anuvartante) My path (vartma), O Pārtha."
       },
       {
         "quote_html": "अहं सर्वस्य प्रभवो मत्तः सर्वं प्र<u>वर्त</u>ते।",
@@ -9718,7 +9755,7 @@
         "translation": "I am the origin of all; everything proceeds/operates (pravartate) from Me."
       },
       {
-        "quote_html": "अनावृत्तिः शब्दादना<u>वृत्ति</u>ः शब्दात्।",
+        "quote_html": "अनावृत्तिः शब्दादना<u>वृत्तिः</u> शब्दात्।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.4.22 (४.४.२२)",
         "translation": "There is no return (anāvṛttiḥ — na + ā + vṛt) to worldly rebirth for the liberated soul, as declared by Śruti."
       }
@@ -9769,9 +9806,9 @@
         "translation": "Lord Viṣṇu is praised as Vardhanaḥ (the Nourisher who causes all to grow) and Vardhamānaḥ (the Ever-Expanding One)."
       },
       {
-        "quote_html": "एवं प्र<u>वर्धित</u>ं चक्रं नानुवर्तयतीह यः।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 3.16 (श्रीमद्भगवद्गीता ३.१६)",
-        "translation": "He who does not follow the cosmic cycle thus set in motion (pravartitam) lives in vain."
+        "quote_html": "लोभः प्रवृत्तिरारम्भः कर्मणामशमः स्पृहा। रजस्येतानि जायन्ते वि<u>वृद्धे</u> भरतर्षभ॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 14.12 (श्रीमद्भगवद्गीता १४.१२)",
+        "translation": "Greed, restless activity, undertaking of selfish works, agitation, and craving—these arise when rajas increases/predominates (vivṛddhe — vi + vṛdh + kta), O best of the Bharatas."
       }
     ],
     "derived_words": [
@@ -9892,12 +9929,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "तस्यैतत्सङ्<u>घट</u>ते।",
+        "quote_html": "तस्यैतत्स<u>ङ्घट</u>ते।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · Brahma Sūtra Bhāṣya Tradition (ब्रह्मसूत्रभाष्यम्)",
         "translation": "In Vedāntic logic, ghaṭate ('it holds good / is logically consistent') and na ghaṭate ('it is untenable') are core analytical verbs."
       },
       {
-        "quote_html": "<u>घट</u>ाकाशमिव।",
+        "quote_html": "<u>घटा</u>काशमिव।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "The classic Vedāntic analogy of pot-space (ghaṭākāśa) illustrates how the one infinite Ātman appears enclosed by individual bodies."
       }
@@ -9981,7 +10018,7 @@
         "translation": "The fame of the righteous spreads far and wide (prathate) across all worlds."
       },
       {
-        "quote_html": "अर्चिरादिना तत्<u>प्रथि</u>तेः।",
+        "quote_html": "अर्चिरादिना त<u>त्प्रथि</u>तेः।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.3.1 (४.३.१)",
         "translation": "Because that path beginning with light is well-known/celebrated (prathiteḥ — from prath) in the Upaniṣads."
       }
@@ -10500,7 +10537,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "<u>चञ्चल</u>ं हि मनः कृष्ण प्रमाथि बलवद्दृढम्।",
+        "quote_html": "<u>चञ्चलं</u> हि मनः कृष्ण प्रमाथि बलवद्दृढम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.34 (श्रीमद्भगवद्गीता ६.३४)",
         "translation": "For the mind is restless/fickle (cañcalam — intensive of cal), O Kṛṣṇa, turbulent, powerful, and obstinate."
       },
@@ -10678,8 +10715,8 @@
         "meaning": "moth / bird / sun (that which flies)"
       },
       {
-        "word": "उत्पत्तिः",
-        "meaning": "origin / birth (ud + pad/pat tradition)"
+        "word": "निपातः",
+        "meaning": "falling down / grammatical indeclinable particle (ni + pat)"
       }
     ],
     "iast": "pat[ḷ]"
@@ -10814,12 +10851,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "द्वाविमौ पुरुषौ लोके <u>क्षर</u>श्चा<u>क्षर</u> एव च। <u>क्षर</u>ः सर्वाणि भूतानि कूटस्थोऽ<u>क्षर</u> उच्यते॥",
+        "quote_html": "द्वाविमौ पुरुषौ लोके <u>क्षर</u>श्चा<u>क्षर</u> एव च। <u>क्षरः</u> सर्वाणि भूतानि कूटस्थोऽ<u>क्षर</u> उच्यते॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 15.16 (श्रीमद्भगवद्गीता १५.१६)",
         "translation": "There are two entities in the world—the perishable (kṣaraḥ — from kṣar) and the imperishable (akṣaraḥ). All embodied forms are perishable; the immutable spirit is called imperishable."
       },
       {
-        "quote_html": "अ<u>क्षर</u>ं ब्रह्म परमम्।",
+        "quote_html": "अ<u>क्षरं</u> ब्रह्म परमम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.3 (श्रीमद्भगवद्गीता ८.३)",
         "translation": "The Imperishable (akṣaram — that which never flows away or decays) is the Supreme Brahman."
       }
@@ -10856,12 +10893,12 @@
     "panini_note": "Pāṇinian ṣopadeśa: षह",
     "examples": [
       {
-        "quote_html": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः... तांस्तितिक्षस्व। (<u>सोढु</u>मर्हसि)",
+        "quote_html": "पितेव पुत्रस्य सखेव सख्युः प्रियः प्रियायार्हसि देव <u>सोढुम्</u>॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.44 (श्रीमद्भगवद्गीता ११.४४)",
-        "translation": "In Gītā 11.44, Arjuna prays: pitā eva putrasya sakheva sakhyuḥ priyaḥ priyāyārhasi deva soḍhum — O Lord, please bear with/forgive (soḍhum — tumun of sah) me."
+        "translation": "As a father bears with a son, a friend with a friend, or a lover with the beloved, please bear with/forgive (soḍhum — tumun of ṣah) me, O Lord!"
       },
       {
-        "quote_html": "शक्नोतीहैव यः <u>सोढु</u>ं प्राक्शरीरविमोक्षणात्। कामक्रोधोद्भवं वेगं स युक्तः स सुखी नरः॥",
+        "quote_html": "शक्नोतीहैव यः <u>सोढुं</u> प्राक्शरीरविमोक्षणात्। कामक्रोधोद्भवं वेगं स युक्तः स सुखी नरः॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 5.23 (श्रीमद्भगवद्गीता ५.२३)",
         "translation": "He who is able right here, before leaving the body, to withstand/endure (soḍhum) the surge of desire and anger is a true yogī and happy."
       }
@@ -11071,7 +11108,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "आरुरुक्षोर्मुनेर्योगं कर्म कारणमुच्यते। योगारूढस्य तस्यैव शमः कारणमुच्यते॥",
+        "quote_html": "<u>आरुरुक्षोर्मु</u>नेर्योगं कर्म कारणमुच्यते। यो<u>गारूढस्य</u> तस्यैव शमः कारणमुच्यते॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.3 (श्रीमद्भगवद्गीता ६.३)",
         "translation": "For the sage wishing to ascend (ārurukṣoḥ — desiderative of ā + ruh) yoga, selfless action is the means; for one already ascended (yogārūḍhasya), serenity is the means."
       },
@@ -11153,7 +11190,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "तद्<u>धाव</u>तोऽन्यानत्येति तिष्ठत्।",
+        "quote_html": "त<u>द्धाव</u>तोऽन्यानत्येति तिष्ठत्।",
         "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 4 (ईशावास्योपनिषत् ४)",
         "translation": "Though abiding motionless, the Supreme Self outstrips all others that run (dhāvataḥ)."
       },
@@ -11368,7 +11405,7 @@
         "translation": "Just as a person digging (khanan) with a spade reaches underground water, so a diligent student attains knowledge from a guru."
       },
       {
-        "quote_html": "<u>खनि</u>ः सद्गुणानाम्।",
+        "quote_html": "<u>खनिः</u> सद्गुणानाम्।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Śrī Rāma is praised as a treasure-mine (khaniḥ — from khan) of all noble virtues."
       }
@@ -11536,12 +11573,12 @@
         "translation": "The ancient Supreme Self is seated hidden in the secret cave (guhāyām — from guh) of the heart."
       },
       {
-        "quote_html": "इति ते ज्ञानमाख्यातं <u>गुह्या</u>द्<u>गुह्य</u>तरं मया।",
+        "quote_html": "इति ते ज्ञानमाख्यातं <u>गुह्याद्गुह्य</u>तरं मया।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.63 (श्रीमद्भगवद्गीता १८.६३)",
         "translation": "Thus I have declared to you knowledge more confidential (guhyāt guhyataram) than all secrets."
       },
       {
-        "quote_html": "गुहां प्रविष्टावात्मानौ हि तद्दर्शनात्।",
+        "quote_html": "<u>गुहां</u> प्रविष्टावात्मानौ हि तद्दर्शनात्।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.2.11 (१.२.११)",
         "translation": "The two entered into the cave of the heart (guhām — from guh) are the jīva and the Supreme Self."
       }
@@ -11638,7 +11675,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "गतिर्<u>भ</u>र्ता प्रभुः साक्षी निवासः शरणं सुहृत्।",
+        "quote_html": "गति<u>र्भ</u>र्ता प्रभुः साक्षी निवासः शरणं सुहृत्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.18 (श्रीमद्भगवद्गीता ९.१८)",
         "translation": "I am the goal, the Sustainer (bhartā — from bhṛ), the Master, the Witness, the Abode, the Refuge, and the dearest Friend."
       },
@@ -11758,7 +11795,7 @@
         "translation": "O Lord Agni, knower of all our deeds, lead (naya) us by the auspicious path toward spiritual felicity."
       },
       {
-        "quote_html": "अप्रतीकालम्बनान्<u>नय</u>तीति बादरायण उभयथाऽदोषात्तत्क्रतुश्च।",
+        "quote_html": "अप्रतीकालम्बना<u>न्नय</u>तीति बादरायण उभयथाऽदोषात्तत्क्रतुश्च।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.3.15 (४.३.१५)",
         "translation": "Bādarāyaṇa teaches that the divine guide leads (nayati) to Brahman those who meditate directly on the Supreme without relying on material symbols."
       },
@@ -11768,7 +11805,7 @@
         "translation": "Wherever the restless, unsteady mind wanders, restraining it from there, one should bring/lead (nayet) it back under the control of the Self."
       },
       {
-        "quote_html": "रामो विरामो विरतो मार्गो <u>ने</u>यो <u>नय</u>ोऽ<u>नय</u>ः।",
+        "quote_html": "रामो विरामो विरतो मार्गो <u>ने</u>यो <u>नयो</u>ऽ<u>नयः</u>।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Neyaḥ (guided by pure devotees' love), Nayaḥ (the Supreme Leader of all), and Anayaḥ (having no master above Him)."
       }
@@ -11901,7 +11938,7 @@
         "translation": "In whatever manner devotees surrender unto Me, in that very way I reciprocate and favor (bhajāmi — Parasmaipada) them."
       },
       {
-        "quote_html": "योगिनामपि सर्वेषां मद्गतेनान्तरात्मना। श्रद्धावान्<u>भज</u>ते यो मां स मे युक्ततमो मतः॥",
+        "quote_html": "योगिनामपि सर्वेषां मद्गतेनान्तरात्मना। श्रद्धावा<u>न्भज</u>ते यो मां स मे युक्ततमो मतः॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.47 (श्रीमद्भगवद्गीता ६.४७)",
         "translation": "Among all yogīs, the one who with inner self absorbed in Me worships (bhajate — Ātmanepada) Me with faith is considered by Me to be the most united."
       },
@@ -11956,7 +11993,7 @@
         "translation": "When all desires resting/lodged (śritāḥ — from śri) in the heart are cast away, the mortal becomes immortal."
       },
       {
-        "quote_html": "मां हि पार्थ व्यप<u>ाश्रि</u>त्य येऽपि स्युः पापयोनयः।",
+        "quote_html": "मां हि पार्थ व्य<u>पाश्रि</u>त्य येऽपि स्युः पापयोनयः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.32 (श्रीमद्भगवद्गीता ९.३२)",
         "translation": "Taking complete shelter (vyapāśritya — vi + apa + ā + śri) in Me, O Pārtha, anyone attains the supreme goal."
       },
@@ -12048,12 +12085,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "सत्येन ते <u>शप</u>े।",
+        "quote_html": "सत्येन ते <u>शपे</u>।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "In the Rāmāyaṇa, śape (1st sg. Ātmanepada) is the solemn idiom for swearing an oath upon truth."
       },
       {
-        "quote_html": "मुनि<u>शाप</u>ात्।",
+        "quote_html": "मुनि<u>शापा</u>त्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "In the Bhāgavatam, the sage's curse (śāpaḥ — from śap) often acts as a catalyst for divine līlā (as with Jaya and Vijaya, and Parīkṣit)."
       }
@@ -12173,7 +12210,7 @@
         "translation": "As one sows (vapati) the seed in the field, so does one reap the harvest of karma."
       },
       {
-        "quote_html": "<u>उप्त</u>ं बीजमिव।",
+        "quote_html": "<u>उप्तं</u> बीजमिव।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Upta (samprasāraṇa past participle of vap) denotes a seed sown in fertile soil."
       }
@@ -12215,7 +12252,7 @@
         "translation": "For those single-minded devotees who constantly meditate on Me, I personally carry/provide (vahāmi) what they lack and preserve what they have."
       },
       {
-        "quote_html": "वि<u>वाह</u>ः / प्र<u>वाह</u>ः।",
+        "quote_html": "वि<u>वाहः</u> / प्र<u>वाहः</u>।",
         "source": "Śruti (श्रुतिः) · Vedic & Dharmaśāstra Tradition (वैदिकपरम्परा)",
         "translation": "Pravāha (continuous stream) and vivāha (sacred marriage — leading the bride home) derive from vah."
       }
@@ -12256,12 +12293,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "कस्मिन्नु खल्वाकाश ओतश्च प्र<u>ोत</u>श्चेति।",
+        "quote_html": "कस्मिन्नु खल्वाकाश ओतश्च <u>प्रोत</u>श्चेति।",
         "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 3.8.7 (बृहदारण्यकोपनिषत् ३.८.७)",
         "translation": "Gārgī asks: Across what is space woven like warp and woof (otaś ca protaś ca — ā/pra + ve + kta)?"
       },
       {
-        "quote_html": "मयि सर्वमिदं प्र<u>ोत</u>ं सूत्रे मणिगणा इव।",
+        "quote_html": "मयि सर्वमिदं <u>प्रोतं</u> सूत्रे मणिगणा इव।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 7.7 (श्रीमद्भगवद्गीता ७.७)",
         "translation": "All this universe is strung/woven (protam — pra + ve + kta) upon Me, like clusters of pearls on a thread."
       }
@@ -12321,7 +12358,7 @@
         "translation": "Āhvāna (ā + hve) is the sacred invocation calling the Deity to be present in worship or yajña."
       },
       {
-        "quote_html": "<u>हूत</u>ः संक्रन्दनो युद्धे।",
+        "quote_html": "<u>हूतः</u> संक्रन्दनो युद्धे।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "A kṣatriya does not refuse when challenged/summoned (āhūtaḥ — ā + hve + kta) to righteous battle."
       }
@@ -12363,7 +12400,7 @@
         "translation": "All this—whatever moves in this moving universe—is to be seen as indwelt/abided in (vāsyam — vas + ṇyat) by the Supreme Lord."
       },
       {
-        "quote_html": "गतिर्भर्ता प्रभुः साक्षी नि<u>वास</u>ः शरणं सुहृत्।",
+        "quote_html": "गतिर्भर्ता प्रभुः साक्षी नि<u>वासः</u> शरणं सुहृत्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.18 (श्रीमद्भगवद्गीता ९.१८)",
         "translation": "I am the goal, the sustainer, the Lord, the witness, the ultimate Abode (nivāsaḥ — ni + vas), the refuge, and the dearest friend."
       },
@@ -12575,7 +12612,7 @@
         "translation": "For one with a disciplined mind, the senses remain under control (vaśyāni — from vaś) like well-trained horses."
       },
       {
-        "quote_html": "प्रकृतिं स्वामवष्टभ्य विसृजामि पुनः पुनः। भूतग्राममिमं कृत्स्नम<u>वश</u>ं प्रकृतेर्<u>वशा</u>त्॥",
+        "quote_html": "प्रकृतिं स्वामवष्टभ्य विसृजामि पुनः पुनः। भूतग्राममिमं कृत्स्नम<u>वशं</u> प्रकृते<u>र्वशा</u>त्॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.8 (श्रीमद्भगवद्गीता ९.८)",
         "translation": "Curving back on My own Prakṛti, I emit again and again this entire multitude of beings, helpless (avaśam) under the sway (vaśāt) of nature."
       }
@@ -12690,14 +12727,14 @@
     "panini_note": "Pāṇinian ṇopadeśa: णु; vṛddhi in strong P (7.3.89)",
     "examples": [
       {
-        "quote_html": "तं <u>नौ</u>मि / सन्नु<u>त</u>ः।",
+        "quote_html": "तं <u>नौ</u>मि / सन्नु<u>तः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "In Bhāgavatam hymns, naumi ('I praise/extol') and nutaḥ ('praised by the Vedas and sages') recur frequently."
       },
       {
-        "quote_html": "विश्वं विष्णुर्<u>वषट्</u>कारः... <u>नुत</u>ः।",
-        "source": "Itihāsa (इतिहासः) · Stotra Tradition (स्तोत्रपरम्परा)",
-        "translation": "Nuti (praise/eulogy, from ṇu) is a classical synonym for stuti."
+        "quote_html": "<u>नौमी</u>ड्य तेऽभ्रवपुषे तडिदम्बराय।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 10.14.1 (श्रीमद्भागवतम् १०.१४.१)",
+        "translation": "O adorable Lord whose complexion is like a fresh rain-cloud and whose garment flashes like lightning, I praise (naumi — 1st sg. Laṭ of ṇu) You!"
       }
     ],
     "derived_words": [
@@ -12854,17 +12891,17 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः। येनाक्रमन्त्यृषयो ह्याप्तकामा यत्र तत्सत्यस्य परमं निधानम्... उप<u>ैति</u>।",
+        "quote_html": "सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः। येनाक्रमन्त्यृषयो ह्याप्तकामा यत्र तत्सत्यस्य परमं निधानम्... उ<u>पैति</u>।",
         "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.1.3 & 3.1.6 (मुण्डकोपनिषत् ३.१.३ / ३.१.६)",
         "translation": "In Muṇḍaka 3.1.3, the wise seer attains (upaiti — upa + eti) supreme likeness with the Lord."
       },
       {
-        "quote_html": "जन्म कर्म च मे दिव्यमेवं यो वेत्ति तत्त्वतः। त्यक्त्वा देहं पुनर्जन्म न<u>ैति</u> मामेति सोऽर्जुन॥",
+        "quote_html": "जन्म कर्म च मे दिव्यमेवं यो वेत्ति तत्त्वतः। त्यक्त्वा देहं पुनर्जन्म <u>नैति</u> मामेति सोऽर्जुन॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.9 (श्रीमद्भगवद्गीता ४.९)",
         "translation": "One who truly knows My divine birth and deeds does not go (na eti) to rebirth upon leaving the body, but comes (eti) to Me, O Arjuna."
       },
       {
-        "quote_html": "न च पुनरावर्तते... परं पदम<u>ेति</u>।",
+        "quote_html": "न च पुनरावर्तते... परं पद<u>मेति</u>।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.4.22 (Context) (४.४.२२ (प्रसङ्गः))",
         "translation": "Eti and upaiti are standard Vedāntic verbs for the liberated soul attaining Brahman."
       }
@@ -13035,7 +13072,7 @@
         "translation": "As a lamp in a windless (nivāta — ni + vāta) place does not flicker, such is the simile for the yogī's controlled mind."
       },
       {
-        "quote_html": "निर्<u>वा</u>णं ब्रह्म संस्पृशन्।",
+        "quote_html": "नि<u>र्वा</u>णं ब्रह्म संस्पृशन्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.72 (श्रीमद्भगवद्गीता २.७२)",
         "translation": "Abiding in this steady state at the end of life, one attains Brahma-nirvāṇa (complete extinction of worldly fever, from nir + vā)."
       }
@@ -13246,12 +13283,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "इति ते ज्ञानम<u>ाख्या</u>तं गुह्याद्गुह्यतरं मया।",
+        "quote_html": "इति ते ज्ञान<u>माख्या</u>तं गुह्याद्गुह्यतरं मया।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.63 (श्रीमद्भगवद्गीता १८.६३)",
         "translation": "Thus has this most confidential wisdom been declared (ākhyātam — ā + khyā) to you by Me."
       },
       {
-        "quote_html": "<u>व्याख्या</u>नम् / सं<u>ख्या</u> / साङ्<u>ख्य</u>म्।",
+        "quote_html": "<u>व्याख्या</u>नम् / सं<u>ख्या</u> / सा<u>ङ्ख्य</u>म्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.39 (श्रीमद्भगवद्गीता २.३९)",
         "translation": "Sāṅkhya (analytical discernment — sam + khyā) and Vyākhyā (detailed exposition — vi + ā + khyā) both derive from khyā."
       }
@@ -13371,7 +13408,7 @@
         "translation": "One who truly knows (vetti) in essence My divine appearance and deeds does not take rebirth."
       },
       {
-        "quote_html": "<u>वे</u>दैश्च सर्वैरहमेव <u>वे</u>द्यो <u>वे</u>दान्तकृद्<u>वे</u>द<u>वि</u>देव चाहम्।",
+        "quote_html": "<u>वे</u>दैश्च सर्वैरहमेव <u>वे</u>द्यो <u>वे</u>दान्तकृ<u>द्वे</u>द<u>वि</u>देव चाहम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 15.15 (श्रीमद्भगवद्गीता १५.१५)",
         "translation": "By all the Vedas (vedaiḥ) I alone am to be known (vedyaḥ); I am the author of Vedānta and the knower of the Veda (vedavit)."
       }
@@ -13519,12 +13556,12 @@
         "translation": "That Bliss of Brahman from which words (vācaḥ — from vac) turn back along with the mind, unable to reach It."
       },
       {
-        "quote_html": "विकरणत्वान्नेति चेत्तद<u>ुक्त</u>म्।",
+        "quote_html": "विकरणत्वान्नेति चेत्त<u>दुक्त</u>म्।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 2.1.31 (२.१.३१)",
         "translation": "If it be objected that Brahman cannot act because It lacks material organs, no—that has already been answered/stated (uktam — vac + kta)."
       },
       {
-        "quote_html": "इमं विवस्वते योगं प्र<u>ोक्त</u>वानहमव्ययम्।",
+        "quote_html": "इमं विवस्वते योगं <u>प्रोक्त</u>वानहमव्ययम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.1 (श्रीमद्भगवद्गीता ४.१)",
         "translation": "I declared (proktavān — pra + vac + ktavatu) this imperishable yoga to Vivasvān."
       },
@@ -13612,12 +13649,12 @@
     "panini_note": "Pāṇinian ṣopadeśa: ञिष्वप; takes इट् (7.2.76)",
     "examples": [
       {
-        "quote_html": "या निशा सर्वभूतानां तस्यां जागर्ति संयमी। यस्यां जाग्रति भूतानि सा निशा पश्यतो मुनेः... (<u>स्वप</u>न्)",
+        "quote_html": "पश्यञ्शृण्वन्स्पृशञ्जिघ्रन्नश्नन्गच्छ<u>न्स्वप</u>ञ्श्वसन्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 5.8 (श्रीमद्भगवद्गीता ५.८)",
-        "translation": "Even while walking, sleeping (svapan — śatṛ of svap), or breathing, the knower of truth remains detached from bodily identification."
+        "translation": "Seeing, hearing, touching, smelling, eating, walking, sleeping (svapan — śatṛ of ṣvap), and breathing—the knower of truth remains detached from bodily identification."
       },
       {
-        "quote_html": "<u>स्वप्न</u>ावबोधस्य / सु<u>षु</u>प्तिः।",
+        "quote_html": "<u>स्वप्ना</u>वबोधस्य / सु<u>षु</u>प्तिः।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 3.2.1–7 (३.२.१–७)",
         "translation": "Brahma Sūtra 3.2 analyzes the states of dreaming (svapna) and deep sleep (suṣupti — su + svap + ktin) to reveal the Soul's true nature."
       }
@@ -13659,7 +13696,7 @@
         "translation": "Seeing, hearing, touching, smelling, eating, walking, sleeping, and breathing (śvasan) — the yogī sees all these as functions of the senses."
       },
       {
-        "quote_html": "वि<u>श्वास</u>ः / आ<u>श्वास</u>ः।",
+        "quote_html": "वि<u>श्वासः</u> / आ<u>श्वासः</u>।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Viśvāsa (deep trust/confidence — literally breathing freely without fear) and āśvāsa (comfort/solace) come from śvas."
       }
@@ -13701,12 +13738,12 @@
         "translation": "Who indeed could breathe (prāṇyāt — from pra + an) or live, if this blissful Supreme Reality did not exist in the space of the heart?"
       },
       {
-        "quote_html": "अत एव प्रा<u>ण</u>ः।",
+        "quote_html": "अत एव प्रा<u>णः</u>।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.1.23 (१.१.२३)",
         "translation": "For the very same reason, the term Prāṇa (vital breath/life-force, from pra + an) refers to the Supreme Brahman."
       },
       {
-        "quote_html": "प्रा<u>ण</u>दः प्रा<u>ण</u>ः प्रा<u>ण</u>भृत्प्रा<u>ण</u>जीवनः।",
+        "quote_html": "प्रा<u>ण</u>दः प्रा<u>णः</u> प्रा<u>ण</u>भृत्प्रा<u>ण</u>जीवनः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Prāṇadaḥ (giver of life-breath), Prāṇaḥ (the vital force itself), and Prāṇajīvanaḥ (the sustainer of all breathing beings)."
       },
@@ -13945,12 +13982,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "वेदान्तवाक्यैर्<u>ईरि</u>तम् / प्र<u>ेर</u>णा।",
+        "quote_html": "वेदान्तवाक्यै<u>र्ईरि</u>तम् / <u>प्रेर</u>णा।",
         "source": "Śruti (श्रुतिः) · Kena Upaniṣad 1.1 (केनोपनिषत् १.१)",
         "translation": "By whom impelled/directed (iṣita / prerita — pra + īr) does the mind alight upon its objects?"
       },
       {
-        "quote_html": "समी<u>र</u>णः / उद<u>ीर</u>यति।",
+        "quote_html": "समी<u>र</u>णः / उ<u>दीर</u>यति।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Samīraṇa (the gentle breeze, sam + īr) and udīrayati (utters/raises up) come from īr."
       }
@@ -13987,12 +14024,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "अग्निम<u>ीळे</u> पुरोहितं यज्ञस्य देवमृत्विजम्।",
+        "quote_html": "अग्नि<u>मीळे</u> पुरोहितं यज्ञस्य देवमृत्विजम्।",
         "source": "Śruti (श्रुतिः) · Ṛgveda 1.1.1 (ऋग्वेदः १.१.१)",
         "translation": "I praise/adore (īḷe — Vedic form of īḍe, 1st sg. of īḍ) Agni, the foremost priest and divine minister of the sacrifice."
       },
       {
-        "quote_html": "तस्मात्प्रणम्य प्रणिधाय कायं प्रसादये त्वामह<u>मीश</u>म<u>ीड्य</u>म्।",
+        "quote_html": "तस्मात्प्रणम्य प्रणिधाय कायं प्रसादये त्वामह<u>मीशमीड्य</u>म्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.44 (श्रीमद्भगवद्गीता ११.४४)",
         "translation": "Therefore, bowing down and prostrating my body, I seek Your grace, O adorable/praiseworthy (īḍyam) Lord!"
       },
@@ -14100,12 +14137,12 @@
         "translation": "One should practice meditation while seated (āsīnaḥ), because deep concentration is possible in that posture."
       },
       {
-        "quote_html": "तत्रैकाग्रं मनः कृत्वा... युञ्ज्याद्योगमात्मविशुद्धये... शुचौ देशे प्रतिष्ठाप्य स्थिरम<u>ास</u>नमात्मनः।",
+        "quote_html": "तत्रैकाग्रं मनः कृत्वा... युञ्ज्याद्योगमात्मविशुद्धये... शुचौ देशे प्रतिष्ठाप्य स्थिर<u>मास</u>नमात्मनः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.11–12 (श्रीमद्भगवद्गीता ६.११–१२)",
         "translation": "Establishing a firm seat (āsanam) in a clean place, one should practice yoga for self-purification."
       },
       {
-        "quote_html": "ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः। अनन्येनैव योगेन मां ध्यायन्त उप<u>ास</u>ते॥",
+        "quote_html": "ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः। अनन्येनैव योगेन मां ध्यायन्त उ<u>पास</u>ते॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.6 (श्रीमद्भगवद्गीता १२.६)",
         "translation": "Those who, renouncing all actions in Me and intent on Me, worship/meditate upon (upāsate — upa + ās) Me with exclusive devotion."
       }
@@ -14188,12 +14225,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "<u>वासा</u>ंसि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि।",
+        "quote_html": "<u>वासां</u>सि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.22 (श्रीमद्भगवद्गीता २.२२)",
         "translation": "Just as a person casts off worn-out garments (vāsāṁsi — from 2A vas, 'to wear') and puts on new ones, so does the soul take on a new body."
       },
       {
-        "quote_html": "पीत<u>वास</u>ाः / दिव्यमाल्याम्बरधरः।",
+        "quote_html": "पीत<u>वासाः</u> / दिव्यमाल्याम्बरधरः।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Lord Kṛṣṇa is celebrated as Pītavāsāḥ — clad in radiant yellow silk garments (vāsas)."
       }
@@ -14513,7 +14550,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "सर्वोपनिषदो गावो <u>दोग्धा</u> गोपालनन्दनः। पार्थो वत्सः सुधीर्भोक्ता <u>दुग्ध</u>ं गीतामृतं महत्॥",
+        "quote_html": "सर्वोपनिषदो गावो <u>दोग्धा</u> गोपालनन्दनः। पार्थो वत्सः सुधीर्भोक्ता <u>दुग्धं</u> गीतामृतं महत्॥",
         "source": "Itihāsa (इतिहासः) · Gītā Dhyānam 4 (गीताध्यानम् ४)",
         "translation": "All the Upaniṣads are the cows, the Milker (dogdhā — from duh) is Śrī Kṛṣṇa, Arjuna is the calf, the wise are the drinkers, and the supreme nectar of the Gītā is the milk (dugdham)."
       },
@@ -14578,7 +14615,7 @@
         "translation": "Devouring all the worlds on every side with Your blazing mouths, You repeatedly lick/lap (lelihyase — intensive yaṅ of lih) them up."
       },
       {
-        "quote_html": "<u>लेह्य</u>ं चोष्यं पेयं भक्ष्यम्।",
+        "quote_html": "<u>लेह्यं</u> चोष्यं पेयं भक्ष्यम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 15.14 (Tradition) (श्रीमद्भगवद्गीता १५.१४ (परम्परा))",
         "translation": "The four traditional types of food include lehya (foods to be licked/relished, from lih)."
       }
@@ -14634,7 +14671,7 @@
         "translation": "Bands of great sages and siddhas cry 'Svasti!' and praise (stuvanti) You with resounding hymns (stutibhiḥ)."
       },
       {
-        "quote_html": "<u>स्तव्य</u>ः <u>स्तव</u>प्रियः <u>स्तोत्र</u>ं <u>स्तुति</u>ः <u>स्तोता</u> रणप्रियः।",
+        "quote_html": "<u>स्तव्यः</u> <u>स्तव</u>प्रियः <u>स्तोत्रं</u> <u>स्तुतिः</u> <u>स्तोता</u> रणप्रियः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Stavyaḥ (the One worthy of praise), Stavapriyaḥ (delighting in hymns), Stotram (the hymn itself), Stutiḥ (the act of praise), and Stotā (the singer of praise)."
       }
@@ -14713,7 +14750,7 @@
     "panini_note": "Pāṇinian Gaṇa 3 (जुहोत्यादि); DP: दानादनयोः",
     "examples": [
       {
-        "quote_html": "यत्करोषि यदश्नासि यज्<u>जुहो</u>षि ददासि यत्।",
+        "quote_html": "यत्करोषि यदश्नासि य<u>ज्जुहो</u>षि ददासि यत्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.27 (श्रीमद्भगवद्गीता ९.२७)",
         "translation": "Whatever you do, eat, offer into the sacred fire (juhoṣi — Laṭ 2nd sg. of hu), or give away—offer it unto Me."
       },
@@ -14764,7 +14801,7 @@
         "translation": "One who realizes the bliss of Brahman does not fear (na bibheti) anything at all."
       },
       {
-        "quote_html": "अ<u>भय</u>ं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः।",
+        "quote_html": "अ<u>भयं</u> सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 16.1 (श्रीमद्भगवद्गीता १६.१)",
         "translation": "Fearlessness (abhayam — na + bhaya from bhī) stands first among the twenty-six divine virtues."
       }
@@ -15003,7 +15040,7 @@
         "translation": "Resorting to solitude (vivikta — vi + vic, separated/pure place), eating lightly, and controlling speech, body, and mind, one becomes fit for Brahman."
       },
       {
-        "quote_html": "वि<u>वेक</u>ः / वि<u>वेच</u>नम्।",
+        "quote_html": "वि<u>वेकः</u> / वि<u>वेच</u>नम्।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · Brahma Sūtra Bhāṣya Tradition (ब्रह्मसूत्रभाष्यम्)",
         "translation": "Viveka (discriminative wisdom separating the eternal from the transient — vi + vic) is the first qualification for Vedāntic inquiry."
       }
@@ -15040,12 +15077,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "<u>विष्णु</u>ः (वेवेष्टि व्याप्नोति विश्वमिति <u>विष्णु</u>ः)।",
+        "quote_html": "<u>विष्णुः</u> (वेवेष्टि व्याप्नोति विश्वमिति <u>विष्णुः</u>)।",
         "source": "Purāṇa (पुराणम्) · Viṣṇu Purāṇa 3.1.45 (विष्णुपुराणम् ३.१.४५)",
         "translation": "Viṣṇu (from viṣlṛ vyāptau) means the All-Pervading Supreme Lord who permeates the entire cosmos."
       },
       {
-        "quote_html": "तद्<u>विष्णो</u>ः परमं पदम्।",
+        "quote_html": "त<u>द्विष्णोः</u> परमं पदम्।",
         "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.3.9 (कठोपनिषत् १.३.९)",
         "translation": "The wise seeker reaches the end of the journey—that supreme abode of the All-Pervading Lord Viṣṇu."
       }
@@ -15097,7 +15134,7 @@
         "translation": "To those who are ever devoted and worship Me with love, I grant (dadāmi) that yoga of discernment by which they come to Me."
       },
       {
-        "quote_html": "<u>दा</u>तव्यमिति यद्<u>दा</u>नं <u>दी</u>यतेऽनुपकारिणे। देशे काले च पात्रे च तद्<u>दा</u>नं सात्त्विकं स्मृतम्॥",
+        "quote_html": "<u>दा</u>तव्यमिति य<u>द्दा</u>नं <u>दी</u>यतेऽनुपकारिणे। देशे काले च पात्रे च त<u>द्दा</u>नं सात्त्विकं स्मृतम्॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 17.20 (श्रीमद्भगवद्गीता १७.२०)",
         "translation": "Charity (dānam) that is given (dīyate) out of pure duty ('it ought to be given' — dātavyam) to one who cannot repay, at the right place and time to a worthy recipient, is known as sāttvika."
       }
@@ -15252,7 +15289,7 @@
     "panini_note": "Lengthens इ to ई (8.2.77)",
     "examples": [
       {
-        "quote_html": "द्यौः / <u>देव</u>ः / <u>दिव्य</u>म्।",
+        "quote_html": "द्यौः / <u>देवः</u> / <u>दिव्य</u>म्।",
         "source": "Śruti (श्रुतिः) · Vedic Tradition (वैदिकपरम्परा)",
         "translation": "Deva (luminous divine being), Divya (transcendental/celestial), and Dyauḥ (heaven) all trace to div ('to shine, sport')."
       },
@@ -15399,7 +15436,7 @@
         "translation": "At the sight of the Lord's awesome cosmic form, demons flee in terror (trastāḥ / bhītāḥ)."
       },
       {
-        "quote_html": "सन्<u>त्रास</u>ः / अ<u>त्रस्त</u>ः।",
+        "quote_html": "स<u>न्त्रासः</u> / अ<u>त्रस्तः</u>।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Trāsa (trembling fear) and atrasta (undaunted, fearless) are frequent epic forms from tras."
       }
@@ -15486,7 +15523,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "पत्रं <u>पुष्प</u>ं फलं तोयं यो मे भक्त्या प्रयच्छति।",
+        "quote_html": "पत्रं <u>पुष्पं</u> फलं तोयं यो मे भक्त्या प्रयच्छति।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.26 (श्रीमद्भगवद्गीता ९.२६)",
         "translation": "Whoever offers Me with devotion a leaf, a flower (puṣpam), a fruit, or water—that loving offering I gladly accept."
       },
@@ -15751,7 +15788,7 @@
         "translation": "Of all forms of worship, the propitiation/worship (ārādhanam — ā + rādh) of Lord Viṣṇu is supreme."
       },
       {
-        "quote_html": "अ<u>पराध</u>ः / आ<u>राध्या</u>।",
+        "quote_html": "अ<u>पराधः</u> / आ<u>राध्या</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Ārādhanā (pleasing/worshipping the Lord) and aparādha (offense — missing the mark of pleasing) both derive from rādh."
       }
@@ -15866,14 +15903,14 @@
     "panini_note": "Samprasāraṇa before śyan (6.1.16)",
     "examples": [
       {
-        "quote_html": "अ<u>विद्ध</u>ः / शोक<u>विद्ध</u>ः।",
+        "quote_html": "अ<u>विद्धः</u> / शोक<u>विद्धः</u>।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "In epic poetry, viddha (vyadh + kta) means pierced by arrows or by grief."
       },
       {
-        "quote_html": "व्या<u>धि</u>ः (जन्ममृत्युजरा<u>व्याधि</u>दुःखदोषानुदर्शनम्)।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 13.9 (श्रीमद्भगवद्गीता १३.९)",
-        "translation": "Vyādhi (physical disease — vi + ā + dhā/vyadh) pierces and afflicts the body."
+        "quote_html": "अप्रमत्तेन <u>वेद्धव्यं</u> शरवत्तन्मयो भवेत्॥",
+        "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 2.2.4 (मुण्डकोपनिषत् २.२.४)",
+        "translation": "The target of Brahman is to be pierced/hit (veddhavyam — vyadh + tavyat) with an undistracted mind; one should become absorbed in It like an arrow in its mark."
       }
     ],
     "derived_words": [
@@ -15931,7 +15968,7 @@
         "translation": "Becoming the ambrosial Moon, I nourish (puṣṇāmi — 9P; 4P puṣyati) all medicinal herbs and crops."
       },
       {
-        "quote_html": "<u>पुष्ट</u>ाः संवर्धिताः स्वेन तेजसा।",
+        "quote_html": "<u>पुष्टाः</u> संवर्धिताः स्वेन तेजसा।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Puṣṭi (divine nourishment and grace, from puṣ) is celebrated throughout the Bhāgavatam (e.g., poṣaṇaṁ tadanugrahaḥ, 2.10.4)."
       }
@@ -16048,12 +16085,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "आ<u>श्लिष्य</u> / सं<u>श्लिष्ट</u>ः।",
+        "quote_html": "आ<u>श्लिष्य</u> / सं<u>श्लिष्टः</u>।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "In the Rāmāyaṇa, Śrī Rāma warmly embraces (āśliṣya) Bharata and Hanumān."
       },
       {
-        "quote_html": "<u>श्लेष</u>ालङ्कारः / आ<u>श्लेष</u>ः।",
+        "quote_html": "<u>श्लेषा</u>लङ्कारः / आ<u>श्लेषः</u>।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Sanskrit Poetics & Grammar (काव्यशास्त्रम्)",
         "translation": "Śleṣa (poetic double-entendre, where two meanings cling together) and āśleṣa (embrace) derive from śliṣ."
       }
@@ -16108,12 +16145,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "अशनायापिपासे... <u>क्षुत्</u>पिपासातीतः।",
+        "quote_html": "अशनायापिपासे... <u>क्षुत्पि</u>पासातीतः।",
         "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 3.5.1 (Context) (बृहदारण्यकोपनिषत् ३.५.१ (प्रसङ्गः))",
         "translation": "The pure Ātman transcends hunger (kṣudh) and thirst (pipāsā)."
       },
       {
-        "quote_html": "<u>क्षुध</u>ार्तः / <u>क्षुधि</u>तः।",
+        "quote_html": "<u>क्षुधा</u>र्तः / <u>क्षुधि</u>तः।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "Kṣudhita (hungry) and kṣudhārta (afflicted by hunger) appear throughout epic narratives."
       }
@@ -16146,7 +16183,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "आहार<u>शुद्धौ</u> सत्त्व<u>शुद्धि</u>ः सत्त्व<u>शुद्धौ</u> ध्रुवा स्मृतिः।",
+        "quote_html": "आहार<u>शुद्धौ</u> सत्त्व<u>शुद्धिः</u> सत्त्व<u>शुद्धौ</u> ध्रुवा स्मृतिः।",
         "source": "Śruti (श्रुतिः) · Chāndogya Upaniṣad 7.26.2 (छान्दोग्योपनिषत् ७.२६.२)",
         "translation": "When food is pure (śuddhau), the mind becomes pure (śuddhiḥ), and remembrance of God becomes firm."
       },
@@ -16156,7 +16193,7 @@
         "translation": "Fearlessness and thorough purification of the heart (sattva-saṁśuddhiḥ) head the list of divine qualities."
       },
       {
-        "quote_html": "सत्त्वं वि<u>शुद्ध</u>ं वसुदेवशब्दितम्।",
+        "quote_html": "सत्त्वं वि<u>शुद्धं</u> वसुदेवशब्दितम्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 4.3.23 (श्रीमद्भागवतम् ४.३.२३)",
         "translation": "Pure unalloyed goodness (viśuddham sattvam) is called Vasudeva, wherein the Supreme Lord reveals Himself."
       }
@@ -16198,7 +16235,7 @@
         "translation": "Remaining balanced in success (siddhi) and failure (asiddhi)—that equanimity is called yoga."
       },
       {
-        "quote_html": "स्वकर्मणा तमभ्यर्च्य <u>सिद्धि</u>ं विन्दति मानवः।",
+        "quote_html": "स्वकर्मणा तमभ्यर्च्य <u>सिद्धिं</u> विन्दति मानवः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.46 (श्रीमद्भगवद्गीता १८.४६)",
         "translation": "By worshipping the Supreme Lord through one's own duty, a human being attains perfection (siddhim)."
       }
@@ -16304,7 +16341,7 @@
         "translation": "Hypocrisy, arrogance/haughtiness (darpaḥ — from dṛp), conceit, anger, and harshness mark the demoniac nature."
       },
       {
-        "quote_html": "<u>दृप्त</u>ो बलेन।",
+        "quote_html": "<u>दृप्तो</u> बलेन।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Puffed up/arrogant (dṛptaḥ) with power, Rāvaṇa disregarded wise counsel."
       }
@@ -16337,17 +16374,17 @@
     "panini_note": "Radhādi veṭ (7.2.45)",
     "examples": [
       {
-        "quote_html": "क्रोधाद्भवति स<u>म्मोह</u>ः स<u>म्मोहा</u>त्स्मृतिविभ्रमः।",
+        "quote_html": "क्रोधाद्भवति स<u>म्मोहः</u> स<u>म्मोहा</u>त्स्मृतिविभ्रमः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.63 (श्रीमद्भगवद्गीता २.६३)",
         "translation": "From anger arises bewilderment/delusion (sammohaḥ — sam + muh); from delusion, loss of memory."
       },
       {
-        "quote_html": "यज्ज्ञात्वा न पुनर्मोहमेवं यास्यसि पाण्डव।",
+        "quote_html": "यज्ज्ञात्वा न पुन<u>र्मोह</u>मेवं यास्यसि पाण्डव।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.35 (श्रीमद्भगवद्गीता ४.३५)",
         "translation": "Knowing which truth, O Pāṇḍava, you will never again fall into delusion (moham)."
       },
       {
-        "quote_html": "नष्टो <u>मोह</u>ः स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत।",
+        "quote_html": "नष्टो <u>मोहः</u> स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.73 (श्रीमद्भगवद्गीता १८.७३)",
         "translation": "My delusion (mohaḥ) is destroyed and memory has been regained by Your grace, O Acyuta!"
       }
@@ -16389,7 +16426,7 @@
         "translation": "Arjuna laments the sin incurred in betrayal/malice toward friends (mitradrohe — from druh)."
       },
       {
-        "quote_html": "अ<u>द्रोह</u>ो नातिमानिता।",
+        "quote_html": "अ<u>द्रोहो</u> नातिमानिता।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 16.3 (श्रीमद्भगवद्गीता १६.३)",
         "translation": "Absence of malice/treachery (adrohaḥ) and freedom from excessive pride belong to the divine nature."
       }
@@ -16444,7 +16481,7 @@
     "panini_note": "Pāṇinian ṣopadeśa: ष्णिह; radhādi veṭ (7.2.45; JG table: seṭ)",
     "examples": [
       {
-        "quote_html": "पुत्रदारादिषु <u>स्नेह</u>ः।",
+        "quote_html": "पुत्रदारादिषु <u>स्नेहः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Worldly attachment (snehaḥ — from snih) binds the soul, whereas sneha directed toward Lord Kṛṣṇa liberates."
       },
@@ -16486,7 +16523,7 @@
     "panini_note": "Pāṇinian ṇopadeśa: णश; radhādi veṭ (7.2.45)",
     "examples": [
       {
-        "quote_html": "स्मृतिभ्रंशाद्बुद्धि<u>नाश</u>ो बुद्धि<u>नाशा</u>त्प्र<u>णश्य</u>ति।",
+        "quote_html": "स्मृतिभ्रंशाद्बुद्धि<u>नाशो</u> बुद्धि<u>नाशा</u>त्प्र<u>णश्य</u>ति।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.63 (श्रीमद्भगवद्गीता २.६३)",
         "translation": "From loss of memory comes destruction (nāśaḥ) of discernment; from destruction of discernment, a person perishes (praṇaśyati)."
       },
@@ -16496,7 +16533,7 @@
         "translation": "O Kaunteya, declare boldly: My devotee never perishes (na praṇaśyati)!"
       },
       {
-        "quote_html": "<u>नष्ट</u>ो मोहः स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत।",
+        "quote_html": "<u>नष्टो</u> मोहः स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.73 (श्रीमद्भगवद्गीता १८.७३)",
         "translation": "My delusion is destroyed (naṣṭaḥ — naś + kta) and clear memory is regained by Your grace."
       }
@@ -16551,12 +16588,12 @@
     "panini_note": "Lengthens vowel before śyan (7.3.74)",
     "examples": [
       {
-        "quote_html": "<u>शान्त</u>ो दान्त उपरतस्तितिक्षुः समाहितो भूत्वा आत्मन्येवात्मानं पश्येत्।",
+        "quote_html": "<u>शान्तो</u> दान्त उपरतस्तितिक्षुः समाहितो भूत्वा आत्मन्येवात्मानं पश्येत्।",
         "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 4.4.23 (बृहदारण्यकोपनिषत् ४.४.२३)",
         "translation": "Becoming calm/peaceful (śāntaḥ — śam + kta), self-controlled, withdrawn, forbearing, and focused, one beholds the Self within."
       },
       {
-        "quote_html": "<u>शान्ति</u>ं निर्वाणपरमां मत्संस्थामधिगच्छति।",
+        "quote_html": "<u>शान्तिं</u> निर्वाणपरमां मत्संस्थामधिगच्छति।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.15 (श्रीमद्भगवद्गीता ६.१५)",
         "translation": "The disciplined yogī attains supreme peace (śāntim) culminating in liberation, abiding in Me."
       },
@@ -16602,17 +16639,17 @@
     "panini_note": "Lengthens vowel before śyan (7.3.74)",
     "examples": [
       {
-        "quote_html": "तदेतत्त्रयं शिक्षेद्<u>दम</u>ं दानं दयामिति।",
+        "quote_html": "तदेतत्त्रयं शिक्षे<u>द्दमं</u> दानं दयामिति।",
         "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 5.2.3 (बृहदारण्यकोपनिषत् ५.२.३)",
         "translation": "Learn these three virtues: sensory self-restraint (damam — from dam), charity, and compassion."
       },
       {
-        "quote_html": "<u>दम</u>ो <u>दण्ड</u>ो <u>दम</u>यिता।",
+        "quote_html": "<u>दमो</u> <u>दण्डो</u> <u>दम</u>यिता।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.38 (श्रीमद्भगवद्गीता १०.३८)",
         "translation": "Among subduers (damayatām — causative of dam) I am the scepter of justice (daṇḍaḥ)."
       },
       {
-        "quote_html": "<u>दान्त</u>ः / <u>दम</u>नः।",
+        "quote_html": "<u>दान्तः</u> / <u>दम</u>नः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Damanaḥ — the Subduer of those who stray from dharma."
       }
@@ -16672,7 +16709,7 @@
         "translation": "Well-performed duty is mere fruitless toil (śrama eva — from śram) if it does not awaken love for hearing of Lord Viṣṇu."
       },
       {
-        "quote_html": "आ<u>श्रम</u>ः / परि<u>श्रम</u>ः।",
+        "quote_html": "आ<u>श्रमः</u> / परि<u>श्रमः</u>।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Āśrama (hermitage / stage of spiritual exertion) and pariśrama (diligent effort) come from śram."
       }
@@ -16763,12 +16800,12 @@
     "panini_note": "Lengthens vowel before śyan (7.3.74)",
     "examples": [
       {
-        "quote_html": "स्वाध्यायान्मा प्र<u>मद</u>ः। सत्यान्न प्र<u>मदि</u>तव्यम्।",
+        "quote_html": "स्वाध्यायान्मा प्र<u>मदः</u>। सत्यान्न प्र<u>मदि</u>तव्यम्।",
         "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 1.11.1 (तैत्तिरीयोपनिषत् १.११.१)",
         "translation": "Do not be negligent (mā pramadaḥ — pra + mad) in scriptural study; never swerve from truth."
       },
       {
-        "quote_html": "प्र<u>माद</u>ालस्यनिद्राभिस्तन्निबध्नाति भारत।",
+        "quote_html": "प्र<u>मादा</u>लस्यनिद्राभिस्तन्निबध्नाति भारत।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 14.8 (श्रीमद्भगवद्गीता १४.८)",
         "translation": "Tamas binds the embodied soul through heedlessness (pramāda — pra + mad), sloth, and sleep."
       }
@@ -16809,7 +16846,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "अभ्य<u>ास</u>योगयुक्तेन चेतसा नान्यगामिना।",
+        "quote_html": "अ<u>भ्यास</u>योगयुक्तेन चेतसा नान्यगामिना।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.8 (श्रीमद्भगवद्गीता ८.८)",
         "translation": "With the mind steadied by the yoga of constant practice (abhyāsa — abhi + as, repeatedly casting the mind onto the Lord), one attains the Supreme."
       },
@@ -16819,12 +16856,12 @@
         "translation": "Surrendering/casting (sannyasya — sam + ni + as) all actions unto Me with a mind centered on the Self, fight free from fever."
       },
       {
-        "quote_html": "आवृत्तिरसकृदुपदेशात्... (अभ्य<u>ास</u>ः)",
+        "quote_html": "आवृत्तिरसकृदुपदेशात्... (अ<u>भ्यासः</u>)",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.1.1 (४.१.१)",
         "translation": "Repetition of meditation (abhyāsa — from abhi + as) is required because the Śruti teaches it repeatedly."
       },
       {
-        "quote_html": "ब्रह्मा<u>स्त्र</u>ं समुद<u>स्य</u>त्।",
+        "quote_html": "ब्रह्मा<u>स्त्रं</u> समुद<u>स्य</u>त्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.7.19 (श्रीमद्भागवतम् १.७.१९)",
         "translation": "Astra (a missile/weapon that is cast or discharged, from asyati) is used throughout the Bhāgavatam, Rāmāyaṇa, and Mahābhārata."
       }
@@ -16964,7 +17001,7 @@
         "translation": "One should perform what is proper and fitting (ucitam — past participle of uc) according to dharma."
       },
       {
-        "quote_html": "<u>ओक</u>ः (गृहम् / आश्रयः)।",
+        "quote_html": "<u>ओकः</u> (गृहम् / आश्रयः)।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 10.14.58 (श्रीमद्भागवतम् १०.१४.५८)",
         "translation": "Okas (derived from uc — a familiar dwelling or refuge) is used in the Bhāgavatam for the soul's true home at the Lord's lotus feet."
       }
@@ -17064,7 +17101,7 @@
         "translation": "Know rajas to be of the nature of passion, born of craving/thirst (tṛṣṇā — from tṛṣ) and attachment."
       },
       {
-        "quote_html": "अ<u>तृप्त</u>ाः काम<u>तृष्णि</u>ताः।",
+        "quote_html": "अ<u>तृप्ताः</u> काम<u>तृष्णि</u>ताः।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Material craving (tṛṣṇā) is never quenched by indulgence, just as fire grows with offerings of ghee."
       }
@@ -17106,7 +17143,7 @@
         "translation": "Ever speaking of Me, My devotees remain deeply satisfied (tuṣyanti) and joyful."
       },
       {
-        "quote_html": "स<u>न्तुष्ट</u>ः सततं योगी यतात्मा दृढनिश्चयः।",
+        "quote_html": "स<u>न्तुष्टः</u> सततं योगी यतात्मा दृढनिश्चयः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.14 (श्रीमद्भगवद्गीता १२.१४)",
         "translation": "The yogī who is ever content (santuṣṭaḥ — sam + tuṣ + kta), self-controlled, and firm in resolve is dear to Me."
       }
@@ -17185,7 +17222,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "कामात्<u>क्रोध</u>ोऽभिजायते। <u>क्रोधा</u>द्भवति सम्मोहः।",
+        "quote_html": "कामा<u>त्क्रोधो</u>ऽभिजायते। <u>क्रोधा</u>द्भवति सम्मोहः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.62–63 (श्रीमद्भगवद्गीता २.६२–६३)",
         "translation": "From frustrated desire arises anger (krodhaḥ — from krudh), and from anger arises bewilderment."
       },
@@ -17232,7 +17269,7 @@
         "translation": "The tranquil sage does not grow angry (na kupyati) even when provoked."
       },
       {
-        "quote_html": "प्र<u>कोप</u>ः / <u>कोप</u>ः।",
+        "quote_html": "प्र<u>कोपः</u> / <u>कोपः</u>।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Pāṇini Aṣṭādhyāyī 1.4.37 (पाणिनीय-अष्टाध्यायी १.४.३७)",
         "translation": "By krudha-druherṣyāsūyārthānāṁ yaṁ prati kopaḥ (1.4.37), verbs of anger (including kup) govern the dative of the person at whom anger is directed."
       }
@@ -17306,7 +17343,7 @@
         "translation": "Lust, anger, and greed (lobhaḥ — from lubh) are the threefold gate to hell, destructive of the self; therefore forsake these three."
       },
       {
-        "quote_html": "<u>लोभ</u>ोपहतचेतसः।",
+        "quote_html": "<u>लोभो</u>पहतचेतसः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.38 (श्रीमद्भगवद्गीता १.३८)",
         "translation": "Their minds overpowered by greed (lobha), they see no sin in destroying family dharma."
       }
@@ -17343,12 +17380,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "अ<u>क्षोभ्य</u>ः / समुद्र इव गम्भीरः।",
+        "quote_html": "अ<u>क्षोभ्यः</u> / समुद्र इव गम्भीरः।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa · Bālakāṇḍa 1.17 (वाल्मीकिरामायणम् · बालकाण्डम् १.१७)",
         "translation": "Śrī Rāma is praised as unshakeable/unagitated (akṣobhyaḥ — from kṣubh) like the deep ocean."
       },
       {
-        "quote_html": "सङ्<u>क्षोभ</u>ः / वि<u>क्षुब्ध</u>ः।",
+        "quote_html": "स<u>ङ्क्षोभः</u> / वि<u>क्षुब्धः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "At the dawn of creation, the Lord's glance agitates (kṣobhayati) the equilibrium of the three guṇas of Prakṛti."
       }
@@ -17439,17 +17476,17 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "<u>ऋद्ध</u>ं राज्यमनिन्दितम्।",
+        "quote_html": "<u>ऋद्धं</u> राज्यमनिन्दितम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.8 (Context) (श्रीमद्भगवद्गीता २.८ (प्रसङ्गः))",
         "translation": "In Gītā 2.8, Arjuna says even an unrivaled, prosperous (ṛddham) kingdom on earth cannot dispel his sorrow."
       },
       {
-        "quote_html": "सम<u>ृद्ध</u>वेगो विशन्ति लोकास्तवापि वक्त्राणि।",
+        "quote_html": "स<u>मृद्ध</u>वेगो विशन्ति लोकास्तवापि वक्त्राणि।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.29 (श्रीमद्भगवद्गीता ११.२९)",
         "translation": "With surging/flourishing speed (samṛddha-vegaḥ — sam + ṛdh), the worlds rush into Your blazing mouths."
       },
       {
-        "quote_html": "<u>ऋद्ध</u>ः स्पष्टाक्षरो मन्त्रः।",
+        "quote_html": "<u>ऋद्धः</u> स्पष्टाक्षरो मन्त्रः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Ṛddhaḥ — the One eternally full of infinite prosperity, dharma, and glory."
       }
@@ -17509,7 +17546,7 @@
         "translation": "Under My supervision, Prakṛti brings forth/gives birth to (sūyate — Laṭ 4A of ṣūṅ) all moving and unmoving beings."
       },
       {
-        "quote_html": "प्र<u>सव</u>ः / <u>सूनु</u>ः।",
+        "quote_html": "प्र<u>सवः</u> / <u>सूनुः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Prasava (birth/generation) and sūnu (son) derive from ṣūṅ."
       }
@@ -17636,7 +17673,7 @@
     "panini_note": "Odit; Pāṇinian akarmaka (Jīva Gosvāmī table: sak)",
     "examples": [
       {
-        "quote_html": "प्र<u>लय</u>ः / प्र<u>लीय</u>न्ते।",
+        "quote_html": "प्र<u>लयः</u> / प्र<u>लीय</u>न्ते।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.19 (श्रीमद्भगवद्गीता ८.१९)",
         "translation": "At the arrival of Brahmā's night, all manifested beings dissolve/merge (pralīyante — pra + lī) back into the unmanifest."
       },
@@ -17796,9 +17833,9 @@
         "translation": "The soul is never born (na jāyate), nor does it ever die."
       },
       {
-        "quote_html": "क्रोधाद्भवति सम्मोहः... ध्यायतो विषयान्पुंसः सङ्गस्तेषूप<u>जाय</u>ते।",
+        "quote_html": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूप<u>जायते</u>। सङ्गात्स<u>ञ्जायते</u> कामः कामात्क्रोधोऽभि<u>जायते</u>॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.62 (श्रीमद्भगवद्गीता २.६२)",
-        "translation": "Contemplating sense objects, attachment to them arises (upajāyate) in a person."
+        "translation": "Contemplating sense objects, attachment to them arises (upajāyate); from attachment springs (sañjāyate) craving, and from craving arises (abhijāyate) anger."
       }
     ],
     "derived_words": [
@@ -17815,8 +17852,8 @@
         "meaning": "offspring / citizens / created beings"
       },
       {
-        "word": "जगत्",
-        "meaning": "the moving world (replicated from gam/jan tradition)"
+        "word": "जननी",
+        "meaning": "mother (she who gives birth)"
       }
     ],
     "iast": "jan[ī]"
@@ -17837,12 +17874,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "यथा <u>दीप</u>ो निवातस्थो नेङ्गते सोपमा स्मृता।",
+        "quote_html": "यथा <u>दीपो</u> निवातस्थो नेङ्गते सोपमा स्मृता।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.19 (श्रीमद्भगवद्गीता ६.१९)",
         "translation": "Just as a lamp (dīpaḥ — from dīp) in a windless place does not flicker."
       },
       {
-        "quote_html": "ज्ञान<u>दीप</u>ेन भास्वता।",
+        "quote_html": "ज्ञान<u>दीपे</u>न भास्वता।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.11 (श्रीमद्भगवद्गीता १०.११)",
         "translation": "Out of compassion for My devotees, dwelling in their hearts, I destroy the darkness of ignorance with the shining lamp (dīpena) of knowledge."
       }
@@ -17884,7 +17921,7 @@
         "translation": "Just as waters enter the ocean, which though ever being filled (āpūryamāṇam) remains motionless within its bounds."
       },
       {
-        "quote_html": "<u>पूर्ण</u>मदः <u>पूर्ण</u>मिदं <u>पूर्णा</u>त्<u>पूर्ण</u>मुदच्यते।",
+        "quote_html": "<u>पूर्ण</u>मदः <u>पूर्ण</u>मिदं <u>पूर्णात्पूर्ण</u>मुदच्यते।",
         "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad · Śāntipāṭha (ईशावास्योपनिषत् · शान्तिपाठः)",
         "translation": "That Supreme is Complete (Pūrṇam — pūr + kta), this creation is complete; from the Complete comes the Complete, yet the Complete remains."
       }
@@ -18029,12 +18066,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "<u>क्लेश</u>ोऽधिकतरस्तेषामव्यक्तासक्तचेतसाम्।",
+        "quote_html": "<u>क्लेशो</u>ऽधिकतरस्तेषामव्यक्तासक्तचेतसाम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.5 (श्रीमद्भगवद्गीता १२.५)",
         "translation": "Greater is the hardship/suffering (kleśaḥ — from kliś) of those whose minds are set on the unmanifest without devotion."
       },
       {
-        "quote_html": "अ<u>क्लिष्ट</u>कर्मा / निष्<u>क्लेश</u>ः।",
+        "quote_html": "अ<u>क्लिष्ट</u>कर्मा / नि<u>ष्क्लेशः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "The Supreme Lord is Akliṣṭakarmā — accomplishing cosmic deeds effortlessly without strain or distress."
       }
@@ -18177,7 +18214,7 @@
         "translation": "The wise person is not depressed/exhausted (na khidyate) by adversity."
       },
       {
-        "quote_html": "<u>खेद</u>ः / परि<u>खेद</u>ः।",
+        "quote_html": "<u>खेदः</u> / परि<u>खेदः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Kheda (grief, weariness, regret) vanishes upon taking shelter of the Supreme Lord."
       }
@@ -18304,7 +18341,7 @@
         "translation": "Therefore at all times remember Me and fight (yudhya — epic/irregular active Loṭ; standard 4A yudhyasva) your righteous battle."
       },
       {
-        "quote_html": "मामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय... <u>युयुत्स</u>वः।",
+        "quote_html": "धर्मक्षेत्रे कुरुक्षेत्रे समवेता <u>युयुत्सवः</u>। मामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.1 (श्रीमद्भगवद्गीता १.१)",
         "translation": "Assembled on the sacred field of Kurukṣetra eager to fight (yuyutsavaḥ — desiderative of yudh), what did my sons and the Pāṇḍavas do?"
       }
@@ -18359,7 +18396,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "आत्मा वा अरे द्रष्टव्यः श्रोतव्यो <u>मन</u>्तव्यो निदिध्यासितव्यः।",
+        "quote_html": "आत्मा वा अरे द्रष्टव्यः श्रोतव्यो <u>मन्त</u>व्यो निदिध्यासितव्यः।",
         "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 2.4.5 (बृहदारण्यकोपनिषत् २.४.५)",
         "translation": "Verily, the Self is to be realized, heard about, reflected upon (mantavyaḥ — from man), and deeply meditated upon."
       },
@@ -18374,7 +18411,7 @@
         "translation": "Knowing/considering (matvā — man + ktvā) that I am the source of all and everything proceeds from Me, the wise worship Me with heartfelt devotion."
       },
       {
-        "quote_html": "इति पुंसार्पिता विष्णौ भक्तिश्चेन्नवलक्षणा। क्रियेत भगवत्यद्धा तन्<u>मन्ये</u>ऽधीतमुत्तमम्॥",
+        "quote_html": "इति पुंसार्पिता विष्णौ भक्तिश्चेन्नवलक्षणा। क्रियेत भगवत्यद्धा त<u>न्मन्ये</u>ऽधीतमुत्तमम्॥",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.5.24 (श्रीमद्भागवतम् ७.५.२४)",
         "translation": "If ninefold devotion is offered directly to the Supreme Lord Viṣṇu, that alone I consider (manye) the highest learning."
       }
@@ -18496,7 +18533,7 @@
         "translation": "Great souls do not tolerate (na mṛṣyanti) the violation of dharma."
       },
       {
-        "quote_html": "अ<u>मर्ष</u>ः / <u>मर्ष</u>णम्।",
+        "quote_html": "अ<u>मर्षः</u> / <u>मर्ष</u>णम्।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Marṣa (forbearance, patience) and amarṣa (intolerance, righteous indignation) derive from mṛṣ."
       }
@@ -18551,12 +18588,12 @@
     "panini_note": "Pāṇinian ṇopadeśa: णह",
     "examples": [
       {
-        "quote_html": "स<u>न्नद्ध</u>ः कवची खड्गी।",
+        "quote_html": "स<u>न्नद्धः</u> कवची खड्गी।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Sannaddhaḥ (sam + nah + kta — girded, armored, fully prepared) is the standard epic term for a warrior ready for action."
       },
       {
-        "quote_html": "उप<u>ानह्</u> / <u>नद्ध</u>ः।",
+        "quote_html": "उ<u>पानह्</u> / <u>नद्धः</u>।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Pāṇini Aṣṭādhyāyī 8.2.34 (पाणिनीय-अष्टाध्यायी ८.२.३४)",
         "translation": "Pāṇini 8.2.34 (naho dhaḥ) explains why nah + kta yields naddhaḥ (bound/tied) rather than *naḍhaḥ."
       }
@@ -18634,7 +18671,7 @@
         "translation": "The Vedic priest presses/extracts (sunoti) the sacred Soma juice in the Soma sacrifice."
       },
       {
-        "quote_html": "अभि<u>षव</u>ः / <u>सव</u>नम्।",
+        "quote_html": "अभि<u>षवः</u> / <u>सव</u>नम्।",
         "source": "Śruti (श्रुतिः) · Vedic Tradition (वैदिकपरम्परा)",
         "translation": "Savana (the three daily Soma pressings—morning, midday, evening) derives from ṣuñ."
       }
@@ -18725,12 +18762,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "अग्निं <u>चिनो</u>ति / सं<u>चय</u>ः।",
+        "quote_html": "अग्निं <u>चिनो</u>ति / सं<u>चयः</u>।",
         "source": "Śruti (श्रुतिः) · Taittirīya Saṁhitā (तैत्तिरीयसंहिता)",
         "translation": "In Vedic ritual, cinoti means piling/constructing the sacred fire-altar (agnicayana)."
       },
       {
-        "quote_html": "नि<u>श्चय</u>ः / वि<u>चय</u>ः।",
+        "quote_html": "नि<u>श्चयः</u> / वि<u>चयः</u>।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.4 (श्रीमद्भगवद्गीता १८.४)",
         "translation": "Hear My decisive conclusion (niścayam — nis + ci) regarding renunciation, O best of the Bharatas."
       }
@@ -18771,12 +18808,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "वि<u>स्तार</u>ः / वि<u>स्तीर्ण</u>म्।",
+        "quote_html": "वि<u>स्तारः</u> / वि<u>स्तीर्ण</u>म्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.18 (श्रीमद्भगवद्गीता १०.१८)",
         "translation": "Expound to me again in detail (vistareṇa — vi + stṛ) Your divine yoga and glories, O Janārdana."
       },
       {
-        "quote_html": "सं<u>स्तर</u>ः / आ<u>स्तर</u>णम्।",
+        "quote_html": "सं<u>स्तरः</u> / आ<u>स्तर</u>णम्।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Āstaraṇa (spreading sacred kuśa grass or a seat) derives from ā + stṛ."
       }
@@ -18882,7 +18919,7 @@
         "translation": "Abiding in the heart as the well-wisher of the saintly, Śrī Kṛṣṇa shakes off and cleanses (vidhunoti — vi + dhū) all inauspicious desires."
       },
       {
-        "quote_html": "अव<u>धूत</u>ः।",
+        "quote_html": "अव<u>धूतः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 11.7 (श्रीमद्भागवतम् ११.७)",
         "translation": "An Avadhūta (ava + dhū + kta) is a realized sage who has shaken off all worldly dualities and attachments."
       }
@@ -18937,12 +18974,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "प्र<u>हित</u>ः / प्र<u>हिणो</u>ति।",
+        "quote_html": "प्र<u>हितः</u> / प्र<u>हिणो</u>ति।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "With pra-, prahiṇoti means to send forth a messenger or discharge an arrow (prahita — sent forth)."
       },
       {
-        "quote_html": "<u>हेतु</u>ः (<u>हि</u> + तुन्)।",
+        "quote_html": "<u>हेतुः</u> (<u>हि</u> + तुन्)।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.47 (श्रीमद्भगवद्गीता २.४७)",
         "translation": "Do not be motivated by the fruits of action (mā karmaphalaheturbhūḥ — hetu derives from hi, 'that which impels')."
       }
@@ -18993,12 +19030,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "ब्रह्मविद<u>ाप्नो</u>ति परम्।",
+        "quote_html": "ब्रह्मवि<u>दाप्नो</u>ति परम्।",
         "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.1.1 (तैत्तिरीयोपनिषत् २.१.१)",
         "translation": "The knower of Brahman attains (āpnoti) the Supreme."
       },
       {
-        "quote_html": "मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम्। न<u>ाप्नु</u>वन्ति महात्मानः संसिद्धिं परमां गताः॥",
+        "quote_html": "मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम्। <u>नाप्नु</u>वन्ति महात्मानः संसिद्धिं परमां गताः॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.15 (श्रीमद्भगवद्गीता ८.१५)",
         "translation": "Having attained Me, the great souls do not obtain (na āpnuvanti) rebirth, which is a temporary abode of sorrow."
       },
@@ -19053,9 +19090,9 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "यदि <u>शक्नो</u>षि तं द्रष्टुमथ योगं समाचर। (न तु मां <u>शक्य</u>से द्रष्टुमनेनैव स्वचक्षुषा)",
+        "quote_html": "न तु मां <u>शक्यसे</u> द्रष्टुमनेनैव स्वचक्षुषा। दिव्यं ददामि ते चक्षुः पश्य मे योगमैश्वरम्॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.8 (श्रीमद्भगवद्गीता ११.८)",
-        "translation": "You cannot (na śakyase) behold My cosmic form with these ordinary eyes; I grant you divine sight."
+        "translation": "You cannot (na śakyase) behold My cosmic form with these ordinary eyes; I grant you divine sight—behold My sovereign yoga."
       },
       {
         "quote_html": "अथ चित्तं समाधातुं न <u>शक्नो</u>षि मयि स्थिरम्। अभ्यासयोगेन ततो मामिच्छाप्तुं धनञ्जय॥",
@@ -19176,7 +19213,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "अ<u>धृष्य</u>ः सर्वभूतानाम्।",
+        "quote_html": "अ<u>धृष्यः</u> सर्वभूतानाम्।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Śrī Rāma is praised as adhṛṣyaḥ (unassailable, impossible to overpower)."
       },
@@ -19382,7 +19419,7 @@
         "translation": "Harsh words pierce and wound (tudanti) the heart deeper than arrows."
       },
       {
-        "quote_html": "प्र<u>तोद</u>ः / वि<u>तुन्न</u>ः।",
+        "quote_html": "प्र<u>तोदः</u> / वि<u>तुन्नः</u>।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Pāṇinian Dhātupāṭha (Tudādi) (पाणिनीयधातुपाठः (तुदादिः))",
         "translation": "Tuda is the head root of the 6th conjugation (Tudādi-gaṇa), taking the vikaraṇa śa (अ)."
       }
@@ -19424,7 +19461,7 @@
         "translation": "Remembrance of Lord Hari drives away (praṇudati — pra + nud) all accumulated sins."
       },
       {
-        "quote_html": "अथ केन प्र<u>युक्त</u>ोऽयं पापं चरति पूरुषः... <u>नुन्न</u>ः।",
+        "quote_html": "अथ केन प्र<u>युक्तो</u>ऽयं पापं चरति पूरुषः... <u>नुन्नः</u>।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 3.36 (Context) (श्रीमद्भगवद्गीता ३.३६ (प्रसङ्गः))",
         "translation": "In epic Sanskrit, nunnaḥ (nud + kta) means impelled, driven, or dispelled."
       }
@@ -19466,7 +19503,7 @@
         "translation": "The realized seers of Truth will instruct/impart (upadekṣyanti — Lṛṭ of upa + diś) spiritual wisdom to you."
       },
       {
-        "quote_html": "आ<u>देश</u>ः / उ<u>द्देश</u>ः / नि<u>र्देश</u>ः।",
+        "quote_html": "आ<u>देशः</u> / उ<u>द्देशः</u> / नि<u>र्देशः</u>।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 17.23 (श्रीमद्भगवद्गीता १७.२३)",
         "translation": "Oṁ Tat Sat is declared the threefold designation (nirdeśaḥ — nis + diś) of Brahman."
       }
@@ -19530,7 +19567,7 @@
         "translation": "Those malicious and cruel haters I perpetually cast (kṣipāmi) into demoniac wombs in the cycle of saṁsāra."
       },
       {
-        "quote_html": "विक्षेपः / आक्षेपः / संक्षेपः।",
+        "quote_html": "वि<u>क्षेपः</u> / आ<u>क्षेपः</u> / सं<u>क्षेपः</u>।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Vedānta & Vyākaraṇa Tradition (वेदान्तव्याकरणपरम्परा)",
         "translation": "Vikṣepa (mental projection/distraction), ākṣepa (objection), and saṅkṣepa (concise summary) all derive from kṣip."
       }
@@ -19590,7 +19627,7 @@
         "translation": "When all desires dwelling in the heart are completely released (pramucyante), then the mortal attains immortality."
       },
       {
-        "quote_html": "अन्तकाले च मामेव स्मरन्<u>मु</u>क्त्वा कलेवरम्।",
+        "quote_html": "अन्तकाले च मामेव स्मर<u>न्मु</u>क्त्वा कलेवरम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.5 (श्रीमद्भगवद्गीता ८.५)",
         "translation": "Leaving/releasing (muktvā — muc + ktvā) the body at the hour of death while remembering Me alone, one attains My transcendental state."
       },
@@ -19636,7 +19673,7 @@
     "panini_note": "Inserts num before śa (7.1.59)",
     "examples": [
       {
-        "quote_html": "<u>लोप</u>ः / अदर्शनं <u>लोप</u>ः।",
+        "quote_html": "<u>लोपः</u> / अदर्शनं <u>लोपः</u>।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Pāṇini Aṣṭādhyāyī 1.1.60 (पाणिनीय-अष्टाध्यायी १.१.६०)",
         "translation": "In Pāṇinian grammar, lopaḥ (from lup) is the technical term for grammatical elision ('non-appearance')."
       },
@@ -19688,7 +19725,7 @@
         "translation": "Through spiritual knowledge one obtains (vindate — Laṭ 6A of vidlṛ) immortality."
       },
       {
-        "quote_html": "गो<u>विन्द</u>ः (गां <u>विन्द</u>ति)।",
+        "quote_html": "गो<u>विन्दः</u> (गां <u>विन्द</u>ति)।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Govindaḥ — Lord Viṣṇu who rescues the Earth, protects the cows, and is known/found through Vedic words (go)."
       }
@@ -19767,12 +19804,12 @@
     "panini_note": "Pāṇinian ṣopadeśa: षिच; inserts num (7.1.59)",
     "examples": [
       {
-        "quote_html": "अभि<u>षेक</u>ः / अभि<u>षिञ्च</u>ति।",
+        "quote_html": "अभि<u>षेकः</u> / अभि<u>षिञ्च</u>ति।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa · Yuddhakāṇḍa (वाल्मीकिरामायणम् · युद्धकाण्डम्)",
         "translation": "Rāma-paṭṭābhiṣeka (abhi + ṣic) celebrates the royal consecration and sacred bathing of Śrī Rāma."
       },
       {
-        "quote_html": "तस्यैष... सं<u>सिक्त</u>ः।",
+        "quote_html": "तस्यैष... सं<u>सिक्तः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Just as watering (secana) the root of a tree nourishes every branch and leaf, worshipping Lord Viṣṇu satisfies all beings (Bhāgavatam 4.31.14)."
       }
@@ -19964,7 +20001,7 @@
         "translation": "Rejoicing in heaven, the devas showered/scattered (samākiran) garlands of flowers upon Śrī Rāma."
       },
       {
-        "quote_html": "वि<u>कीर्ण</u>ः / प्र<u>कीर्ण</u>कम्।",
+        "quote_html": "वि<u>कीर्णः</u> / प्र<u>कीर्ण</u>कम्।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "Vikīrṇa (vi + kṝ + kta) means scattered widely; ākirṇa means crowded/filled."
       }
@@ -20001,12 +20038,12 @@
     "panini_note": "Substitutes इर् (7.1.100); optional ल (8.2.21)",
     "examples": [
       {
-        "quote_html": "उद्<u>गिर</u>ति / नि<u>गिर</u>ति।",
+        "quote_html": "उ<u>द्गिर</u>ति / नि<u>गिर</u>ति।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "With ni-, nigirati means swallows; with ud-, udgirati means emits or pours forth (like nectarous speech)."
       },
       {
-        "quote_html": "<u>गल</u>ः / नि<u>गर</u>णम्।",
+        "quote_html": "<u>गलः</u> / नि<u>गर</u>णम्।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Pāṇini Aṣṭādhyāyī 8.2.21 (पाणिनीय-अष्टाध्यायी ८.२.२१)",
         "translation": "By Pāṇini 8.2.21, gṝ optionally changes r to l, yielding both girati and gilati ('swallows')."
       }
@@ -20079,12 +20116,12 @@
     "panini_note": "Pāṇinian DP: उज्झ (Jīva Gosvāmī: उद्झस्)",
     "examples": [
       {
-        "quote_html": "प्रोज्<u>झि</u>तकैतवधर्मः परमो निर्मत्सराणां सताम्।",
+        "quote_html": "प्रो<u>ज्झि</u>तकैतवधर्मः परमो निर्मत्सराणां सताम्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.1.2 (श्रीमद्भागवतम् १.१.२)",
         "translation": "Completely rejecting/casting off (projjhita — pra + ujjh) all deceitful dharma, this Bhāgavatam propounds the highest truth for the pure-hearted."
       },
       {
-        "quote_html": "समु<u>ज्झ</u>्य लोकवेदौ च।",
+        "quote_html": "समु<u>ज्झ्य</u> लोकवेदौ च।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 10.29.32 (श्रीमद्भागवतम् १०.२९.३२)",
         "translation": "Having forsaken (samujjhya) all worldly attachments, the Gopīs surrendered completely to Śrī Kṛṣṇa."
       }
@@ -20288,7 +20325,7 @@
         "translation": "In Vedic prayers, mṛḍa ('be gracious, delight and protect us') is an ancient invocation of divine mercy."
       },
       {
-        "quote_html": "<u>मृड</u>ः / <u>मृडा</u>नी।",
+        "quote_html": "<u>मृडः</u> / <u>मृडा</u>नी।",
         "source": "Purāṇa (पुराणम्) · Purāṇa Tradition (पुराणपरम्परा)",
         "translation": "Mṛḍa (the Gracious One — Lord Śiva) and Mṛḍānī (Goddess Pārvatī) derive from mṛḍ ('to show mercy, make happy')."
       }
@@ -20481,7 +20518,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "आनन्दसागरे <u>मग्न</u>ः।",
+        "quote_html": "आनन्दसागरे <u>मग्नः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Immersed (magnaḥ — masj + kta) in the ocean of devotional bliss, the devotee forgets bodily sorrow."
       },
@@ -20523,12 +20560,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "<u>रुजा</u> / नी<u>रोग</u>ः / आ<u>रोग्य</u>म्।",
+        "quote_html": "<u>रुजा</u> / नी<u>रोगः</u> / आ<u>रोग्य</u>म्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 17.8 (श्रीमद्भगवद्गीता १७.८)",
         "translation": "Roga (disease — that which breaks bodily harmony, from ruj) and ārogya (health, freedom from roga) come from ruj."
       },
       {
-        "quote_html": "भ<u>ग्न</u> / <u>रुग्ण</u>ः।",
+        "quote_html": "भ<u>ग्न</u> / <u>रुग्णः</u>।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "Rugṇaḥ (ruj + kta — broken, afflicted, diseased) is the standard past participle."
       }
@@ -20752,12 +20789,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "वि<u>मृश्य</u>ैतदशेषेण यथेच्छसि तथा कुरु।",
+        "quote_html": "वि<u>मृश्यै</u>तदशेषेण यथेच्छसि तथा कुरु।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.63 (श्रीमद्भगवद्गीता १८.६३)",
         "translation": "Reflecting/deliberating (vimṛśya — vi + mṛś + lyap) thoroughly upon all this, act as you choose."
       },
       {
-        "quote_html": "पराम<u>र्श</u>ः / वि<u>मर्श</u>ः।",
+        "quote_html": "पराम<u>र्शः</u> / वि<u>मर्शः</u>।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Nyāya & Vedānta Tradition (न्यायवेदान्तपरम्परा)",
         "translation": "Vimarśa (critical reflection) and parāmarśa (logical consideration/counsel) come from mṛś."
       }
@@ -20920,12 +20957,12 @@
     "panini_note": "Substitutes छ in śit (7.3.77)",
     "examples": [
       {
-        "quote_html": "यद<u>िच्छ</u>न्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण ब्रवीमि। ओमित्येतत्॥",
+        "quote_html": "य<u>दिच्छ</u>न्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण ब्रवीमि। ओमित्येतत्॥",
         "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.2.15 (कठोपनिषत् १.२.१५)",
         "translation": "That goal desiring which (icchantaḥ) seekers practice brahmacarya, I declare to you in brief: it is Oṁ."
       },
       {
-        "quote_html": "न च काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च... एतान्न हन्तुम<u>िच्छा</u>मि घ्नतोऽपि मधुसूदन।",
+        "quote_html": "न च काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च... एतान्न हन्तु<u>मिच्छा</u>मि घ्नतोऽपि मधुसूदन।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.32 & 1.35 (श्रीमद्भगवद्गीता १.३२ / १.३५)",
         "translation": "O Madhusūdana, I do not wish (na icchāmi) to slay them, even if they slay me."
       },
@@ -20935,7 +20972,7 @@
         "translation": "By the delusion of dualities arising from desire (icchā) and aversion (dveṣa), all beings fall into bewilderment."
       },
       {
-        "quote_html": "इ<u>ष्टो</u>ऽविशिष्टः शिष्टे<u>ष्ट</u>ः शिखण्डी नहुषो वृषः।",
+        "quote_html": "इ<u>ष्टो</u>ऽविशिष्टः शिष्टे<u>ष्टः</u> शिखण्डी नहुषो वृषः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Iṣṭaḥ (the Beloved/Desired One) and Śiṣṭeṣṭaḥ (dear to the wise and virtuous)."
       }
@@ -21177,12 +21214,12 @@
     "panini_note": "Pāṇinian DP: विकसने (Jīva Gosvāmī: विसरणे)",
     "examples": [
       {
-        "quote_html": "<u>स्फुट</u>ं भाति / परि<u>स्फुट</u>म्।",
+        "quote_html": "<u>स्फुटं</u> भाति / परि<u>स्फुट</u>म्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Sphuṭam means clearly manifested, distinct, or fully blossomed like a lotus."
       },
       {
-        "quote_html": "<u>स्फोट</u>ः।",
+        "quote_html": "<u>स्फोटः</u>।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Bhartṛhari's Vākyapadīya (वाक्यपदीयम्)",
         "translation": "In Sanskrit philosophy of language, Sphoṭa (from sphuṭ — 'that from which meaning bursts forth clearly') is the indivisible linguistic essence."
       }
@@ -21296,7 +21333,7 @@
         "translation": "By the Lord's grace, transcendental realization flashes forth/shines (sphurati) spontaneously in the pure heart."
       },
       {
-        "quote_html": "<u>स्फूर्ति</u>ः / वि<u>स्फुर</u>णम्।",
+        "quote_html": "<u>स्फूर्तिः</u> / वि<u>स्फुर</u>णम्।",
         "source": "Itihāsa (इतिहासः) · Epic & Bhakti Literature (भक्तिशास्त्रम्)",
         "translation": "Sphūrti denotes a sudden flash of spiritual inspiration or divine manifestation."
       }
@@ -21524,7 +21561,7 @@
     "panini_note": "Takes रिङ् (7.4.28); usually with आ- (आद्रियते)",
     "examples": [
       {
-        "quote_html": "<u>आदर</u>ः / सा<u>दर</u>म्।",
+        "quote_html": "<u>आदरः</u> / सा<u>दर</u>म्।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Always preceded by ā-, ādriyate means to honor, esteem, or treat with deep respect (ādara)."
       },
@@ -21609,7 +21646,7 @@
         "translation": "Whence has this faint-heartedness come upon you, not practiced/cherished (anāryajuṣṭam — juṣ + kta) by the noble?"
       },
       {
-        "quote_html": "तज्<u>जोष</u>णादाश्वपवर्गवर्त्मनि श्रद्धा रतिर्भक्तिरनुक्रमिष्यति।",
+        "quote_html": "त<u>ज्जोष</u>णादाश्वपवर्गवर्त्मनि श्रद्धा रतिर्भक्तिरनुक्रमिष्यति।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 3.25.25 (श्रीमद्भागवतम् ३.२५.२५)",
         "translation": "By relishing/serving (joṣaṇāt — from juṣ) narrations of the Lord among saints, faith, taste, and devotion swiftly blossom."
       }
@@ -21740,17 +21777,17 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "योगश्चित्तवृत्तिनि<u>रोध</u>ः।",
+        "quote_html": "योगश्चित्तवृत्तिनि<u>रोधः</u>।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Patañjali Yoga Sūtra 1.2 (पातञ्जलयोगसूत्रम् १.२)",
         "translation": "Yoga is the complete stilling/restraint (nirodhaḥ — ni + rudh) of the fluctuations of the mind."
       },
       {
-        "quote_html": "यत्रोपरमते चित्तं नि<u>रुद्ध</u>ं योगसेवया।",
+        "quote_html": "यत्रोपरमते चित्तं नि<u>रुद्धं</u> योगसेवया।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.20 (श्रीमद्भगवद्गीता ६.२०)",
         "translation": "When the mind, restrained (niruddham — ni + rudh + kta) by the practice of yoga, attains quietude."
       },
       {
-        "quote_html": "अ<u>निरुद्ध</u>ः।",
+        "quote_html": "अ<u>निरुद्धः</u>।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Aniruddhaḥ — the Unobstructed One whom no force can ever hinder."
       }
@@ -21796,7 +21833,7 @@
         "translation": "When the Supreme is beheld, the knot of the heart is pierced/split open (bhidyate — passive of bhid), and all doubts are severed."
       },
       {
-        "quote_html": "अ<u>भेद</u>ः / <u>भेद</u>व्यपदेशाच्च।",
+        "quote_html": "अ<u>भेदः</u> / <u>भेद</u>व्यपदेशाच्च।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.1.21 (१.१.२१)",
         "translation": "Bheda (distinction/difference) and abheda (non-difference) are foundational terms throughout the Brahma Sūtra."
       }
@@ -21838,12 +21875,12 @@
         "translation": "Weapons cannot cut/cleave (na chindanti) this eternal Ātman."
       },
       {
-        "quote_html": "तस्मादज्ञानसम्भूतं हृत्स्थं ज्ञानासिनात्मनः। <u>छित्त्वा</u>ैनं संशयं योगमातिष्ठोत्तिष्ठ भारत॥",
+        "quote_html": "तस्मादज्ञानसम्भूतं हृत्स्थं ज्ञानासिनात्मनः। <u>छित्त्वैनं</u> संशयं योगमातिष्ठोत्तिष्ठ भारत॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.42 (श्रीमद्भगवद्गीता ४.४२)",
         "translation": "Therefore, having severed (chittvā — chid + ktvā) this doubt born of ignorance with the sword of wisdom, arise and practice yoga!"
       },
       {
-        "quote_html": "भिद्यते हृदयग्रन्थिश्<u>छिद्य</u>न्ते सर्वसंशयाः।",
+        "quote_html": "भिद्यते हृदयग्रन्थि<u>श्छिद्य</u>न्ते सर्वसंशयाः।",
         "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 2.2.8 (मुण्डकोपनिषत् २.२.८)",
         "translation": "All doubts are completely severed (chidyante — passive of chid) upon seeing the Supreme Lord."
       }
@@ -22012,12 +22049,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "यज्ञ<u>शिष्ट</u>ाशिनः सन्तो मुच्यन्ते सर्वकिल्बिषैः।",
+        "quote_html": "यज्ञ<u>शिष्टा</u>शिनः सन्तो मुच्यन्ते सर्वकिल्बिषैः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 3.13 (श्रीमद्भगवद्गीता ३.१३)",
         "translation": "The virtuous who partake of the consecrated remnants (yajñaśiṣṭa — śiṣ + kta) of sacrifice are freed from all sins."
       },
       {
-        "quote_html": "<u>शेष</u>ः / अ<u>शेष</u>ेण / वि<u>शेष</u>ः।",
+        "quote_html": "<u>शेषः</u> / अ<u>शेषे</u>ण / वि<u>शेषः</u>।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.35 (श्रीमद्भगवद्गीता ४.३५)",
         "translation": "You shall behold all beings entirely/without remainder (aśeṣeṇa — na + śeṣa) in yourself and in Me."
       }
@@ -22076,12 +22113,12 @@
     "panini_note": "Drops root nasal before śnam (6.4.23)",
     "examples": [
       {
-        "quote_html": "धनुर्<u>भङ्ग</u>ः / <u>बभञ्ज</u>।",
+        "quote_html": "धनु<u>र्भङ्गः</u> / <u>बभञ्ज</u>।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa · Bālakāṇḍa (वाल्मीकिरामायणम् · बालकाण्डम्)",
         "translation": "In Mithilā, Śrī Rāma effortlessly strung and broke (babhañja — Liṭ of bhañj) the mighty bow of Lord Śiva."
       },
       {
-        "quote_html": "<u>भङ्ग</u>ुरम् / अ<u>भङ्ग</u>ः।",
+        "quote_html": "<u>भङ्गु</u>रम् / अ<u>भङ्गः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Worldly pleasures are fragile/perishable (bhaṅgura — from bhañj), whereas devotion to Hari is unbroken."
       }
@@ -22229,12 +22266,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः। न चैनं क्लेदयन्त्यापो... (<u>उद</u>कम् / सम<u>ुद्र</u>ः)",
+        "quote_html": "नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः। न चैनं क्लेदयन्त्यापो... (<u>उद</u>कम् / स<u>मुद्रः</u>)",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.23 & 2.70 (श्रीमद्भगवद्गीता २.२३ / २.७०)",
         "translation": "Samudra (ocean — sam + ud + und, where waters swell and flow together) is the famous Gītā 2.70 metaphor for the steady sage."
       },
       {
-        "quote_html": "यथा नद्यः स्यन्दमानाः सम<u>ुद्रे</u>ऽस्तं गच्छन्ति नामरूपे विहाय।",
+        "quote_html": "यथा नद्यः स्यन्दमानाः स<u>मुद्रे</u>ऽस्तं गच्छन्ति नामरूपे विहाय।",
         "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.2.8 (मुण्डकोपनिषत् ३.२.८)",
         "translation": "Just as flowing rivers disappear into the ocean (samudre — derived from und), leaving behind name and form, so does the knower attain the Supreme Person."
       },
@@ -22321,7 +22358,7 @@
         "translation": "Freed from attachment and devoid of enmity (nirvairaḥ / saṅgavarjitaḥ — vṛj + kta), My devotee comes to Me."
       },
       {
-        "quote_html": "<u>वर्ज</u>नीयम् / अ<u>पवर्ग</u>ः।",
+        "quote_html": "<u>वर्ज</u>नीयम् / अ<u>पवर्गः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 3.25.25 (श्रीमद्भागवतम् ३.२५.२५)",
         "translation": "Apavarga (liberation — complete cessation/exclusion of sorrow, apa + vṛj) is the supreme goal."
       }
@@ -22386,7 +22423,7 @@
         "translation": "With sacrificial firewood (samit — from sam + indh) in hand, the seeker should approach a guru learned in the Vedas and established in Brahman."
       },
       {
-        "quote_html": "स<u>मिद्ध</u>ं वह्निमिव।",
+        "quote_html": "स<u>मिद्धं</u> वह्निमिव।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 3.28.40 (श्रीमद्भागवतम् ३.२८.४०)",
         "translation": "Like a brightly kindled (samiddham) fire, the purified mind shines with spiritual radiance."
       }
@@ -22468,7 +22505,7 @@
         "translation": "Know That to be indestructible by which this entire universe is pervaded/stretched out (tatam — tan + kta)."
       },
       {
-        "quote_html": "वि<u>तनो</u>ति / स<u>न्तान</u>ः / <u>तन्तु</u>ः।",
+        "quote_html": "वि<u>तनो</u>ति / स<u>न्तानः</u> / <u>तन्तुः</u>।",
         "source": "Śruti (श्रुतिः) · Śvetāśvatara Upaniṣad 6.10 (श्वेताश्वतरोपनिषत् ६.१०)",
         "translation": "Just as a spider weaves out its threads (tantu — from tan), the one Supreme Lord projects the universe from His own potency."
       }
@@ -22591,7 +22628,7 @@
         "translation": "The individual soul (jīva) is an active agent (kartā — from kṛ), because scriptural injunctions must have purposeful meaning."
       },
       {
-        "quote_html": "यत्<u>करो</u>षि यदश्नासि यज्जुहोषि ददासि यत्। यत्तपस्यसि कौन्तेय तत्<u>कुरु</u>ष्व मदर्पणम्॥",
+        "quote_html": "य<u>त्करो</u>षि यदश्नासि यज्जुहोषि ददासि यत्। यत्तपस्यसि कौन्तेय त<u>त्कुरु</u>ष्व मदर्पणम्॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.27 (श्रीमद्भगवद्गीता ९.२७)",
         "translation": "Whatever you do (karoṣi), eat, offer in sacrifice, give away, or practice as austerity, O Kaunteya—do (kuruṣva) that as an offering unto Me."
       },
@@ -22659,7 +22696,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "<u>मनु</u>ः / <u>मानव</u>ः।",
+        "quote_html": "<u>मनुः</u> / <u>मानवः</u>।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.1 (श्रीमद्भगवद्गीता ४.१)",
         "translation": "Vivasvān imparted this eternal yoga to Manu (from man — the thoughtful progenitor of humanity), whence humanity is called mānava."
       },
@@ -22748,7 +22785,7 @@
         "translation": "To those ever-devoted souls who worship Me with love/affection (prītipūrvakam — prīti from prī), I grant discernment."
       },
       {
-        "quote_html": "<u>प्रीणा</u>ति / <u>प्रिय</u>ः।",
+        "quote_html": "<u>प्रीणा</u>ति / <u>प्रियः</u>।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.14 (श्रीमद्भगवद्गीता १२.१४)",
         "translation": "Such a devoted yogī is exceedingly dear (priyaḥ — from prī) to Me."
       }
@@ -22953,12 +22990,12 @@
     "panini_note": "Shortens vowel (7.3.80); lvādi takes न for क्त (8.2.44)",
     "examples": [
       {
-        "quote_html": "<u>लव</u>नम् / वि<u>लून</u>ः।",
+        "quote_html": "<u>लव</u>नम् / वि<u>लूनः</u>।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "Lavana means reaping/cutting a harvest; lūna (lvādi past participle taking -na by Pāṇini 8.2.44) means cut or severed."
       },
       {
-        "quote_html": "<u>लव</u>ः।",
+        "quote_html": "<u>लवः</u>।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa · Uttarakāṇḍa (वाल्मीकिरामायणम् · उत्तरकाण्डम्)",
         "translation": "Lava (a tiny fraction, moment, or cut piece — and the name of Śrī Rāma's son) derives from lūñ."
       }
@@ -23222,7 +23259,7 @@
         "translation": "That tumultuous roar of the Pāṇḍava conches rent/shattered (vyadārayat — causative of vi + dṝ) the hearts of Dhṛtarāṣṭra's sons."
       },
       {
-        "quote_html": "वि<u>दार</u>णम् / <u>दीर्ण</u>ः।",
+        "quote_html": "वि<u>दार</u>णम् / <u>दीर्णः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.8 (श्रीमद्भागवतम् ७.८)",
         "translation": "Lord Narasiṁha tore open (dadāra / vidārya) Hiraṇyakaśipu to protect Prahlāda."
       }
@@ -23436,7 +23473,7 @@
         "translation": "Through devotion alone one truly knows (abhijānāti) Me in essence—how great I am and who I truly am."
       },
       {
-        "quote_html": "वदन्ति तत्तत्त्वविदस्तत्त्वं यज्<u>ज्ञा</u>नमद्वयम्। ब्रह्मेति परमात्मेति भगवानिति शब्द्यते॥",
+        "quote_html": "वदन्ति तत्तत्त्वविदस्तत्त्वं य<u>ज्ज्ञा</u>नमद्वयम्। ब्रह्मेति परमात्मेति भगवानिति शब्द्यते॥",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.11 (श्रीमद्भागवतम् १.२.११)",
         "translation": "Knowers of truth declare that Reality to be non-dual Consciousness (jñānam), designated as Brahman, Paramātmā, and Bhagavān."
       }
@@ -23499,18 +23536,18 @@
     "panini_note": "Pāṇinian: aniṭ (Jīva Gosvāmī table: seṭ); drops nasal (6.4.24)",
     "examples": [
       {
-        "quote_html": "सत्त्वं सुखे सञ्जयति रजः कर्मणि भारत... तन्नि<u>बध्ना</u>ति भारत।",
+        "quote_html": "तमस्त्वज्ञानजं विद्धि मोहनं सर्वदेहिनाम्। प्रमादालस्यनिद्राभिस्तन्नि<u>बध्नाति</u> भारत॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 14.8 (श्रीमद्भगवद्गीता १४.८)",
         "translation": "Tamas, born of ignorance, binds (nibadhnāti — ni + bandh) the embodied soul through heedlessness, sloth, and sleep."
       },
       {
-        "quote_html": "कर्म<u>बन्ध</u>ं प्रहास्यसि।",
+        "quote_html": "कर्म<u>बन्धं</u> प्रहास्यसि।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.39 (श्रीमद्भगवद्गीता २.३९)",
         "translation": "Endowed with this wisdom, O Pārtha, you shall cast off the bondage of karma (karmabandham)."
       },
       {
-        "quote_html": "अनादिमात्मानं <u>बद्ध</u>मिव।",
-        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
+        "quote_html": "मन एव मनुष्याणां कारणं <u>बन्ध</u>मोक्षयोः।",
+        "source": "Śruti (श्रुतिः) · Amṛtabindu Upaniṣad 2 (अमृतबिन्दूपनिषत् २)",
         "translation": "The mind alone is the cause of both bondage (bandha) and liberation (mokṣa) for human beings."
       }
     ],
@@ -23573,7 +23610,7 @@
         "translation": "When the Supreme Lord is realized, the knot of the heart (hṛdaya-granthiḥ — from granth) is pierced."
       },
       {
-        "quote_html": "<u>ग्रन्थ</u>ः / <u>ग्रथ</u>नम्।",
+        "quote_html": "<u>ग्रन्थः</u> / <u>ग्रथ</u>नम्।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Classical Śāstra Tradition (शास्त्रपरम्परा)",
         "translation": "Grantha (a scripture or book — literally verses strung/bound together) derives from granth."
       }
@@ -23628,12 +23665,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "<u>मृद</u>्नाति / प्र<u>मर्द</u>नम्।",
+        "quote_html": "<u>मृद्ना</u>ति / प्र<u>मर्द</u>नम्।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "Mṛdnāti means to crush, press, or trample down obstacles and foes."
       },
       {
-        "quote_html": "<u>मृदु</u>ः / <u>मार्द</u>वम्।",
+        "quote_html": "<u>मृदुः</u> / <u>मार्द</u>वम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 16.2 (श्रीमद्भगवद्गीता १६.२)",
         "translation": "Mārdavam (gentleness, tenderness of heart — from mṛdu, linked to mṛd) is counted among the divine virtues."
       }
@@ -23829,12 +23866,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "<u>मुष्णा</u>ति / <u>मोष</u>ः।",
+        "quote_html": "<u>मुष्णा</u>ति / <u>मोषः</u>।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "Sensory delusion steals away (muṣṇāti) a person's clarity and discrimination."
       },
       {
-        "quote_html": "अ<u>मोष</u>ः / परि<u>मोष</u>णम्।",
+        "quote_html": "अ<u>मोषः</u> / परि<u>मोष</u>णम्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Parimoṣaṇa (robbing/depriving) appears when warning against ego stealing the merit of good deeds."
       }
@@ -23890,7 +23927,7 @@
         "translation": "Cura ('to steal', corayati) is the head root of the 10th conjugation (Curādi-gaṇa), taking svārtha ṇic."
       },
       {
-        "quote_html": "चित्त<u>चोर</u>ः / नवनीत<u>चोर</u>ः।",
+        "quote_html": "चित्त<u>चोरः</u> / नवनीत<u>चोरः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 10.8 (Tradition) (श्रीमद्भागवतम् १०.८ (परम्परा))",
         "translation": "In Vaiṣṇava devotion, child Kṛṣṇa is lovingly adored as Navanīta-cora (butter-thief) and Citta-cora (stealer of devotees' hearts)."
       }
@@ -23927,7 +23964,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "अनन्याश्<u>चिन्त</u>यन्तो मां ये जनाः पर्युपासते।",
+        "quote_html": "अनन्या<u>श्चिन्त</u>यन्तो मां ये जनाः पर्युपासते।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.22 (श्रीमद्भगवद्गीता ९.२२)",
         "translation": "Those exclusive devotees who constantly meditate/think (cintayantaḥ — śatṛ of citi 10P) upon Me, I personally protect."
       },
@@ -23991,7 +24028,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "प्रणवो धनुः शरो ह्यात्मा ब्रह्म तल्<u>लक्ष्य</u>मुच्यते।",
+        "quote_html": "प्रणवो धनुः शरो ह्यात्मा ब्रह्म त<u>ल्लक्ष्य</u>मुच्यते।",
         "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 2.2.4 (मुण्डकोपनिषत् २.२.४)",
         "translation": "Oṁ is the bow, the soul is the arrow, and Brahman is declared to be the target/aim (lakṣyam — from lakṣ)."
       },
@@ -24042,7 +24079,7 @@
         "translation": "Bhakṣya (fit, pure food) and abhakṣya (forbidden food) define dietary ethics in Dharmaśāstra."
       },
       {
-        "quote_html": "भक्ष्यभोज्यलेह्यचोष्याणि।",
+        "quote_html": "<u>भक्ष्य</u>भोज्यलेह्यचोष्याणि।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "The fourfold consecrated food offerings (naivedya) include bhakṣya (solid foods to be chewed/eaten)."
       }
@@ -24360,7 +24397,7 @@
         "translation": "In Vedānta, ācchādana (ā + chad) describes the veiling potency of ignorance covering the true Self."
       },
       {
-        "quote_html": "<u>छन्द</u>ः / छद्म।",
+        "quote_html": "<u>छन्दः</u> / छद्म।",
         "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad (तैत्तिरीयोपनिषत्)",
         "translation": "Chandas (Vedic meter/hymn — traditional Nirukta link to chad, 'that which shields the reciter') protects those who recite it."
       }
@@ -24604,7 +24641,7 @@
         "translation": "Equal/balanced (tulya — from tul) in praise and blame, silent, and content with whatever comes—that devotee is dear to Me."
       },
       {
-        "quote_html": "अ<u>तुल</u>ः शरभो भीमः।",
+        "quote_html": "अ<u>तुलः</u> शरभो भीमः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Atulaḥ — the Matchless One beyond all comparison or weighing."
       }
@@ -24822,7 +24859,7 @@
         "translation": "A righteous king protects and nurtures (pālayati) his citizens according to dharma."
       },
       {
-        "quote_html": "गो<u>पाल</u>ः / प्रति<u>पाल</u>नम्।",
+        "quote_html": "गो<u>पालः</u> / प्रति<u>पाल</u>नम्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Pālanam (protection, maintenance, and keeping one's sacred vow) is central to rāja-dharma and bhakti."
       }
@@ -25008,7 +25045,7 @@
         "translation": "Worship/reverence (pūjanam) of the Lord, brāhmaṇas, gurus, and the wise is austerity of the body."
       },
       {
-        "quote_html": "अ<u>पूज्य</u>ो यत्र <u>पूज्य</u>ते / <u>पूज</u>ार्हौ।",
+        "quote_html": "अ<u>पूज्यो</u> यत्र <u>पूज्य</u>ते / <u>पूजा</u>र्हौ।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.4 (श्रीमद्भगवद्गीता २.४)",
         "translation": "Bhīṣma and Droṇa are supremely worthy of worship and reverence (pūjārhau — from pūj)."
       }
@@ -25488,7 +25525,7 @@
     "panini_note": "Ākusmīya 10A",
     "examples": [
       {
-        "quote_html": "<u>मन्त्र</u>यते / <u>मन्त्र</u>ः।",
+        "quote_html": "<u>मन्त्र</u>यते / <u>मन्त्रः</u>।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa · Yuddhakāṇḍa (वाल्मीकिरामायणम् · युद्धकाण्डम्)",
         "translation": "Before crossing to Laṅkā, Śrī Rāma consulted/deliberated (mantrayāmāsa) with Sugrīva, Vibhīṣaṇa, and Hanumān."
       },
@@ -26156,12 +26193,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "स <u>घोष</u>ो धार्तराष्ट्राणां हृदयानि व्यदारयत्।",
+        "quote_html": "स <u>घोषो</u> धार्तराष्ट्राणां हृदयानि व्यदारयत्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.19 (श्रीमद्भगवद्गीता १.१९)",
         "translation": "That resounding roar (ghoṣaḥ — from ghuṣ) rent the hearts of the Kauravas."
       },
       {
-        "quote_html": "उद्<u>घोष</u>यति / <u>घोष</u>णा।",
+        "quote_html": "उ<u>द्घोष</u>यति / <u>घोष</u>णा।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Udghoṣayati means to proclaim aloud; Vraja-ghoṣa denotes the cowherd settlement of Vṛndāvana."
       }
@@ -26440,7 +26477,7 @@
     "panini_note": "Pāṇinian DP: कृपेश्च (Jīva Gosvāmī: कृप अवकल्पने)",
     "examples": [
       {
-        "quote_html": "सङ्<u>कल्प</u>प्रभवान्कामांस्त्यक्त्वा सर्वानशेषतः।",
+        "quote_html": "स<u>ङ्कल्प</u>प्रभवान्कामांस्त्यक्त्वा सर्वानशेषतः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.24 (श्रीमद्भगवद्गीता ६.२४)",
         "translation": "Relinquishing completely all desires born of mental imagination/resolve (saṅkalpa — sam + kḷp/kṛp)."
       },
@@ -26703,7 +26740,7 @@
         "translation": "Ever conversing about and narrating (kathayantaḥ — śatṛ of katha 10P) My glories, My devotees rejoice."
       },
       {
-        "quote_html": "शृण्वतां स्व<u>कथा</u>ः कृष्णः पुण्यश्रवणकीर्तनः।",
+        "quote_html": "शृण्वतां स्व<u>कथाः</u> कृष्णः पुण्यश्रवणकीर्तनः।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.17 (श्रीमद्भागवतम् १.२.१७)",
         "translation": "Śrī Kṛṣṇa purifies the hearts of all who listen to His sacred narrations (svakathāḥ)."
       }
@@ -26763,7 +26800,7 @@
         "translation": "A resolute soul does not even count/heed (na gaṇayati) minor hardships on the path of dharma."
       },
       {
-        "quote_html": "<u>गण</u>ः / <u>गण</u>पतिः / <u>गण</u>ितम्।",
+        "quote_html": "<u>गणः</u> / <u>गण</u>पतिः / <u>गणि</u>तम्।",
         "source": "Śruti (श्रुतिः) · Vedic & Śāstra Tradition (वैदिकशास्त्रपरम्परा)",
         "translation": "Gaṇa (group, verbal class in Pāṇini's Dhātupāṭha), Gaṇapati (Lord of all hosts), and Gaṇita (mathematics) derive from gaṇa."
       }
@@ -27059,7 +27096,7 @@
         "translation": "Actions do not bind Me, nor have I any longing/craving (spṛhā) for the fruits of action."
       },
       {
-        "quote_html": "विहाय कामान्यः सर्वान्पुमांश्चरति निः<u>स्पृह</u>ः।",
+        "quote_html": "विहाय कामान्यः सर्वान्पुमांश्चरति निः<u>स्पृहः</u>।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.71 (श्रीमद्भगवद्गीता २.७१)",
         "translation": "Living free from all selfish longing (niḥspṛhaḥ), one attains supreme peace."
       }
@@ -27629,7 +27666,7 @@
         "translation": "Lord Viṣṇu is praised as Arthaḥ (the supreme goal sought by all) and Anarthaḥ (having no unfulfilled desire of His own)."
       },
       {
-        "quote_html": "न धनं न जनं न सुन्दरीं कवितां वा जगदीश कामये... प्र<u>ार्थ</u>यामि।",
+        "quote_html": "न धनं न जनं न सुन्दरीं कवितां वा जगदीश कामये... <u>प्रार्थ</u>यामि।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.9.43 (Context) (श्रीमद्भागवतम् ७.९.४३ (प्रसङ्गः))",
         "translation": "With pra-, prārthayate means to pray fervently or entreat the Lord."
       }
@@ -27949,7 +27986,7 @@
         "translation": "Into blinding darkness (andham tamaḥ) enter those who worship ignorance."
       },
       {
-        "quote_html": "कामा<u>न्ध</u>ः / मोहा<u>न्ध</u>ः",
+        "quote_html": "कामा<u>न्धः</u> / मोहा<u>न्धः</u>",
         "source": "Itihāsa (इतिहासः) · Mahābhārata / Vālmīki Rāmāyaṇa (महाभारतम् / वाल्मीकिरामायणम्)",
         "translation": "Blinded (andha) by lust or delusion — a recurring epic warning against uncontrolled passion."
       },
@@ -28013,7 +28050,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "<u>दण्ड</u>ो दमयतामस्मि नीतिरस्मि जिगीषताम्।",
+        "quote_html": "<u>दण्डो</u> दमयतामस्मि नीतिरस्मि जिगीषताम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.38 (श्रीमद्भगवद्गीता १०.३८)",
         "translation": "Among subduers I am the rod of justice (daṇḍaḥ); among seekers of victory I am statesmanship."
       },
@@ -28204,7 +28241,7 @@
         "translation": "Great sages joyfully describe and extol (varṇayanti) the transcendental qualities of Lord Hari."
       },
       {
-        "quote_html": "चातुर्<u>वर्ण्य</u>ं मया सृष्टं गुणकर्मविभागशः।",
+        "quote_html": "चातु<u>र्वर्ण्यं</u> मया सृष्टं गुणकर्मविभागशः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.13 (श्रीमद्भगवद्गीता ४.१३)",
         "translation": "The fourfold social order (cāturvarṇyam — varṇa) was arranged by Me according to innate qualities and work."
       }
@@ -29259,66 +29296,6 @@
     "iast": "aṇ[a]"
   },
   {
-    "id": "dhatu_017",
-    "batch": 2,
-    "dhatu": "अन्त",
-    "gana": 1,
-    "pada": "P",
-    "it_status": "seṭ",
-    "karma": "sak",
-    "subgroup": "",
-    "artha_sa": "बन्धने",
-    "artha_en": "to bind, fix limits",
-    "lat_3sg": "अन्तति",
-    "examples": [
-      {
-        "quote_html": "सत्यं ज्ञानमन<u>न्त</u>ं ब्रह्म।",
-        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.1.1 (तैत्तिरीयोपनिषत् २.१.१)",
-        "translation": "Brahman is Truth, Consciousness, and Infinite (anantam — without boundary or end, anta)."
-      },
-      {
-        "quote_html": "अ<u>न्त</u>स्तद्धर्मोपदेशात्।",
-        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.1.20 (१.१.२०)",
-        "translation": "The Golden Person within (antaḥ) the sun and the eye is the Supreme Brahman, because His unique attributes are taught there."
-      },
-      {
-        "quote_html": "अनादिमध्या<u>न्त</u>मन<u>न्त</u>वीर्यमन<u>न्त</u>बाहुं शशिसूर्यनेत्रम्।",
-        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.19 (श्रीमद्भगवद्गीता ११.१९)",
-        "translation": "I behold You without beginning, middle, or end (anta), of infinite (ananta) power and infinite arms."
-      },
-      {
-        "quote_html": "अ<u>न्त</u>कः सर्वभूतानाम्... अन<u>न्त</u>ः।",
-        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 10.3.13 (श्रीमद्भागवतम् १०.३.१३)",
-        "translation": "The Lord is Ananta (the Infinite One, also Śeṣa) and Antaka (the ultimate terminator/limit of all beings)."
-      }
-    ],
-    "derived_words": [
-      {
-        "word": "अन्तः",
-        "meaning": "end / boundary / conclusion / death"
-      },
-      {
-        "word": "अनन्तः",
-        "meaning": "infinite / eternal — Name of Viṣṇu and Ādiśeṣa"
-      },
-      {
-        "word": "वेदान्तः",
-        "meaning": "the culmination of the Vedas (Upaniṣads)"
-      },
-      {
-        "word": "अन्तकः",
-        "meaning": "Yama / Time, the ender of all"
-      },
-      {
-        "word": "अन्तिमः",
-        "meaning": "final / last"
-      }
-    ],
-    "panini_note": "",
-    "jg_num": 9003,
-    "iast": "ant[a]"
-  },
-  {
     "id": "dhatu_026",
     "batch": 3,
     "dhatu": "अल",
@@ -29362,7 +29339,7 @@
       }
     ],
     "panini_note": "",
-    "jg_num": 9004,
+    "jg_num": 9003,
     "iast": "al[a]"
   }
 ]

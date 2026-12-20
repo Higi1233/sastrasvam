@@ -159,7 +159,7 @@
     "level": "Level 2 · Madhyama",
     "title": "Śikṣāvallī — The Convocation Counsel",
     "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 1.11.1 (तैत्तिरीयोपनिषत् १.११.१)",
-    "verse_dev": "वेदमनुच्याचार्योऽन्तेवासिनमनुशास्ति। सत्यं वद। धर्मं चर। स्वाध्यायान्मा प्रमदः। सत्यान्न प्रमदितव्यम्। धर्मान्न प्रमदितव्यम्। कुशलान्न प्रमदितव्यम्। मातृदेवो भव। पितृदेवो भव। आचार्यदेवो भव।",
+    "verse_dev": "वेदमनूच्याचार्योऽन्तेवासिनमनुशास्ति। सत्यं वद। धर्मं चर। स्वाध्यायान्मा प्रमदः। सत्यान्न प्रमदितव्यम्। धर्मान्न प्रमदितव्यम्। कुशलान्न प्रमदितव्यम्। मातृदेवो भव। पितृदेवो भव। आचार्यदेवो भव।",
     "verse_iast": "vedam anūcyācāryo 'ntevāsinam anuśāsti | satyaṁ vada | dharmaṁ cara | svādhyāyān mā pramadaḥ | satyān na pramaditavyam | dharmān na pramaditavyam | kuśalān na pramaditavyam | mātṛdevo bhava | pitṛdevo bhava | ācāryadevo bhava |",
     "translation": "Having taught the Veda, the preceptor instructs the graduating disciple: Speak the truth. Practice dharma. Do not neglect daily scriptural self-study. One must never swerve from truth, never swerve from dharma, never neglect one's spiritual well-being. Revere your mother as divine, your father as divine, and your teacher as divine.",
     "words": [

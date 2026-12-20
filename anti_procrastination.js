@@ -1605,26 +1605,37 @@
   }
 
   function hideLegacyRatingButtons() {
-    // Hide Dhātu "Still Learning (1)" & "Mastered (2)" buttons outside the card
-    const dhView = document.getElementById("view-flashcards");
-    if (dhView) {
-      dhView.querySelectorAll("button").forEach((b) => {
-        if (b.closest(".ap-grade-wrap") || b.closest("#card-back") || b.closest("#card-front")) return;
-        const txt = (b.textContent || "").trim();
-        if (/still learning|mastered/i.test(txt)) {
-          b.classList.add("ap-legacy-hidden");
-          b.setAttribute("aria-hidden", "true");
-          b.tabIndex = -1;
-        }
-      });
-    }
-    // Hide Avyaya "Mark Mastered" button outside the card
-    const avMaster = document.getElementById("avy-btn-master");
-    if (avMaster) {
-      avMaster.classList.add("ap-legacy-hidden");
-      avMaster.setAttribute("aria-hidden", "true");
-      avMaster.tabIndex = -1;
-    }
+    const main = document.querySelector("main") || document.body;
+    if (!main) return;
+    main.querySelectorAll("button").forEach((b) => {
+      if (
+        b.closest(".ap-grade-wrap") ||
+        b.closest(".ap-hud") ||
+        b.closest(".vs-utility-bar") ||
+        b.closest(".ap-modal") ||
+        b.closest(".vs-modal") ||
+        b.closest("#card-back") ||
+        b.closest("#card-front") ||
+        b.closest("#avy-card-back") ||
+        b.closest("#avy-card-front")
+      ) {
+        return;
+      }
+      const txt = (b.textContent || "").trim();
+      const id = (b.id || "").toLowerCase();
+      const isLegacy =
+        /still\s*learning|mark\s*mastered/i.test(txt) ||
+        /^mastered(?:\s*\(\d+\))?$/i.test(txt) ||
+        ["btn-learning", "btn-still-learning", "btn-mastered", "btn-mark-mastered", "avy-btn-master"].includes(id);
+      if (isLegacy) {
+        b.classList.add("ap-legacy-hidden");
+        b.setAttribute("data-ap-killed", "1");
+        b.setAttribute("hidden", "");
+        b.setAttribute("aria-hidden", "true");
+        b.tabIndex = -1;
+        b.style.setProperty("display", "none", "important");
+      }
+    });
   }
 
   function getCardHostElement(deck) {

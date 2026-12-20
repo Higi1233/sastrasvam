@@ -31,6 +31,8 @@ def norm_key(dhatu: str) -> str:
         s = "स्व" + s[2:]
     s = re.sub(r"(िर्|उष्|इर्|ञ्|ङ्|क्|प्|ट्|ल्|ॢ|्)$", "", s)
     s = re.sub(r"[िीुूेो]$", "", s)
+    s = re.sub(r"[अ-ह]्$", lambda m: m.group(0)[0], s)
+    s = re.sub(r"[ंङञणनम]्", "", s)
     return s
 
 
@@ -100,9 +102,14 @@ def main() -> None:
 
     unmatched_rich = []
     matched_count = 0
+    core_by_num = {c['jg_num']: c for c in core}
     for r in rich:
         k = (norm_key(r["dhatu"]), r["gana"], r["pada"])
-        target = core_index.get(k) or core_loose.get((norm_key(r["dhatu"]), r["gana"]))
+        target = (
+            (core_by_num.get(r["jg_num"]) if r.get("jg_num") and r["jg_num"] <= 1138 else None)
+            or core_index.get(k)
+            or core_loose.get((norm_key(r["dhatu"]), r["gana"]))
+        )
         if target:
             target["examples"] = r.get("examples", [])
             target["derived_words"] = r.get("derived_words", [])

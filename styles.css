@@ -1599,3 +1599,30 @@ html[data-script-mode="iast"] .avy-front-iast {
 html[data-script-mode="script"] .vs-back-iast-inline {
   display: none !important;
 }
+
+/* ==================== Legacy Button Hard Kill ==================== */
+#btn-learning,
+#btn-still-learning,
+#btn-mastered,
+#btn-mark-mastered,
+#avy-btn-master,
+.btn-learning,
+.btn-still-learning,
+.btn-mastered,
+button[data-status="learning"],
+button[data-status="mastered"],
+button[data-action="learning"],
+button[data-action="mastered"],
+button[data-ap-killed="1"],
+.ap-legacy-hidden {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  position: absolute !important;
+  width: 0 !important;
+  height: 0 !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+}

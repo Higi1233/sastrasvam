@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "id": "dhatu_051",
     "batch": 6,
@@ -18,27 +18,42 @@
         "translation": "He who truly knows that Supreme Brahman becomes (bhavati) Brahman-like in spiritual realization."
       },
       {
-        "quote_html": "यदा यदा हि धर्मस्य ग्लानिर्<u>भव</u>ति भारत। अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥",
+        "quote_html": "यदा यदा हि धर्मस्य ग्लानि<u>र्भव</u>ति भारत। अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.7 (श्रीमद्भगवद्गीता ४.७)",
         "translation": "Whenever there occurs (bhavati) a decline in dharma, O Bhārata, and a rise of adharma, then I manifest Myself."
       },
       {
-        "quote_html": "<u>भू</u>तकृद्<u>भू</u>तभृद्<u>भा</u>वो <u>भू</u>तात्मा <u>भू</u>त<u>भा</u>वनः।",
+        "quote_html": "<u>भू</u>तकृ<u>द्भू</u>तभृ<u>द्भा</u>वो <u>भू</u>तात्मा <u>भू</u>त<u>भा</u>वनः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as the Creator of beings (Bhūtakṛt), Sustainer of beings (Bhūtabhṛt), Pure Existence (Bhāvaḥ), Self of all beings (Bhūtātmā), and Nourisher of all beings (Bhūtabhāvanaḥ)."
       },
       {
-        "quote_html": "नष्टप्रायेष्वभद्रेषु नित्यं भागवतसेवया। भगवत्युत्तमश्लोके भक्तिर्<u>भव</u>ति नैष्ठिकी॥",
+        "quote_html": "नष्टप्रायेष्वभद्रेषु नित्यं भागवतसेवया। भगवत्युत्तमश्लोके भक्ति<u>र्भव</u>ति नैष्ठिकी॥",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.18 (श्रीमद्भागवतम् १.२.१८)",
         "translation": "By regular service to the Bhāgavatam and devotees, all inauspiciousness is nearly destroyed, and unwavering devotion arises (bhavati) toward the Supreme Lord."
       }
     ],
     "derived_words": [
-      { "word": "भवः", "meaning": "existence / worldly cycle (saṁsāra)" },
-      { "word": "भावः", "meaning": "state of being / devotional sentiment / nature" },
-      { "word": "भूतम्", "meaning": "living being / element / the past" },
-      { "word": "प्रभुः", "meaning": "Lord / Master (pra + bhū)" },
-      { "word": "विभुः", "meaning": "all-pervading Supreme Lord (vi + bhū)" }
+      {
+        "word": "भवः",
+        "meaning": "existence / worldly cycle (saṁsāra)"
+      },
+      {
+        "word": "भावः",
+        "meaning": "state of being / devotional sentiment / nature"
+      },
+      {
+        "word": "भूतम्",
+        "meaning": "living being / element / the past"
+      },
+      {
+        "word": "प्रभुः",
+        "meaning": "Lord / Master (pra + bhū)"
+      },
+      {
+        "word": "विभुः",
+        "meaning": "all-pervading Supreme Lord (vi + bhū)"
+      }
     ]
   },
   {
@@ -55,7 +70,7 @@
     "lat_3sg": "गच्छति",
     "examples": [
       {
-        "quote_html": "असतो मा सद्<u>गम</u>य। तमसो मा ज्योतिर्<u>गम</u>य।",
+        "quote_html": "असतो मा स<u>द्गम</u>य। तमसो मा ज्योति<u>र्गम</u>य।",
         "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 1.3.28 (बृहदारण्यकोपनिषत् १.३.२८)",
         "translation": "Lead me (gamaya — causative of gam) from the unreal to the Real; lead me from darkness to Light."
       },
@@ -70,17 +85,32 @@
         "translation": "The person who abandons all desires and lives free from longing, possessiveness, and ego attains (adhigacchati) peace."
       },
       {
-        "quote_html": "न तद्भासयते सूर्यो न शशाङ्को न पावकः। यद्<u>ग</u>त्वा न निवर्तन्ते तद्धाम परमं मम॥",
+        "quote_html": "न तद्भासयते सूर्यो न शशाङ्को न पावकः। य<u>द्ग</u>त्वा न निवर्तन्ते तद्धाम परमं मम॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 15.6 (श्रीमद्भगवद्गीता १५.६)",
         "translation": "Neither the sun, nor the moon, nor fire illumines That; having gone (gatvā) there, souls never return—that is My supreme abode."
       }
     ],
     "derived_words": [
-      { "word": "गतिः", "meaning": "course / destination / ultimate refuge / scriptural purport" },
-      { "word": "आगमः", "meaning": "sacred scripture / arrival / grammatical augment" },
-      { "word": "निगमः", "meaning": "Vedic scripture / Śruti" },
-      { "word": "सङ्गमः", "meaning": "confluence / sacred meeting" },
-      { "word": "सुगमः / दुर्गमः", "meaning": "easy to reach / difficult to reach" }
+      {
+        "word": "गतिः",
+        "meaning": "course / destination / ultimate refuge / scriptural purport"
+      },
+      {
+        "word": "आगमः",
+        "meaning": "sacred scripture / arrival / grammatical augment"
+      },
+      {
+        "word": "निगमः",
+        "meaning": "Vedic scripture / Śruti"
+      },
+      {
+        "word": "सङ्गमः",
+        "meaning": "confluence / sacred meeting"
+      },
+      {
+        "word": "सुगमः / दुर्गमः",
+        "meaning": "easy to reach / difficult to reach"
+      }
     ]
   },
   {
@@ -107,7 +137,7 @@
         "translation": "The individual soul (jīva) is an active agent (kartā — from kṛ), because scriptural injunctions must have purposeful meaning."
       },
       {
-        "quote_html": "यत्<u>करो</u>षि यदश्नासि यज्जुहोषि ददासि यत्। यत्तपस्यसि कौन्तेय तत्<u>कुरु</u>ष्व मदर्पणम्॥",
+        "quote_html": "य<u>त्करो</u>षि यदश्नासि यज्जुहोषि ददासि यत्। यत्तपस्यसि कौन्तेय त<u>त्कुरु</u>ष्व मदर्पणम्॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.27 (श्रीमद्भगवद्गीता ९.२७)",
         "translation": "Whatever you do (karoṣi), eat, offer in sacrifice, give away, or practice as austerity, O Kaunteya—do (kuruṣva) that as an offering unto Me."
       },
@@ -118,11 +148,26 @@
       }
     ],
     "derived_words": [
-      { "word": "कर्म", "meaning": "action / sacred duty / moral law of cause and effect" },
-      { "word": "कर्ता", "meaning": "doer / agent / grammatical subject" },
-      { "word": "प्रकृतिः", "meaning": "material nature / fundamental root-base (pra + kṛ)" },
-      { "word": "संस्कारः", "meaning": "sacred rite / purification / mental impression" },
-      { "word": "उपकारः", "meaning": "beneficence / service / help" }
+      {
+        "word": "कर्म",
+        "meaning": "action / sacred duty / moral law of cause and effect"
+      },
+      {
+        "word": "कर्ता",
+        "meaning": "doer / agent / grammatical subject"
+      },
+      {
+        "word": "प्रकृतिः",
+        "meaning": "material nature / fundamental root-base (pra + kṛ)"
+      },
+      {
+        "word": "संस्कारः",
+        "meaning": "sacred rite / purification / mental impression"
+      },
+      {
+        "word": "उपकारः",
+        "meaning": "beneficence / service / help"
+      }
     ]
   },
   {
@@ -154,16 +199,28 @@
         "translation": "To those who are ever devoted and worship Me with love, I grant (dadāmi) that yoga of discernment by which they come to Me."
       },
       {
-        "quote_html": "<u>दा</u>तव्यमिति यद्<u>दा</u>नं <u>दी</u>यतेऽनुपकारिणे। देशे काले च पात्रे च तद्<u>दा</u>नं सात्त्विकं स्मृतम्॥",
+        "quote_html": "<u>दा</u>तव्यमिति य<u>द्दा</u>नं <u>दी</u>यतेऽनुपकारिणे। देशे काले च पात्रे च त<u>द्दा</u>नं सात्त्विकं स्मृतम्॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 17.20 (श्रीमद्भगवद्गीता १७.२०)",
         "translation": "Charity (dānam) that is given (dīyate) out of pure duty ('it ought to be given' — dātavyam) to one who cannot repay, at the right place and time to a worthy recipient, is known as sāttvika."
       }
     ],
     "derived_words": [
-      { "word": "दानम्", "meaning": "charity / offering / bestowal" },
-      { "word": "दाता", "meaning": "giver / benefactor" },
-      { "word": "आदानम् / प्रदानम्", "meaning": "taking, accepting / bestowing, offering" },
-      { "word": "सम्प्रदायः", "meaning": "authentic disciplic tradition handed down (sam + pra + dā)" }
+      {
+        "word": "दानम्",
+        "meaning": "charity / offering / bestowal"
+      },
+      {
+        "word": "दाता",
+        "meaning": "giver / benefactor"
+      },
+      {
+        "word": "आदानम् / प्रदानम्",
+        "meaning": "taking, accepting / bestowing, offering"
+      },
+      {
+        "word": "सम्प्रदायः",
+        "meaning": "authentic disciplic tradition handed down (sam + pra + dā)"
+      }
     ]
   },
   {
@@ -195,17 +252,32 @@
         "translation": "Through devotion alone one truly knows (abhijānāti) Me in essence—how great I am and who I truly am."
       },
       {
-        "quote_html": "वदन्ति तत्तत्त्वविदस्तत्त्वं यज्<u>ज्ञा</u>नमद्वयम्। ब्रह्मेति परमात्मेति भगवानिति शब्द्यते॥",
+        "quote_html": "वदन्ति तत्तत्त्वविदस्तत्त्वं य<u>ज्ज्ञा</u>नमद्वयम्। ब्रह्मेति परमात्मेति भगवानिति शब्द्यते॥",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.11 (श्रीमद्भागवतम् १.२.११)",
         "translation": "Knowers of truth declare that Reality to be non-dual Consciousness (jñānam), designated as Brahman, Paramātmā, and Bhagavān."
       }
     ],
     "derived_words": [
-      { "word": "ज्ञानम्", "meaning": "knowledge / spiritual wisdom" },
-      { "word": "विज्ञानम्", "meaning": "realized knowledge / direct discernment" },
-      { "word": "जिज्ञासा", "meaning": "earnest inquiry / desire to know" },
-      { "word": "प्रज्ञा", "meaning": "steady spiritual insight / wisdom" },
-      { "word": "सर्वज्ञः", "meaning": "omniscient (epithet of the Supreme Lord)" }
+      {
+        "word": "ज्ञानम्",
+        "meaning": "knowledge / spiritual wisdom"
+      },
+      {
+        "word": "विज्ञानम्",
+        "meaning": "realized knowledge / direct discernment"
+      },
+      {
+        "word": "जिज्ञासा",
+        "meaning": "earnest inquiry / desire to know"
+      },
+      {
+        "word": "प्रज्ञा",
+        "meaning": "steady spiritual insight / wisdom"
+      },
+      {
+        "word": "सर्वज्ञः",
+        "meaning": "omniscient (epithet of the Supreme Lord)"
+      }
     ]
   },
   {
@@ -243,10 +315,22 @@
       }
     ],
     "derived_words": [
-      { "word": "दर्शनम्", "meaning": "vision / sacred sight of the Deity / philosophical school" },
-      { "word": "दृष्टिः", "meaning": "sight / viewpoint / perception" },
-      { "word": "द्रष्टा", "meaning": "seer / witness" },
-      { "word": "दृष्टान्तः", "meaning": "illustration / example" }
+      {
+        "word": "दर्शनम्",
+        "meaning": "vision / sacred sight of the Deity / philosophical school"
+      },
+      {
+        "word": "दृष्टिः",
+        "meaning": "sight / viewpoint / perception"
+      },
+      {
+        "word": "द्रष्टा",
+        "meaning": "seer / witness"
+      },
+      {
+        "word": "दृष्टान्तः",
+        "meaning": "illustration / example"
+      }
     ]
   },
   {
@@ -284,11 +368,26 @@
       }
     ],
     "derived_words": [
-      { "word": "श्रुतिः", "meaning": "the Vedas (that which is heard by the ṛṣis)" },
-      { "word": "श्रवणम्", "meaning": "hearing / first limb of Navavidhā Bhakti" },
-      { "word": "श्रोता", "meaning": "listener / disciple" },
-      { "word": "शुश्रूषा", "meaning": "desire to hear / reverent service to a guru (desiderative of śru)" },
-      { "word": "विश्रुतः", "meaning": "widely renowned / celebrated" }
+      {
+        "word": "श्रुतिः",
+        "meaning": "the Vedas (that which is heard by the ṛṣis)"
+      },
+      {
+        "word": "श्रवणम्",
+        "meaning": "hearing / first limb of Navavidhā Bhakti"
+      },
+      {
+        "word": "श्रोता",
+        "meaning": "listener / disciple"
+      },
+      {
+        "word": "शुश्रूषा",
+        "meaning": "desire to hear / reverent service to a guru (desiderative of śru)"
+      },
+      {
+        "word": "विश्रुतः",
+        "meaning": "widely renowned / celebrated"
+      }
     ]
   },
   {
@@ -326,10 +425,22 @@
       }
     ],
     "derived_words": [
-      { "word": "स्मृतिः", "meaning": "memory / remembered sacred tradition (Gītā, Dharmaśāstras, Purāṇas)" },
-      { "word": "स्मरणम्", "meaning": "remembrance / third limb of Navavidhā Bhakti" },
-      { "word": "अनुस्मरणम्", "meaning": "continuous, unbroken remembrance of the Lord" },
-      { "word": "विस्मृतिः", "meaning": "forgetfulness / oblivion" }
+      {
+        "word": "स्मृतिः",
+        "meaning": "memory / remembered sacred tradition (Gītā, Dharmaśāstras, Purāṇas)"
+      },
+      {
+        "word": "स्मरणम्",
+        "meaning": "remembrance / third limb of Navavidhā Bhakti"
+      },
+      {
+        "word": "अनुस्मरणम्",
+        "meaning": "continuous, unbroken remembrance of the Lord"
+      },
+      {
+        "word": "विस्मृतिः",
+        "meaning": "forgetfulness / oblivion"
+      }
     ]
   },
   {
@@ -356,7 +467,7 @@
         "translation": "In whatever manner devotees surrender unto Me, in that very way I reciprocate and favor (bhajāmi — Parasmaipada) them."
       },
       {
-        "quote_html": "योगिनामपि सर्वेषां मद्गतेनान्तरात्मना। श्रद्धावान्<u>भज</u>ते यो मां स मे युक्ततमो मतः॥",
+        "quote_html": "योगिनामपि सर्वेषां मद्गतेनान्तरात्मना। श्रद्धावा<u>न्भज</u>ते यो मां स मे युक्ततमो मतः॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.47 (श्रीमद्भगवद्गीता ६.४७)",
         "translation": "Among all yogīs, the one who with inner self absorbed in Me worships (bhajate — Ātmanepada) Me with faith is considered by Me to be the most united."
       },
@@ -367,11 +478,26 @@
       }
     ],
     "derived_words": [
-      { "word": "भक्तिः", "meaning": "loving devotion / wholehearted service to the Lord" },
-      { "word": "भक्तः", "meaning": "devotee / worshipper" },
-      { "word": "भगवान्", "meaning": "the Supreme Lord possessing six infinite opulences (bhaga)" },
-      { "word": "भजनम्", "meaning": "devotional worship / sacred service" },
-      { "word": "भागः / विभागः", "meaning": "portion / share / division" }
+      {
+        "word": "भक्तिः",
+        "meaning": "loving devotion / wholehearted service to the Lord"
+      },
+      {
+        "word": "भक्तः",
+        "meaning": "devotee / worshipper"
+      },
+      {
+        "word": "भगवान्",
+        "meaning": "the Supreme Lord possessing six infinite opulences (bhaga)"
+      },
+      {
+        "word": "भजनम्",
+        "meaning": "devotional worship / sacred service"
+      },
+      {
+        "word": "भागः / विभागः",
+        "meaning": "portion / share / division"
+      }
     ]
   },
   {
@@ -388,7 +514,7 @@
     "lat_3sg": "तिष्ठति",
     "examples": [
       {
-        "quote_html": "उत्<u>तिष्ठ</u>त जाग्रत प्राप्य वरान्निबोधत।",
+        "quote_html": "उ<u>त्तिष्ठ</u>त जाग्रत प्राप्य वरान्निबोधत।",
         "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.3.14 (कठोपनिषत् १.३.१४)",
         "translation": "Arise (uttiṣṭhata — ud + sthā), awake, and approaching the great preceptors, realize the Truth."
       },
@@ -409,11 +535,26 @@
       }
     ],
     "derived_words": [
-      { "word": "स्थानम्", "meaning": "place / abode / position" },
-      { "word": "स्थितिः", "meaning": "steadiness / preservation / maintenance of the cosmos" },
-      { "word": "स्थिरः", "meaning": "firm / steady / unwavering" },
-      { "word": "प्रतिष्ठा", "meaning": "foundation / consecration / establishment" },
-      { "word": "प्रस्थानम्", "meaning": "departure / foundational canon (e.g., Prasthānatrayī)" }
+      {
+        "word": "स्थानम्",
+        "meaning": "place / abode / position"
+      },
+      {
+        "word": "स्थितिः",
+        "meaning": "steadiness / preservation / maintenance of the cosmos"
+      },
+      {
+        "word": "स्थिरः",
+        "meaning": "firm / steady / unwavering"
+      },
+      {
+        "word": "प्रतिष्ठा",
+        "meaning": "foundation / consecration / establishment"
+      },
+      {
+        "word": "प्रस्थानम्",
+        "meaning": "departure / foundational canon (e.g., Prasthānatrayī)"
+      }
     ]
   }
 ]

@@ -125,7 +125,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "अथ<u>ातो</u> ब्रह्मजिज्ञासा।",
+        "quote_html": "अ<u>थातो</u> ब्रह्मजिज्ञासा।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.1.1 (१.१.१)",
         "translation": "Now, therefore (ataḥ — for this reason), begins the inquiry into Brahman."
       },
@@ -203,7 +203,7 @@
     "panini_note": "Pāṇinian & Bhāṣya standard opening: अथ शब्दानुशासनम् / अथ योगानुशासनम् (marks auspicious beginning and continuity).",
     "examples": [
       {
-        "quote_html": "<u>अथ</u>ातो ब्रह्मजिज्ञासा।",
+        "quote_html": "<u>अथा</u>तो ब्रह्मजिज्ञासा।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.1.1 (१.१.१)",
         "translation": "Now, therefore (atha — auspicious beginning after spiritual qualification), begins the inquiry into Brahman."
       },
@@ -702,12 +702,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "तस्मात्<u>अलम्</u> बहुना उक्तेन।",
+        "quote_html": "तस्मा<u>त्अलम्</u> बहुना उक्तेन।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "Enough (alam — governs instrumental in the sense of prohibition/sufficiency) of speaking much."
       },
       {
-        "quote_html": "दैत्येभ्यो हरिर्<u>अलम्</u>।",
+        "quote_html": "दैत्येभ्यो हरि<u>र्अलम्</u>।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Pāṇini Aṣṭādhyāyī 2.3.16 (पाणिनीय-अष्टाध्यायी २.३.१६)",
         "translation": "Lord Hari is more than a match/sufficient (alam — governs dative) for all the demons."
       }
@@ -985,7 +985,7 @@
   {
     "id": "avy_066",
     "num": 66,
-    "avyaya": "आहो स्विद्",
+    "avyaya": "आहो स्वित्",
     "iast": "āho svid",
     "category": "neg_q",
     "category_en": "Negation, Emphasis & Question",
@@ -1133,7 +1133,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "लिप्यते न स पापेन पद्मपत्रम<u>िवा</u>म्भसा।",
+        "quote_html": "लिप्यते न स पापेन पद्मपत्र<u>मिवा</u>म्भसा।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 5.10 (श्रीमद्भगवद्गीता ५.१०)",
         "translation": "One who dedicates all actions to Brahman is untouched by sin, like (iva) a lotus leaf by water."
       },
@@ -1172,7 +1172,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "न हि ज्ञानेन सदृशं पवित्रम<u>िह</u> विद्यते।",
+        "quote_html": "न हि ज्ञानेन सदृशं पवित्र<u>मिह</u> विद्यते।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.38 (श्रीमद्भगवद्गीता ४.३८)",
         "translation": "Indeed, nothing here in this world (iha) exists as purifying as spiritual knowledge."
       },
@@ -1276,14 +1276,14 @@
   {
     "id": "avy_084",
     "num": 84,
-    "avyaya": "उताहो स्विद्",
+    "avyaya": "उताहो स्वित्",
     "iast": "utāho svid",
     "category": "neg_q",
     "category_en": "Negation, Emphasis & Question",
     "category_sa": "निषेधावधारणप्रश्नाः",
     "artha_sa": "प्रश्ने, विकल्पे च",
     "artha_sa_iast": "praśne, vikalpe ca",
-    "artha_en": "second part of a double interrogation, translatable as “or” (see utāho for example) ; or",
+    "artha_en": "second part of a double interrogation, translatable as “or” (see utāho for example); or",
     "panini_note": "",
     "examples": []
   },
@@ -1713,12 +1713,12 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "सत्यम<u>ेव</u> जयते नानृतम्।",
+        "quote_html": "सत्य<u>मेव</u> जयते नानृतम्।",
         "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.1.6 (मुण्डकोपनिषत् ३.१.६)",
         "translation": "Truth alone (eva — emphatic restriction) triumphs, never falsehood."
       },
       {
-        "quote_html": "कर्मण्य<u>ेवा</u>धिकारस्ते मा फलेषु कदाचन।",
+        "quote_html": "कर्म<u>ण्येवा</u>धिकारस्ते मा फलेषु कदाचन।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.47 (श्रीमद्भगवद्गीता २.४७)",
         "translation": "Your right is to action alone (eva), never to its fruits."
       }
@@ -2196,7 +2196,7 @@
         "translation": "From where / why (kutaḥ) has this faint-heartedness come upon you at this critical hour?"
       },
       {
-        "quote_html": "अशान्तस्य <u>कुत</u>ः सुखम्।",
+        "quote_html": "अशान्तस्य <u>कुतः</u> सुखम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.66 (श्रीमद्भगवद्गीता २.६६)",
         "translation": "For one who lacks inner peace, whence (kutaḥ) can there be happiness?"
       }
@@ -2328,7 +2328,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "सर्वं <u>खल्</u>विदं ब्रह्म।",
+        "quote_html": "सर्वं <u>खल्वि</u>दं ब्रह्म।",
         "source": "Śruti (श्रुतिः) · Chāndogya Upaniṣad 3.14.1 (छान्दोग्योपनिषत् ३.१४.१)",
         "translation": "Verily, indeed (khalu), all this universe is rooted in Brahman."
       }
@@ -2460,7 +2460,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "अथ <u>चेत्</u>त्वमिमं धर्म्यं सङ्ग्रामं न करिष्यसि।",
+        "quote_html": "अथ <u>चेत्त्व</u>मिमं धर्म्यं सङ्ग्रामं न करिष्यसि।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.33 (श्रीमद्भगवद्गीता २.३३)",
         "translation": "Now if (cet — postpositive conditional 'if') you will not engage in this righteous battle, you shall forfeit your duty."
       }
@@ -2706,7 +2706,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "मात्रास्पर्शास्<u>तु</u> कौन्तेय शीतोष्णसुखदुःखदाः।",
+        "quote_html": "मात्रास्पर्शा<u>स्तु</u> कौन्तेय शीतोष्णसुखदुःखदाः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.14 (श्रीमद्भगवद्गीता २.१४)",
         "translation": "But / however (tu — postpositive particle), O Kaunteya, sensory contacts are temporary; endure them."
       }
@@ -2970,7 +2970,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "<u>न</u>ैनं छिन्दन्ति शस्त्राणि <u>न</u>ैनं दहति पावकः।",
+        "quote_html": "<u>नै</u>नं छिन्दन्ति शस्त्राणि <u>नै</u>नं दहति पावकः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.23 (श्रीमद्भगवद्गीता २.२३)",
         "translation": "Weapons do not (na) cleave this soul, nor (na) does fire burn it."
       }
@@ -3052,7 +3052,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "<u>नम</u>ो भगवते वासुदेवाय।",
+        "quote_html": "<u>नमो</u> भगवते वासुदेवाय।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.1.1 (Invocation) (श्रीमद्भागवतम् १.१.१)",
         "translation": "Reverent obeisances (namaḥ — governs dative by Pāṇini 2.3.16 नमःस्वस्तिस्वाहास्वधालंवषड्योगाच्च) unto Lord Vāsudeva."
       }
@@ -3588,7 +3588,7 @@
     "panini_note": "",
     "examples": [
       {
-        "quote_html": "<u>पृथक्</u>त्वेन तु यज्ज्ञानं नानाभावान्<u>पृथग्</u>विधान्।",
+        "quote_html": "<u>पृथक्त्वे</u>न तु यज्ज्ञानं नानाभावा<u>न्पृथग्वि</u>धान्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.21 (श्रीमद्भगवद्गीता १८.२१)",
         "translation": "That knowledge which sees separate (pṛthak) independent realities in different beings is rājasika."
       }
@@ -4691,7 +4691,7 @@
     "category_sa": "स्थानदिग्वाचकाः",
     "artha_sa": "चतुर्दिक्षु, सर्वतः",
     "artha_sa_iast": "catur-dikṣu, sarvataḥ",
-    "artha_en": "in all four directionss; everywhere",
+    "artha_en": "in all four directions; everywhere",
     "panini_note": "",
     "examples": []
   },

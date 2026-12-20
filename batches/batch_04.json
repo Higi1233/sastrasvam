@@ -66,12 +66,12 @@
     "lat_3sg": "आप्नोति",
     "examples": [
       {
-        "quote_html": "ब्रह्मविद<u>ाप्नो</u>ति परम्।",
+        "quote_html": "ब्रह्मवि<u>दाप्नो</u>ति परम्।",
         "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.1.1 (तैत्तिरीयोपनिषत् २.१.१)",
         "translation": "The knower of Brahman attains (āpnoti) the Supreme."
       },
       {
-        "quote_html": "मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम्। न<u>ाप्नु</u>वन्ति महात्मानः संसिद्धिं परमां गताः॥",
+        "quote_html": "मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम्। <u>नाप्नु</u>वन्ति महात्मानः संसिद्धिं परमां गताः॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.15 (श्रीमद्भगवद्गीता ८.१५)",
         "translation": "Having attained Me, the great souls do not obtain (na āpnuvanti) rebirth, which is a temporary abode of sorrow."
       },
@@ -133,12 +133,12 @@
         "translation": "One should practice meditation while seated (āsīnaḥ), because deep concentration is possible in that posture."
       },
       {
-        "quote_html": "तत्रैकाग्रं मनः कृत्वा... युञ्ज्याद्योगमात्मविशुद्धये... शुचौ देशे प्रतिष्ठाप्य स्थिरम<u>ास</u>नमात्मनः।",
+        "quote_html": "तत्रैकाग्रं मनः कृत्वा... युञ्ज्याद्योगमात्मविशुद्धये... शुचौ देशे प्रतिष्ठाप्य स्थिर<u>मास</u>नमात्मनः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.11–12 (श्रीमद्भगवद्गीता ६.११–१२)",
         "translation": "Establishing a firm seat (āsanam) in a clean place, one should practice yoga for self-purification."
       },
       {
-        "quote_html": "ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः। अनन्येनैव योगेन मां ध्यायन्त उप<u>ास</u>ते॥",
+        "quote_html": "ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः। अनन्येनैव योगेन मां ध्यायन्त उ<u>पास</u>ते॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.6 (श्रीमद्भगवद्गीता १२.६)",
         "translation": "Those who, renouncing all actions in Me and intent on Me, worship/meditate upon (upāsate — upa + ās) Me with exclusive devotion."
       }
@@ -176,17 +176,17 @@
     "lat_3sg": "एति",
     "examples": [
       {
-        "quote_html": "सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः। येनाक्रमन्त्यृषयो ह्याप्तकामा यत्र तत्सत्यस्य परमं निधानम्... उप<u>ैति</u>।",
+        "quote_html": "सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः। येनाक्रमन्त्यृषयो ह्याप्तकामा यत्र तत्सत्यस्य परमं निधानम्... उ<u>पैति</u>।",
         "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.1.3 & 3.1.6 (मुण्डकोपनिषत् ३.१.३ / ३.१.६)",
         "translation": "In Muṇḍaka 3.1.3, the wise seer attains (upaiti — upa + eti) supreme likeness with the Lord."
       },
       {
-        "quote_html": "जन्म कर्म च मे दिव्यमेवं यो वेत्ति तत्त्वतः। त्यक्त्वा देहं पुनर्जन्म न<u>ैति</u> मामेति सोऽर्जुन॥",
+        "quote_html": "जन्म कर्म च मे दिव्यमेवं यो वेत्ति तत्त्वतः। त्यक्त्वा देहं पुनर्जन्म <u>नैति</u> मामेति सोऽर्जुन॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.9 (श्रीमद्भगवद्गीता ४.९)",
         "translation": "One who truly knows My divine birth and deeds does not go (na eti) to rebirth upon leaving the body, but comes (eti) to Me, O Arjuna."
       },
       {
-        "quote_html": "न च पुनरावर्तते... परं पदम<u>ेति</u>।",
+        "quote_html": "न च पुनरावर्तते... परं पद<u>मेति</u>।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.4.22 (Context) (४.४.२२ (प्रसङ्गः))",
         "translation": "Eti and upaiti are standard Vedāntic verbs for the liberated soul attaining Brahman."
       }
@@ -282,7 +282,7 @@
         "translation": "With sacrificial firewood (samit — from sam + indh) in hand, the seeker should approach a guru learned in the Vedas and established in Brahman."
       },
       {
-        "quote_html": "स<u>मिद्ध</u>ं वह्निमिव।",
+        "quote_html": "स<u>मिद्धं</u> वह्निमिव।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 3.28.40 (श्रीमद्भागवतम् ३.२८.४०)",
         "translation": "Like a brightly kindled (samiddham) fire, the purified mind shines with spiritual radiance."
       }
@@ -320,12 +320,12 @@
     "lat_3sg": "इच्छति",
     "examples": [
       {
-        "quote_html": "यद<u>िच्छ</u>न्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण ब्रवीमि। ओमित्येतत्॥",
+        "quote_html": "य<u>दिच्छ</u>न्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण ब्रवीमि। ओमित्येतत्॥",
         "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.2.15 (कठोपनिषत् १.२.१५)",
         "translation": "That goal desiring which (icchantaḥ) seekers practice brahmacarya, I declare to you in brief: it is Oṁ."
       },
       {
-        "quote_html": "न च काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च... एतान्न हन्तुम<u>िच्छा</u>मि घ्नतोऽपि मधुसूदन।",
+        "quote_html": "न च काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च... एतान्न हन्तु<u>मिच्छा</u>मि घ्नतोऽपि मधुसूदन।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.32 & 1.35 (श्रीमद्भगवद्गीता १.३२ / १.३५)",
         "translation": "O Madhusūdana, I do not wish (na icchāmi) to slay them, even if they slay me."
       },
@@ -335,7 +335,7 @@
         "translation": "By the delusion of dualities arising from desire (icchā) and aversion (dveṣa), all beings fall into bewilderment."
       },
       {
-        "quote_html": "इ<u>ष्टो</u>ऽविशिष्टः शिष्टे<u>ष्ट</u>ः शिखण्डी नहुषो वृषः।",
+        "quote_html": "इ<u>ष्टो</u>ऽविशिष्टः शिष्टे<u>ष्टः</u> शिखण्डी नहुषो वृषः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Iṣṭaḥ (the Beloved/Desired One) and Śiṣṭeṣṭaḥ (dear to the wise and virtuous)."
       }
@@ -373,7 +373,7 @@
     "lat_3sg": "ईक्षते",
     "examples": [
       {
-        "quote_html": "तद<u>ैक्ष</u>त बहु स्यां प्रजायेयेति।",
+        "quote_html": "त<u>दैक्ष</u>त बहु स्यां प्रजायेयेति।",
         "source": "Śruti (श्रुतिः) · Chāndogya Upaniṣad 6.2.3 (छान्दोग्योपनिषत् ६.२.३)",
         "translation": "That Supreme Being (Sat) willed/contemplated (aikṣata — imperfect of īkṣ): 'May I become many; may I bring forth creation.'"
       },
@@ -430,12 +430,12 @@
     "lat_3sg": "ईट्टे",
     "examples": [
       {
-        "quote_html": "अग्निम<u>ीळे</u> पुरोहितं यज्ञस्य देवमृत्विजम्।",
+        "quote_html": "अग्नि<u>मीळे</u> पुरोहितं यज्ञस्य देवमृत्विजम्।",
         "source": "Śruti (श्रुतिः) · Ṛgveda 1.1.1 (ऋग्वेदः १.१.१)",
         "translation": "I praise/adore (īḷe — Vedic form of īḍe, 1st sg. of īḍ) Agni, the foremost priest and divine minister of the sacrifice."
       },
       {
-        "quote_html": "तस्मात्प्रणम्य प्रणिधाय कायं प्रसादये त्वामह<u>मीश</u>म<u>ीड्य</u>म्।",
+        "quote_html": "तस्मात्प्रणम्य प्रणिधाय कायं प्रसादये त्वामह<u>मीशमीड्य</u>म्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.44 (श्रीमद्भगवद्गीता ११.४४)",
         "translation": "Therefore, bowing down and prostrating my body, I seek Your grace, O adorable/praiseworthy (īḍyam) Lord!"
       },

@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "id": "dhatu_071",
     "batch": 8,
@@ -18,7 +18,7 @@
         "translation": "The two (Jīva and Paramātmā), entered into the cave of the heart in the supreme abode, partake of / drink (pibantau) the fruits of righteous deeds."
       },
       {
-        "quote_html": "त्रैविद्या मां सोम<u>पा</u>ः पूतपापा यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते।",
+        "quote_html": "त्रैविद्या मां सोम<u>पाः</u> पूतपापा यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.20 (श्रीमद्भगवद्गीता ९.२०)",
         "translation": "The knowers of the three Vedas, drinkers of Soma (somapāḥ — soma + pā), purified of sin, worship Me through sacrifices and pray for the path to heaven."
       },
@@ -29,10 +29,22 @@
       }
     ],
     "derived_words": [
-      { "word": "पानम्", "meaning": "drinking / beverage / relishing" },
-      { "word": "पानीयम्", "meaning": "potable water / drink" },
-      { "word": "पात्रम्", "meaning": "vessel / cup / worthy recipient" },
-      { "word": "पादपः", "meaning": "tree (that which drinks water through its roots/feet)" }
+      {
+        "word": "पानम्",
+        "meaning": "drinking / beverage / relishing"
+      },
+      {
+        "word": "पानीयम्",
+        "meaning": "potable water / drink"
+      },
+      {
+        "word": "पात्रम्",
+        "meaning": "vessel / cup / worthy recipient"
+      },
+      {
+        "word": "पादपः",
+        "meaning": "tree (that which drinks water through its roots/feet)"
+      }
     ]
   },
   {
@@ -70,11 +82,26 @@
       }
     ],
     "derived_words": [
-      { "word": "हरिः", "meaning": "Lord Viṣṇu (He who removes sins and captivates the heart)" },
-      { "word": "आहारः", "meaning": "food / nourishment / sensory intake" },
-      { "word": "विहारः", "meaning": "recreation / pastime / wandering" },
-      { "word": "व्यवहारः", "meaning": "conduct / worldly transaction / practice" },
-      { "word": "संहारः", "meaning": "cosmic withdrawal / dissolution (sam + hṛ)" }
+      {
+        "word": "हरिः",
+        "meaning": "Lord Viṣṇu (He who removes sins and captivates the heart)"
+      },
+      {
+        "word": "आहारः",
+        "meaning": "food / nourishment / sensory intake"
+      },
+      {
+        "word": "विहारः",
+        "meaning": "recreation / pastime / wandering"
+      },
+      {
+        "word": "व्यवहारः",
+        "meaning": "conduct / worldly transaction / practice"
+      },
+      {
+        "word": "संहारः",
+        "meaning": "cosmic withdrawal / dissolution (sam + hṛ)"
+      }
     ]
   },
   {
@@ -91,7 +118,7 @@
     "lat_3sg": "भरति / भरते",
     "examples": [
       {
-        "quote_html": "गतिर्<u>भ</u>र्ता प्रभुः साक्षी निवासः शरणं सुहृत्।",
+        "quote_html": "गति<u>र्भ</u>र्ता प्रभुः साक्षी निवासः शरणं सुहृत्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.18 (श्रीमद्भगवद्गीता ९.१८)",
         "translation": "I am the goal, the Sustainer (bhartā — from bhṛ), the Master, the Witness, the Abode, the Refuge, and the dearest Friend."
       },
@@ -107,11 +134,26 @@
       }
     ],
     "derived_words": [
-      { "word": "भरणम्", "meaning": "nourishing / maintaining / supporting" },
-      { "word": "भर्ता", "meaning": "sustainer / lord / husband" },
-      { "word": "भारः", "meaning": "burden / load / responsibility" },
-      { "word": "भृत्यः", "meaning": "servant / dependent (one to be maintained)" },
-      { "word": "भरतः", "meaning": "Emperor Bharata (the sustainer of the realm)" }
+      {
+        "word": "भरणम्",
+        "meaning": "nourishing / maintaining / supporting"
+      },
+      {
+        "word": "भर्ता",
+        "meaning": "sustainer / lord / husband"
+      },
+      {
+        "word": "भारः",
+        "meaning": "burden / load / responsibility"
+      },
+      {
+        "word": "भृत्यः",
+        "meaning": "servant / dependent (one to be maintained)"
+      },
+      {
+        "word": "भरतः",
+        "meaning": "Emperor Bharata (the sustainer of the realm)"
+      }
     ]
   },
   {
@@ -149,11 +191,26 @@
       }
     ],
     "derived_words": [
-      { "word": "धर्मः", "meaning": "eternal law / duty / righteousness (that which upholds)" },
-      { "word": "धृतिः", "meaning": "fortitude / steadfastness / patience" },
-      { "word": "धारणा", "meaning": "focused concentration / retention / mental steadiness" },
-      { "word": "धरा / धरणी", "meaning": "the Earth (she who bears all beings)" },
-      { "word": "आधारः", "meaning": "foundation / support / locus" }
+      {
+        "word": "धर्मः",
+        "meaning": "eternal law / duty / righteousness (that which upholds)"
+      },
+      {
+        "word": "धृतिः",
+        "meaning": "fortitude / steadfastness / patience"
+      },
+      {
+        "word": "धारणा",
+        "meaning": "focused concentration / retention / mental steadiness"
+      },
+      {
+        "word": "धरा / धरणी",
+        "meaning": "the Earth (she who bears all beings)"
+      },
+      {
+        "word": "आधारः",
+        "meaning": "foundation / support / locus"
+      }
     ]
   },
   {
@@ -191,11 +248,26 @@
       }
     ],
     "derived_words": [
-      { "word": "यज्ञः", "meaning": "Vedic sacrifice / sacred offering / Name of Lord Viṣṇu" },
-      { "word": "यजमानः", "meaning": "patron/host who performs a sacrifice" },
-      { "word": "याजकः", "meaning": "officiating sacrificial priest" },
-      { "word": "इष्टिः", "meaning": "Vedic sacrificial rite (samprasāraṇa of yaj + ktin)" },
-      { "word": "इज्या", "meaning": "worship / sacrifice" }
+      {
+        "word": "यज्ञः",
+        "meaning": "Vedic sacrifice / sacred offering / Name of Lord Viṣṇu"
+      },
+      {
+        "word": "यजमानः",
+        "meaning": "patron/host who performs a sacrifice"
+      },
+      {
+        "word": "याजकः",
+        "meaning": "officiating sacrificial priest"
+      },
+      {
+        "word": "इष्टिः",
+        "meaning": "Vedic sacrificial rite (samprasāraṇa of yaj + ktin)"
+      },
+      {
+        "word": "इज्या",
+        "meaning": "worship / sacrifice"
+      }
     ]
   },
   {
@@ -217,7 +289,7 @@
         "translation": "All this—whatever moves in this moving universe—is to be seen as indwelt/abided in (vāsyam — vas + ṇyat) by the Supreme Lord."
       },
       {
-        "quote_html": "गतिर्भर्ता प्रभुः साक्षी नि<u>वास</u>ः शरणं सुहृत्।",
+        "quote_html": "गतिर्भर्ता प्रभुः साक्षी नि<u>वासः</u> शरणं सुहृत्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.18 (श्रीमद्भगवद्गीता ९.१८)",
         "translation": "I am the goal, the sustainer, the Lord, the witness, the ultimate Abode (nivāsaḥ — ni + vas), the refuge, and the dearest friend."
       },
@@ -233,11 +305,26 @@
       }
     ],
     "derived_words": [
-      { "word": "वासः / निवासः", "meaning": "dwelling / residence / abode" },
-      { "word": "वासना", "meaning": "subtle latent impression / lingering mental tendency" },
-      { "word": "उपवासः", "meaning": "fasting / staying near the Lord in sacred observance" },
-      { "word": "वस्तु", "meaning": "real substance / thing / essential reality (Uṇādi from vas)" },
-      { "word": "वासुदेवः", "meaning": "Lord Kṛṣṇa / the all-indwelling Supreme Lord" }
+      {
+        "word": "वासः / निवासः",
+        "meaning": "dwelling / residence / abode"
+      },
+      {
+        "word": "वासना",
+        "meaning": "subtle latent impression / lingering mental tendency"
+      },
+      {
+        "word": "उपवासः",
+        "meaning": "fasting / staying near the Lord in sacred observance"
+      },
+      {
+        "word": "वस्तु",
+        "meaning": "real substance / thing / essential reality (Uṇādi from vas)"
+      },
+      {
+        "word": "वासुदेवः",
+        "meaning": "Lord Kṛṣṇa / the all-indwelling Supreme Lord"
+      }
     ]
   },
   {
@@ -264,16 +351,28 @@
         "translation": "The wise person should recite (paṭhet — Vidhiliṅ of paṭh) this Rāmarakṣā hymn, which destroys all sins and fulfills all auspicious aspirations."
       },
       {
-        "quote_html": "धातु<u>पाठ</u>ः / गण<u>पाठ</u>ः / पद<u>पाठ</u>ः।",
+        "quote_html": "धातु<u>पाठः</u> / गण<u>पाठः</u> / पद<u>पाठः</u>।",
         "source": "Vyākaraṇa (व्याकरणम्) · Pāṇinian Tradition (पाणिनीयपरम्परा)",
         "translation": "Pāṭha (recitation/text-list, from paṭh) designates the canonical Vedic recitation modes (Padapāṭha, Kramapāṭha) and Pāṇini's authoritative root-list (Dhātupāṭha)."
       }
     ],
     "derived_words": [
-      { "word": "पाठः", "meaning": "recitation / lesson / canonical reading (e.g., Dhātupāṭha)" },
-      { "word": "पठनम्", "meaning": "reading / studying" },
-      { "word": "पाठकः", "meaning": "reader / reciter / teacher" },
-      { "word": "पाठशाला", "meaning": "traditional school / academy of learning" }
+      {
+        "word": "पाठः",
+        "meaning": "recitation / lesson / canonical reading (e.g., Dhātupāṭha)"
+      },
+      {
+        "word": "पठनम्",
+        "meaning": "reading / studying"
+      },
+      {
+        "word": "पाठकः",
+        "meaning": "reader / reciter / teacher"
+      },
+      {
+        "word": "पाठशाला",
+        "meaning": "traditional school / academy of learning"
+      }
     ]
   },
   {
@@ -306,11 +405,26 @@
       }
     ],
     "derived_words": [
-      { "word": "लेखः / आलेखः", "meaning": "writing / document / inscription / painting" },
-      { "word": "लेखकः", "meaning": "writer / scribe / author" },
-      { "word": "लेखनी", "meaning": "pen / stylus" },
-      { "word": "लेखा", "meaning": "line / streak / crescent (e.g., Candralekhā)" },
-      { "word": "उल्लेखः", "meaning": "mention / citation / description (ud + likh)" }
+      {
+        "word": "लेखः / आलेखः",
+        "meaning": "writing / document / inscription / painting"
+      },
+      {
+        "word": "लेखकः",
+        "meaning": "writer / scribe / author"
+      },
+      {
+        "word": "लेखनी",
+        "meaning": "pen / stylus"
+      },
+      {
+        "word": "लेखा",
+        "meaning": "line / streak / crescent (e.g., Candralekhā)"
+      },
+      {
+        "word": "उल्लेखः",
+        "meaning": "mention / citation / description (ud + likh)"
+      }
     ]
   },
   {
@@ -348,11 +462,26 @@
       }
     ],
     "derived_words": [
-      { "word": "हन्ता", "meaning": "slayer / destroyer" },
-      { "word": "आघातः / प्रहारः", "meaning": "blow / strike (ā + han -> ghāta by 7.3.54)" },
-      { "word": "विघ्नः", "meaning": "obstacle / impediment (vi + han)" },
-      { "word": "संहतिः", "meaning": "compact union / assemblage (sam + han)" },
-      { "word": "पापघ्नः", "meaning": "destroyer of sins" }
+      {
+        "word": "हन्ता",
+        "meaning": "slayer / destroyer"
+      },
+      {
+        "word": "आघातः / प्रहारः",
+        "meaning": "blow / strike (ā + han -> ghāta by 7.3.54)"
+      },
+      {
+        "word": "विघ्नः",
+        "meaning": "obstacle / impediment (vi + han)"
+      },
+      {
+        "word": "संहतिः",
+        "meaning": "compact union / assemblage (sam + han)"
+      },
+      {
+        "word": "पापघ्नः",
+        "meaning": "destroyer of sins"
+      }
     ]
   },
   {
@@ -390,10 +519,22 @@
       }
     ],
     "derived_words": [
-      { "word": "यानम्", "meaning": "vehicle / path / journey (e.g., Devayāna)" },
-      { "word": "यात्रा", "meaning": "pilgrimage / journey / sustenance of life (e.g., VakYatra)" },
-      { "word": "प्रयाणम्", "meaning": "departure / final journey at death (Gītā 8.2)" },
-      { "word": "यायजूकः", "meaning": "frequent sacrificer / constant mover" }
+      {
+        "word": "यानम्",
+        "meaning": "vehicle / path / journey (e.g., Devayāna)"
+      },
+      {
+        "word": "यात्रा",
+        "meaning": "pilgrimage / journey / sustenance of life (e.g., VakYatra)"
+      },
+      {
+        "word": "प्रयाणम्",
+        "meaning": "departure / final journey at death (Gītā 8.2)"
+      },
+      {
+        "word": "यायजूकः",
+        "meaning": "frequent sacrificer / constant mover"
+      }
     ]
   }
 ]
