@@ -1,19 +1,22 @@
 /* Śāstrasvam Offline Service Worker (Network-first for code, SWR for datasets) */
-const CACHE_NAME = "sastrasvam-v4";
+const CACHE_NAME = "sastrasvam-v5";
 const CORE_ASSETS = [
   "/",
   "/dhatu",
   "/avyaya",
   "/index.html",
   "/styles.css",
+  "/sastrasvam_cache.js",
   "/app.js",
   "/avyaya.js",
   "/anti_procrastination.js",
   "/vakyatra_suite.js",
+  "/sastrasvam_peak.js",
   "/favicon.svg",
   "/manifest.json",
   "/data/dhatus.json",
-  "/data/avyayas.json"
+  "/data/avyayas.json",
+  "/data/grammar_modules.json"
 ];
 
 self.addEventListener("install", (event) => {

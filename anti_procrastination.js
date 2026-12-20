@@ -110,6 +110,8 @@
       d.lastStudyDate = t;
     }
     d.totalReviews += 1;
+    d.dailyLog = d.dailyLog || {};
+    d.dailyLog[t] = (d.dailyLog[t] || 0) + 1;
     if (isGoodOrEasy) d.todayGoodEasy += 1;
   }
 
@@ -1815,8 +1817,8 @@
     ensureModalShell();
     try {
       const [dRes, aRes] = await Promise.all([
-        fetch("/data/dhatus.json").then((r) => (r.ok ? r.json() : [])),
-        fetch("/data/avyayas.json").then((r) => (r.ok ? r.json() : [])),
+        window.SastrasvamCache ? window.SastrasvamCache.getDhatus() : fetch("/data/dhatus.json").then((r) => (r.ok ? r.json() : [])),
+        window.SastrasvamCache ? window.SastrasvamCache.getAvyayas() : fetch("/data/avyayas.json").then((r) => (r.ok ? r.json() : [])),
       ]);
       datasets.dhatu = Array.isArray(dRes) ? dRes : [];
       datasets.avyaya = Array.isArray(aRes) ? aRes : [];
