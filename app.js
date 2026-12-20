@@ -56,6 +56,8 @@ function applyFilters() {
     if (batch !== "all" && String(d.batch) !== batch) return false;
     if (gana !== "all" && String(d.gana) !== gana) return false;
     if (pada !== "all" && d.pada !== pada) return false;
+    const qOnly = el("toggle-quoted");
+    if (qOnly && qOnly.checked && !(d.examples && d.examples.length)) return false;
     return true;
   });
 
@@ -115,6 +117,13 @@ function renderFlashcard() {
   el("back-dhatu").textContent = d.dhatu;
   el("back-meta").textContent = formatMeta(d);
   el("back-core").innerHTML = `<span class="sa">${d.artha_sa}</span> — ${d.artha_en} — <span class="sa">${d.lat_3sg}</span>`;
+  const pNote = el("back-panini-note");
+  if (pNote) {
+    pNote.textContent = d.panini_note || "";
+    pNote.classList.toggle("hidden", !d.panini_note);
+  }
+  el("btn-toggle-examples").classList.toggle("hidden", !(d.examples && d.examples.length));
+  el("btn-toggle-words").classList.toggle("hidden", !(d.derived_words && d.derived_words.length));
 
   el("back-examples").innerHTML = (d.examples || [])
     .map(
@@ -226,12 +235,16 @@ function handleMcqAnswer(selectedBtn) {
 }
 
 /* Browse Mode */
+function normalizeSaSearch(str) {
+  return str.toLowerCase().replace(/ष/g, "स").replace(/ण/g, "न").replace(/ष्ठ/g, "स्थ");
+}
+
 function renderBrowse() {
-  const q = el("browse-search").value.trim().toLowerCase();
+  const q = normalizeSaSearch(el("browse-search").value.trim());
   const list = filteredDhatus.filter((d) => {
     if (!q) return true;
     const blob = `${d.id} ${d.dhatu} ${d.artha_sa} ${d.artha_en} ${d.lat_3sg} ${d.subgroup || ""} ${(d.derived_words || []).map((w) => w.word).join(" ")}`.toLowerCase();
-    return blob.includes(q);
+    return normalizeSaSearch(blob).includes(q);
   });
 
   el("browse-list").innerHTML = list
@@ -274,6 +287,7 @@ function bindEvents() {
     el(id).addEventListener("change", applyFilters)
   );
   el("toggle-meta").addEventListener("change", renderFlashcard);
+  if (el("toggle-quoted")) el("toggle-quoted").addEventListener("change", applyFilters);
 
   document.querySelectorAll(".rate-btn").forEach((btn) =>
     btn.addEventListener("click", () => rateCard(btn.dataset.rate))

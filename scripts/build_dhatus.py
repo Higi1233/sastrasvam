@@ -1,84 +1,124 @@
 ﻿import json
+import math
+import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+CORE_DIR = ROOT / "core_panini"
 BATCHES_DIR = ROOT / "batches"
 OUTPUT_FILE = ROOT / "data" / "dhatus.json"
 
-REQUIRED_KEYS = {
-    "id", "batch", "dhatu", "gana", "pada",
-    "it_status", "karma", "artha_sa", "artha_en",
-    "lat_3sg", "examples", "derived_words"
-}
 VALID_PADAS = {"P", "A", "U"}
 VALID_IT = {"seṭ", "aniṭ", "veṭ"}
 VALID_KARMA = {"sak", "ak"}
 
 
-def validate_entry(entry: dict, source_name: str) -> list[str]:
-    errors = []
-    missing = REQUIRED_KEYS - entry.keys()
-    if missing:
-        errors.append(f"[{source_name}] {entry.get('id', '?')}: missing keys {sorted(missing)}")
-    if entry.get("gana") not in range(1, 11):
-        errors.append(f"[{source_name}] {entry.get('id', '?')}: invalid gana '{entry.get('gana')}'")
-    if entry.get("pada") not in VALID_PADAS:
-        errors.append(f"[{source_name}] {entry.get('id', '?')}: invalid pada '{entry.get('pada')}'")
-    if entry.get("it_status") not in VALID_IT:
-        errors.append(f"[{source_name}] {entry.get('id', '?')}: invalid it_status '{entry.get('it_status')}'")
-    if entry.get("karma") not in VALID_KARMA:
-        errors.append(f"[{source_name}] {entry.get('id', '?')}: invalid karma '{entry.get('karma')}'")
-    if not isinstance(entry.get("examples"), list) or not entry["examples"]:
-        errors.append(f"[{source_name}] {entry.get('id', '?')}: 'examples' must be a non-empty list")
-    if not isinstance(entry.get("derived_words"), list):
-        errors.append(f"[{source_name}] {entry.get('id', '?')}: 'derived_words' must be a list")
-    return errors
+def norm_key(dhatu: str) -> str:
+    s = dhatu.strip()
+    s = re.sub(r"^(टुओ|टु|डु|ञि|ओ)", "", s)
+    if s.startswith("ष"):
+        s = "स" + s[1:]
+    elif s.startswith("ण"):
+        s = "न" + s[1:]
+    elif s.startswith("ष्ठ"):
+        s = "स्थ" + s[2:]
+    elif s.startswith("ष्ण"):
+        s = "स्न" + s[2:]
+    elif s.startswith("ष्म"):
+        s = "स्म" + s[2:]
+    elif s.startswith("ष्व"):
+        s = "स्व" + s[2:]
+    s = re.sub(r"(िर्|उष्|इर्|ञ्|ङ्|क्|प्|ट्|ल्|ॢ|्)$", "", s)
+    s = re.sub(r"[िीुूेो]$", "", s)
+    return s
+
+
+def load_core_tsvs() -> list[dict]:
+    entries = []
+    seen_nums = set()
+    for tf in sorted(CORE_DIR.glob("*.tsv")):
+        lines = tf.read_text(encoding="utf-8-sig").splitlines()
+        for idx, line in enumerate(lines, 1):
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            parts = line.split("|")
+            if len(parts) != 11:
+                raise SystemExit(f"[{tf.name}:{idx}] Expected 11 pipe fields, got {len(parts)}: {line}")
+            num_s, dhatu, gana_s, pada, it_s, karma, subgroup, artha_sa, artha_en, lat_3sg, p_note = [p.strip() for p in parts]
+            num = int(num_s)
+            gana = int(gana_s)
+            if gana not in range(1, 11) or pada not in VALID_PADAS or it_s not in VALID_IT or karma not in VALID_KARMA:
+                raise SystemExit(f"[{tf.name}:{idx}] Invalid metadata: {line}")
+            if num in seen_nums:
+                continue
+            seen_nums.add(num)
+            entries.append({
+                "id": f"jg_{num:04d}",
+                "jg_num": num,
+                "batch": math.ceil(num / 10),
+                "dhatu": dhatu,
+                "gana": gana,
+                "pada": pada,
+                "it_status": it_s,
+                "karma": karma,
+                "subgroup": subgroup,
+                "artha_sa": artha_sa,
+                "artha_en": artha_en,
+                "lat_3sg": lat_3sg,
+                "panini_note": p_note,
+                "examples": [],
+                "derived_words": [],
+            })
+    return sorted(entries, key=lambda x: x["jg_num"])
+
+
+def load_rich_batches() -> list[dict]:
+    rich = []
+    for bf in sorted(BATCHES_DIR.glob("*.json")):
+        data = json.loads(bf.read_text(encoding="utf-8-sig"))
+        if isinstance(data, list):
+            rich.extend(data)
+    return rich
 
 
 def main() -> None:
+    CORE_DIR.mkdir(exist_ok=True)
     BATCHES_DIR.mkdir(exist_ok=True)
     OUTPUT_FILE.parent.mkdir(exist_ok=True)
 
-    batch_files = sorted(BATCHES_DIR.glob("*.json"))
-    if not batch_files:
-        print(f"No batch JSON files found in {BATCHES_DIR}")
-        sys.exit(1)
+    core = load_core_tsvs()
+    rich = load_rich_batches()
 
-    merged: dict[str, dict] = {}
-    all_errors: list[str] = []
+    core_index: dict[tuple[str, int, str], dict] = {}
+    core_loose: dict[tuple[str, int], dict] = {}
+    for c in core:
+        k = (norm_key(c["dhatu"]), c["gana"], c["pada"])
+        core_index.setdefault(k, c)
+        core_loose.setdefault((norm_key(c["dhatu"]), c["gana"]), c)
 
-    for bf in batch_files:
-        try:
-            data = json.loads(bf.read_text(encoding="utf-8-sig"))
-        except json.JSONDecodeError as e:
-            print(f"JSON syntax error in {bf.name}: {e}")
-            sys.exit(1)
+    unmatched_rich = []
+    matched_count = 0
+    for r in rich:
+        k = (norm_key(r["dhatu"]), r["gana"], r["pada"])
+        target = core_index.get(k) or core_loose.get((norm_key(r["dhatu"]), r["gana"]))
+        if target:
+            target["examples"] = r.get("examples", [])
+            target["derived_words"] = r.get("derived_words", [])
+            matched_count += 1
+        else:
+            r.setdefault("panini_note", "")
+            r.setdefault("jg_num", 9000 + len(unmatched_rich))
+            unmatched_rich.append(r)
 
-        if not isinstance(data, list):
-            print(f"Error: {bf.name} must contain a JSON array [...]")
-            sys.exit(1)
-
-        for entry in data:
-            errs = validate_entry(entry, bf.name)
-            all_errors.extend(errs)
-            if "id" in entry:
-                merged[entry["id"]] = entry
-
-    if all_errors:
-        print("Validation failed:")
-        for err in all_errors:
-            print("  -", err)
-        sys.exit(1)
-
-    ordered = sorted(merged.values(), key=lambda x: (x["batch"], x["id"]))
+    final_list = core + unmatched_rich
     OUTPUT_FILE.write_text(
-        json.dumps(ordered, ensure_ascii=False, indent=2) + "\n",
+        json.dumps(final_list, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8"
     )
-
-    batches_count = len({d["batch"] for d in ordered})
-    print(f"Built {OUTPUT_FILE.name}: {len(ordered)} dhātus across {batches_count} batch(es) from {len(batch_files)} file(s).")
+    with_quotes = sum(1 for d in final_list if d.get("examples"))
+    print(f"Built {OUTPUT_FILE.name}: {len(final_list)} total dhātus ({len(core)} Pāṇinian core + {len(unmatched_rich)} standalone batch entries; {with_quotes} with scriptural quotes, {matched_count} merged).")
 
 
 if __name__ == "__main__":

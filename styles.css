@@ -353,3 +353,16 @@ a.vocab-link:hover { background: var(--accent-soft); }
 }
 .placeholder-panel h2 { color: var(--accent); margin-bottom: 0.75rem; }
 .placeholder-panel p { color: var(--muted); margin-bottom: 1.5rem; line-height: 1.6; }
+
+/* Pāṇinian Reconciliation Note */
+.panini-note {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid rgba(224, 169, 82, 0.35);
+  border-radius: 8px;
+  padding: 0.35rem 0.75rem;
+  margin: -0.25rem auto 1rem;
+  max-width: 560px;
+}
