@@ -502,6 +502,11 @@
     "panini_note": "Pāṇinian ṇopadeśa: णद (becomes नदति)",
     "examples": [
       {
+        "quote_html": "\"तस्य सञ्जनयन्हर्षं कुरुवृद्धः पितामहः। सिंहनादं विनद्योच्चैः शङ्खं दध्मौ प्रतापवान्॥\" (श्रीमद्भगवद्गीता १.१२) (माधवीयधातुवृत्तौ — \"णद अव्यक्ते शब्दे भ्वादिः — नदति; प्रपूर्वः णत्वेन प्रणदति; नदति शब्दायते इति नदी\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Nirukta · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to resound, roar, or hum deeply (नदति — nadati; reverts to ण after प्र → प्रणदति by Pāṇini 8.4.14). In Bhagavad Gītā 1.12, Grandfather Bhīṣma roars a lion's roar (siṁhanādaṁ vinadya); Yāska's Nirukta derives नदी (river — 'she who murmurs/resounds as she flows') and नादब्रह्म (sacred primordial sound) from this root."
+      },
+      {
         "quote_html": "<u>नाद</u>ब्रह्म / सिंह<u>नाद</u>म्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.12 (श्रीमद्भगवद्गीता १.१२)",
         "translation": "To cheer Duryodhana, mighty Bhīṣma roared a lion's roar (siṁhanādam — from ṇad) and blew his conch."
@@ -519,11 +524,23 @@
       },
       {
         "word": "नदी / नदः",
-        "meaning": "river (flowing, murmuring stream)"
+        "meaning": "flowing river (fem. नदी; large western/male river नदः like Sindhu/Brahmaputra)"
       },
       {
         "word": "निनादः",
         "meaning": "echoing roar / loud resonance"
+      },
+      {
+        "word": "नादः / नादब्रह्म",
+        "meaning": "sacred resonant sound / primordial cosmic vibration"
+      },
+      {
+        "word": "सिंहनादः",
+        "meaning": "lion's roar / fearless battle-cry (Gītā 1.12)"
+      },
+      {
+        "word": "निनादः / प्रणदः",
+        "meaning": "deep resonance / loud roar"
       }
     ],
     "iast": "ṇad[a]",
@@ -687,8 +704,31 @@
     "artha_en": "to criticize, censure",
     "lat_3sg": "निन्दति",
     "panini_note": "Pāṇinian ṇopadeśa: णिदि",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"अवाच्यवादांश्च बहून्वदिष्यन्ति तवाहिताः। निन्दन्तस्तव सामर्थ्यं ततो दुःखतरं नु किम्॥\" (श्रीमद्भगवद्गीता २.३६) तथा च गीतायाम् १२.१९ — \"तुल्यनिन्दास्तुतिर्मौनी\" (माधवीयधातुवृत्तौ — \"णिदि कुत्सायां भ्वादिः; इदित्त्वान्नुमागमः — निन्दति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), ṇid[i] forms निन्दति (nindati — blames, criticizes, disparages). Appears in Bhagavad Gītā 2.36 ('Your enemies will speak many unseemly words, disparaging [nindantaḥ] your prowess') and Gītā 12.19 praising the devotee who treats praise and blame (nindā-stuti) equally."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "निन्दा",
+        "meaning": "blame / censure / criticism (Gītā 12.19)"
+      },
+      {
+        "word": "निन्दितः / अनिन्दितः",
+        "meaning": "censured vs blameless / irreproachable"
+      },
+      {
+        "word": "निन्द्यः / निन्दनीयः",
+        "meaning": "blameworthy / reprehensible"
+      },
+      {
+        "word": "निन्दकः",
+        "meaning": "critic / fault-finder / detractor"
+      }
+    ],
     "iast": "ṇid[i]",
     "alpha_rank": 379,
     "alpha_aksara": "ण"
@@ -2479,8 +2519,31 @@
     "artha_en": "to dance, mime",
     "lat_3sg": "नटति",
     "panini_note": "Pāṇinian ṇopadeśa: णट",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"नृत्तावसाने नटराजराजः\" (नन्दिकेश्वरकाशिका १) (पाणिनीयसूत्रे 'णो नः' ६.१.६५ तथा 'मितां ह्रस्वः' ६.४.९२ — \"णट नृतौ भ्वादिः घटादिः — नटति; णिचि नटयति; नटतीति नटः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Encoded with initial ण in the Dhātupāṭha (becoming न by Pāṇini 6.1.65 → नटति, 'dances, mimes, acts'), this ghaṭādi root keeps a short vowel in its causative (नटयति). It gives नटः (actor/dancer), नटराजः (Lord Śiva as Cosmic Dancer), and नटी (actress)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "नटः / नटी",
+        "meaning": "actor / classical dancer / actress"
+      },
+      {
+        "word": "नटराजः",
+        "meaning": "Lord Śiva — Supreme King of Dance"
+      },
+      {
+        "word": "नटनम्",
+        "meaning": "dancing / dramatic acting"
+      },
+      {
+        "word": "नाट्यम् / नाटकम्",
+        "meaning": "dramatic art / classical Sanskrit play (Bharata's Nāṭyaśāstra)"
+      }
+    ],
     "iast": "ṇaṭ[a]",
     "alpha_rank": 367,
     "alpha_aksara": "ण"
@@ -3793,6 +3856,11 @@
     "panini_note": "Pāṇinian: aniṭ & ṇopadeśa (Jīva Gosvāmī table: seṭ)",
     "examples": [
       {
+        "quote_html": "\"तस्मात्प्रणम्य प्रणिधाय कायं प्रसादये त्वामहमीशमीड्यम्।\" (श्रीमद्भगवद्गीता ११.४४) तथा च श्रीमद्भागवते — \"नमो भगवते वासुदेवाय।\" (पाणिनीयसूत्रे 'णो नः' ६.१.६५ तथा 'उपसर्गादसमासेऽपि णोपदेशस्य' ८.४.१४ — नमति, परन्तु प्र + णम = प्रणमति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Śrīmad Bhāgavatam · Pāṇini Aṣṭādhyāyī",
+        "translation": "The textbook illustration of Pāṇini's णोपदेश (initial-ṇa) design: bare णम becomes नमति (6.1.65), but after प्र or परि it flips back to retroflex ण by 8.4.14 (प्रणमति, प्रणामः, प्रणम्य — Bhagavad Gītā 11.44: 'Therefore, bowing low [praṇamya] and prostrating my body, I seek Your grace, O adorable Lord')."
+      },
+      {
         "quote_html": "<u>नमो</u> ब्रह्मण्यदेवाय गोब्राह्मणहिताय च।",
         "source": "Purāṇa (पुराणम्) · Viṣṇu Purāṇa 1.19.65 (विष्णुपुराणम् १.१९.६५)",
         "translation": "Obeisances (namaḥ — from nam) unto the Supreme Lord, the well-wisher of cows, brāhmaṇas, and the whole universe."
@@ -3811,7 +3879,7 @@
     "derived_words": [
       {
         "word": "नमः / नमस्कारः",
-        "meaning": "reverent salutation / bowing down"
+        "meaning": "reverent salutation (governing Chaturthī: नमः शिवाय)"
       },
       {
         "word": "प्रणामः",
@@ -3819,11 +3887,23 @@
       },
       {
         "word": "नम्रता / विनम्रता",
-        "meaning": "humility / gentleness"
+        "meaning": "humility / modesty / gentleness"
       },
       {
         "word": "नतिः / उन्नतिः",
         "meaning": "bowing / elevation, progress"
+      },
+      {
+        "word": "प्रणामः / प्रणतिः",
+        "meaning": "respectful prostration / bowing low (णत्व by 8.4.14)"
+      },
+      {
+        "word": "उन्नतिः / अवनतिः",
+        "meaning": "elevation / progress vs decline / downfall"
+      },
+      {
+        "word": "नतः / प्रणतः",
+        "meaning": "bowed down / surrendered devotee"
       }
     ],
     "iast": "ṇam[a]",
@@ -4062,8 +4142,31 @@
     "artha_en": "to be blue, dye blue",
     "lat_3sg": "नीलति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"नीलोत्पलदलश्यामम्\" (ध्यानश्लोकेषु / श्रीमद्भागवते) (माधवीयधातुवृत्तौ — \"णील वर्णे भ्वादिः परस्मैपदी सेट् — नीलति; नीलः = श्यामवर्णः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to be dark blue, sapphire-hued, or to dye dark blue (नीलति — nīlati, Gaṇa 1P seṭ), this root yields नीलः (sapphire-blue / indigo), नीलकण्ठः (Lord Śiva), and नीलोत्पलम् (blue lotus — classic comparison for Lord Kṛṣṇa's & Śrī Rāma's complexion)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "नीलः / नीलम्",
+        "meaning": "dark blue / sapphire / indigo"
+      },
+      {
+        "word": "नीलकण्ठः",
+        "meaning": "Lord Śiva (blue-throated after drinking Hālāhala) / peacock"
+      },
+      {
+        "word": "नीलोत्पलम्",
+        "meaning": "blue lotus"
+      },
+      {
+        "word": "नीलिमा",
+        "meaning": "deep blueness / azure luster"
+      }
+    ],
     "iast": "nīl[a]",
     "alpha_rank": 528,
     "alpha_aksara": "न"
@@ -5182,8 +5285,23 @@
     "artha_en": "to kiss",
     "lat_3sg": "निक्षति",
     "panini_note": "Pāṇinian ṇopadeśa: णिक्ष",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"निक्षति चुम्बति\" (माधवीयधातुवृत्तौ — \"णिक्ष चुम्बने भ्वादिः परस्मैपदी सेट् — निक्षति; प्रपूर्वः प्रणिक्षति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "A 1st-class Parasmaipada seṭ root meaning to kiss (निक्षति — nikṣati; with प्र → प्रणिक्षति by 8.4.14), paired semantically with णिसि (2A निंस्ते) and चुबि (1P चुम्बति) in the Dhātupāṭha."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "निक्षणम्",
+        "meaning": "kissing"
+      },
+      {
+        "word": "निक्षितः",
+        "meaning": "kissed"
+      }
+    ],
     "iast": "ṇikṣ[a]",
     "alpha_rank": 376,
     "alpha_aksara": "ण"
@@ -6206,8 +6324,27 @@
     "artha_en": "to meditate",
     "lat_3sg": "नेशति",
     "panini_note": "Pāṇinian ṇopadeśa: णिश",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"या निशा सर्वभूतानां तस्यां जागर्ति संयमी।\" (श्रीमद्भगवद्गीता २.६९ — 'निशा' रात्रिः) (माधवीयधातुवृत्तौ — \"णिश समाधौ भ्वादिः परस्मैपदी सेट् — नेशति; प्रणेशति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to meditate or be absorbed in stillness (नेशति — neśati, Gaṇa 1P seṭ), this root is linked by traditional etymologists to निशा (night — the serene time when worldly activity subsides, famously used in Bhagavad Gītā 2.69) and निशीथः (midnight)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "निशा",
+        "meaning": "night / stillness (Gītā 2.69)"
+      },
+      {
+        "word": "निशीथः",
+        "meaning": "midnight (the sacred hour of Śrī Kṛṣṇa's birth / Śivarātri)"
+      },
+      {
+        "word": "निशाकरः / निशाचरः",
+        "meaning": "the Moon ('night-maker') / night-prowler or rākṣasa"
+      }
+    ],
     "iast": "ṇiś[a]",
     "alpha_rank": 380,
     "alpha_aksara": "ण"
@@ -8982,8 +9119,27 @@
     "artha_en": "to go, approach",
     "lat_3sg": "ढौकते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"उपायनं राज्ञे उपढौकयति\" (काव्यप्रयोगे / माधवीयधातुवृत्तौ — \"ढौकृ गतौ भ्वादिः आत्मनेपदी सेट् — ढौकते; णिचि उपढौकयति = उपायनरूपेण समर्पयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Classical Kāvya",
+        "translation": "Meaning to approach or draw near (ढौकते — ḍhaukate, Gaṇa 1A seṭ), this root is best known in its prefixed causative form उपढौकयति ('brings near as an offering/gift to a king or Guru'), giving उपढौकनम् (ceremonial gift/tribute)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "उपढौकनम्",
+        "meaning": "ceremonial offering / gift / respectful tribute"
+      },
+      {
+        "word": "ढौकनम्",
+        "meaning": "approaching / bringing near"
+      },
+      {
+        "word": "उपढौकितः",
+        "meaning": "presented / offered respectfully"
+      }
+    ],
     "iast": "ḍhauk[ṛ]",
     "alpha_rank": 365,
     "alpha_aksara": "ढ"
@@ -9022,8 +9178,27 @@
     "artha_en": "to go, move",
     "lat_3sg": "टीकते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"ग्रन्थार्थं टीकते विद्वान्\" (माधवीयधातुवृत्तौ — \"टीकृ गतौ भ्वादिः आत्मनेपदी सेट् — टीकते; टीका = व्याख्याग्रन्थः, यया गूढार्थं प्रति गम्यते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Śāstra Tradition",
+        "translation": "Meaning to go, approach, or move through a text to elucidate its sense (टीकते — ṭīkate, Gaṇa 1A seṭ), this root gives the celebrated scholarly term टीका (ṭīkā — sub-commentary / gloss on a Bhāṣya or Śāstra, such as Śrīdhara Svāmī's Bhāvārtha-dīpikā ṭīkā on the Bhāgavatam)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "टीका",
+        "meaning": "scholarly sub-commentary / gloss explaining a treatise"
+      },
+      {
+        "word": "टीकाकारः",
+        "meaning": "commentator / author of a ṭīkā"
+      },
+      {
+        "word": "टीकनम्",
+        "meaning": "commenting / moving through"
+      }
+    ],
     "iast": "ṭīk[ṛ]",
     "alpha_rank": 360,
     "alpha_aksara": "ट"
@@ -10549,8 +10724,23 @@
     "artha_en": "to go, move; to protect",
     "lat_3sg": "नयते",
     "panini_note": "Pāṇinian ṇopadeśa: णय",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"नयते गच्छति रक्षति वा\" (माधवीयधातुवृत्तौ — \"णय गतौ रक्षणे च भ्वादिः आत्मनेपदी सेट् — नयते; प्रणयते; णीञ्-धातोस्तु अनिट् उभयपदी नयति/नयते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "A distinct seṭ 1st-class Ātmanepada root (नयते — nayate, 'goes, moves, protects'), carefully distinguished by grammarians from the far more famous aniṭ Ubhayapada root णीञ् (नयति/नयते — 'leads')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "नयः",
+        "meaning": "prudent guidance / statecraft / protective policy"
+      },
+      {
+        "word": "नयनम्",
+        "meaning": "moving / protecting (also eye/leading from णीञ्)"
+      }
+    ],
     "iast": "ṇay[a]",
     "alpha_rank": 373,
     "alpha_aksara": "ण"
@@ -12133,8 +12323,27 @@
     "artha_en": "to fly",
     "lat_3sg": "डयते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"विहायसा डयते खगः / उड्डयते\" (माधवीयधातुवृत्तौ — \"डीङ् विहायसा गतौ भ्वादिः आत्मनेपदी सेट् — डयते; दिवादौ तु डीयते; क्तप्रत्यये डीनः, उड्डीनः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "The primary Sanskrit verb for flying or soaring through the sky (डयते 1A / डीयते 4A — ḍayate / ḍīyate, seṭ); with उत् (उड्डयते — uḍḍayate, 'flies upward'), it gives उड्डयनम् (flight/aviation — modern Sanskrit for civil aviation) and उड्डीनः (flown aloft)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "डयनम् / उड्डयनम्",
+        "meaning": "flying / soaring aloft / aviation"
+      },
+      {
+        "word": "उड्डीनः / डीनः",
+        "meaning": "flown upward / soaring"
+      },
+      {
+        "word": "समुड्डयनम्",
+        "meaning": "rising together into flight"
+      }
+    ],
     "iast": "ḍī[ṅ]",
     "alpha_rank": 362,
     "alpha_aksara": "ड"
@@ -13661,8 +13870,27 @@
     "artha_en": "to be confused, agitated",
     "lat_3sg": "टलति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"टलति वैक्लव्ये\" (माधवीयधातुवृत्तौ — \"टल ट्वल वैक्लव्ये भ्वादिः परस्मैपदी सेट् — टलति; वैक्लव्यं चित्तचाञ्चल्यं व्याकुलता वा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to be perturbed, agitated, or bewildered (टलति — ṭalati, Gaṇa 1P seṭ), this root is preserved in the Dhātuvṛtti and survives in modern Indo-Aryan usage as अटलः (unshakeable, resolute — literally 'never wavering') and टलनम् (wavering/shifting)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "टलनम्",
+        "meaning": "perturbation / wavering / agitation"
+      },
+      {
+        "word": "अटलः",
+        "meaning": "unshakeable / firm / immovable (modern/later Sanskritic usage)"
+      },
+      {
+        "word": "टलिता",
+        "meaning": "agitated / perplexed"
+      }
+    ],
     "iast": "ṭal[a]",
     "alpha_rank": 359,
     "alpha_aksara": "ट"
@@ -14595,8 +14823,23 @@
     "artha_en": "to criticize; to approach",
     "lat_3sg": "नेदति / नेदते",
     "panini_note": "Pāṇinian ṇopadeśa: णेदृ",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"नेदति सन्निकर्षे कुत्सायां च\" (माधवीयधातुवृत्तौ — \"णेदृ कुत्सासन्निकर्षयोः भ्वादिः उभयपदी सेट् — नेदति, नेदते; पाठान्तरे णिदृ\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Recorded in Pāṇini's Dhātupāṭha under णेदृ (with variant णिदृ), this 1st-class Ubhayapada seṭ root means to draw close or criticize (नेदति / नेदते — nedati / nedate)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "नेदनम्",
+        "meaning": "drawing close / censuring"
+      },
+      {
+        "word": "नेदितः",
+        "meaning": "approached / criticized"
+      }
+    ],
     "iast": "ṇed[ṛ]",
     "alpha_rank": 389,
     "alpha_aksara": "ण"
@@ -15081,6 +15324,11 @@
     "panini_note": "Pāṇinian ṇopadeśa: णीञ्",
     "examples": [
       {
+        "quote_html": "\"ततस्ततो नियम्यैतदात्मन्येव वशं नयेत्।\" (श्रीमद्भगवद्गीता ६.२६) तथा च गीतायाम् १८.७८ — \"ध्रुवा नीतिर्मतिर्मम।\" (पाणिनीयसूत्रे 'णो नः' ६.१.६५ + 'उपसर्गादसमासेऽपि णोपदेशस्य' ८.४.१४ — नयति/नयते, परन्तु प्र + णीञ् = प्रणयति, प्रणयः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the richest Ubhayapada roots in Sanskrit (नयति P / नयते A, 'leads, guides, carries, conducts'; switches to ण after प्र/परि → प्रणयति, परिणयति by 8.4.14). In Bhagavad Gītā 6.26: 'One should bring (nayet) the wandering mind back under the control of the Self.' Yields dozens of foundational cultural words."
+      },
+      {
         "quote_html": "अग्ने <u>नय</u> सुपथा राये अस्मान् विश्वानि देव वयुनानि विद्वान्।",
         "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 18 (ईशावास्योपनिषत् १८)",
         "translation": "O Lord Agni, knower of all our deeds, lead (naya) us by the auspicious path toward spiritual felicity."
@@ -15104,11 +15352,11 @@
     "derived_words": [
       {
         "word": "नीतिः",
-        "meaning": "right conduct / ethics / statesmanship"
+        "meaning": "moral conduct / wisdom / statesmanship (Gītā 18.78)"
       },
       {
         "word": "विनयः",
-        "meaning": "humility / spiritual discipline (vi + nī)"
+        "meaning": "humility / discipline / refinement (Gītā 5.18: विद्याविनयसम्पन्ने)"
       },
       {
         "word": "न्यायः",
@@ -15116,11 +15364,23 @@
       },
       {
         "word": "नेता / नायकः",
-        "meaning": "leader / guide / hero"
+        "meaning": "leader / guide / hero (tṛc / ṇvul)"
       },
       {
         "word": "उपनयनम्",
         "meaning": "sacred thread initiation (leading the student to the Guru)"
+      },
+      {
+        "word": "प्रणयः / परिणयः",
+        "meaning": "affectionate love / sacred wedding ceremony (णत्व by 8.4.14)"
+      },
+      {
+        "word": "नयनम् / उपनयनम्",
+        "meaning": "eye ('that which leads') / sacred thread initiation ceremony"
+      },
+      {
+        "word": "अभिनयः",
+        "meaning": "dramatic expression / acting in Nāṭyaśāstra"
       }
     ],
     "iast": "ṇī[ñ]",
@@ -16077,6 +16337,11 @@
     "panini_note": "Pāṇinian ṇopadeśa: णु; vṛddhi in strong P (7.3.89)",
     "examples": [
       {
+        "quote_html": "\"नौमीड्य तेऽभ्रवपुषे तडिदम्बराय।\" (श्रीमद्भागवतम् १०.१४.१ — ब्रह्मस्तुतिः) (पाणिनीयसूत्रे 'तुस्तुशम्यमः सार्वधातुके' / 'उतो वृद्धिर्लुकि हलि' ७.३.८९ — नौति, नौमि; प्रकर्षेण नूयते इति प्रणवः ॐ)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Pāṇini Aṣṭādhyāyī",
+        "translation": "A Gaṇa 2 (Adādi) root taking vṛddhi in strong active forms (नौति, नौमि — 'praises, extols, hymns'). Opens Lord Brahmā's celebrated prayer in Śrīmad Bhāgavatam 10.14.1 ('O adorable Lord, I praise [naumi] You!') and is the traditional etymology of प्रणवः (Praṇava — the sacred syllable Oṁ, 'that by which the Supreme is gloriously praised')."
+      },
+      {
         "quote_html": "तं <u>नौ</u>मि / सन्नु<u>तः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "In Bhāgavatam hymns, naumi ('I praise/extol') and nutaḥ ('praised by the Vedas and sages') recur frequently."
@@ -16090,11 +16355,23 @@
     "derived_words": [
       {
         "word": "नुतिः / सन्नुतिः",
-        "meaning": "praise / eulogy / hymn"
+        "meaning": "hymn of praise / eulogy"
       },
       {
         "word": "नुतः",
         "meaning": "praised / extolled"
+      },
+      {
+        "word": "प्रणवः",
+        "meaning": "the sacred syllable Oṁ (प्र + णु — Gītā 7.8: प्रणवः सर्ववेदेषु)"
+      },
+      {
+        "word": "नुतः / सन्नुतः",
+        "meaning": "praised / extolled"
+      },
+      {
+        "word": "नवनम्",
+        "meaning": "praising / glorifying"
       }
     ],
     "iast": "ṇu",
@@ -18017,8 +18294,23 @@
     "artha_en": "to kiss",
     "lat_3sg": "निंस्ते",
     "panini_note": "Pāṇinian ṇopadeśa: णिसि",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"निंस्ते चुम्बति\" (माधवीयधातुवृत्तौ — \"णिसि चुम्बने अदादिः आत्मनेपदी सेट्; इदित्त्वान्नुमागमः — निंस्ते, निंसाते, निंसते; प्रपूर्वः प्रणिंस्ते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "An i-marked (idit → nasal insertion) Gaṇa 2 (Adādi) Ātmanepada root meaning to kiss or touch affectionately (निंस्ते — niṁste; with प्र → प्रणिंस्ते by 8.4.14)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "निंसनम्",
+        "meaning": "kissing / touching gently"
+      },
+      {
+        "word": "निंसितः",
+        "meaning": "kissed"
+      }
+    ],
     "iast": "ṇis[i]",
     "alpha_rank": 382,
     "alpha_aksara": "ण"
@@ -18037,8 +18329,23 @@
     "artha_en": "to wash, purify",
     "lat_3sg": "निङ्क्ते",
     "panini_note": "Pāṇinian ṇopadeśa: णिजि",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"निङ्क्ते शुद्धौ\" (माधवीयधातुवृत्तौ — \"णिजि शुद्धौ अदादिः आत्मनेपदी सेट्; इदित्त्वान्नुमागमः — निङ्क्ते, निञ्जाते, निञ्जते; प्रपूर्वः प्रणिङ्क्ते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), this Gaṇa 2 (Adādi) Ātmanepada root forms निङ्क्ते (niṅkte — purifies, cleanses, washes), distinct from the Gaṇa 3 reduplicated root णिजिर् (नेनेक्ति)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "निञ्जनम्",
+        "meaning": "cleansing / purifying"
+      },
+      {
+        "word": "निङ्क्तः",
+        "meaning": "purified / cleansed"
+      }
+    ],
     "iast": "ṇij[i]",
     "alpha_rank": 377,
     "alpha_aksara": "ण"
@@ -18897,8 +19204,31 @@
     "artha_en": "to wash, purify; to nourish",
     "lat_3sg": "नेनेक्ति / नेनिक्ते",
     "panini_note": "Pāṇinian ṇopadeśa: णिजिर्",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पादाववनेनिक्ते / निर्णेजकः\" (पाणिनीयसूत्रे 'निजां त्रयाणां गुणः श्लौ' ७.४.७५ — \"अभ्यासस्य गुणे नेनेक्ति, नेनिक्ते; जुहोत्यादिः उभयपदी अनिट्; क्तप्रत्यये निक्तः, निर्णीक्तः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the three famous Gaṇa 3 roots (निज्, विज्, विष्) that take guṇa in their reduplicated syllable by Pāṇini 7.4.75 to form नेनेक्ति / नेनिक्ते ('washes, cleanses, nourishes'). Yields अवनेजनम् (ritual washing of hands/feet), निर्णेजकः (washerman), and निर्णीक्तः (spotlessly washed)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अवनेजनम्",
+        "meaning": "ritual washing of hands and feet in śrāddha / Vedic rites"
+      },
+      {
+        "word": "निर्णेजकः",
+        "meaning": "washerman / launderer"
+      },
+      {
+        "word": "निर्णिक्तः / निक्तः",
+        "meaning": "washed clean / spotless / purified"
+      },
+      {
+        "word": "नेजनम्",
+        "meaning": "washing / cleansing"
+      }
+    ],
     "iast": "ṇij[ir]",
     "alpha_rank": 378,
     "alpha_aksara": "ण"
@@ -20589,6 +20919,11 @@
     "panini_note": "Pāṇinian ṇopadeśa: णश; radhādi veṭ (7.2.45)",
     "examples": [
       {
+        "quote_html": "\"स्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति।\" (श्रीमद्भगवद्गीता २.६३) तथा च गीतायाम् ९.३१ — \"कौन्तेय प्रतिजानीहि न मे भक्तः प्रणश्यति।\" (पाणिनीयसूत्रे 'रधादिभ्यश्च' ७.२.४५ वेट् — नशिष्यति / नङ्क्ष्यति; प्रपूर्वः प्रणश्यति ८.४.१४; क्तप्रत्यये नष्टः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A Radhādi & Puṣādi Gaṇa 4P Veṭ root (नश्यति; after प्र → प्रणश्यति by 8.4.14; future नशिष्यति or नङ्क्ष्यति). Immortalized in Bhagavad Gītā 2.63 ('From loss of intelligence one perishes [praṇaśyati]') and Kṛṣṇa's supreme assurance in Gītā 9.31: 'O Kaunteya, proclaim boldly that My devotee NEVER perishes (na me bhaktaḥ praṇaśyati)!'"
+      },
+      {
         "quote_html": "स्मृतिभ्रंशाद्बुद्धि<u>नाशो</u> बुद्धि<u>नाशा</u>त्प्र<u>णश्य</u>ति।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.63 (श्रीमद्भगवद्गीता २.६३)",
         "translation": "From loss of memory comes destruction (nāśaḥ) of discernment; from destruction of discernment, a person perishes (praṇaśyati)."
@@ -20607,15 +20942,19 @@
     "derived_words": [
       {
         "word": "नाशः / विनाशः",
-        "meaning": "destruction / ruin / disappearance"
+        "meaning": "destruction / ruin / disappearance (Gītā 2.63, 4.8)"
       },
       {
         "word": "नष्टः",
-        "meaning": "destroyed / lost / vanished"
+        "meaning": "lost / destroyed / vanished (Gītā 18.73: नष्टो मोहः)"
       },
       {
         "word": "अविनाशी",
-        "meaning": "imperishable / eternal (the Ātman)"
+        "meaning": "imperishable / indestructible (epithet of the Ātman, Gītā 2.17)"
+      },
+      {
+        "word": "प्रणाशः",
+        "meaning": "total ruin / utter loss"
       }
     ],
     "iast": "ṇaś[a]",
@@ -22054,8 +22393,27 @@
     "artha_en": "to fly",
     "lat_3sg": "डीयते",
     "panini_note": "Odit; Pāṇinian akarmaka (Jīva Gosvāmī table: sak)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"उड्डीयते विहगः व्योम्नि\" (माधवीयधातुवृत्तौ — \"डीङ् विहायसा गतौ दिवादिः आत्मनेपदी सेट् — डीयते, डीयेते, डीयन्ते; भ्वादौ तु डयते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "The Gaṇa 4 (Divādi, Ātmanepada) entry of डीङ् (`डीयते` — ḍīyate, 'flies/soars through the air'), taking the śyan suffix without guṇa and forming the same past participle डीनः / उड्डीनः as its Gaṇa 1 counterpart."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "उड्डीयमानः",
+        "meaning": "soaring upward in flight (śānac participle)"
+      },
+      {
+        "word": "प्रडीनम्",
+        "meaning": "flying forward / swift flight of a bird"
+      },
+      {
+        "word": "समुड्डीनम् / अवडीनम्",
+        "meaning": "swooping down in flight"
+      }
+    ],
     "iast": "ḍī[ṅ]",
     "alpha_rank": 363,
     "alpha_aksara": "ड"
@@ -23078,6 +23436,11 @@
     "panini_note": "Pāṇinian ṇopadeśa: णह",
     "examples": [
       {
+        "quote_html": "\"सन्नद्धः कवची खड्गी\" (महाभारते युद्धपर्वसु) (पाणिनीयसूत्रे 'नहो धः' ८.२.३४ — हकारस्य धकारे 'नद्धः', 'सन्नद्धः', 'उपानह् / उपानत्'; दिवादिः उभयपदी अनिट् — नह्यति, नह्यते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 4 Ubhayapada root meaning to tie, bind, or strap on armor (नह्यति / नह्यते). By Pāṇini 8.2.34 (naho dhaḥ), its final ह् becomes ध् before consonants, giving the iconic forms सन्नद्धः (girded in armor / fully prepared), नद्धः (bound), and उपानह् (sandal/footwear — literally 'tied under the foot')."
+      },
+      {
         "quote_html": "स<u>न्नद्धः</u> कवची खड्गी।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Sannaddhaḥ (sam + nah + kta — girded, armored, fully prepared) is the standard epic term for a warrior ready for action."
@@ -23091,7 +23454,7 @@
     "derived_words": [
       {
         "word": "सन्नद्धः",
-        "meaning": "girded / armored / fully ready"
+        "meaning": "girded in armor / fully equipped and ready for action"
       },
       {
         "word": "बन्धन-नद्धः",
@@ -23100,6 +23463,18 @@
       {
         "word": "उपानह्",
         "meaning": "sandal / footwear"
+      },
+      {
+        "word": "नद्धः / पिनद्धः",
+        "meaning": "bound / tied / fastened / adorned"
+      },
+      {
+        "word": "उपानह् (उपानत्)",
+        "meaning": "sandal / shoe ('tied underneath the foot' — Pāṇini 8.2.34)"
+      },
+      {
+        "word": "सन्नाहः",
+        "meaning": "armor / mail-coat / full preparation"
       }
     ],
     "iast": "ṇah[a]",
@@ -24096,6 +24471,11 @@
     "panini_note": "Pāṇinian ṇopadeśa: णुद",
     "examples": [
       {
+        "quote_html": "\"अथ केन प्रयुक्तोऽयं पापं चरति पूरुषः\" (श्रीमद्भगवद्गीता ३.३६ संदर्भः — प्रणुदति / नुन्नः) (पाणिनीयसूत्रे 'नुदविदोन्दत्राघ्राह्रीभ्योऽन्यतरस्याम्' ८.२.५६ — क्तप्रत्यये नुन्नः / नुत्तः; तुदादिः उभयपदी अनिट् — नुदति, नुदते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 6 (Tudādi, Ubhayapada) root meaning to push, impel, drive away, or dispel (नुदति / नुदते; with प्र → प्रणुदति by 8.4.14). By Pāṇini 8.2.56, its past participle has two valid forms: नुन्नः or नुत्तः ('impelled/driven'). Gives विनोदः (amusement/driving away gloom) and प्रणोदः (impulse/motivation)."
+      },
+      {
         "quote_html": "प्र<u>णुद</u>ति पापानि।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Remembrance of Lord Hari drives away (praṇudati — pra + nud) all accumulated sins."
@@ -24109,7 +24489,7 @@
     "derived_words": [
       {
         "word": "नोदनम् / प्रणोदनम्",
-        "meaning": "impelling / driving away"
+        "meaning": "impelling / driving / propulsion"
       },
       {
         "word": "नुन्नः / प्रणुन्नः",
@@ -24117,7 +24497,15 @@
       },
       {
         "word": "विनोदः",
-        "meaning": "pastime / amusement / dispelling weariness"
+        "meaning": "delight / recreation / dispelling gloom (वि + णुद)"
+      },
+      {
+        "word": "नुन्नः / नुत्तः",
+        "meaning": "impelled / driven / dispelled (Pāṇini 8.2.56)"
+      },
+      {
+        "word": "दुःखविनोदः",
+        "meaning": "removal of sorrow / solace"
       }
     ],
     "iast": "ṇud[a]",
@@ -26387,8 +26775,23 @@
     "artha_en": "to praise, laud",
     "lat_3sg": "नुवति",
     "panini_note": "Pāṇinian ṇopadeśa: णू; उवङ् (6.4.77)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"नुवति स्तौति परमेश्वरम्\" (माधवीयधातुवृत्तौ — \"णू स्तवने तुदादिः परस्मैपदी सेट्; उवङ् आदेशे — नुवति, नुवतः, नुवन्ति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "The long-ऊ Gaṇa 6 (Tudādi) counterpart of णु (2P नौति), taking uvaṅ-substitution (6.4.77) to form नुवति (nuvati — praises, extols in hymns)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "नुवनम्",
+        "meaning": "praising / chanting hymns"
+      },
+      {
+        "word": "नूतः / प्रणुतः",
+        "meaning": "praised / glorified"
+      }
+    ],
     "iast": "ṇū",
     "alpha_rank": 386,
     "alpha_aksara": "ण"
@@ -29807,8 +30210,27 @@
     "artha_en": "to represent, act, dance",
     "lat_3sg": "नाटयति",
     "panini_note": "Pāṇinian ṇopadeśa & DP: अवस्पन्दने (Jīva Gosvāmī: अवस्यन्दने)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"नाटयति रङ्गस्थले सूत्रधारः\" (नाट्यशास्त्रपरम्परायाम् / माधवीयधातुवृत्तौ — \"णट अवस्पन्दने चुरादिः — नाटयति; अभिनयं करोति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Nāṭyaśāstra Tradition · Mādhavīya Dhātuvṛtti",
+        "translation": "The Gaṇa 10 (Curādi) entry of णट takes vṛddhi to form नाटयति (nāṭayati — dramatizes, enacts on stage, mimics with abhinaya), appearing constantly in Sanskrit stage directions (`ततः प्रविशति ... नाटयन्`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "नाटकम् / नाटिका",
+        "meaning": "classical Sanskrit drama / short play"
+      },
+      {
+        "word": "नाट्यशास्त्रम्",
+        "meaning": "Bharata Muni's foundational treatise on drama, music, and dance"
+      },
+      {
+        "word": "नाटितः / अभिनाटितः",
+        "meaning": "enacted / mimed on stage"
+      }
+    ],
     "iast": "ṇaṭ[a]",
     "alpha_rank": 369,
     "alpha_aksara": "ण"
@@ -30821,8 +31243,31 @@
     "artha_en": "to bind, tie, chisel",
     "lat_3sg": "टङ्कयति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"शिलायां टङ्कयति शिल्पी\" (माधवीयधातुवृत्तौ — \"टकि बन्धने चुरादिः परस्मैपदी; इदित्त्वान्नुमागमः — टङ्कयति; टङ्कः = पाषाणदारणायुधं मुद्रा च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), ṭak[i] forms टङ्कयति (ṭaṅkayati — binds, chisels, stamps, or engraves); it yields टङ्कः (stonecutter's chisel, stamped coin, or peak), टङ्कणम् (engraving/typing/borax), and टङ्कशाला (mint)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "टङ्कः",
+        "meaning": "stonecutter's chisel / stamped coin / mountain crag"
+      },
+      {
+        "word": "टङ्कणम्",
+        "meaning": "chiseling / engraving / typing / borax in Āyurveda"
+      },
+      {
+        "word": "टङ्कशाला",
+        "meaning": "royal mint (where coins are stamped)"
+      },
+      {
+        "word": "उट्टङ्कनम्",
+        "meaning": "engraving / carving inscriptions onto stone"
+      }
+    ],
     "iast": "ṭak[i]",
     "alpha_rank": 358,
     "alpha_aksara": "ट"
