@@ -11,7 +11,9 @@
     "artha_sa_iast": "abhāva-bheda-aprādhānya-īṣat- sādṛśya-virodhārtheṣu",
     "artha_en": "(i) absence, e.g. ananta ('endless'); (ii) difference, e.g. asat ('not good'); (iii) inferiority, e.g. ayajña ('poor sacrifice'); (iv) diminutiveness, e.g. anudara ('slender'); (v) similarity, e.g. abrāhmaṇa ('resembling a brāhmaṇa'); (vi) oppositeness, e.g. asita ('black')",
     "panini_note": "Pāṇinian paryudāsa form of नञ् (nañ) used in samāsa (Pāṇini 2.2.6, 6.3.73: becomes अ before consonants, अन् before vowels).",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 1,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_002",
@@ -25,7 +27,9 @@
     "artha_sa_iast": "akāraṇāt, haṭhāt",
     "artha_en": "accidentally, causelessly; suddenly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 2,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_003",
@@ -39,7 +43,9 @@
     "artha_sa_iast": "prathame, sammukhe",
     "artha_en": "first, in front of",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 3,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_004",
@@ -53,7 +59,9 @@
     "artha_sa_iast": "sambodhane",
     "artha_en": "O sinful one",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 4,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_005",
@@ -67,7 +75,9 @@
     "artha_sa_iast": "sambodhane",
     "artha_en": "O dear one",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 5,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_006",
@@ -81,7 +91,9 @@
     "artha_sa_iast": "śīghram",
     "artha_en": "quickly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 6,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_007",
@@ -95,7 +107,9 @@
     "artha_sa_iast": "śīghram, satyam",
     "artha_en": "quickly; truly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 7,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_008",
@@ -109,7 +123,9 @@
     "artha_sa_iast": "ucca-śabde",
     "artha_en": "loudly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 8,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_009",
@@ -134,7 +150,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.8 (श्रीमद्भगवद्गीता १२.८)",
         "translation": "Hereafter (ata ūrdhvam — after this) you shall surely dwell in Me alone; of this there is no doubt."
       }
-    ]
+    ],
+    "alpha_rank": 9,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_010",
@@ -148,7 +166,9 @@
     "artha_sa_iast": "adhikam",
     "artha_en": "very, beyond",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 10,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_011",
@@ -162,7 +182,9 @@
     "artha_sa_iast": "atiśayam, adhikam",
     "artha_en": "extremely; beyond",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 11,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_012",
@@ -187,7 +209,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.5 (श्रीमद्भगवद्गीता ८.५)",
         "translation": "Regarding this (atra — herein), there is no doubt whatsoever."
       }
-    ]
+    ],
+    "alpha_rank": 12,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_013",
@@ -212,7 +236,9 @@
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Patañjali Mahābhāṣya 1.1.1 (पतञ्जलिमहाभाष्यम् १.१.१)",
         "translation": "Now begins (atha) the systematic instruction of Sanskrit grammar (Vyākaraṇa)."
       }
-    ]
+    ],
+    "alpha_rank": 13,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_014",
@@ -226,7 +252,9 @@
     "artha_sa_iast": "svī-kāre",
     "artha_en": "yes",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 14,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_015",
@@ -240,7 +268,9 @@
     "artha_sa_iast": "maṅgalānantarārambha-praśna- kārtsnyārtheṣu",
     "artha_en": "same as atha",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 15,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_016",
@@ -254,7 +284,9 @@
     "artha_sa_iast": "satyam, yathārtham",
     "artha_en": "truly; properly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 16,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_017",
@@ -274,7 +306,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 16.13 (श्रीमद्भगवद्गीता १६.१३)",
         "translation": "The deluded boast: 'This has been gained by me today (adya), and that desire I shall obtain tomorrow.'"
       }
-    ]
+    ],
+    "alpha_rank": 17,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_018",
@@ -288,7 +322,9 @@
     "artha_sa_iast": "nīcārthe",
     "artha_en": "down, under, below",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 18,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_019",
@@ -302,7 +338,9 @@
     "artha_sa_iast": "nīcārthe",
     "artha_en": "down, under, below",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 19,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_020",
@@ -316,7 +354,9 @@
     "artha_sa_iast": "nīcārthe",
     "artha_en": "down, under, below",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 20,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_021",
@@ -330,7 +370,9 @@
     "artha_sa_iast": "nīcārthe",
     "artha_en": "down, under, below",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 21,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_022",
@@ -350,7 +392,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11 (Context) (श्रीमद्भगवद्गीता ११ (प्रसङ्गः))",
         "translation": "Adhunā ('now, at this very moment') marks immediate present time in classical and epic dialogue."
       }
-    ]
+    ],
+    "alpha_rank": 22,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_023",
@@ -364,7 +408,9 @@
     "artha_sa_iast": "paścāt, lakṣī-kṛtya",
     "artha_en": "after; towards, in regard to, according to",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 23,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_024",
@@ -378,7 +424,9 @@
     "artha_sa_iast": "tad-anantaram",
     "artha_en": "after that, then",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 24,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_025",
@@ -392,7 +440,9 @@
     "artha_sa_iast": "śeṣārthe, nyūnārthe",
     "artha_en": "finally; in the lowest way",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 25,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_026",
@@ -406,7 +456,9 @@
     "artha_sa_iast": "madhye, śeṣe, antaḥkaraṇe ca",
     "artha_en": "between, among, within; remainder, end; the heart, mind, soul",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 26,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_027",
@@ -420,7 +472,9 @@
     "artha_sa_iast": "vyatirekeṇa, madhye",
     "artha_en": "without, except; between, among",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 27,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_028",
@@ -434,7 +488,9 @@
     "artha_sa_iast": "vinā",
     "artha_en": "without, except",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 28,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_029",
@@ -448,7 +504,9 @@
     "artha_sa_iast": "anya-prakāraḥ",
     "artha_en": "besides, on the other way",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 29,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_030",
@@ -462,7 +520,9 @@
     "artha_sa_iast": "dvayor madhye eka-dine",
     "artha_en": "on either of two days",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 30,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_031",
@@ -476,7 +536,9 @@
     "artha_sa_iast": "anyatra, anya-prakāreṇa",
     "artha_en": "elsewhere; otherwise",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 31,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_032",
@@ -490,7 +552,9 @@
     "artha_sa_iast": "anya-sthāne, anya-viṣaye",
     "artha_en": "elsewhere; on the other hand",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 32,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_033",
@@ -504,7 +568,9 @@
     "artha_sa_iast": "anyena prakāreṇa",
     "artha_en": "otherwise",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 33,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_034",
@@ -518,7 +584,9 @@
     "artha_sa_iast": "anyasmin samaye",
     "artha_en": "at another time",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 34,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_035",
@@ -532,7 +600,9 @@
     "artha_sa_iast": "apara-dine",
     "artha_en": "on the other day, on the following day",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 35,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_036",
@@ -546,7 +616,9 @@
     "artha_sa_iast": "apara-dine",
     "artha_en": "on the other day, on the following day",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 36,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_037",
@@ -560,7 +632,9 @@
     "artha_sa_iast": "prati",
     "artha_en": "towards",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 37,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_038",
@@ -574,7 +648,9 @@
     "artha_sa_iast": "sarvasyāṁ diśi, samīpe",
     "artha_en": "all around, in every direction; near",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 38,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_039",
@@ -588,7 +664,9 @@
     "artha_sa_iast": "saha, candra-kalāyām",
     "artha_en": "with; one sixteenth part of the moon",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 39,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_040",
@@ -602,7 +680,9 @@
     "artha_sa_iast": "para-loke",
     "artha_en": "in the other world",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 40,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_041",
@@ -616,7 +696,9 @@
     "artha_sa_iast": "komala-sambodhane, praśne ca",
     "artha_en": "vocative of tender calling; a particle of kind inquiry",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 41,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_042",
@@ -630,7 +712,9 @@
     "artha_sa_iast": "sambodhane smaraṇe ca",
     "artha_en": "vocative; particle of remembrance",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 42,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_043",
@@ -644,7 +728,9 @@
     "artha_sa_iast": "nīca-sambodhane",
     "artha_en": "vocative for an inferior person",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 43,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_044",
@@ -658,7 +744,9 @@
     "artha_sa_iast": "nīca-sambodhane",
     "artha_en": "vocative for an inferior person",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 44,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_045",
@@ -672,7 +760,9 @@
     "artha_sa_iast": "pūrve, paścāt, vakrārthe ca",
     "artha_en": "before; after; turned towards",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 45,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_046",
@@ -686,7 +776,9 @@
     "artha_sa_iast": "pūrve, paścāt, vakrārthe ca",
     "artha_en": "before; after; turned towards",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 46,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_047",
@@ -711,7 +803,9 @@
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Pāṇini Aṣṭādhyāyī 2.3.16 (पाणिनीय-अष्टाध्यायी २.३.१६)",
         "translation": "Lord Hari is more than a match/sufficient (alam — governs dative) for all the demons."
       }
-    ]
+    ],
+    "alpha_rank": 47,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_048",
@@ -731,7 +825,9 @@
         "source": "Purāṇa (पुराणम्) · Purāṇa Tradition (Brahmavaivarta / Mahābhārata) (पुराणपरम्परा)",
         "translation": "One must certainly/inevitably (avaśyam) experience the fruits of good and bad karma performed."
       }
-    ]
+    ],
+    "alpha_rank": 48,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_049",
@@ -745,7 +841,9 @@
     "artha_sa_iast": "tvam-arthe",
     "artha_en": "you",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 49,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_050",
@@ -759,7 +857,9 @@
     "artha_sa_iast": "adarśane, nāśe",
     "artha_en": "disappearance; destruction",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 50,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_051",
@@ -773,7 +873,9 @@
     "artha_sa_iast": "bhavaty-arthe, tiṣṭhaty-arthe ca",
     "artha_en": "existent; present",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 51,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_052",
@@ -787,7 +889,9 @@
     "artha_sa_iast": "bhavatu",
     "artha_en": "so be it",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 52,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_053",
@@ -801,7 +905,9 @@
     "artha_sa_iast": "aham-arthe",
     "artha_en": "I",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 53,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_054",
@@ -815,7 +921,9 @@
     "artha_sa_iast": "khede, āścarye ca",
     "artha_en": "interjection of lamentation or wonder",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 54,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_055",
@@ -829,7 +937,9 @@
     "artha_sa_iast": "khede, āścarye ca",
     "artha_en": "interjection of lamentation or wonder",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 55,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_056",
@@ -843,7 +953,9 @@
     "artha_sa_iast": "sambodhane",
     "artha_en": "vocative of reproach or rejection",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 56,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_057",
@@ -868,7 +980,9 @@
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.1.3 (श्रीमद्भागवतम् १.१.३)",
         "translation": "Oh (aho), connoisseurs of spiritual nectar on earth, drink again and again this Bhāgavatam!"
       }
-    ]
+    ],
+    "alpha_rank": 57,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_058",
@@ -882,7 +996,9 @@
     "artha_sa_iast": "kāruṇye",
     "artha_en": "interjection of compassion, translatable as “alas”",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 58,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_059",
@@ -896,7 +1012,9 @@
     "artha_sa_iast": "śīghram, tat-kṣaṇāt",
     "artha_en": "quickly; instantly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 59,
+    "alpha_aksara": "अ"
   },
   {
     "id": "avy_060",
@@ -910,7 +1028,9 @@
     "artha_sa_iast": "smaraṇe, paryantārthe ca",
     "artha_en": "particle of remembrance; or in the sense of limit",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 60,
+    "alpha_aksara": "आ"
   },
   {
     "id": "avy_061",
@@ -924,7 +1044,9 @@
     "artha_sa_iast": "smaraṇe, svī-kāre ca",
     "artha_en": "particle of remembrance; yes",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 62,
+    "alpha_aksara": "आ"
   },
   {
     "id": "avy_062",
@@ -938,7 +1060,9 @@
     "artha_sa_iast": "viraktau pīḍāyāṁ ca",
     "artha_en": "interjection of disaffection or pain",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 61,
+    "alpha_aksara": "आ"
   },
   {
     "id": "avy_063",
@@ -952,7 +1076,9 @@
     "artha_sa_iast": "dūre, samīpe ca",
     "artha_en": "far; near",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 63,
+    "alpha_aksara": "आ"
   },
   {
     "id": "avy_064",
@@ -966,7 +1092,9 @@
     "artha_sa_iast": "prakāśe",
     "artha_en": "manifestly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 64,
+    "alpha_aksara": "आ"
   },
   {
     "id": "avy_065",
@@ -980,7 +1108,9 @@
     "artha_sa_iast": "sandehe, praśne ca",
     "artha_en": "particle of doubt; second part of a double interrogation, translatable as “or” (see āho svid for example).",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 65,
+    "alpha_aksara": "आ"
   },
   {
     "id": "avy_066",
@@ -994,7 +1124,9 @@
     "artha_sa_iast": "praśne, sandehe ca",
     "artha_en": "second part of a double interrogation, translatable as “or” e.g kim īśvarānapekṣikam āho svid īśvarāpekṣam (“Is it independent of God or dependent on God?”); particle of doubt",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 66,
+    "alpha_aksara": "आ"
   },
   {
     "id": "avy_067",
@@ -1008,7 +1140,9 @@
     "artha_sa_iast": "khede, kope ca",
     "artha_en": "interjection of lamentation or anger",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 67,
+    "alpha_aksara": "इ"
   },
   {
     "id": "avy_068",
@@ -1022,7 +1156,9 @@
     "artha_sa_iast": "tataḥ, atra",
     "artha_en": "from this; here",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 69,
+    "alpha_aksara": "इ"
   },
   {
     "id": "avy_069",
@@ -1036,7 +1172,9 @@
     "artha_sa_iast": "atra tatra",
     "artha_en": "here and there",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 70,
+    "alpha_aksara": "इ"
   },
   {
     "id": "avy_070",
@@ -1050,7 +1188,9 @@
     "artha_sa_iast": "anya-dine",
     "artha_en": "on another day",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 68,
+    "alpha_aksara": "इ"
   },
   {
     "id": "avy_071",
@@ -1075,7 +1215,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.63 (श्रीमद्भगवद्गीता १८.६३)",
         "translation": "Thus (iti — concluding a teaching) I have declared to you the most confidential wisdom."
       }
-    ]
+    ],
+    "alpha_rank": 71,
+    "alpha_aksara": "इ"
   },
   {
     "id": "avy_072",
@@ -1089,7 +1231,9 @@
     "artha_sa_iast": "paramparāyām",
     "artha_en": "according to tradition",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 72,
+    "alpha_aksara": "इ"
   },
   {
     "id": "avy_073",
@@ -1103,7 +1247,9 @@
     "artha_sa_iast": "anena prakāreṇa",
     "artha_en": "thus, in this way",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 73,
+    "alpha_aksara": "इ"
   },
   {
     "id": "avy_074",
@@ -1117,7 +1263,9 @@
     "artha_sa_iast": "adhunā",
     "artha_en": "now",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 74,
+    "alpha_aksara": "इ"
   },
   {
     "id": "avy_075",
@@ -1142,7 +1290,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 7.7 (श्रीमद्भगवद्गीता ७.७)",
         "translation": "All this universe is strung upon Me like (iva) pearls upon a thread."
       }
-    ]
+    ],
+    "alpha_rank": 75,
+    "alpha_aksara": "इ"
   },
   {
     "id": "avy_076",
@@ -1156,7 +1306,9 @@
     "artha_sa_iast": "khede, vismaye ca",
     "artha_en": "interjection of lamentation or wonder",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 76,
+    "alpha_aksara": "इ"
   },
   {
     "id": "avy_077",
@@ -1181,7 +1333,9 @@
         "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 2 (ईशावास्योपनिषत् २)",
         "translation": "Performing selfless duties here (iha), one should wish to live a hundred years."
       }
-    ]
+    ],
+    "alpha_rank": 77,
+    "alpha_aksara": "इ"
   },
   {
     "id": "avy_078",
@@ -1195,7 +1349,9 @@
     "artha_sa_iast": "sv-alpe",
     "artha_en": "little, slightly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 78,
+    "alpha_aksara": "ई"
   },
   {
     "id": "avy_079",
@@ -1209,7 +1365,9 @@
     "artha_sa_iast": "vitarke, pāda-pūraṇe ca",
     "artha_en": "interjection of conjecture; used for filling out a line of verse",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 79,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_080",
@@ -1223,7 +1381,9 @@
     "artha_sa_iast": "ucce, adhike ca",
     "artha_en": "high, loud; more",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 80,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_081",
@@ -1243,7 +1403,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.27 (श्रीमद्भगवद्गीता १०.२७)",
         "translation": "Among horses, know Me to be Uccaiḥśravas (born from the churning of nectar, whose fame/ears are lofty — uccaiḥ)."
       }
-    ]
+    ],
+    "alpha_rank": 81,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_082",
@@ -1257,7 +1419,9 @@
     "artha_sa_iast": "saṁśaye, samuccaye ca",
     "artha_en": "particle of doubt; or",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 82,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_083",
@@ -1271,7 +1435,9 @@
     "artha_sa_iast": "praśne, vikalpe ca",
     "artha_en": "second part of a double interrogation, translatable as “or” e.g kaccit tvam asi mānuṣī utāho surāṅganā (“Are you a mortal woman or a demigoddess?”); or",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 83,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_084",
@@ -1285,7 +1451,9 @@
     "artha_sa_iast": "praśne, vikalpe ca",
     "artha_en": "second part of a double interrogation, translatable as “or” (see utāho for example); or",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 84,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_085",
@@ -1299,7 +1467,9 @@
     "artha_sa_iast": "uttare",
     "artha_en": "to the north, on the north side",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 85,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_086",
@@ -1313,7 +1483,9 @@
     "artha_sa_iast": "uttare",
     "artha_en": "to the north, on the north side",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 86,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_087",
@@ -1327,7 +1499,9 @@
     "artha_sa_iast": "uttare",
     "artha_en": "to the north, on the north side",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 87,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_088",
@@ -1341,7 +1515,9 @@
     "artha_sa_iast": "para-dine",
     "artha_en": "tomorrow",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 88,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_089",
@@ -1355,7 +1531,9 @@
     "artha_sa_iast": "uttarasyāṁ diśi",
     "artha_en": "in the northern direction",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 89,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_090",
@@ -1369,7 +1547,9 @@
     "artha_sa_iast": "ānande, santoṣe ca",
     "artha_en": "blissfully, satisfactorily",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 90,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_091",
@@ -1383,7 +1563,9 @@
     "artha_sa_iast": "ānande, santoṣe ca",
     "artha_en": "blissfully, satisfactorily",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 91,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_092",
@@ -1397,7 +1579,9 @@
     "artha_sa_iast": "ucca-sthāne",
     "artha_en": "above, upon",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 92,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_093",
@@ -1411,7 +1595,9 @@
     "artha_sa_iast": "nirjane",
     "artha_en": "secretly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 93,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_094",
@@ -1425,7 +1611,9 @@
     "artha_sa_iast": "ubhayena prakāreṇa",
     "artha_en": "in both ways",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 94,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_095",
@@ -1439,7 +1627,9 @@
     "artha_sa_iast": "ubhaya-dine",
     "artha_en": "on both days",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 95,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_096",
@@ -1453,7 +1643,9 @@
     "artha_sa_iast": "krodhe, pratijñāyāṁ ca",
     "artha_en": "interjection of anger; particle of assent",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 96,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_097",
@@ -1467,7 +1659,9 @@
     "artha_sa_iast": "svī-kāre",
     "artha_en": "particle of acceptance",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 97,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_098",
@@ -1481,7 +1675,9 @@
     "artha_sa_iast": "svī-kāre",
     "artha_en": "particle of acceptance",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 98,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_099",
@@ -1495,7 +1691,9 @@
     "artha_sa_iast": "svī-kāre",
     "artha_en": "particle of acceptance",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 99,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_100",
@@ -1509,7 +1707,9 @@
     "artha_sa_iast": "prātaḥ",
     "artha_en": "morning",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 100,
+    "alpha_aksara": "उ"
   },
   {
     "id": "avy_101",
@@ -1523,7 +1723,9 @@
     "artha_sa_iast": "duḥkhe",
     "artha_en": "particle of misery",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 101,
+    "alpha_aksara": "ऊ"
   },
   {
     "id": "avy_102",
@@ -1537,7 +1739,9 @@
     "artha_sa_iast": "garve, krodhe ca",
     "artha_en": "particle of pride or anger; also of doubt, interrogation, or option",
     "panini_note": "Amara-kośa & Pāṇinian lexicons note ऊम् for interrogation/doubt as well as anger or pride.",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 102,
+    "alpha_aksara": "ऊ"
   },
   {
     "id": "avy_103",
@@ -1551,7 +1755,9 @@
     "artha_sa_iast": "svī-kāre",
     "artha_en": "particle of acceptance",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 103,
+    "alpha_aksara": "ऊ"
   },
   {
     "id": "avy_104",
@@ -1565,7 +1771,9 @@
     "artha_sa_iast": "svī-kāre",
     "artha_en": "particle of acceptance",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 104,
+    "alpha_aksara": "ऊ"
   },
   {
     "id": "avy_105",
@@ -1579,7 +1787,9 @@
     "artha_sa_iast": "svī-kāre",
     "artha_en": "particle of acceptance",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 105,
+    "alpha_aksara": "ऊ"
   },
   {
     "id": "avy_106",
@@ -1593,7 +1803,9 @@
     "artha_sa_iast": "upari",
     "artha_en": "upwards, above, upon",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 106,
+    "alpha_aksara": "ऊ"
   },
   {
     "id": "avy_107",
@@ -1607,7 +1819,9 @@
     "artha_sa_iast": "prātaḥ",
     "artha_en": "morning",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 107,
+    "alpha_aksara": "ऊ"
   },
   {
     "id": "avy_108",
@@ -1627,7 +1841,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.32 (श्रीमद्भगवद्गीता ११.३२)",
         "translation": "Even without (ṛte — governs accusative/ablative) you, none of the warriors arrayed in the opposing ranks shall survive."
       }
-    ]
+    ],
+    "alpha_rank": 108,
+    "alpha_aksara": "ऋ"
   },
   {
     "id": "avy_109",
@@ -1641,7 +1857,9 @@
     "artha_sa_iast": "smaraṇe, sambodhane ca",
     "artha_en": "particle of remembrance; vocative",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 109,
+    "alpha_aksara": "ए"
   },
   {
     "id": "avy_110",
@@ -1655,7 +1873,9 @@
     "artha_sa_iast": "eka-sthāne, saha-yogena",
     "artha_en": "in one place; all together",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 110,
+    "alpha_aksara": "ए"
   },
   {
     "id": "avy_111",
@@ -1669,7 +1889,9 @@
     "artha_sa_iast": "ekasmin samaye",
     "artha_en": "once",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 111,
+    "alpha_aksara": "ए"
   },
   {
     "id": "avy_112",
@@ -1683,7 +1905,9 @@
     "artha_sa_iast": "eka-krameṇa",
     "artha_en": "one by one",
     "panini_note": "Pāṇini 5.4.43 (सङ्ख्यैकवचनाच्च वीप्सायाम्): standard form takes -शस् suffix → एकैकशः; source PDF prints 'ekaikaśam'.",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 112,
+    "alpha_aksara": "ए"
   },
   {
     "id": "avy_113",
@@ -1697,7 +1921,9 @@
     "artha_sa_iast": "idānīm, ataḥ kāraṇāt",
     "artha_en": "now, for this reason",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 113,
+    "alpha_aksara": "ए"
   },
   {
     "id": "avy_114",
@@ -1722,7 +1948,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.47 (श्रीमद्भगवद्गीता २.४७)",
         "translation": "Your right is to action alone (eva), never to its fruits."
       }
-    ]
+    ],
+    "alpha_rank": 114,
+    "alpha_aksara": "ए"
   },
   {
     "id": "avy_115",
@@ -1742,7 +1970,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.15 (श्रीमद्भगवद्गीता ४.१५)",
         "translation": "Knowing thus (evam — in this way), the ancient seekers of liberation also performed action."
       }
-    ]
+    ],
+    "alpha_rank": 115,
+    "alpha_aksara": "ए"
   },
   {
     "id": "avy_116",
@@ -1756,7 +1986,9 @@
     "artha_sa_iast": "smaraṇe, sambodhane",
     "artha_en": "particle of remembrance; vocative",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 116,
+    "alpha_aksara": "ऐ"
   },
   {
     "id": "avy_117",
@@ -1770,7 +2002,9 @@
     "artha_sa_iast": "asmin vatsare",
     "artha_en": "in this year",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 117,
+    "alpha_aksara": "ऐ"
   },
   {
     "id": "avy_118",
@@ -1784,7 +2018,9 @@
     "artha_sa_iast": "sambodhane, smaraṇe ca",
     "artha_en": "vocative; particle of remembrance",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 118,
+    "alpha_aksara": "ओ"
   },
   {
     "id": "avy_119",
@@ -1809,7 +2045,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 17.23 (श्रीमद्भगवद्गीता १७.२३)",
         "translation": "Oṁ Tat Sat is declared the threefold designation of the Supreme Brahman."
       }
-    ]
+    ],
+    "alpha_rank": 119,
+    "alpha_aksara": "ओ"
   },
   {
     "id": "avy_120",
@@ -1823,7 +2061,9 @@
     "artha_sa_iast": "sambodhane",
     "artha_en": "vocative",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 120,
+    "alpha_aksara": "औ"
   },
   {
     "id": "avy_121",
@@ -1843,7 +2083,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.72 (श्रीमद्भगवद्गीता १८.७२)",
         "translation": "Have you heard (kaccit — polite yes/no inquiry particle) this, O Pārtha, with an attentive mind?"
       }
-    ]
+    ],
+    "alpha_rank": 121,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_122",
@@ -1857,7 +2099,9 @@
     "artha_sa_iast": "kiyati",
     "artha_en": "how many?",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 122,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_123",
@@ -1877,7 +2121,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.4 (श्रीमद्भगवद्गीता २.४)",
         "translation": "How (katham) can I fight back with arrows against Bhīṣma and Droṇa in battle, O Madhusūdana?"
       }
-    ]
+    ],
+    "alpha_rank": 123,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_124",
@@ -1891,7 +2137,9 @@
     "artha_sa_iast": "kasmin samaye",
     "artha_en": "at which time? when?",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 124,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_125",
@@ -1905,7 +2153,9 @@
     "artha_sa_iast": "kasmiṁścit samaye",
     "artha_en": "sometimes",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 125,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_126",
@@ -1925,7 +2175,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.20 (श्रीमद्भगवद्गीता २.२०)",
         "translation": "The eternal soul is never (na... kadācit — at any time) born, nor does it ever die."
       }
-    ]
+    ],
+    "alpha_rank": 126,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_127",
@@ -1939,7 +2191,9 @@
     "artha_sa_iast": "kadā",
     "artha_en": "when? at what time?",
     "panini_note": "Pāṇini 5.3.15 & 5.3.21: कर्हि means 'when?'; source PDF mistakenly copies 'sometimes' in English.",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 127,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_128",
@@ -1953,7 +2207,9 @@
     "artha_sa_iast": "kasmiṁścit samaye",
     "artha_en": "sometimes",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 128,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_129",
@@ -1967,7 +2223,9 @@
     "artha_sa_iast": "yatheṣṭam, paryāptam",
     "artha_en": "at will, freely; enough",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 129,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_130",
@@ -1981,7 +2239,9 @@
     "artha_sa_iast": "vaktum adhikaṁ kim",
     "artha_en": "what more is there to say?",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 132,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_131",
@@ -1995,7 +2255,9 @@
     "artha_sa_iast": "atha vā",
     "artha_en": "or else",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 133,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_132",
@@ -2009,7 +2271,9 @@
     "artha_sa_iast": "sambhāvanāyām, vitarke ca",
     "artha_en": "possibly; perhaps",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 134,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_133",
@@ -2023,7 +2287,9 @@
     "artha_sa_iast": "api ca",
     "artha_en": "furthermore, moreover",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 130,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_134",
@@ -2037,7 +2303,9 @@
     "artha_sa_iast": "kiñcit",
     "artha_en": "little; something",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 135,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_135",
@@ -2051,7 +2319,9 @@
     "artha_sa_iast": "sv-alpe, kiyad-aṁśe ca",
     "artha_en": "little; something",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 136,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_136",
@@ -2065,7 +2335,9 @@
     "artha_sa_iast": "parantu",
     "artha_en": "but",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 137,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_137",
@@ -2079,7 +2351,9 @@
     "artha_sa_iast": "saṁśaye",
     "artha_en": "expression of doubt, translatable as “whether”",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 131,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_138",
@@ -2099,7 +2373,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.1 (श्रीमद्भगवद्गीता १.१)",
         "translation": "Assembled on the sacred field of Kurukṣetra eager for battle, what (kim) did my sons and the Pāṇḍavas do, O Sañjaya?"
       }
-    ]
+    ],
+    "alpha_rank": 138,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_139",
@@ -2113,7 +2389,9 @@
     "artha_sa_iast": "kim artham",
     "artha_en": "why?",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 139,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_140",
@@ -2127,7 +2405,9 @@
     "artha_sa_iast": "sambhāvanāyām, vitarke ca",
     "artha_en": "possibly; perhaps",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 140,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_141",
@@ -2141,7 +2421,9 @@
     "artha_sa_iast": "sambhāvanāyām, vitarke ca",
     "artha_en": "possibly; perhaps",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 141,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_142",
@@ -2161,7 +2443,9 @@
         "source": "Purāṇa (पुराणम्) · Viṣṇu Purāṇa 2.3.24 (विष्णुपुराणम् २.३.२४)",
         "translation": "Indeed / as is celebrated (kila), the devas themselves sing songs praising those born in Bhārata."
       }
-    ]
+    ],
+    "alpha_rank": 142,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_143",
@@ -2175,7 +2459,9 @@
     "artha_sa_iast": "kutsite, pāpe, mande, amaṅgale ca",
     "artha_en": "contemptible, bad; sinful; slow, slightly; inauspicious",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 143,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_144",
@@ -2200,7 +2486,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.66 (श्रीमद्भगवद्गीता २.६६)",
         "translation": "For one who lacks inner peace, whence (kutaḥ) can there be happiness?"
       }
-    ]
+    ],
+    "alpha_rank": 144,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_145",
@@ -2214,7 +2502,9 @@
     "artha_sa_iast": "kasmin sthāne, kasmin viṣaye",
     "artha_en": "where? on which topic?",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 145,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_146",
@@ -2228,7 +2518,9 @@
     "artha_sa_iast": "kasmiṁścit sthāne",
     "artha_en": "somewhere",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 146,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_147",
@@ -2242,7 +2534,9 @@
     "artha_sa_iast": "vāraṇārthe",
     "artha_en": "enough of",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 147,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_148",
@@ -2256,7 +2550,9 @@
     "artha_sa_iast": "nimittam",
     "artha_en": "for the sake of",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 148,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_149",
@@ -2270,7 +2566,9 @@
     "artha_sa_iast": "keśeṣu keśeṣu ākramya yad yuddham",
     "artha_en": "hair to hair (head against head in battle)",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 149,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_150",
@@ -2284,7 +2582,9 @@
     "artha_sa_iast": "para-para-krameṇa",
     "artha_en": "sequentially",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 150,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_151",
@@ -2298,7 +2598,9 @@
     "artha_sa_iast": "kutra",
     "artha_en": "where?",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 151,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_152",
@@ -2312,7 +2614,9 @@
     "artha_sa_iast": "kutracit, kasmiṁścit samaye",
     "artha_en": "somewhere; at some time",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 152,
+    "alpha_aksara": "क"
   },
   {
     "id": "avy_153",
@@ -2332,7 +2636,9 @@
         "source": "Śruti (श्रुतिः) · Chāndogya Upaniṣad 3.14.1 (छान्दोग्योपनिषत् ३.१४.१)",
         "translation": "Verily, indeed (khalu), all this universe is rooted in Brahman."
       }
-    ]
+    ],
+    "alpha_rank": 153,
+    "alpha_aksara": "ख"
   },
   {
     "id": "avy_154",
@@ -2346,7 +2652,9 @@
     "artha_sa_iast": "catuḥ-prakāreṇa",
     "artha_en": "in four ways, fourfold",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 154,
+    "alpha_aksara": "च"
   },
   {
     "id": "avy_155",
@@ -2360,7 +2668,9 @@
     "artha_sa_iast": "cira-kālam, bahu-kālam (vyāpya)",
     "artha_en": "for a long time",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 155,
+    "alpha_aksara": "च"
   },
   {
     "id": "avy_156",
@@ -2374,7 +2684,9 @@
     "artha_sa_iast": "cira-kālam, bahu-kālam (vyāpya)",
     "artha_en": "for a long time",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 161,
+    "alpha_aksara": "च"
   },
   {
     "id": "avy_157",
@@ -2388,7 +2700,9 @@
     "artha_sa_iast": "cira-kālam, bahu-kālam (vyāpya)",
     "artha_en": "for a long time",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 159,
+    "alpha_aksara": "च"
   },
   {
     "id": "avy_158",
@@ -2402,7 +2716,9 @@
     "artha_sa_iast": "cira-kālam, bahu-kālam (vyāpya)",
     "artha_en": "for a long time",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 156,
+    "alpha_aksara": "च"
   },
   {
     "id": "avy_159",
@@ -2416,7 +2732,9 @@
     "artha_sa_iast": "cira-kālam, bahu-kālam (vyāpya)",
     "artha_en": "for a long time",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 158,
+    "alpha_aksara": "च"
   },
   {
     "id": "avy_160",
@@ -2430,7 +2748,9 @@
     "artha_sa_iast": "cira-kālam, bahu-kālam (vyāpya)",
     "artha_en": "for a long time",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 157,
+    "alpha_aksara": "च"
   },
   {
     "id": "avy_161",
@@ -2444,7 +2764,9 @@
     "artha_sa_iast": "cira-kālam, bahu-kālam (vyāpya)",
     "artha_en": "for a long time",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 160,
+    "alpha_aksara": "च"
   },
   {
     "id": "avy_162",
@@ -2464,7 +2786,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.33 (श्रीमद्भगवद्गीता २.३३)",
         "translation": "Now if (cet — postpositive conditional 'if') you will not engage in this righteous battle, you shall forfeit your duty."
       }
-    ]
+    ],
+    "alpha_rank": 162,
+    "alpha_aksara": "च"
   },
   {
     "id": "avy_163",
@@ -2478,7 +2802,9 @@
     "artha_sa_iast": "kadācit",
     "artha_en": "sometimes",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 163,
+    "alpha_aksara": "ज"
   },
   {
     "id": "avy_164",
@@ -2492,7 +2818,9 @@
     "artha_sa_iast": "tūṣṇīm, sukhe ca",
     "artha_en": "silently; happily",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 164,
+    "alpha_aksara": "ज"
   },
   {
     "id": "avy_165",
@@ -2506,7 +2834,9 @@
     "artha_sa_iast": "śīghram",
     "artha_en": "quickly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 165,
+    "alpha_aksara": "झ"
   },
   {
     "id": "avy_166",
@@ -2526,7 +2856,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.55 (श्रीमद्भगवद्गीता १८.५५)",
         "translation": "Then / thereupon (tataḥ), truly knowing Me in essence, one enters into My supreme abode."
       }
-    ]
+    ],
+    "alpha_rank": 166,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_167",
@@ -2546,7 +2878,9 @@
         "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 2.2.15 (कठोपनिषत् २.२.१५)",
         "translation": "There (tatra — in that supreme abode of Brahman) the sun does not shine, nor the moon nor stars."
       }
-    ]
+    ],
+    "alpha_rank": 167,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_168",
@@ -2566,7 +2900,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.22 (श्रीमद्भगवद्गीता २.२२)",
         "translation": "In the very same way (tathā — correlative of yathā), the embodied soul leaves worn-out bodies and enters new ones."
       }
-    ]
+    ],
+    "alpha_rank": 168,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_169",
@@ -2580,7 +2916,9 @@
     "artha_sa_iast": "dṛṣṭāntataḥ",
     "artha_en": "for example",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 169,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_170",
@@ -2594,7 +2932,9 @@
     "artha_sa_iast": "tasmāt, tan-nimittam",
     "artha_en": "after that, then; therefore",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 170,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_171",
@@ -2614,7 +2954,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.7 (श्रीमद्भगवद्गीता ४.७)",
         "translation": "Whenever dharma declines, then (tadā — correlative of yadā) I manifest Myself."
       }
-    ]
+    ],
+    "alpha_rank": 171,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_172",
@@ -2628,7 +2970,9 @@
     "artha_sa_iast": "tasmin samaye",
     "artha_en": "then",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 172,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_173",
@@ -2642,7 +2986,9 @@
     "artha_sa_iast": "tadā, tataḥ",
     "artha_en": "then; therefore",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 173,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_174",
@@ -2662,7 +3008,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.46 (श्रीमद्भगवद्गीता २.४६)",
         "translation": "As much purpose as a small pond serves when water floods everywhere, so much (tāvān / tāvat) do all ritual Vedas serve for an enlightened knower of Brahman."
       }
-    ]
+    ],
+    "alpha_rank": 174,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_175",
@@ -2676,7 +3024,9 @@
     "artha_sa_iast": "aprakāśe, vakrārthe ca",
     "artha_en": "(i) (as a prefix) disappearance e.g tiro-bhāvaḥ (“disappearance”), tiras-kāraḥ (“concealment, disregard”). (ii) (as an adverb) indirectly, across",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 175,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_176",
@@ -2690,7 +3040,9 @@
     "artha_sa_iast": "vakrārthe, pārśve ca",
     "artha_en": "indirectly, across; on the side",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 176,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_177",
@@ -2710,7 +3062,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.14 (श्रीमद्भगवद्गीता २.१४)",
         "translation": "But / however (tu — postpositive particle), O Kaunteya, sensory contacts are temporary; endure them."
       }
-    ]
+    ],
+    "alpha_rank": 177,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_178",
@@ -2730,7 +3084,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.9 (श्रीमद्भगवद्गीता २.९)",
         "translation": "Saying 'I will not fight' to Govinda, Arjuna became completely silent (tūṣṇīm)."
       }
-    ]
+    ],
+    "alpha_rank": 178,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_179",
@@ -2744,7 +3100,9 @@
     "artha_sa_iast": "vāra-trayam",
     "artha_en": "three times, thrice",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 179,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_180",
@@ -2758,7 +3116,9 @@
     "artha_sa_iast": "tri-prakāreṇa",
     "artha_en": "in three ways, threefold",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 180,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_181",
@@ -2772,7 +3132,9 @@
     "artha_sa_iast": "tri-prakāreṇa",
     "artha_en": "in three ways, threefold",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 181,
+    "alpha_aksara": "त"
   },
   {
     "id": "avy_182",
@@ -2786,7 +3148,9 @@
     "artha_sa_iast": "dakṣiṇāsyāṁ diśi",
     "artha_en": "to the south, on the south side",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 182,
+    "alpha_aksara": "द"
   },
   {
     "id": "avy_183",
@@ -2800,7 +3164,9 @@
     "artha_sa_iast": "dakṣiṇāsyāṁ diśi",
     "artha_en": "to the south, on the south side",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 183,
+    "alpha_aksara": "द"
   },
   {
     "id": "avy_184",
@@ -2814,7 +3180,9 @@
     "artha_sa_iast": "dakṣiṇāsyāṁ diśi",
     "artha_en": "to the south, on the south side",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 184,
+    "alpha_aksara": "द"
   },
   {
     "id": "avy_185",
@@ -2828,7 +3196,9 @@
     "artha_sa_iast": "daṇḍena daṇḍenākramya yad yuddham",
     "artha_en": "club against club (in battle)",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 185,
+    "alpha_aksara": "द"
   },
   {
     "id": "avy_186",
@@ -2842,7 +3212,9 @@
     "artha_sa_iast": "dine",
     "artha_en": "during the day",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 186,
+    "alpha_aksara": "द"
   },
   {
     "id": "avy_187",
@@ -2856,7 +3228,9 @@
     "artha_sa_iast": "bhāgyena",
     "artha_en": "by good fortune",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 187,
+    "alpha_aksara": "द"
   },
   {
     "id": "avy_188",
@@ -2870,7 +3244,9 @@
     "artha_sa_iast": "ku, nindite",
     "artha_en": "same as ku; badly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 188,
+    "alpha_aksara": "द"
   },
   {
     "id": "avy_189",
@@ -2884,7 +3260,9 @@
     "artha_sa_iast": "daiva-krameṇa",
     "artha_en": "by destiny",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 189,
+    "alpha_aksara": "द"
   },
   {
     "id": "avy_190",
@@ -2898,7 +3276,9 @@
     "artha_sa_iast": "śīghram",
     "artha_en": "quickly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 190,
+    "alpha_aksara": "द"
   },
   {
     "id": "avy_191",
@@ -2912,7 +3292,9 @@
     "artha_sa_iast": "dvi-vāram",
     "artha_en": "two times, twice",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 192,
+    "alpha_aksara": "द"
   },
   {
     "id": "avy_192",
@@ -2926,7 +3308,9 @@
     "artha_sa_iast": "dvi-vāram, dvi-prakāram",
     "artha_en": "two times, twice; in two ways, twofold",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 191,
+    "alpha_aksara": "द"
   },
   {
     "id": "avy_193",
@@ -2940,7 +3324,9 @@
     "artha_sa_iast": "dvi-vāram, dvi-prakāram",
     "artha_en": "two times, twice; in two ways, twofold",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 193,
+    "alpha_aksara": "द"
   },
   {
     "id": "avy_194",
@@ -2954,7 +3340,9 @@
     "artha_sa_iast": "nindāyām",
     "artha_en": "shame on, to hell with",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 194,
+    "alpha_aksara": "ध"
   },
   {
     "id": "avy_195",
@@ -2974,7 +3362,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.23 (श्रीमद्भगवद्गीता २.२३)",
         "translation": "Weapons do not (na) cleave this soul, nor (na) does fire burn it."
       }
-    ]
+    ],
+    "alpha_rank": 195,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_196",
@@ -2988,7 +3378,9 @@
     "artha_sa_iast": "niṣedhe",
     "artha_en": "not",
     "panini_note": "Pāṇinian prasajya-pratiṣedha negation particle (नञ्); used independently as न.",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 198,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_197",
@@ -3002,7 +3394,9 @@
     "artha_sa_iast": "rātrau",
     "artha_en": "at night",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 196,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_198",
@@ -3016,7 +3410,9 @@
     "artha_sa_iast": "tan na sati",
     "artha_en": "if not",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 197,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_199",
@@ -3036,7 +3432,9 @@
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · Brahma Sūtra Bhāṣya Tradition (ब्रह्मसूत्रभाष्यम्)",
         "translation": "In Vedānta commentaries, nanu ('surely / is it not so that...?') introduces a sharp logical question or objection."
       }
-    ]
+    ],
+    "alpha_rank": 199,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_200",
@@ -3056,7 +3454,9 @@
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.1.1 (Invocation) (श्रीमद्भागवतम् १.१.१)",
         "translation": "Reverent obeisances (namaḥ — governs dative by Pāṇini 2.3.16 नमःस्वस्तिस्वाहास्वधालंवषड्योगाच्च) unto Lord Vāsudeva."
       }
-    ]
+    ],
+    "alpha_rank": 200,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_201",
@@ -3070,7 +3470,9 @@
     "artha_sa_iast": "nava-prakāreṇa",
     "artha_en": "in nine ways, ninefold",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 201,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_202",
@@ -3084,7 +3486,9 @@
     "artha_sa_iast": "navabhir navabhiḥ",
     "artha_en": "by groups of nine",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 202,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_203",
@@ -3098,7 +3502,9 @@
     "artha_sa_iast": "niṣedhe",
     "artha_en": "not",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 203,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_204",
@@ -3112,7 +3518,9 @@
     "artha_sa_iast": "niṣedhe",
     "artha_en": "not",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 204,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_205",
@@ -3126,7 +3534,9 @@
     "artha_sa_iast": "bahu-vidheṣu",
     "artha_en": "in many ways, variously",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 205,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_206",
@@ -3140,7 +3550,9 @@
     "artha_sa_iast": "ākhyāyām, sambhāvanāyām, prakāśye ca",
     "artha_en": "named; surely, indeed, possibly, granted",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 206,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_207",
@@ -3154,7 +3566,9 @@
     "artha_sa_iast": "na bhavatīty arthe",
     "artha_en": "there is not",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 207,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_208",
@@ -3168,7 +3582,9 @@
     "artha_sa_iast": "nikaṭe",
     "artha_en": "near",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 208,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_209",
@@ -3182,7 +3598,9 @@
     "artha_sa_iast": "avaśyam, atyantam",
     "artha_en": "certainly, necessarily; extremely",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 209,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_210",
@@ -3196,7 +3614,9 @@
     "artha_sa_iast": "sarvadā",
     "artha_en": "always",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 210,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_211",
@@ -3210,7 +3630,9 @@
     "artha_sa_iast": "kṣudre, sv-alpe, nimne",
     "artha_en": "insignificantly; softly; below",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 211,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_212",
@@ -3224,7 +3646,9 @@
     "artha_sa_iast": "kṣudre, sv-alpe, nimne",
     "artha_en": "insignificantly; softly; below",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 212,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_213",
@@ -3238,7 +3662,9 @@
     "artha_sa_iast": "sandehe vā aniścaye",
     "artha_en": "particle of doubt or uncertainty",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 213,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_214",
@@ -3252,7 +3678,9 @@
     "artha_sa_iast": "niścaye, vitarke ca",
     "artha_en": "certainly, particle of conjecture",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 214,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_215",
@@ -3266,7 +3694,9 @@
     "artha_sa_iast": "niṣedhe, na",
     "artha_en": "and not; not",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 215,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_216",
@@ -3280,7 +3710,9 @@
     "artha_sa_iast": "tan na sati",
     "artha_en": "if not",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 216,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_217",
@@ -3294,7 +3726,9 @@
     "artha_sa_iast": "nīce, ghṛṇye ca",
     "artha_en": "downwards, humbly; vilely",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 217,
+    "alpha_aksara": "न"
   },
   {
     "id": "avy_218",
@@ -3308,7 +3742,9 @@
     "artha_sa_iast": "pañcabhiḥ prakāraiḥ",
     "artha_en": "in five ways, fivefold",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 218,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_219",
@@ -3322,7 +3758,9 @@
     "artha_sa_iast": "kevalam, anantaram",
     "artha_en": "but; after",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 220,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_220",
@@ -3336,7 +3774,9 @@
     "artha_sa_iast": "āgāmini tṛtīya-dine",
     "artha_en": "on the day after tomorrow",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 221,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_221",
@@ -3350,7 +3790,9 @@
     "artha_sa_iast": "āgāmini tṛtīya-dine",
     "artha_en": "on the day after tomorrow",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 219,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_222",
@@ -3364,7 +3806,9 @@
     "artha_sa_iast": "vakre, kuṭile ca",
     "artha_en": "indirectly, across; crookedly, dishonestly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 222,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_223",
@@ -3378,7 +3822,9 @@
     "artha_sa_iast": "gata-vatsarāt pūrvam",
     "artha_en": "before last year",
     "panini_note": "Pāṇini 5.3.22 (सद्यःपरुत्परार्यैषमः...): standard form is परारि (parāri); source PDF prints 'parāsi'.",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 223,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_224",
@@ -3392,7 +3838,9 @@
     "artha_sa_iast": "catur-dikṣu",
     "artha_en": "all around, in all four directions",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 224,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_225",
@@ -3406,7 +3854,9 @@
     "artha_sa_iast": "gata-vatsare",
     "artha_en": "last year",
     "panini_note": "Pāṇini 5.3.22: परुत् means गतवत्सरे ('last year'); source PDF mistakenly prints 'para-dine / tomorrow'.",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 225,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_226",
@@ -3420,7 +3870,9 @@
     "artha_sa_iast": "para-dine",
     "artha_en": "tomorrow",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 226,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_227",
@@ -3434,7 +3886,9 @@
     "artha_sa_iast": "para-dine",
     "artha_en": "tomorrow",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 227,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_228",
@@ -3448,7 +3902,9 @@
     "artha_sa_iast": "pare, paścime ca",
     "artha_en": "after; westward, backwards",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 228,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_229",
@@ -3462,7 +3918,9 @@
     "artha_sa_iast": "vāraṁ vāram, punaḥ punaḥ",
     "artha_en": "time and time again; again and again",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 229,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_230",
@@ -3482,7 +3940,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.15 (श्रीमद्भगवद्गीता ८.१५)",
         "translation": "Having attained Me, great souls do not take birth again (punar — r-ending avyaya)."
       }
-    ]
+    ],
+    "alpha_rank": 230,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_231",
@@ -3496,7 +3956,9 @@
     "artha_sa_iast": "sammukhe",
     "artha_en": "in front",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 231,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_232",
@@ -3510,7 +3972,9 @@
     "artha_sa_iast": "pūrvasyāṁ diśi, prathame, sammukhe",
     "artha_en": "eastward; first; in front",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 232,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_233",
@@ -3524,7 +3988,9 @@
     "artha_sa_iast": "pūrvasyāṁ diśi, prathame, sammukhe",
     "artha_en": "eastward; first; in front",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 233,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_234",
@@ -3544,7 +4010,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 3.3 (श्रीमद्भगवद्गीता ३.३)",
         "translation": "Formerly / of old (purā), O sinless Arjuna, I declared a twofold spiritual path in this world."
       }
-    ]
+    ],
+    "alpha_rank": 234,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_235",
@@ -3558,7 +4026,9 @@
     "artha_sa_iast": "pūrvasyāṁ diśi, pūrva-kāle ca",
     "artha_en": "eastward; previously",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 235,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_236",
@@ -3572,7 +4042,9 @@
     "artha_sa_iast": "pūrva-dine",
     "artha_en": "yesterday",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 236,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_237",
@@ -3592,7 +4064,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.21 (श्रीमद्भगवद्गीता १८.२१)",
         "translation": "That knowledge which sees separate (pṛthak) independent realities in different beings is rājasika."
       }
-    ]
+    ],
+    "alpha_rank": 237,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_238",
@@ -3606,7 +4080,9 @@
     "artha_sa_iast": "paścād-bhāge",
     "artha_en": "behind, on the back",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 238,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_239",
@@ -3620,7 +4096,9 @@
     "artha_sa_iast": "yatheṣṭam, yatheccham",
     "artha_en": "as desired; according to one’s will",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 239,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_240",
@@ -3634,7 +4112,9 @@
     "artha_sa_iast": "praty-ūṣe",
     "artha_en": "at dawn",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 240,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_241",
@@ -3648,7 +4128,9 @@
     "artha_sa_iast": "paścāt, pūrve, paścime",
     "artha_en": "after, before, westward, backwards",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 241,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_242",
@@ -3662,7 +4144,9 @@
     "artha_sa_iast": "prati-dinam",
     "artha_en": "everyday",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 242,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_243",
@@ -3676,7 +4160,9 @@
     "artha_sa_iast": "vaiparītye",
     "artha_en": "on the contrary, rather",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 243,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_244",
@@ -3690,7 +4176,9 @@
     "artha_sa_iast": "haṭhāt, bala-pūrvakam",
     "artha_en": "necessarily; forcibly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 244,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_245",
@@ -3704,7 +4192,9 @@
     "artha_sa_iast": "pūrvam",
     "artha_en": "previously",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 245,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_246",
@@ -3718,7 +4208,9 @@
     "artha_sa_iast": "prabhāte",
     "artha_en": "in the morning",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 246,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_247",
@@ -3732,7 +4224,9 @@
     "artha_sa_iast": "vyaktārthe",
     "artha_en": "manifest",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 247,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_248",
@@ -3746,7 +4240,9 @@
     "artha_sa_iast": "ānukūlye",
     "artha_en": "favorably",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 248,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_249",
@@ -3760,7 +4256,9 @@
     "artha_sa_iast": "bāhulya-rūpeṇa",
     "artha_en": "generally",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 249,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_250",
@@ -3774,7 +4272,9 @@
     "artha_sa_iast": "bāhulyena",
     "artha_en": "generally",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 250,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_251",
@@ -3788,7 +4288,9 @@
     "artha_sa_iast": "prabhāte",
     "artha_en": "in the morning",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 251,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_252",
@@ -3802,7 +4304,9 @@
     "artha_sa_iast": "para-loke, para-kāle ca",
     "artha_en": "in the other world; at the time of death",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 252,
+    "alpha_aksara": "प"
   },
   {
     "id": "avy_253",
@@ -3816,7 +4320,9 @@
     "artha_sa_iast": "mantrāṁśa-viśeṣe, astra-mantre, anukāra-śabde ca",
     "artha_en": "special syllable of a mantra; a weapon mantra; an imitative word",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 253,
+    "alpha_aksara": "फ"
   },
   {
     "id": "avy_254",
@@ -3830,7 +4336,9 @@
     "artha_sa_iast": "khede, vismaye, harṣe ca",
     "artha_en": "an interjection of grief, wonder, or joy",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 254,
+    "alpha_aksara": "ब"
   },
   {
     "id": "avy_255",
@@ -3850,7 +4358,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 5.27 (श्रीमद्भगवद्गीता ५.२७)",
         "translation": "Shutting out (bahiḥ — outside) external sense contacts and steadying the gaze between the eyebrows."
       }
-    ]
+    ],
+    "alpha_rank": 255,
+    "alpha_aksara": "ब"
   },
   {
     "id": "avy_256",
@@ -3864,7 +4374,9 @@
     "artha_sa_iast": "bahu-rūpeṇa, bāhulya-rūpeṇa ca",
     "artha_en": "abundantly, repeatedly; generally",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 256,
+    "alpha_aksara": "ब"
   },
   {
     "id": "avy_257",
@@ -3878,7 +4390,9 @@
     "artha_sa_iast": "svī-kāre",
     "artha_en": "yes, certainly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 257,
+    "alpha_aksara": "ब"
   },
   {
     "id": "avy_258",
@@ -3892,7 +4406,9 @@
     "artha_sa_iast": "sambodhane",
     "artha_en": "O fortunate one",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 258,
+    "alpha_aksara": "भ"
   },
   {
     "id": "avy_259",
@@ -3912,7 +4428,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.1 (श्रीमद्भगवद्गीता १०.१)",
         "translation": "Once again / further (bhūyaḥ), O mighty-armed Arjuna, hear My supreme word."
       }
-    ]
+    ],
+    "alpha_rank": 259,
+    "alpha_aksara": "भ"
   },
   {
     "id": "avy_260",
@@ -3926,7 +4444,9 @@
     "artha_sa_iast": "bahulam, bahu",
     "artha_en": "frequently; abundantly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 260,
+    "alpha_aksara": "भ"
   },
   {
     "id": "avy_261",
@@ -3940,7 +4460,9 @@
     "artha_sa_iast": "bahu-vāram, bahuśaḥ",
     "artha_en": "frequently; generally",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 261,
+    "alpha_aksara": "भ"
   },
   {
     "id": "avy_262",
@@ -3954,7 +4476,9 @@
     "artha_sa_iast": "atiśayam, bahu-vāram",
     "artha_en": "exceedingly; frequently",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 262,
+    "alpha_aksara": "भ"
   },
   {
     "id": "avy_263",
@@ -3968,7 +4492,9 @@
     "artha_sa_iast": "sambodhane",
     "artha_en": "vocative of respect",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 263,
+    "alpha_aksara": "भ"
   },
   {
     "id": "avy_264",
@@ -3982,7 +4508,9 @@
     "artha_sa_iast": "sambodhane",
     "artha_en": "vocative of respect",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 264,
+    "alpha_aksara": "भ"
   },
   {
     "id": "avy_265",
@@ -3996,7 +4524,9 @@
     "artha_sa_iast": "śīghram, atiśayam ca",
     "artha_en": "quickly; exceedingly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 265,
+    "alpha_aksara": "म"
   },
   {
     "id": "avy_266",
@@ -4010,7 +4540,9 @@
     "artha_sa_iast": "madīyārthe",
     "artha_en": "my, mine",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 266,
+    "alpha_aksara": "म"
   },
   {
     "id": "avy_267",
@@ -4024,7 +4556,9 @@
     "artha_sa_iast": "īṣat",
     "artha_en": "slightly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 267,
+    "alpha_aksara": "म"
   },
   {
     "id": "avy_268",
@@ -4038,7 +4572,9 @@
     "artha_sa_iast": "mamatāyām",
     "artha_en": "my, mine",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 268,
+    "alpha_aksara": "म"
   },
   {
     "id": "avy_269",
@@ -4063,7 +4599,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.66 (श्रीमद्भगवद्गीता १८.६६)",
         "translation": "Do not (mā + unaugmented aorist) grieve!"
       }
-    ]
+    ],
+    "alpha_rank": 269,
+    "alpha_aksara": "म"
   },
   {
     "id": "avy_270",
@@ -4077,7 +4615,9 @@
     "artha_sa_iast": "parasparam, rahasi ca",
     "artha_en": "mutually; secretly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 270,
+    "alpha_aksara": "म"
   },
   {
     "id": "avy_271",
@@ -4091,7 +4631,9 @@
     "artha_sa_iast": "niṣphale, asatye ca",
     "artha_en": "uselessly; falsely",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 271,
+    "alpha_aksara": "म"
   },
   {
     "id": "avy_272",
@@ -4105,7 +4647,9 @@
     "artha_sa_iast": "vṛthā, niṣphale ca",
     "artha_en": "falsely; uselessly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 272,
+    "alpha_aksara": "म"
   },
   {
     "id": "avy_273",
@@ -4125,7 +4669,9 @@
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.1.3 (श्रीमद्भागवतम् १.१.३)",
         "translation": "Drink again and again (muhuḥ — r-ending avyaya) this nectar of the Śrīmad Bhāgavatam!"
       }
-    ]
+    ],
+    "alpha_rank": 273,
+    "alpha_aksara": "म"
   },
   {
     "id": "avy_274",
@@ -4139,7 +4685,9 @@
     "artha_sa_iast": "mithyā",
     "artha_en": "uselessly; falsely",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 274,
+    "alpha_aksara": "म"
   },
   {
     "id": "avy_275",
@@ -4153,7 +4701,9 @@
     "artha_sa_iast": "yasmād dhetoḥ, yathā-vidhe ca",
     "artha_en": "since, because; that, in order that",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 275,
+    "alpha_aksara": "य"
   },
   {
     "id": "avy_276",
@@ -4173,7 +4723,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.78 (श्रीमद्भगवद्गीता १८.७८)",
         "translation": "Wherever (yatra) is Kṛṣṇa, Lord of Yoga, and wherever (yatra) is Arjuna the archer—there surely abide fortune, victory, and righteousness."
       }
-    ]
+    ],
+    "alpha_rank": 276,
+    "alpha_aksara": "य"
   },
   {
     "id": "avy_277",
@@ -4193,7 +4745,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.11 (श्रीमद्भगवद्गीता ४.११)",
         "translation": "In whatever way (yathā) people surrender unto Me, in that very way I reciprocate with them."
       }
-    ]
+    ],
+    "alpha_rank": 277,
+    "alpha_aksara": "य"
   },
   {
     "id": "avy_278",
@@ -4207,7 +4761,9 @@
     "artha_sa_iast": "yathā-yogyam, yathārthe ca",
     "artha_en": "properly; in accordance with the truth, exactly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 278,
+    "alpha_aksara": "य"
   },
   {
     "id": "avy_279",
@@ -4221,7 +4777,9 @@
     "artha_sa_iast": "yathā-yogyam, yathārthe ca",
     "artha_en": "properly; in accordance with the truth, exactly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 279,
+    "alpha_aksara": "य"
   },
   {
     "id": "avy_280",
@@ -4235,7 +4793,9 @@
     "artha_sa_iast": "yathā-yogyam, yathārthe ca",
     "artha_en": "properly; in accordance with the truth, exactly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 280,
+    "alpha_aksara": "य"
   },
   {
     "id": "avy_281",
@@ -4249,7 +4809,9 @@
     "artha_sa_iast": "yathā-yogyam, yathārthe ca",
     "artha_en": "properly; in accordance with the truth, exactly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 281,
+    "alpha_aksara": "य"
   },
   {
     "id": "avy_282",
@@ -4263,7 +4825,9 @@
     "artha_sa_iast": "yathā-yogyam, yathārthe ca",
     "artha_en": "properly; in accordance with the truth, exactly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 282,
+    "alpha_aksara": "य"
   },
   {
     "id": "avy_283",
@@ -4277,7 +4841,9 @@
     "artha_sa_iast": "yasmād dhetoḥ, yathā-vidhe ca",
     "artha_en": "since, because; that, so that e.g kiṁ yan na vetsi tvam (“how is it that you do not know?”) kiṁ śakyaṁ kartuṁ yan na krudhyate nṛpaḥ (“what can be done in order that the king will not be angry”)",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 283,
+    "alpha_aksara": "य"
   },
   {
     "id": "avy_284",
@@ -4297,7 +4863,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.7 (श्रीमद्भगवद्गीता ४.७)",
         "translation": "Whenever (yadā yadā) there is a decline in dharma, O Bhārata, I manifest Myself."
       }
-    ]
+    ],
+    "alpha_rank": 284,
+    "alpha_aksara": "य"
   },
   {
     "id": "avy_285",
@@ -4317,7 +4885,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 3.23 (श्रीमद्भगवद्गीता ३.२३)",
         "translation": "For if (yadi) I were ever to cease acting tirelessly, humanity would follow My path everywhere."
       }
-    ]
+    ],
+    "alpha_rank": 285,
+    "alpha_aksara": "य"
   },
   {
     "id": "avy_286",
@@ -4331,7 +4901,9 @@
     "artha_sa_iast": "sākalye, parimāṇe, paryante ca",
     "artha_en": "(i) totality e.g yāvat dattam, tāvat bhuktam (“all that was given was eaten”) (ii) measurement e.g as much, as many, as far as, as long as (while) (iii) limit e.g up to, until e.g sarpa-vivaraṁ yāvat (“up to the serpent’s hole”), sūryodayaṁ yāvat (“until sunrise”)",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 286,
+    "alpha_aksara": "य"
   },
   {
     "id": "avy_287",
@@ -4345,7 +4917,9 @@
     "artha_sa_iast": "eka-kālikam",
     "artha_en": "simultaneously",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 287,
+    "alpha_aksara": "य"
   },
   {
     "id": "avy_288",
@@ -4359,7 +4933,9 @@
     "artha_sa_iast": "nirjane",
     "artha_en": "in seclusion, secretly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 288,
+    "alpha_aksara": "र"
   },
   {
     "id": "avy_289",
@@ -4373,7 +4949,9 @@
     "artha_sa_iast": "sambodhane",
     "artha_en": "vocative",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 289,
+    "alpha_aksara": "र"
   },
   {
     "id": "avy_290",
@@ -4387,7 +4965,9 @@
     "artha_sa_iast": "utkṛṣṭe",
     "artha_en": "better e.g varaṁ gacchāmi (“it is better that I go”)",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 290,
+    "alpha_aksara": "व"
   },
   {
     "id": "avy_291",
@@ -4401,7 +4981,9 @@
     "artha_sa_iast": "āhuti-mantre",
     "artha_en": "a mantra for offering oblations",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 291,
+    "alpha_aksara": "व"
   },
   {
     "id": "avy_292",
@@ -4415,7 +4997,9 @@
     "artha_sa_iast": "āhuti-mantre",
     "artha_en": "a mantra for offering oblations",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 298,
+    "alpha_aksara": "व"
   },
   {
     "id": "avy_293",
@@ -4429,7 +5013,9 @@
     "artha_sa_iast": "vikalpe, vitarke, samuccaye, upamāyām, vākya-pūraṇe ca",
     "artha_en": "or; perhaps e.g kiṁ vā śakuntalety asya mātur ākhyā (“is his mother’s name perhaps Śakuntalā?”); and; as, like e.g hṛṣṭo garjati cātidarpita-balo duryodhano vā śikhī (“Duryodhana, thrilled and proud as a peacock of his strength, roars”); sometimes merely used as an expletive",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 292,
+    "alpha_aksara": "व"
   },
   {
     "id": "avy_294",
@@ -4443,7 +5029,9 @@
     "artha_sa_iast": "yathā-vidhi",
     "artha_en": "according to the rules",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 293,
+    "alpha_aksara": "व"
   },
   {
     "id": "avy_295",
@@ -4457,7 +5045,9 @@
     "artha_sa_iast": "vyatirekeṇa",
     "artha_en": "except",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 294,
+    "alpha_aksara": "व"
   },
   {
     "id": "avy_296",
@@ -4471,7 +5061,9 @@
     "artha_sa_iast": "sarvatra, sarva-vyāpini",
     "artha_en": "everywhere; all-pervading",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 295,
+    "alpha_aksara": "व"
   },
   {
     "id": "avy_297",
@@ -4485,7 +5077,9 @@
     "artha_sa_iast": "sarvatra, sarva-vyāpini",
     "artha_en": "everywhere; all-pervading",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 296,
+    "alpha_aksara": "व"
   },
   {
     "id": "avy_298",
@@ -4499,7 +5093,9 @@
     "artha_sa_iast": "akāraṇam",
     "artha_en": "uselessly; falsely",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 297,
+    "alpha_aksara": "व"
   },
   {
     "id": "avy_299",
@@ -4519,7 +5115,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.25 (श्रीमद्भगवद्गीता ६.२५)",
         "translation": "Little by little, gradually (śanaiḥ śanaiḥ), one should attain quietude through a steadfast intellect."
       }
-    ]
+    ],
+    "alpha_rank": 299,
+    "alpha_aksara": "श"
   },
   {
     "id": "avy_300",
@@ -4533,7 +5131,9 @@
     "artha_sa_iast": "nirantaram, vāraṁ vāram",
     "artha_en": "always; again and again",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 300,
+    "alpha_aksara": "श"
   },
   {
     "id": "avy_301",
@@ -4547,7 +5147,9 @@
     "artha_sa_iast": "nivṛttam, vāritam",
     "artha_en": "ceased; forbidden, translatable as “heaven forbid” or “may there be no”",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 301,
+    "alpha_aksara": "श"
   },
   {
     "id": "avy_302",
@@ -4561,7 +5163,9 @@
     "artha_sa_iast": "śraddhāyām",
     "artha_en": "faith",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 302,
+    "alpha_aksara": "श"
   },
   {
     "id": "avy_303",
@@ -4575,7 +5179,9 @@
     "artha_sa_iast": "āgāmi-dine",
     "artha_en": "tomorrow",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 303,
+    "alpha_aksara": "श"
   },
   {
     "id": "avy_304",
@@ -4589,7 +5195,9 @@
     "artha_sa_iast": "vatsare",
     "artha_en": "year, in the year",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 304,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_305",
@@ -4603,7 +5211,9 @@
     "artha_sa_iast": "eka-vāram",
     "artha_en": "once",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 305,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_306",
@@ -4617,7 +5227,9 @@
     "artha_sa_iast": "sahitam",
     "artha_en": "together with",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 306,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_307",
@@ -4637,7 +5249,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.6 (श्रीमद्भगवद्गीता ८.६)",
         "translation": "Whatever state of being one remembers at the end of life, being ever (sadā) absorbed in that thought, that alone one attains."
       }
-    ]
+    ],
+    "alpha_rank": 307,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_308",
@@ -4651,7 +5265,9 @@
     "artha_sa_iast": "tat-kṣaṇe",
     "artha_en": "immediately",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 308,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_309",
@@ -4665,7 +5281,9 @@
     "artha_sa_iast": "śīghram, sahārthe ca",
     "artha_en": "quickly; immediately",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 309,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_310",
@@ -4679,7 +5297,9 @@
     "artha_sa_iast": "sarvataḥ",
     "artha_en": "all around, everywhere",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 310,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_311",
@@ -4693,7 +5313,9 @@
     "artha_sa_iast": "catur-dikṣu, sarvataḥ",
     "artha_en": "in all four directions; everywhere",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 311,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_312",
@@ -4707,7 +5329,9 @@
     "artha_sa_iast": "saha, ekadhā",
     "artha_en": "together with; in the same way",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 312,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_313",
@@ -4721,7 +5345,9 @@
     "artha_sa_iast": "samīpe",
     "artha_en": "near",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 313,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_314",
@@ -4735,7 +5361,9 @@
     "artha_sa_iast": "harṣe, bhāgye ca",
     "artha_en": "happily; entirely according to one’s wish",
     "panini_note": "Variant of Pāṇinian/Amara-kośa समुपजोषम् (samupajoṣam).",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 314,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_315",
@@ -4749,7 +5377,9 @@
     "artha_sa_iast": "adhunā",
     "artha_en": "now",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 315,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_316",
@@ -4763,7 +5393,9 @@
     "artha_sa_iast": "satyam, sarvato-bhāvena, sākalyena",
     "artha_en": "truly, properly; thoroughly; completely",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 316,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_317",
@@ -4777,7 +5409,9 @@
     "artha_sa_iast": "sarva-prakāreṇa, sarvasyāṁ diśi",
     "artha_en": "in all ways; everywhere, in all directions",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 317,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_318",
@@ -4797,7 +5431,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.30 (श्रीमद्भगवद्गीता ६.३०)",
         "translation": "For one who sees Me everywhere (sarvatra) and sees everything in Me, I am never lost."
       }
-    ]
+    ],
+    "alpha_rank": 318,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_319",
@@ -4811,7 +5447,9 @@
     "artha_sa_iast": "sarva-prakāreṇa",
     "artha_en": "in all ways",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 319,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_320",
@@ -4825,7 +5463,9 @@
     "artha_sa_iast": "sarvasmin samaye",
     "artha_en": "always",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 320,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_321",
@@ -4845,7 +5485,9 @@
         "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.1.1 (तैत्तिरीयोपनिषत् २.१.१)",
         "translation": "May the Lord protect us both together (saha); may He nourish us together; may we exert spiritual energy together."
       }
-    ]
+    ],
+    "alpha_rank": 321,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_322",
@@ -4859,7 +5501,9 @@
     "artha_sa_iast": "haṭhāt, atarkitam",
     "artha_en": "forcibly; unexpectedly, suddenly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 322,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_323",
@@ -4873,7 +5517,9 @@
     "artha_sa_iast": "saha",
     "artha_en": "together with",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 323,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_324",
@@ -4887,7 +5533,9 @@
     "artha_sa_iast": "pratyakṣam",
     "artha_en": "directly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 324,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_325",
@@ -4901,7 +5549,9 @@
     "artha_sa_iast": "vakre, nate ca",
     "artha_en": "indirectly, across; crookedly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 325,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_326",
@@ -4915,7 +5565,9 @@
     "artha_sa_iast": "kiyad-aṁśe",
     "artha_en": "incompletely, half",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 326,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_327",
@@ -4929,7 +5581,9 @@
     "artha_sa_iast": "samprati, ucitam",
     "artha_en": "now; properly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 327,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_328",
@@ -4943,7 +5597,9 @@
     "artha_sa_iast": "sandhyā-kāle",
     "artha_en": "at dusk, in the evening",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 328,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_329",
@@ -4957,7 +5613,9 @@
     "artha_sa_iast": "saha",
     "artha_en": "together with",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 329,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_330",
@@ -4971,7 +5629,9 @@
     "artha_sa_iast": "bahu-kālam",
     "artha_en": "for a long time",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 330,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_331",
@@ -4985,7 +5645,9 @@
     "artha_sa_iast": "agatyā, avaśyam, atyantam",
     "artha_en": "necessarily, certainly; exceedingly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 331,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_332",
@@ -4999,7 +5661,9 @@
     "artha_sa_iast": "uttamam",
     "artha_en": "excellently, well",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 332,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_333",
@@ -5013,7 +5677,9 @@
     "artha_sa_iast": "ucitam",
     "artha_en": "properly",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 333,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_334",
@@ -5027,7 +5693,9 @@
     "artha_sa_iast": "atīte",
     "artha_en": "a particle used to indicate the past tense (used with Laṭ to express past tense; Pāṇini 3.2.118)",
     "panini_note": "Pāṇini 3.2.118 (लट् स्मे): used after a present-tense (Laṭ) verb to express past action (e.g., वसति स्म — 'used to dwell').",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 334,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_335",
@@ -5041,7 +5709,9 @@
     "artha_sa_iast": "mantra-viśeṣe",
     "artha_en": "a mantra for offering oblations to the forefathers",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 335,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_336",
@@ -5061,7 +5731,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.15 (श्रीमद्भगवद्गीता १०.१५)",
         "translation": "You alone know Yourself by Yourself (svayam), O Supreme Person!"
       }
-    ]
+    ],
+    "alpha_rank": 336,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_337",
@@ -5075,7 +5747,9 @@
     "artha_sa_iast": "svarge",
     "artha_en": "svarga-loka (“the heavenly planets”)",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 337,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_338",
@@ -5095,7 +5769,9 @@
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.21 (श्रीमद्भगवद्गीता ११.२१)",
         "translation": "Crying 'May all be auspicious!' (svasti — governs dative by Pāṇini 2.3.16), hosts of great sages praise You."
       }
-    ]
+    ],
+    "alpha_rank": 338,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_339",
@@ -5109,7 +5785,9 @@
     "artha_sa_iast": "mantra-viśeṣe",
     "artha_en": "a mantra for offering oblations",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 339,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_340",
@@ -5123,7 +5801,9 @@
     "artha_sa_iast": "praśne, vitarke, saṁśaye ca",
     "artha_en": "particle of interrogation, conjecture, or doubt",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 340,
+    "alpha_aksara": "स"
   },
   {
     "id": "avy_341",
@@ -5137,7 +5817,9 @@
     "artha_sa_iast": "sambodhane, pāda-pūraṇe ca",
     "artha_en": "vocative; used for filling out a line of verse",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 341,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_342",
@@ -5151,7 +5833,9 @@
     "artha_sa_iast": "sambodhane",
     "artha_en": "vocative",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 342,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_343",
@@ -5165,7 +5849,9 @@
     "artha_sa_iast": "nīcaṁ prati sambodhane",
     "artha_en": "vocative for an inferior person",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 343,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_344",
@@ -5179,7 +5865,9 @@
     "artha_sa_iast": "ceṭīṁ prati sambodhane",
     "artha_en": "vocative for a woman of a lower caste",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 344,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_345",
@@ -5193,7 +5881,9 @@
     "artha_sa_iast": "khede, harṣe ca",
     "artha_en": "interjection of grief or joy",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 345,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_346",
@@ -5207,7 +5897,9 @@
     "artha_sa_iast": "sakhīṁ prati sambodhane",
     "artha_en": "vocative for a female friend",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 346,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_347",
@@ -5221,7 +5913,9 @@
     "artha_sa_iast": "viṣāde, śoke, pīḍāyāṁ ca",
     "artha_en": "interjection of despair, grief, or pain",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 347,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_348",
@@ -5235,7 +5929,9 @@
     "artha_sa_iast": "bhinne, madhye ca",
     "artha_en": "without, except; amongst",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 348,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_349",
@@ -5249,7 +5945,9 @@
     "artha_sa_iast": "hāsye, hāsya-śabde, āhlāde ca",
     "artha_en": "laughter; the sound of laughter; exclamation of joy",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 349,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_350",
@@ -5263,7 +5961,9 @@
     "artha_sa_iast": "hāsye, hāsya-śabde, āhlāde ca",
     "artha_en": "laughter; the sound of laughter; exclamation of joy",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 350,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_351",
@@ -5277,7 +5977,9 @@
     "artha_sa_iast": "hāsye, hāsya-śabde, āhlāde ca",
     "artha_en": "laughter; the sound of laughter; exclamation of joy",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 351,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_352",
@@ -5291,7 +5993,9 @@
     "artha_sa_iast": "svī-kāre",
     "artha_en": "particle of acceptance",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 352,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_353",
@@ -5305,7 +6009,9 @@
     "artha_sa_iast": "svī-kāre",
     "artha_en": "particle of acceptance",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 353,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_354",
@@ -5319,7 +6025,9 @@
     "artha_sa_iast": "sambodhane",
     "artha_en": "vocative",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 354,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_355",
@@ -5333,7 +6041,9 @@
     "artha_sa_iast": "sambodhane",
     "artha_en": "vocative",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 355,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_356",
@@ -5347,7 +6057,9 @@
     "artha_sa_iast": "sambodhane",
     "artha_en": "vocative",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 356,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_357",
@@ -5361,7 +6073,9 @@
     "artha_sa_iast": "sambodhane",
     "artha_en": "vocative",
     "panini_note": "",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 357,
+    "alpha_aksara": "ह"
   },
   {
     "id": "avy_358",
@@ -5375,6 +6089,8 @@
     "artha_sa_iast": "pūrva-dine",
     "artha_en": "yesterday",
     "panini_note": "Pāṇini 5.3.22: ह्यः means पूर्वदिने ('yesterday'); source PDF mistakenly prints 'para-dine' in the Sanskrit column.",
-    "examples": []
+    "examples": [],
+    "alpha_rank": 358,
+    "alpha_aksara": "ह"
   }
 ]

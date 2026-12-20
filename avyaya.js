@@ -79,6 +79,20 @@
       return true;
     });
 
+    const ordEl = $("avy-order-filter");
+    const ord = ordEl ? ordEl.value : (localStorage.getItem("sastrasvam_avyaya_order_v1") || "alpha_sa");
+    if (ord === "alpha_sa") {
+      filtered.sort((a, b) => (a.alpha_rank || a.num || 0) - (b.alpha_rank || b.num || 0));
+    } else if (ord === "alpha_rev") {
+      filtered.sort((a, b) => (b.alpha_rank || b.num || 0) - (a.alpha_rank || a.num || 0));
+    } else if (ord === "category") {
+      filtered.sort((a, b) => (a.category || "").localeCompare(b.category || "") || ((a.alpha_rank || a.num || 0) - (b.alpha_rank || b.num || 0)));
+    } else if (ord === "quoted_alpha") {
+      filtered.sort((a, b) => ((b.examples?.length ? 1 : 0) - (a.examples?.length ? 1 : 0)) || ((a.alpha_rank || a.num || 0) - (b.alpha_rank || b.num || 0)));
+    } else if (ord === "alpha_az") {
+      filtered.sort((a, b) => normSearch(a.iast).localeCompare(normSearch(b.iast), "en"));
+    }
+
     currentIdx = 0;
     isFlipped = false;
     if (currentMode === "flashcards") renderFlashcard();
@@ -307,6 +321,14 @@
       btn.addEventListener("click", () => switchMode(btn.dataset.avyMode));
     });
 
+    const ordSel = $("avy-order-filter");
+    if (ordSel) {
+      ordSel.value = localStorage.getItem("sastrasvam_avyaya_order_v1") || "alpha_sa";
+      ordSel.addEventListener("change", () => {
+        localStorage.setItem("sastrasvam_avyaya_order_v1", ordSel.value);
+        applyFilters();
+      });
+    }
     $("avy-cat-filter").addEventListener("change", applyFilters);
     $("avy-group-filter").addEventListener("change", applyFilters);
     $("avy-toggle-tags").addEventListener("change", renderFlashcard);

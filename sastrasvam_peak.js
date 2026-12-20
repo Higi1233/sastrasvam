@@ -846,6 +846,7 @@
     document.querySelectorAll(".nav-tab").forEach((tab) => {
       tab.addEventListener("click", () => {
         setTimeout(() => {
+          injectDhatuOrderControls();
           renderGrammarPlaceholderIfActive();
           syncHeaderMasteryPill();
         }, 45);
@@ -857,6 +858,88 @@
         syncHeaderMasteryPill();
       }, 45);
     });
+  }
+
+
+  /* -------------------- 7. Study Order & Starting Akṣara Bar (/dhatu) -------------------- */
+  function injectDhatuOrderControls() {
+    const utilBar = document.getElementById("vs-utility-bar");
+    if (!utilBar) return;
+
+    let bar = document.getElementById("pk-order-bar");
+    const slug = window.location.pathname.replace(/^\/|\/$/g, "") || "dhatu";
+    const isDhatu = slug === "dhatu";
+
+    if (!isDhatu) {
+      if (bar) bar.classList.add("hidden");
+      return;
+    }
+
+    if (!bar) {
+      bar = document.createElement("div");
+      bar.id = "pk-order-bar";
+      bar.className = "pk-order-bar";
+      utilBar.insertAdjacentElement("afterend", bar);
+    }
+    bar.classList.remove("hidden");
+
+    const curOrder = window.SastrasvamCache.getDhatuOrder();
+    const curAk = window.SastrasvamCache.getDhatuAksara();
+
+    // Build Sanskrit Varṇamālā akṣara counts in canonical order
+    const akOrder = [
+      "अ","आ","इ","ई","उ","ऊ","ऋ","ॠ","ऌ","ए","ऐ","ओ","औ",
+      "क","ख","ग","घ","ङ","च","छ","ज","झ","ञ","ट","ठ","ड","ढ","ण",
+      "त","थ","द","ध","न","प","फ","ब","भ","म","य","र","ल","व","श","ष","स","ह"
+    ];
+    const counts = {};
+    for (const d of allDhatus) {
+      if (d.alpha_aksara) counts[d.alpha_aksara] = (counts[d.alpha_aksara] || 0) + 1;
+    }
+    const akOpts = ['<option value="all">All Akṣaras (अ–ह)</option>']
+      .concat(
+        akOrder
+          .filter((a) => counts[a])
+          .map((a) => `<option value="${a}" ${curAk === a ? "selected" : ""}>${a} (${counts[a]})</option>`)
+      )
+      .join("");
+
+    bar.innerHTML = `
+      <div class="pk-order-left">
+        <span class="pk-order-lbl">Study Order:</span>
+        <select id="pk-dh-order-sel" class="avy-select" aria-label="Dhātu study order">
+          <option value="alpha_sa" ${curOrder === "alpha_sa" ? "selected" : ""}>Sanskrit Alphabetical (अ → ह · Dhātu-Saṅgraha)</option>
+          <option value="gana" ${curOrder === "gana" ? "selected" : ""}>Pāṇinian Gaṇa Order (1 → 10)</option>
+          <option value="quoted_alpha" ${curOrder === "quoted_alpha" ? "selected" : ""}>Scriptural Quotes First (अ → ह)</option>
+          <option value="alpha_az" ${curOrder === "alpha_az" ? "selected" : ""}>IAST Alphabetical (A → Z)</option>
+          <option value="alpha_rev" ${curOrder === "alpha_rev" ? "selected" : ""}>Reverse Sanskrit (ह → अ)</option>
+        </select>
+        <select id="pk-dh-ak-sel" class="avy-select" aria-label="Filter Dhātus by starting Sanskrit letter">
+          ${akOpts}
+        </select>
+        ${curAk !== "all" ? `<button type="button" class="vs-btn" id="pk-dh-ak-clear">✕ Clear ${esc(curAk)}</button>` : ""}
+      </div>
+      <div class="pk-order-hint">
+        ${curOrder === "alpha_sa" ? "Sorted अ → ह by core root (ignoring leading [ṭu]/[ḍu]/[ñi]/[o])" : curOrder === "gana" ? "Canonical Bhvādi → Curādi sequence (#1–#1138)" : curOrder === "quoted_alpha" ? "300+ Scriptural roots first in अ → ह order" : curOrder === "alpha_az" ? "Sorted A → Z by core IAST" : "Reverse Varṇamālā order (ह → अ)"}
+      </div>`;
+
+    document.getElementById("pk-dh-order-sel").onchange = (e) => {
+      window.SastrasvamCache.setDhatuOrder(e.target.value);
+      showToast("Switching study order...", "ok");
+      setTimeout(() => window.location.reload(), 90);
+    };
+    document.getElementById("pk-dh-ak-sel").onchange = (e) => {
+      window.SastrasvamCache.setDhatuAksara(e.target.value);
+      showToast(e.target.value === "all" ? "Showing all Akṣaras (अ–ह)" : `Filtering Dhātus starting with ${e.target.value}`, "ok");
+      setTimeout(() => window.location.reload(), 90);
+    };
+    const clrBtn = document.getElementById("pk-dh-ak-clear");
+    if (clrBtn) {
+      clrBtn.onclick = () => {
+        window.SastrasvamCache.setDhatuAksara("all");
+        window.location.reload();
+      };
+    }
   }
 
   async function init() {
@@ -871,6 +954,7 @@
 
     buildSearchIndex();
     wireEnhancements();
+    injectDhatuOrderControls();
     renderGrammarPlaceholderIfActive();
     syncHeaderMasteryPill();
 

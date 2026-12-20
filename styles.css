@@ -1828,3 +1828,36 @@ html[data-theme="light"] .pk-hm-cell { background: #e8e2d5; border-color: #dcd3c
   .vs-table { font-size: 0.76rem; }
   .vs-table th, .vs-table td { padding: 0.38rem 0.35rem; }
 }
+
+/* ==================== Alphabetical & Custom Study Order Bar ==================== */
+.pk-order-bar {
+  max-width: 920px;
+  margin: 0.45rem auto 0.25rem;
+  padding: 0.55rem 0.9rem;
+  background: var(--surface, #16181d);
+  border: 1px solid var(--border, #2c2f38);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+.pk-order-bar.hidden { display: none !important; }
+.pk-order-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.pk-order-lbl {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent, #e0a952);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.pk-order-hint {
+  font-size: 0.76rem;
+  color: var(--muted, #9aa0ad);
+}
