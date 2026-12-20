@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "jg_0435",
+    "jg_num": 435,
+    "dhatu": "फण",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"फणति गच्छति अनायासेन कर्म करोति वा\" (पाणिनीयसूत्रे 'फणां च सप्तानाम्' ६.४.१२५ — लिटि फेणतुः / पफणतुः; भ्वादिः परस्मैपदी सेट् — फणति; फणः = सर्पशिरोविस्तारः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The lead root of Pāṇini 6.4.125 (allowing optional एत्व in Liṭ: फेणतुः / पफणतुः), फणति (phaṇati — moves effortlessly, glides, produces) yields फणः / फणा (the expanded hood of a serpent, e.g. Lord Ananta-Śeṣa) and फणी / फणीन्द्रः (serpent / Sage Patañjali as incarnation of Ādiśeṣa)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "फणः / फणा",
+        "meaning": "expanded hood of a cobra (e.g. Śeṣanāga's hoods)"
+      },
+      {
+        "word": "फणी / फणीन्द्रः",
+        "meaning": "serpent / Lord of serpents Ādiśeṣa (also Sage Patañjali)"
+      },
+      {
+        "word": "फणधरः / फणिभूषणः",
+        "meaning": "cobra / Lord Śiva adorned with serpents"
+      }
+    ]
+  },
+  {
+    "id": "jg_0133",
+    "jg_num": 133,
+    "dhatu": "फल",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\" (श्रीमद्भगवद्गीता २.४७) तथा च श्रीमद्भागवते १.१.३ — \"निगमकल्पतरोर्गलितं फलम्\" (माधवीयधातुवृत्तौ — \"फल निष्पत्तौ भ्वादिः परस्मैपदी सेट् — फलति; लिटि 'तॄफलभजत्रपश्च' ६.४.१२२ इति एत्वे फेलतुः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Śrīmad Bhāgavatam · Pāṇini Aṣṭādhyāyī",
+        "translation": "Meaning to bear fruit, succeed, ripen, or yield karmic results (फलति — phalati; takes एत्व in Liṭ by Pāṇini 6.4.122 → फेलतुः). Anchors the single most famous verse of the Bhagavad Gītā (2.47: 'Your right is to action alone, never to its fruits [mā phaleṣu kadācana]') and Śrīmad Bhāgavatam 1.1.3."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "फलम्",
+        "meaning": "fruit / result / karmic consequence / reward (Gītā 2.47)"
+      },
+      {
+        "word": "सफलः / निष्फलः",
+        "meaning": "fruitful / successful vs fruitless / barren"
+      },
+      {
+        "word": "फलश्रुतिः",
+        "meaning": "concluding verses declaring the spiritual fruit of reciting a scripture"
+      },
+      {
+        "word": "फलितः / परिफलितः",
+        "meaning": "fruited / accomplished / realized"
+      },
+      {
+        "word": "निष्कामफलत्यागः",
+        "meaning": "renunciation of selfish fruits of action (Gītā 18.11)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0126",
+    "jg_num": 126,
+    "dhatu": "ञिफला",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"फलति विशीर्यति / प्रफुल्लति\" (पाणिनीयसूत्रे 'ञीतः क्तः' ३.२.१८७ + 'फुल्लः' ८.२.५५ निपातनात् — वर्तमाने फुल्लः; भ्वादिः परस्मैपदी सेट् — फलति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Distinct from `फल निष्पत्तौ` ('bears fruit'), ञिफला means to burst open, split, or blossom wide (`फलति` — phalati). By Pāṇini 8.2.55 & 3.2.187 (ñit), its irregular kta-participle is फुल्लः ('blossomed / wide open right now'), giving प्रफुल्लः (radiant/joyful) and फालः (ploughshare that splits the earth)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "फुल्लः / प्रफुल्लः",
+        "meaning": "blossomed / wide open / joyful (Pāṇini 8.2.55)"
+      },
+      {
+        "word": "फालः",
+        "meaning": "ploughshare ('that which cleaves the soil')"
+      },
+      {
+        "word": "फलकम्",
+        "meaning": "flat board / slab / shield / plank"
+      }
+    ]
+  },
+  {
+    "id": "jg_0135",
+    "jg_num": 135,
+    "dhatu": "फुल्ल",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"उत्फुल्लकमलनेत्रः\" (श्रीमद्भागवते / काव्येषु) (माधवीयधातुवृत्तौ — \"फुल्ल विकसने भ्वादिः परस्मैपदी सेट् — फुल्लति; प्रफुल्लति = विकसति हर्षेण\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to bloom, expand, or beam with joy (फुल्लति — phullati, Gaṇa 1P seṭ), this vivid root describes blooming lotuses and radiant joyful faces across the Śrīmad Bhāgavatam and classical Sanskrit poetry."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्रफुल्लितः",
+        "meaning": "bloomed / radiant with delight / cheerful"
+      },
+      {
+        "word": "उत्फुल्लः",
+        "meaning": "wide open (as eyes in wonder or full-blown lotuses)"
+      },
+      {
+        "word": "फुल्लनम्",
+        "meaning": "blossoming / opening wide"
+      }
+    ]
+  },
+  {
+    "id": "jg_0393",
+    "jg_num": 393,
+    "dhatu": "बध",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"बीभत्सुः\" (महाभारते — अर्जुनस्य नाम: 'न कदाचित् बीभत्सं कर्म करोति') (पाणिनीयसूत्रे 'मान्बधदान्शान्भ्यो दीर्घश्चाभ्यासस्य' ३.१.६ — निन्दायां नित्यं सन् दीर्घश्चाभ्यासस्य — बीभत्सते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mahābhārata · Nāṭyaśāstra",
+        "translation": "By Pāṇini 3.1.6, बध obligatorily takes the desiderative suffix san with a lengthened reduplicate in the sense of loathing/abhorring to form बीभत्सते (bībhatsate). Yields बीभत्सः (the Rasa of disgust/aversion in Bharata's Nāṭyaśāstra) and बीभत्सुः (Arjuna's celebrated name in the Mahābhārata: 'he who never commits any loathsome deed in battle')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "बीभत्सः",
+        "meaning": "disgust / loathing (one of the 9 Rasas in Nāṭyaśāstra)"
+      },
+      {
+        "word": "बीभत्सुः",
+        "meaning": "noble epithet of Arjuna ('never doing anything repugnant in war')"
+      },
+      {
+        "word": "बीभत्सा",
+        "meaning": "revulsion / abhorrence"
+      }
+    ]
+  },
+  {
+    "id": "jg_0880",
+    "jg_num": 880,
+    "dhatu": "बन्ध",
+    "gana": 9,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"तमस्त्वज्ञानजं विद्धि मोहनं सर्वदेहिनाम्। प्रमादालस्यनिद्राभिस्तन्निबध्नाति भारत॥\" (श्रीमद्भगवद्गीता १४.८) तथा च अमृतबिन्दूपनिषदि २ — \"मन एव मनुष्याणां कारणं बन्धमोक्षयोः।\" (माधवीयधातुवृत्तौ — \"बन्ध बन्धने क्र्यादिः अनिट् — बध्नाति; क्तप्रत्यये बद्धः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Amṛtabindu Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 9P root dropping its nasal before śnā to form बध्नाति (badhnāti — binds, ties, composes; kta बद्धः; future भन्त्स्यति). Central to Vedānta's core theme of bondage vs liberation: Gītā 14.5–8 (how the three guṇas bind [nibadhnanti] the embodied soul) and Amṛtabindu Upaniṣad 2 ('Mind alone is the cause of bondage [bandha] and liberation')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "बन्धः / बन्धनम्",
+        "meaning": "bondage / tie / yogic lock (e.g. Mūla-bandha, Jālandhara-bandha)"
+      },
+      {
+        "word": "बन्धुः / बान्धवः",
+        "meaning": "kinsman / dear friend ('bound by affection' — Gītā 6.5: आत्मैव ह्यात्मनो बन्धुः)"
+      },
+      {
+        "word": "बद्धः / प्रतिबद्धः",
+        "meaning": "bound / tied / committed (Gītā 16.12: आशापाशशतैर्बद्धाः)"
+      },
+      {
+        "word": "प्रबन्धः / निबन्धः",
+        "meaning": "literary composition / treatise / essay (e.g. Divya-prabandham)"
+      },
+      {
+        "word": "सम्बन्धः",
+        "meaning": "relationship / logical connection (in Vedānta Anubandha-catuṣṭaya)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0448",
+    "jg_num": 448,
+    "dhatu": "बल",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"बलं बलवतां चाहं कामरागविवर्जितम्।\" (श्रीमद्भगवद्गीता ७.११) (माधवीयधातुवृत्तौ — \"बल प्राणने धान्यावरोधने च भ्वादिः सेट् — बलति; चुरादौ बालयति; बलम् = शक्तिः सैन्यं च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to live, breathe vigorously, or store/display strength (बलति 1P / बालयति 10P), this root yields बलम् (strength, power, military force — Bhagavad Gītā 7.11: 'I am the strength [balam] of the strong, devoid of passion and attachment') and बलरामः / बलभद्रः (Lord Balarāma)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "बलम्",
+        "meaning": "strength / power / army (Gītā 7.11, 10.36)"
+      },
+      {
+        "word": "बलवान् / बली",
+        "meaning": "mighty / powerful / strong (Gītā 6.34)"
+      },
+      {
+        "word": "बलरामः / बलदेवः",
+        "meaning": "Lord Balarāma — embodiment of spiritual strength"
+      },
+      {
+        "word": "प्रबलः / दुर्बलः",
+        "meaning": "very strong / dominant vs weak / feeble"
+      },
+      {
+        "word": "बलात्",
+        "meaning": "by force / forcibly (Avyaya)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0371",
+    "jg_num": 371,
+    "dhatu": "बहि",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"बंहते वर्धते\" (माधवीयधातुवृत्तौ — \"बहि वृद्धौ भ्वादिः आत्मनेपदी सेट्; इदित्त्वान्नुमागमः — बंहते; 'बहोर्लोपो भू च बहोः' ६.४.१५८ — बंहीयान्, बंहिष्ठः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), bah[i] forms बंहते (baṁhate — grows abundant, increases, expands); linked with बहुः ('much/many'), whose irregular comparatives are भूयान् / भूयिष्ठः (and बंहीयान् / बंहिष्ठः for बहुल)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "बहुः / बहुलः",
+        "meaning": "abundant / many / manifold / plentiful"
+      },
+      {
+        "word": "बाहुल्यम्",
+        "meaning": "abundance / predominance"
+      },
+      {
+        "word": "बंहिष्ठः",
+        "meaning": "most abundant / thickest (superlative of बहुल)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0253",
+    "jg_num": 253,
+    "dhatu": "बाधृ",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"अबाधितं सत्यम्\" (वेदान्तशास्त्रे — \"त्रिकालाबाधितं सत्यम्\") (माधवीयधातुवृत्तौ — \"बाधृ लोडने भ्वादिः आत्मनेपदी सेट् — बाधते; लोडनं प्रतिघातः पीडा च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vedānta Tradition · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to obstruct, afflict, oppose, or sublate/contradict (बाधते — bādhate, Gaṇa 1A seṭ), this root is a cornerstone of Advaita Vedānta and Nyāya logic: सत्यम् is defined as `त्रिकालाबाधितम्` ('that which is never sublated/contradicted [abādhitam] across past, present, and future')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "बाधा / प्रतिबाधः",
+        "meaning": "obstacle / obstruction / pain / logical sublation"
+      },
+      {
+        "word": "बाधकः",
+        "meaning": "impediment / obstructing factor"
+      },
+      {
+        "word": "अबाधितः",
+        "meaning": "unobstructed / uncontradicted / eternally valid (Vedānta)"
+      },
+      {
+        "word": "बाधितः",
+        "meaning": "obstructed / afflicted / refuted (a hetvābhāsa in Nyāya)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0023",
+    "jg_num": 23,
+    "dhatu": "बुक्क",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"बुक्कति श्वा\" (माधवीयधातुवृत्तौ — \"बुक्क भषणे भ्वादिः परस्मैपदी — बुक्कति; चुरादौ बुक्कयति; भषणं श्वशब्दः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "An onomatopoeic root in Gaṇa 1P (`बुक्कति`) and Gaṇa 10P (`बुक्कयति`) meaning to bark (as a dog) or speak harshly; preserved in the Dhātupāṭha alongside भष (`भषति`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "बुक्कनम्",
+        "meaning": "barking of a dog / loud yelping"
+      },
+      {
+        "word": "बुक्कः / बुक्का",
+        "meaning": "heart / chest / barking"
+      }
+    ]
+  },
+  {
+    "id": "jg_0463",
+    "jg_num": 463,
+    "dhatu": "बुध",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"मच्चित्ता मद्गतप्राणा बोधयन्तः परस्परम्।\" (श्रीमद्भगवद्गीता १०.९) तथा च कठोपनिषदि १.३.१४ — \"उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत।\" (माधवीयधातुवृत्तौ — \"बुध अवगमने भ्वादिः उभयपदी सेट् — बोधति, बोधते; णिचि बोधयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Kaṭha Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "The seṭ Gaṇa 1U root meaning to know, awaken, realize, or enlighten (बोधति / बोधते; causative बोधयति). Illuminates Kaṭha Upaniṣad 1.3.14 ('Arise, awake, and realize Truth [nibodhata]!') and Bhagavad Gītā 10.9 ('Enlightening [bodhayantaḥ] one another about Me')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "बोधः / प्रबोधः",
+        "meaning": "awakening / spiritual realization / clear understanding"
+      },
+      {
+        "word": "सम्बोधनम्",
+        "meaning": "addressing / Vocative case in Vyākaraṇa"
+      },
+      {
+        "word": "सुबोधः / दुर्बोधः",
+        "meaning": "easy to understand vs hard to comprehend"
+      },
+      {
+        "word": "बोधनम् / उद्बोधनम्",
+        "meaning": "awakening / instruction / inspiring address"
+      }
+    ]
+  },
+  {
+    "id": "jg_0693",
+    "jg_num": 693,
+    "dhatu": "बुध",
+    "gana": 4,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते।\" (श्रीमद्भगवद्गीता २.५०) तथा च गीतायाम् ४.१९ — \"तमाहुः पण्डितं बुधाः।\" (माधवीयधातुवृत्तौ — \"बुध अवगमने दिवादिः आत्मनेपदी अनिट् — बुध्यते; क्तप्रत्यये बुद्धः, क्तिन्प्रत्यये बुद्धिः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "The aniṭ Gaṇa 4A counterpart of बुध (`बुध्यते` — budhyate, 'awakens, perceives, understands directly'; kta बुद्धः, ktin बुद्धिः). Gives बुद्धिः (discriminating intellect — the central theme of Buddhi-yoga in Gītā Chapter 2), बुधः (wise sage / planet Mercury), and बुद्धः (the Awakened One)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "बुद्धिः",
+        "meaning": "discriminating intellect / wisdom / Buddhi-yoga (Gītā 2.50, 10.10)"
+      },
+      {
+        "word": "बुधः",
+        "meaning": "wise scholar (Gītā 4.19, 10.8) / planet Mercury (बुधवारः)"
+      },
+      {
+        "word": "बुद्धः / प्रबुद्धः",
+        "meaning": "awakened / enlightened one / Lord Buddha"
+      },
+      {
+        "word": "दुर्बुद्धिः / सुबुद्धिः",
+        "meaning": "perverted intellect vs pure intellect"
+      }
+    ]
+  },
+  {
+    "id": "jg_0204",
+    "jg_num": 204,
+    "dhatu": "बृहि",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"बृहत्त्वात् बृंहणत्वाच्च तद्ब्रह्मेत्यभिधीयते।\" (वेदान्त-निरुक्तिः) (माधवीयधातुवृत्तौ — \"बृहि वृद्धौ भ्वादिः परस्मैपदी सेट्; इदित्त्वान्नुमागमः — बृंहति; शब्दे च — गजो बृंहति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vedānta Tradition · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), bṛh[i] forms बृंहति (bṛṁhati — expands infinitely, nourishes, amplifies, or trumpets like an elephant). It is the supreme root behind ब्रह्मन् (Brahman — the Infinite Absolute, 'vast and ever-expanding'), बृहत् (vast/mighty), बृहस्पतिः, and उपबृंहणम् (amplifying the Vedas through Itihāsa-Purāṇa)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ब्रह्म / ब्रह्मन्",
+        "meaning": "the Infinite Supreme Absolute ('vast and all-expanding')"
+      },
+      {
+        "word": "बृहत्",
+        "meaning": "vast / grand / mighty (e.g. Bṛhadāraṇyaka Upaniṣad, Bṛhat-sāma)"
+      },
+      {
+        "word": "बृहस्पतिः",
+        "meaning": "Preceptor of the Devas / planet Jupiter (Gītā 10.24)"
+      },
+      {
+        "word": "उपबृंहणम्",
+        "meaning": "elaboration / nourishing amplification of Vedic truth via Itihāsa-Purāṇa"
+      },
+      {
+        "word": "बृंहणम् / बृंहितम्",
+        "meaning": "nourishing therapy in Āyurveda / trumpeting roar of an elephant"
+      }
+    ]
+  },
+  {
+    "id": "jg_0570",
+    "jg_num": 570,
+    "dhatu": "ब्रूञ्",
+    "gana": 2,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"आचार्यमुपसङ्गम्य राजा वचनमब्रवीत्।\" (श्रीमद्भगवद्गीता १.२) तथा च गीतायाम् ६.३५ — \"श्रीभगवानुवाच\" (पाणिनीयसूत्रे 'ब्रुवः पञ्चानामादित आहो ब्रुवः' ३.४.८४ — आह/आहतुः/आहुः; 'ब्रुवो वचिः' २.४.५३ आर्धधातुके वचादेशः; 'ब्रुव ईट्' ७.३.९३ — ब्रवीति, ब्रूतः, ब्रुवन्ति / ब्रूते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the most iconic Gaṇa 2U roots (`ब्रवीति` P / `ब्रूते` A via ईट्-augment 7.3.93, 'speaks, declares, tells'). In Laṭ it also has the famous alternative forms `आह / आहतुः / आहुः` (3.4.84 — 'he says / the wise declare'), and in ārdhadhātuka it switches to `वच्` (2.4.53). Opens the narrative of Bhagavad Gītā 1.2 (`वचनमब्रवीत्`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अब्रवीत् / ब्रुवाणः",
+        "meaning": "spoke (Laṅ, Gītā 1.2) / speaking (śānac participle)"
+      },
+      {
+        "word": "आह / आहुः",
+        "meaning": "declares / the wise say (alternative Laṭ of ब्रूञ्, Pāṇini 3.4.84)"
+      },
+      {
+        "word": "ब्रह्मब्रुवः / क्षत्रियब्रुवः",
+        "meaning": "one who merely calls oneself a brāhmaṇa/kṣatriya in name only"
+      }
+    ]
+  },
+  {
+    "id": "jg_0898",
+    "jg_num": 898,
+    "dhatu": "भक्ष",
+    "gana": 10,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"भक्ष्यभोज्यलेह्यचोष्याणि\" (श्रीमद्भागवते आयुर्वेदे च) (माधवीयधातुवृत्तौ — \"भक्ष अदने चुरादिः परस्मैपदी सेट् — भक्षयति; भ्वादावपि भक्षति, भक्षते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to eat, chew, or devour (भक्षयति — bhakṣayati, Gaṇa 10P seṭ), this root defines the first of the four classical food categories (`भक्ष्यम्` — chewable solid foods) and yields भक्षणम् (eating/consuming) and अभक्ष्यम् (forbidden food)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भक्षणम्",
+        "meaning": "eating / devouring / consuming"
+      },
+      {
+        "word": "भक्ष्यम् / अभक्ष्यम्",
+        "meaning": "edible chewable food vs forbidden food"
+      },
+      {
+        "word": "भक्षकः",
+        "meaning": "eater / devourer (contrasted with रक्षकः 'protector')"
+      }
+    ]
+  },
+  {
+    "id": "jg_0492",
+    "jg_num": 492,
+    "dhatu": "भज",
+    "gana": 1,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम्।\" (श्रीमद्भगवद्गीता ४.११) तथा च गीतायाम् ९.३० — \"भजते मामनन्यभाक्\" (पाणिनीयसूत्रे 'तॄफलभजत्रपश्च' ६.४.१२२ — लिटि भेजे; भ्वादिः उभयपदी अनिट् — भजति, भजते; क्तप्रत्यये भक्तः, क्तिन्प्रत्यये भक्तिः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "The heart-root of the entire Bhakti tradition (Gaṇa 1U aniṭ: भजति/भजते, 'serves lovingly, worships, shares, resorts to'; Liṭ भेजे by 6.4.122). Illuminates Bhagavad Gītā 4.11 ('In whatever way people surrender unto Me, I reciprocate [bhajāmi] accordingly'), Gītā 9.30 (`भजते`), and yields भक्तिः, भक्तः, भगवान्, भजनम्, and विभागः."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भक्तिः / पराभक्तिः",
+        "meaning": "loving devotion / dedicated service to the Supreme (Gītā 9.26, 18.54)"
+      },
+      {
+        "word": "भक्तः",
+        "meaning": "devotee (kta of भज — Gītā 12.13–20)"
+      },
+      {
+        "word": "भगवान् / भगः",
+        "meaning": "the Supreme Lord endowed with six infinite opulences (Viṣṇu Purāṇa 6.5.74)"
+      },
+      {
+        "word": "भजनम्",
+        "meaning": "devotional singing / loving worship"
+      },
+      {
+        "word": "भागः / विभागः / सौभाग्यम्",
+        "meaning": "share / division / auspicious good fortune (also श्रीमद्भागवतम्)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0827",
+    "jg_num": 827,
+    "dhatu": "भञ्जो",
+    "gana": 7,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"धनुर्भङ्गः / बभञ्ज\" (वाल्मीकिरामायणे बालकाण्डे १.६७ — श्रीरामेण शिवधनुर्भङ्गः) (माधवीयधातुवृत्तौ — \"भञ्जो आमर्दने रुधादिः परस्मैपदी अनिट् — भनक्ति, भङ्क्तः, भञ्जन्ति; ओदित्त्वाद् क्तप्रत्यये भग्नः ८.२.४५\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 7P (Rudhādi) root inserting śnam (`भनक्ति` — 'breaks, shatters, defeats'); its final ओ it-marker ([o] → Pāṇini 8.2.45) turns its kta-participle into भग्नः ('broken/shattered'). Celebrated in Vālmīki Rāmāyaṇa Bālakāṇḍa 1.67 where Śrī Rāma effortlessly snaps (`बभञ्ज`) Lord Śiva's bow."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भङ्गः / धनुर्भङ्गः",
+        "meaning": "breaking / shattering / wave / breaking of Śiva's bow (Rāmāyaṇa)"
+      },
+      {
+        "word": "भग्नः",
+        "meaning": "broken / shattered / defeated ([o] → -न, Pāṇini 8.2.45)"
+      },
+      {
+        "word": "भङ्गुरः",
+        "meaning": "fragile / perishable / fleeting (e.g. क्षणभङ्गुरम्)"
+      },
+      {
+        "word": "अभङ्गः",
+        "meaning": "unbroken / devotional Marathi hymn-meter (Abhaṅga)"
+      },
+      {
+        "word": "भङ्गी / भङ्गिमा",
+        "meaning": "graceful curve / poetic turn of phrase"
+      }
+    ]
+  },
+  {
+    "id": "jg_0105",
+    "jg_num": 105,
+    "dhatu": "भण",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"भणति कविः / जयदेवभणितम्\" (गीतगोविन्दे / काव्येषु) (माधवीयधातुवृत्तौ — \"भण शब्दे भ्वादिः परस्मैपदी सेट् — भणति; भणितिः = उक्तिः, भाणः = रूपकविशेषः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Gītagovinda · Nāṭyaśāstra · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to speak aloud, recite, or declare poetically (भणति — bhaṇati, Gaṇa 1P seṭ), famously heard in Jayadeva's Gītagovinda (`जयदेवभणितम्` — 'sung/spoken by Jayadeva'). Yields भणितिः (eloquent utterance/style) and भाणः (a classical one-act solo satirical monologue in Bharata's Nāṭyaśāstra)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भणितिः / भणितम्",
+        "meaning": "poetic utterance / signature-line of a poet / diction"
+      },
+      {
+        "word": "भाणः",
+        "meaning": "one-act dramatic monologue (one of the 10 Rūpakas in Nāṭyaśāstra)"
+      },
+      {
+        "word": "भणनम्",
+        "meaning": "speaking / reciting"
+      }
+    ]
+  },
+  {
+    "id": "jg_0970",
+    "jg_num": 970,
+    "dhatu": "भर्त्स",
+    "gana": 10,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"निर्भर्त्सयति दुर्जनम्\" (वाल्मीकिरामायणे महाभारते च) (माधवीयधातुवृत्तौ — \"भर्त्स सन्तर्जने चुरादिः आत्मनेपदी सेट् — भर्त्सयते; सन्तर्जनं त्रासनं निन्दा च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10A (गर्व्यादि: भर्त्सयते — bhartsayate, 'reproaches, rebukes fiercely, threatens, derides'), this root yields भर्त्सना / निर्भर्त्सनम् (stern rebuke/condemnation) and भर्त्सितः (reprimanded)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भर्त्सना / निर्भर्त्सनम्",
+        "meaning": "stern rebuke / reproach / condemnation"
+      },
+      {
+        "word": "भर्त्सितः",
+        "meaning": "rebuked / threatened / scolded"
+      }
+    ]
+  },
+  {
+    "id": "jg_0179",
+    "jg_num": 179,
+    "dhatu": "भष",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"भषति सारमेयः\" (माधवीयधातुवृत्तौ — \"भष भर्त्सने भ्वादिः परस्मैपदी सेट् — भषति; भषकः = कुक्कुरः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to bark, growl, or rail noisily (भषति — bhaṣati, Gaṇa 1P seṭ), yielding भषणम् (barking) and भषकः (dog) — distinct from भाष (`भाषते` 'speaks articulately')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भषणम्",
+        "meaning": "barking / noisy railing"
+      },
+      {
+        "word": "भषकः",
+        "meaning": "dog ('barker')"
+      }
+    ]
+  },
+  {
+    "id": "jg_0521",
+    "jg_num": 521,
+    "dhatu": "भा",
+    "gana": 2,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः। तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति॥\" (कठोपनिषत् २.२.१५) (माधवीयधातुवृत्तौ — \"भा दीप्तौ अदादिः परस्मैपदी अनिट् — भाति, भातः, भान्ति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Kaṭha Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 2P root meaning to shine, glow, or appear radiantly (भाति — bhāti). Anchors one of the most celebrated mantras in all Upaniṣadic literature (Kaṭha 2.2.15 / Muṇḍaka 2.2.10): 'There the sun shines not (na bhāti)... By His shining (bhāntam), everything else shines after (anubhāti); by His radiance (bhāsā), all this shines forth (vibhāti)!'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्रभा / विभा / आभा",
+        "meaning": "radiance / splendor / subtle luster / aura"
+      },
+      {
+        "word": "प्रभातम्",
+        "meaning": "dawn / early morning ('when light breaks forth')"
+      },
+      {
+        "word": "भानुः",
+        "meaning": "the Sun ('the shining one')"
+      },
+      {
+        "word": "प्रतिभा",
+        "meaning": "intuitive genius / flash of creative brilliance"
+      },
+      {
+        "word": "भारतम्",
+        "meaning": "Bhārata ('land devoted to light/knowledge' — भा + रतम्, along with Emperor Bharata)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0337",
+    "jg_num": 337,
+    "dhatu": "भाम",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"भामते क्रुध्यति\" (माधवीयधातुवृत्तौ — \"भाम क्रोधे भ्वादिः आत्मनेपदी सेट् — भामते; भामः = क्रोधः दीप्तिश्च, भामिनी = मानिनी स्त्री\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to be indignant, spirited, or flare up in anger (भामते — bhāmate, Gaṇa 1A seṭ), yielding भामः (wrath/brilliance), भामिनी (a passionate, radiant, or proud woman — also title of Vācaspati Miśra's landmark Advaita commentary Bhāmatī!), and सत्यभामा (Queen Satyabhāmā)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भामिनी",
+        "meaning": "spirited / passionate / radiant woman"
+      },
+      {
+        "word": "भामः",
+        "meaning": "wrath / brilliance / the Sun"
+      },
+      {
+        "word": "सत्यभामा",
+        "meaning": "Queen Satyabhāmā (beloved consort of Lord Kṛṣṇa)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0362",
+    "jg_num": 362,
+    "dhatu": "भाष",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"स्थितधीः किं प्रभाषेत किमासीत व्रजेत किम्॥\" (श्रीमद्भगवद्गीता २.५४) (माधवीयधातुवृत्तौ — \"भाष व्यक्तायां वाचि भ्वादिः आत्मनेपदी सेट् — भाषते; भाषा = वाक्, भाष्यम् = सूत्रव्याख्या\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Patañjali Mahābhāṣya · Mādhavīya Dhātuvṛtti",
+        "translation": "The premier Sanskrit verb for articulate speech, discourse, and philosophical commentary (भाषते — bhāṣate, Gaṇa 1A seṭ). Appears in Arjuna's pivotal question in Bhagavad Gītā 2.54 ('How does the sage of steady wisdom speak [prabhāṣeta]?') and gives भाषा (language), भाष्यम् (authoritative commentary, e.g. Mahābhāṣya), परिभाषा (meta-rule), and सुभाषितम् (wise epigram)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भाषा",
+        "meaning": "language / articulate speech (e.g. संस्कृतभाषा)"
+      },
+      {
+        "word": "भाष्यम् / महाभाष्यम्",
+        "meaning": "authoritative commentary on Sūtras (e.g. Patañjali's Mahābhāṣya, Śaṅkara-bhāṣya)"
+      },
+      {
+        "word": "भाषणम्",
+        "meaning": "speech / address / lecture"
+      },
+      {
+        "word": "परिभाषा",
+        "meaning": "technical definition / interpretive meta-rule in Vyākaraṇa"
+      },
+      {
+        "word": "सुभाषितम्",
+        "meaning": "well-spoken epigram / timeless verse of wisdom"
+      }
+    ]
+  },
+  {
+    "id": "jg_0366",
+    "jg_num": 366,
+    "dhatu": "भासृ",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"न तद्भासयते सूर्यो न शशाङ्को न पावकः।\" (श्रीमद्भगवद्गीता १५.६) (माधवीयधातुवृत्तौ — \"भासृ दीप्तौ भ्वादिः आत्मनेपदी सेट् — भासते; णिचि भासयति; आभासः = प्रतिबिम्बः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to shine, appear luminous, or manifest to awareness (भासते — bhāsate, Gaṇa 1A seṭ; causative भासयति 'illuminates'). Anchors Bhagavad Gītā 15.6 ('Neither the sun, nor the moon, nor fire illuminates [na bhāsayate] My supreme abode') and gives भास्करः (the Sun) and आभासः (reflection/semblance in Vedānta & Nyāya)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भासः / प्रभासः",
+        "meaning": "radiance / light / sacred Prabhāsa-kṣetra / dramatist Bhāsa"
+      },
+      {
+        "word": "आभासः",
+        "meaning": "semblance / reflection (e.g. चिदाभासः in Vedānta, हेत्वाभासः in Nyāya)"
+      },
+      {
+        "word": "भास्करः",
+        "meaning": "the Sun ('maker of light') / mathematician Bhāskarācārya"
+      },
+      {
+        "word": "भास्वरः",
+        "meaning": "resplendent / radiant / gleaming"
+      }
+    ]
+  },
+  {
+    "id": "jg_0358",
+    "jg_num": 358,
+    "dhatu": "भिक्ष",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"श्रेयो भोक्तुं भैक्ष्यमपीह लोके\" (श्रीमद्भगवद्गीता २.५) (माधवीयधातुवृत्तौ — \"भिक्ष भिक्षायामलाभे लाभे च भ्वादिः आत्मनेपदी सेट् — भिक्षते; भिक्षते इति भिक्षुः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Manu Smṛti · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to beg alms humbly as a student/renunciant or to request (भिक्षते — bhikṣate, Gaṇa 1A seṭ; originally desiderative-flavored kin of भज 'wishes to share'). Appears in Bhagavad Gītā 2.5 ('Better to live even on alms [bhaikṣyam] in this world...') and gives भिक्षा (alms), भिक्षुः (renunciant monk), and दुर्भिक्षम् (famine)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भिक्षा / भैक्ष्यम्",
+        "meaning": "alms / sacred food offered to a brahmacārī or sannyāsī (Gītā 2.5)"
+      },
+      {
+        "word": "भिक्षुः / भिक्षुकः",
+        "meaning": "mendicant monk / renunciant / beggar"
+      },
+      {
+        "word": "दुर्भिक्षम्",
+        "meaning": "famine ('when even alms are scarce')"
+      }
+    ]
+  },
+  {
+    "id": "jg_0818",
+    "jg_num": 818,
+    "dhatu": "भिदिर्",
+    "gana": 7,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः।\" (मुण्डकोपनिषत् २.२.८) तथा च ब्रह्मसूत्रे १.१.२१ — \"भेदव्यपदेशाच्च\" (माधवीयधातुवृत्तौ — \"भिदिर् विदारणे रुधादिः उभयपदी अनिट् — भिनत्ति, भिन्त्ते; क्तप्रत्यये भिन्नः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Muṇḍaka Upaniṣad · Brahma Sūtra · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 7U (Rudhādi) root inserting śnam to form भिनत्ति / भिन्त्ते ('splits, pierces, distinguishes, breaks open'; kta भिन्नः). Powers Muṇḍaka Upaniṣad 2.2.8 ('The knot of the heart is pierced [bhidyate]') and the core Vedānta debate on भेदः (difference) vs अभेदः (non-difference / unity)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भेदः / अभेदः",
+        "meaning": "difference / distinction / secret vs non-difference / oneness"
+      },
+      {
+        "word": "भिन्नः / अभिन्नः",
+        "meaning": "distinct / broken / fraction in math vs inseparable / identical"
+      },
+      {
+        "word": "उद्भिद्",
+        "meaning": "plant / sprout ('that which bursts upward through the soil')"
+      },
+      {
+        "word": "निर्भेदः / विभेदः",
+        "meaning": "cleaving / division / discord"
+      }
+    ]
+  },
+  {
+    "id": "jg_0572",
+    "jg_num": 572,
+    "dhatu": "ञिभी",
+    "gana": 3,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः।\" (श्रीमद्भगवद्गीता १६.१) तथा च तैत्तिरीयोपनिषदि २.७.१ — \"विद्वान्न बिभेति कुतश्चन।\" (पाणिनीयसूत्रे 'भियः श्लौ' / 'ञीतः क्तः' ३.२.१८७ — बिभेति, बिभीतः / बिभितः, बिभ्यति; वर्तमाने भीतः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Taittirīya Upaniṣad · Pāṇini Aṣṭādhyāyī",
+        "translation": "A ञि-marked Gaṇa 3P aniṭ root (`बिभेति` — 'fears, dreads', governing Ablative of the source of fear by Pāṇini 1.4.25 `भीत्रार्थानां भयहेतुः`; present-tense kta भीतः 'afraid'). Crowns Taittirīya Upaniṣad 2.7.1 ('The knower of Brahman's bliss fears [na bibheti] nothing') and Gītā 16.1, which places अभयम् (fearlessness) first among all divine virtues!"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भयम् / भीतिः",
+        "meaning": "fear / dread (governs Pañcamī — Pāṇini 1.4.25)"
+      },
+      {
+        "word": "अभयम् / निर्भयः",
+        "meaning": "fearlessness (1st divine virtue in Gītā 16.1) / fearless"
+      },
+      {
+        "word": "भीमः / भीष्मः",
+        "meaning": "formidable / Pāṇḍava Bhīma / Grandsire Bhīṣma ('of awesome vow')"
+      },
+      {
+        "word": "भीतः / भीरुः",
+        "meaning": "afraid (present-tense kta via ञि-marker) / timid"
+      },
+      {
+        "word": "भयानकः / भैरवः",
+        "meaning": "fearsome (Rasa in Nāṭyaśāstra) / fierce aspect of Lord Śiva"
+      }
+    ]
+  },
+  {
+    "id": "jg_0828",
+    "jg_num": 828,
+    "dhatu": "भुज",
+    "gana": 7,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"तेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्।\" (ईशावास्योपनिषत् १) तथा च श्रीमद्भगवद्गीतायाम् ११.३३ — \"जित्वा शत्रून्भुङ्क्ष्व राज्यं समृद्धम्।\" (पाणिनीयसूत्रे 'भुजोऽनवने' १.३.६६ — पालने भुनक्ति, भोजने/उपभोगे तु भुङ्क्ते; रुधादिः अनिट्; क्तप्रत्यये भुक्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Īśāvāsya Upaniṣad · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "The textbook illustration of Pāṇini's semantic Pada split (1.3.66 `भुजोऽनवने`): Parasmaipada `भुनक्ति` means 'protects/rules the earth', while Ātmanepada `भुङ्क्ते` means 'eats, enjoys, experiences'. Shines in Īśāvāsya 1 (`भुञ्जीथाः` — 'enjoy with detachment') and Bhagavad Gītā 5.29 (`भोक्तारं यज्ञतपसाम्` — Lord Kṛṣṇa as supreme Enjoyer)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भोगः / उपभोगः",
+        "meaning": "enjoyment / experience of pleasure/pain / sacred food offered to deity"
+      },
+      {
+        "word": "भोजनम्",
+        "meaning": "meal / dining / food"
+      },
+      {
+        "word": "भोक्ता",
+        "meaning": "enjoyer / experiencer (Gītā 5.29, 13.22)"
+      },
+      {
+        "word": "भुक्तिः",
+        "meaning": "enjoyment / worldly prosperity (often paired with मुक्तिः liberation)"
+      },
+      {
+        "word": "भुक्तः / उच्छिष्टभुक्तः",
+        "meaning": "eaten / experienced / enjoyed"
+      }
+    ]
+  },
+  {
+    "id": "jg_0001",
+    "jg_num": 1,
+    "dhatu": "भू",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते।\" (श्रीमद्भगवद्गीता २.४८) तथा च तैत्तिरीयोपनिषदि १.११.१ — \"मातृदेवो भव। पितृदेवो भव।\" (माधवीयधातुवृत्तौ — \"भू सत्तायां भ्वादिगणस्यादिधातुः परस्मैपदी सेट् — भवति; लिटि बभूव; लुङि अभूत्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Taittirīya Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "Root #1 of the entire Pāṇinian Dhātupāṭha (heading the Bhvādi-gaṇa: `भवति` — 'is, becomes, exists, happens'; Liṭ बभूव, Luṅ अभूत्, Ktvā भूत्वा). Anchors Bhagavad Gītā 2.48 ('Becoming [bhūtvā] equal in success and failure') and Taittirīya Upaniṣad 1.11.1 ('Be [bhava] one to whom mother and father are divine')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भावः / स्वभावः",
+        "meaning": "being / emotion / devotion / innate nature (Gītā 5.14, 18.41)"
+      },
+      {
+        "word": "भवनम् / भुवनम्",
+        "meaning": "mansion / dwelling · the fourteen worlds (त्रिभुवनम्)"
+      },
+      {
+        "word": "भूतम् / महाभूतम्",
+        "meaning": "living being / past tense / five great elements"
+      },
+      {
+        "word": "भवः / उद्भवः / सम्भवः",
+        "meaning": "worldly existence / Lord Śiva · origin · possibility (Gītā 4.8: सम्भवामि युगे युगे)"
+      },
+      {
+        "word": "विभूतिः / अनुभवः",
+        "meaning": "divine glory (Gītā Ch. 10) · direct personal experience"
+      },
+      {
+        "word": "भूमिः",
+        "meaning": "the Earth ('that which comes into being and sustains all')"
+      }
+    ]
+  },
+  {
+    "id": "jg_1006",
+    "jg_num": 1006,
+    "dhatu": "भू",
+    "gana": 10,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"देवान्भावयतानेन ते देवा भावयन्तु वः। परस्परं भावयन्तः श्रेयः परमवाप्स्यथ॥\" (श्रीमद्भगवद्गीता ३.११) (माधवीयधातुवृत्तौ — \"भू अवकल्पने / प्राप्तौ चुरादिः — भावयति, आत्मनेपदे युजादिः भावयते; अवकल्पनं चिन्तनं पोषणं च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "The Gaṇa 10 (Curādi) entry of भू (`भावयति` / `भावयते` — 'contemplates deeply, fosters, nourishes, manifests, obtains'). Immortalized in Bhagavad Gītā 3.11 ('Nourish [bhāvayata] the cosmic powers through yajña, and may they nourish [bhāvayantu] you; mutually cherishing one another, you shall attain the supreme good') and Gītā 2.66 (`अभावयतः`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भावना",
+        "meaning": "meditative contemplation / attitude / sentiment (Gītā 2.66)"
+      },
+      {
+        "word": "भावितः",
+        "meaning": "permeated / deeply infused with a mood or thought (Gītā 8.6: तद्भावभावितः)"
+      },
+      {
+        "word": "सद्भावः / प्रभावः",
+        "meaning": "pure goodwill / reality · majestic influence or power"
+      },
+      {
+        "word": "भावुकः / भावुकता",
+        "meaning": "sensitive connoisseur / deeply emotional aesthetic heart"
+      }
+    ]
+  },
+  {
+    "id": "jg_0173",
+    "jg_num": 173,
+    "dhatu": "भूष",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"वाग्भूषणं भूषणम्।\" (भर्तृहरेर्नीतिशतकम् १९) (माधवीयधातुवृत्तौ — \"भूष अलङ्कारे भ्वादिः — भूषति; चुरादौ भूषयति; भूष्यतेऽनेनेति भूषणम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Nītiśataka (Bhartṛhari) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to adorn, decorate, or grace with splendor (भूषति 1P / भूषयति 10P), celebrated in Bhartṛhari's Nītiśataka 19 ('Neither armlets nor pearl necklaces truly adorn a person; refined, truthful speech alone is the imperishable ornament [vāgbhūṣaṇaṁ bhūṣaṇam]')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भूषणम् / आभूषणम्",
+        "meaning": "ornament / jewel / embellishment (Nītiśataka 19)"
+      },
+      {
+        "word": "विभूषितः / भूषितः",
+        "meaning": "adorned / graced / decorated"
+      },
+      {
+        "word": "भूषा / वेशभूषा",
+        "meaning": "decoration / attire and adornment"
+      }
+    ]
+  },
+  {
+    "id": "jg_0585",
+    "jg_num": 585,
+    "dhatu": "डुभृञ्",
+    "gana": 3,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः। यो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वरः॥\" (श्रीमद्भगवद्गीता १५.१७) (माधवीयधातुवृत्तौ — \"डुभृञ् धारणपोषणयोः जुहोत्यादिः उभयपदी अनिट् — बिभर्ति, बिभृते; भरणं पोषणम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 3U (Juhotyādi) root meaning to sustain, nourish, support, and carry (बिभर्ति P / बिभृते A — bibharti / bibhṛte). Shines in Bhagavad Gītā 15.17 ('The imperishable Supreme Lord who, entering the three worlds, sustains [bibharti] them all') and yields भर्ता (sustainer/husband, Gītā 9.18) and भार्या (wife)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भर्ता (भर्तृ)",
+        "meaning": "sustainer / lord / husband (Gītā 9.18: गतिर्भर्ता प्रभुः साक्षी)"
+      },
+      {
+        "word": "भार्या",
+        "meaning": "wife ('to be cherished and supported')"
+      },
+      {
+        "word": "भरणम् / भरणपोषणम्",
+        "meaning": "nourishing / maintenance / supporting"
+      },
+      {
+        "word": "भृत्यः",
+        "meaning": "servant / dependent"
+      },
+      {
+        "word": "-भृत्",
+        "meaning": "bearing / holding (compound-final, e.g. शस्त्रभृत्, प्राणभृत्, महीभृत् mountain)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0486",
+    "jg_num": 486,
+    "dhatu": "भृञ्",
+    "gana": 1,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"भरति विश्वं भरतः\" (श्रीमद्भागवते पञ्चमस्कन्धे — भरतचरिते) (माधवीयधातुवृत्तौ — \"भृञ् भरणे भ्वादिः उभयपदी अनिट् — भरति, भरते; क्तप्रत्यये भृतः; भारः = गुरुत्वं दायित्वं च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "The Gaṇa 1U (Bhvādi) counterpart of डुभृञ् (`भरति / भरते` — bharati / bharate, 'bears, fills, supports, maintains'). Gives भारः (burden/weight), भरतः (Emperor Bharata / Śrī Rāma's devoted brother Bharata / Sage Bharata of Nāṭyaśāstra), भारतम् (Bhārata — descendant/realm of Bharata), and निर्भरः (filled/dependent)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भारः",
+        "meaning": "weight / load / responsibility (e.g. कार्यभारः)"
+      },
+      {
+        "word": "भरतः / भारतम्",
+        "meaning": "Bharata ('sustainer') / India / Mahābhārata"
+      },
+      {
+        "word": "निर्भरः / भृतः",
+        "meaning": "filled with / reliant upon · supported / filled"
+      },
+      {
+        "word": "भृतिः",
+        "meaning": "support / wages / maintenance"
+      }
+    ]
+  },
+  {
+    "id": "jg_0735",
+    "jg_num": 735,
+    "dhatu": "भ्रस्ज",
+    "gana": 6,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"भृज्जति धान्यम्\" (पाणिनीयसूत्रे 'ग्रहिज्यावयिव्यधिवष्टि... भ्रस्जि...' ६.१.१६ सम्प्रसारणे भृज्जति, भृज्जते; तुदादिः उभयपदी अनिट्; क्तप्रत्यये भृष्टः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 6U root famous in Pāṇini 6.1.16 for undergoing samprasāraṇa (`र → ऋ`) to form भृज्जति / भृज्जते ('roasts, fries, parches grain'; kta भृष्टः, infinitive भ्रष्टुम् / भर्ष्टुम्). Gives भर्जनम् (roasting — ancestor of Hindi 'bhūnnā') and भृष्टः (roasted/parched)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भर्जनम्",
+        "meaning": "roasting / frying / parching"
+      },
+      {
+        "word": "भृष्टः",
+        "meaning": "roasted / fried / parched (e.g. भृष्टतण्डुलः)"
+      },
+      {
+        "word": "भ्राष्ट्रः",
+        "meaning": "frying pan / gridiron"
+      }
+    ]
+  },
+  {
+    "id": "jg_0455",
+    "jg_num": 455,
+    "dhatu": "भ्रमु",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति। भ्रामयन्सर्वभूतानि यन्त्रारूढानि मायया॥\" (श्रीमद्भगवद्गीता १८.६१) (पाणिनीयसूत्रे 'वा भ्राशभ्लाशभ्रमु...' ३.१.७० — भ्वादौ भ्रमति, दिवादौ भ्राम्यति ७.३.७४; क्तप्रत्यये भ्रान्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the optional śap/śyan roots of Pāṇini 3.1.70 (conjugating as भ्रमति 1P and भ्राम्यति 4P, 'wanders, revolves, errs'; kta भ्रान्तः). Anchors Bhagavad Gītā 18.61 ('The Lord dwells in the heart of all beings, causing all beings to revolve [bhrāmayan] by Māyā as if mounted on a machine') and gives भ्रमः / भ्रान्तिः (illusion/error in Vedānta)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भ्रमः / भ्रान्तिः",
+        "meaning": "error / optical or metaphysical illusion / wandering (Vedānta)"
+      },
+      {
+        "word": "भ्रमणम् / परिभ्रमणम्",
+        "meaning": "wandering / strolling / orbital revolution"
+      },
+      {
+        "word": "सम्भ्रमः",
+        "meaning": "flurry / bewildered haste / respectful excitement"
+      },
+      {
+        "word": "भ्रमरः",
+        "meaning": "bumblebee ('wandering from flower to flower')"
+      },
+      {
+        "word": "भ्रान्तः / विभ्रमः",
+        "meaning": "deluded / bewildered (Gītā 2.63: स्मृतिविभ्रमः)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0437",
+    "jg_num": 437,
+    "dhatu": "टुभ्राजृ",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"भ्राजते सूर्यवत्\" (महाभारते / वेदे — \"विभ्राजमानः\") (माधवीयधातुवृत्तौ — \"टुभ्राजृ दीप्तौ भ्वादिः आत्मनेपदी सेट् — भ्राजते; लिटि 'तॄफलभजत्रपश्च' ६.४.१२५ विकल्पे भ्रेजे / बभ्राजे; ट्वितोऽथुच् भ्राजथुः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Marked with initial टु ([ṭu] → भ्राजथुः), टुभ्राजृ (`भ्राजते` — bhrājate, Gaṇa 1A seṭ; Liṭ भ्रेजे / बभ्राजे by Pāṇini 6.4.125) means to shine brilliantly, gleam, or glitter with regal splendor — frequent in epic descriptions of deities and heroes (`विभ्राजमानः`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भ्राजिष्णुः",
+        "meaning": "radiantly shining / resplendent (epithet of Viṣṇu, Śiva, and the Sun)"
+      },
+      {
+        "word": "विभ्राजमानः",
+        "meaning": "shining forth majestically"
+      },
+      {
+        "word": "भ्राजथुः",
+        "meaning": "splendor / brilliance ([ṭu] → -अथु, Pāṇini 3.3.89)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0438",
+    "jg_num": 438,
+    "dhatu": "टुभ्राशृ",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"भ्राशते भ्राश्यते वा दीप्यते\" (पाणिनीयसूत्रे 'वा भ्राशभ्लाशभ्रमु...' ३.१.७० — भ्वादौ भ्राशते, दिवादौ भ्राश्यते; सेट् आत्मनेपदी)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The eponymous lead root of Pāṇini 3.1.70 (`वा भ्राशभ्लाश...`), optionally taking śap (`भ्राशते` 1A) or śyan (`भ्राश्यते` 4A) in the sense of gleaming, blazing, or glittering."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भ्राशनम् / भ्राशथुः",
+        "meaning": "gleaming / shining brightly"
+      }
+    ]
+  },
+  {
+    "id": "jg_0877",
+    "jg_num": 877,
+    "dhatu": "भ्री",
+    "gana": 9,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"भ्रीणाति भये भरणे च\" (माधवीयधातुवृत्तौ — \"भ्री भये भरणे च क्र्यादिः परस्मैपदी सेट् — भ्रीणाति, भ्रीणीतः, भ्रीणन्ति; णत्वम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "A Gaṇa 9P seṭ root (`भ्रीणाति` — bhrīṇāti, 'fears, or supports/maintains'), preserved in Pāṇini's Kryādi-gaṇa and Mādhavīya Dhātuvṛtti."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भ्रीणनम्",
+        "meaning": "supporting / fearing"
+      }
+    ]
+  },
+  {
+    "id": "jg_0648",
+    "jg_num": 648,
+    "dhatu": "भ्रंशु",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"स्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति।\" (श्रीमद्भगवद्गीता २.६३) तथा च गीतायाम् ६.३८ — \"कच्चिन्नोभयविभ्रष्टः\" (पाणिनीयसूत्रे 'अनिदितां हल उपधायाः क्ङिति' ६.४.२४ — क्तप्रत्यये भ्रष्टः; दिवादौ भ्रश्यति, भ्वादौ भ्रंशते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "Conjugated in Gaṇa 1A (`भ्रंशते`) and Gaṇa 4P (`भ्रश्यति` — drops nasal before śyan and kta by Pāṇini 6.4.24 → `भ्रष्टः`), this root means to fall away, slip, lose, or deviate from the path. Anchors Bhagavad Gītā 2.63 (`स्मृतिभ्रंशात्` — 'from loss of spiritual memory') and Gītā 6.38 (`उभयविभ्रष्टः`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भ्रंशः / स्मृतिभ्रंशः",
+        "meaning": "fall / lapse / loss of memory (Gītā 2.63)"
+      },
+      {
+        "word": "भ्रष्टः / विभ्रष्टः",
+        "meaning": "fallen from Dharma / corrupt / deviated (Gītā 6.38)"
+      },
+      {
+        "word": "अपभ्रंशः",
+        "meaning": "linguistic deviation / Prakrit-Apabhraṁśa language stage (Patañjali Mahābhāṣya)"
+      }
+    ]
+  }
+]
