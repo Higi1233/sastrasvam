@@ -1,0 +1,419 @@
+﻿[
+  {
+    "id": "dhatu_051",
+    "batch": 6,
+    "dhatu": "भू",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "सत्तायाम्",
+    "artha_en": "to be, become, exist",
+    "lat_3sg": "भवति",
+    "examples": [
+      {
+        "quote_html": "स यो ह वै तत्परमं ब्रह्म वेद ब्रह्मैव <u>भव</u>ति।",
+        "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.2.9 (मुण्डकोपनिषत् ३.२.९)",
+        "translation": "He who truly knows that Supreme Brahman becomes (bhavati) Brahman-like in spiritual realization."
+      },
+      {
+        "quote_html": "यदा यदा हि धर्मस्य ग्लानिर्<u>भव</u>ति भारत। अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.7 (श्रीमद्भगवद्गीता ४.७)",
+        "translation": "Whenever there occurs (bhavati) a decline in dharma, O Bhārata, and a rise of adharma, then I manifest Myself."
+      },
+      {
+        "quote_html": "<u>भू</u>तकृद्<u>भू</u>तभृद्<u>भा</u>वो <u>भू</u>तात्मा <u>भू</u>त<u>भा</u>वनः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Lord Viṣṇu is praised as the Creator of beings (Bhūtakṛt), Sustainer of beings (Bhūtabhṛt), Pure Existence (Bhāvaḥ), Self of all beings (Bhūtātmā), and Nourisher of all beings (Bhūtabhāvanaḥ)."
+      },
+      {
+        "quote_html": "नष्टप्रायेष्वभद्रेषु नित्यं भागवतसेवया। भगवत्युत्तमश्लोके भक्तिर्<u>भव</u>ति नैष्ठिकी॥",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.18 (श्रीमद्भागवतम् १.२.१८)",
+        "translation": "By regular service to the Bhāgavatam and devotees, all inauspiciousness is nearly destroyed, and unwavering devotion arises (bhavati) toward the Supreme Lord."
+      }
+    ],
+    "derived_words": [
+      { "word": "भवः", "meaning": "existence / worldly cycle (saṁsāra)" },
+      { "word": "भावः", "meaning": "state of being / devotional sentiment / nature" },
+      { "word": "भूतम्", "meaning": "living being / element / the past" },
+      { "word": "प्रभुः", "meaning": "Lord / Master (pra + bhū)" },
+      { "word": "विभुः", "meaning": "all-pervading Supreme Lord (vi + bhū)" }
+    ]
+  },
+  {
+    "id": "dhatu_052",
+    "batch": 6,
+    "dhatu": "गमॢ",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "ghaṭādi",
+    "artha_sa": "गतौ",
+    "artha_en": "to go, move, attain, understand",
+    "lat_3sg": "गच्छति",
+    "examples": [
+      {
+        "quote_html": "असतो मा सद्<u>गम</u>य। तमसो मा ज्योतिर्<u>गम</u>य।",
+        "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 1.3.28 (बृहदारण्यकोपनिषत् १.३.२८)",
+        "translation": "Lead me (gamaya — causative of gam) from the unreal to the Real; lead me from darkness to Light."
+      },
+      {
+        "quote_html": "<u>ग</u>तिसामान्यात्।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.1.10 (१.१.१०)",
+        "translation": "Because of the uniformity of purport/meaning (gati-sāmānyāt — gati from gam) across all Vedāntic scriptures, Brahman alone is the conscious cause."
+      },
+      {
+        "quote_html": "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः। निर्ममो निरहङ्कारः स शान्तिमधि<u>गच्छ</u>ति॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.71 (श्रीमद्भगवद्गीता २.७१)",
+        "translation": "The person who abandons all desires and lives free from longing, possessiveness, and ego attains (adhigacchati) peace."
+      },
+      {
+        "quote_html": "न तद्भासयते सूर्यो न शशाङ्को न पावकः। यद्<u>ग</u>त्वा न निवर्तन्ते तद्धाम परमं मम॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 15.6 (श्रीमद्भगवद्गीता १५.६)",
+        "translation": "Neither the sun, nor the moon, nor fire illumines That; having gone (gatvā) there, souls never return—that is My supreme abode."
+      }
+    ],
+    "derived_words": [
+      { "word": "गतिः", "meaning": "course / destination / ultimate refuge / scriptural purport" },
+      { "word": "आगमः", "meaning": "sacred scripture / arrival / grammatical augment" },
+      { "word": "निगमः", "meaning": "Vedic scripture / Śruti" },
+      { "word": "सङ्गमः", "meaning": "confluence / sacred meeting" },
+      { "word": "सुगमः / दुर्गमः", "meaning": "easy to reach / difficult to reach" }
+    ]
+  },
+  {
+    "id": "dhatu_053",
+    "batch": 6,
+    "dhatu": "डुकृञ्",
+    "gana": 8,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "करणे",
+    "artha_en": "to do, make, perform",
+    "lat_3sg": "करोति / कुरुते",
+    "examples": [
+      {
+        "quote_html": "<u>कुर्व</u>न्नेवेह <u>कर्मा</u>णि जिजीविषेच्छतं समाः।",
+        "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 2 (ईशावास्योपनिषत् २)",
+        "translation": "Always performing (kurvan) sacred actions (karmāṇi) here in a spirit of detachment, one should wish to live a hundred years."
+      },
+      {
+        "quote_html": "<u>कर्ता</u> शास्त्रार्थवत्त्वात्।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 2.3.33 (२.३.३३)",
+        "translation": "The individual soul (jīva) is an active agent (kartā — from kṛ), because scriptural injunctions must have purposeful meaning."
+      },
+      {
+        "quote_html": "यत्<u>करो</u>षि यदश्नासि यज्जुहोषि ददासि यत्। यत्तपस्यसि कौन्तेय तत्<u>कुरु</u>ष्व मदर्पणम्॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.27 (श्रीमद्भगवद्गीता ९.२७)",
+        "translation": "Whatever you do (karoṣi), eat, offer in sacrifice, give away, or practice as austerity, O Kaunteya—do (kuruṣva) that as an offering unto Me."
+      },
+      {
+        "quote_html": "कायेन वाचा मनसेन्द्रियैर्वा बुद्ध्यात्मना वानुसृतस्वभावात्। <u>करो</u>ति यद्यत्सकलं परस्मै नारायणायेति समर्पयेत्तत्॥",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 11.2.36 (श्रीमद्भागवतम् ११.२.३६)",
+        "translation": "Whatever one performs (karoti) with body, speech, mind, senses, intellect, or innate nature—one should offer all of it to the Supreme Lord Nārāyaṇa."
+      }
+    ],
+    "derived_words": [
+      { "word": "कर्म", "meaning": "action / sacred duty / moral law of cause and effect" },
+      { "word": "कर्ता", "meaning": "doer / agent / grammatical subject" },
+      { "word": "प्रकृतिः", "meaning": "material nature / fundamental root-base (pra + kṛ)" },
+      { "word": "संस्कारः", "meaning": "sacred rite / purification / mental impression" },
+      { "word": "उपकारः", "meaning": "beneficence / service / help" }
+    ]
+  },
+  {
+    "id": "dhatu_054",
+    "batch": 6,
+    "dhatu": "डुदाञ्",
+    "gana": 3,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "दाने",
+    "artha_en": "to give, bestow, grant",
+    "lat_3sg": "ददाति / दत्ते",
+    "examples": [
+      {
+        "quote_html": "श्रद्धया <u>दे</u>यम्। अश्रद्धयाऽ<u>दे</u>यम्। श्रिया <u>दे</u>यम्। ह्रिया <u>दे</u>यम्।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 1.11.3 (तैत्तिरीयोपनिषत् १.११.३)",
+        "translation": "Charity should be given (deyam) with faith, never without faith; it should be given with generosity and humility."
+      },
+      {
+        "quote_html": "तदेतत्त्रयं शिक्षेद्दमं <u>दा</u>नं दयामिति।",
+        "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 5.2.3 (बृहदारण्यकोपनिषत् ५.२.३)",
+        "translation": "Therefore one should learn and practice these three virtues: self-control (dama), charity/giving (dānam), and compassion (dayā)."
+      },
+      {
+        "quote_html": "तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम्। <u>ददा</u>मि बुद्धियोगं तं येन मामुपयान्ति ते॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.10 (श्रीमद्भगवद्गीता १०.१०)",
+        "translation": "To those who are ever devoted and worship Me with love, I grant (dadāmi) that yoga of discernment by which they come to Me."
+      },
+      {
+        "quote_html": "<u>दा</u>तव्यमिति यद्<u>दा</u>नं <u>दी</u>यतेऽनुपकारिणे। देशे काले च पात्रे च तद्<u>दा</u>नं सात्त्विकं स्मृतम्॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 17.20 (श्रीमद्भगवद्गीता १७.२०)",
+        "translation": "Charity (dānam) that is given (dīyate) out of pure duty ('it ought to be given' — dātavyam) to one who cannot repay, at the right place and time to a worthy recipient, is known as sāttvika."
+      }
+    ],
+    "derived_words": [
+      { "word": "दानम्", "meaning": "charity / offering / bestowal" },
+      { "word": "दाता", "meaning": "giver / benefactor" },
+      { "word": "आदानम् / प्रदानम्", "meaning": "taking, accepting / bestowing, offering" },
+      { "word": "सम्प्रदायः", "meaning": "authentic disciplic tradition handed down (sam + pra + dā)" }
+    ]
+  },
+  {
+    "id": "dhatu_055",
+    "batch": 6,
+    "dhatu": "ज्ञा",
+    "gana": 9,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "अवबोधने",
+    "artha_en": "to know, understand, realize",
+    "lat_3sg": "जानाति",
+    "examples": [
+      {
+        "quote_html": "सत्यं <u>ज्ञा</u>नमनन्तं ब्रह्म।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.1.1 (तैत्तिरीयोपनिषत् २.१.१)",
+        "translation": "Brahman is Truth (Satyam), Knowledge/Consciousness (Jñānam), and Infinite (Anantam)."
+      },
+      {
+        "quote_html": "अथातो ब्रह्मजि<u>ज्ञा</u>सा।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.1.1 (१.१.१)",
+        "translation": "Now, therefore, begins the inquiry/desire to know (jijñāsā — desiderative of jñā) Brahman."
+      },
+      {
+        "quote_html": "भक्त्या मामभि<u>जाना</u>ति यावान्यश्चास्मि तत्त्वतः।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.55 (श्रीमद्भगवद्गीता १८.५५)",
+        "translation": "Through devotion alone one truly knows (abhijānāti) Me in essence—how great I am and who I truly am."
+      },
+      {
+        "quote_html": "वदन्ति तत्तत्त्वविदस्तत्त्वं यज्<u>ज्ञा</u>नमद्वयम्। ब्रह्मेति परमात्मेति भगवानिति शब्द्यते॥",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.11 (श्रीमद्भागवतम् १.२.११)",
+        "translation": "Knowers of truth declare that Reality to be non-dual Consciousness (jñānam), designated as Brahman, Paramātmā, and Bhagavān."
+      }
+    ],
+    "derived_words": [
+      { "word": "ज्ञानम्", "meaning": "knowledge / spiritual wisdom" },
+      { "word": "विज्ञानम्", "meaning": "realized knowledge / direct discernment" },
+      { "word": "जिज्ञासा", "meaning": "earnest inquiry / desire to know" },
+      { "word": "प्रज्ञा", "meaning": "steady spiritual insight / wisdom" },
+      { "word": "सर्वज्ञः", "meaning": "omniscient (epithet of the Supreme Lord)" }
+    ]
+  },
+  {
+    "id": "dhatu_056",
+    "batch": 6,
+    "dhatu": "दृशिर्",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "प्रेक्षणे",
+    "artha_en": "to see, behold, perceive",
+    "lat_3sg": "पश्यति",
+    "examples": [
+      {
+        "quote_html": "आत्मा वा अरे <u>द्रष्ट</u>व्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः।",
+        "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 2.4.5 (बृहदारण्यकोपनिषत् २.४.५)",
+        "translation": "Verily, O Maitreyī, the Self is to be realized/beheld (draṣṭavyaḥ), heard about, reflected upon, and meditated upon."
+      },
+      {
+        "quote_html": "यस्तु सर्वाणि भूतान्यात्मन्येवानु<u>पश्य</u>ति। सर्वभूतेषु चात्मानं ततो न विजुगुप्सते॥",
+        "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 6 (ईशावास्योपनिषत् ६)",
+        "translation": "He who beholds (anupaśyati) all beings in the Self, and the Self in all beings, feels no hatred or revulsion toward anyone."
+      },
+      {
+        "quote_html": "यो मां <u>पश्य</u>ति सर्वत्र सर्वं च मयि <u>पश्य</u>ति। तस्याहं न प्रणश्यामि स च मे न प्रणश्यति॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.30 (श्रीमद्भगवद्गीता ६.३०)",
+        "translation": "For one who sees (paśyati) Me everywhere and sees (paśyati) everything in Me, I am never lost to him, nor is he ever lost to Me."
+      },
+      {
+        "quote_html": "भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः। क्षीयन्ते चास्य कर्माणि <u>दृष्ट</u> एवात्मनीश्वरे॥",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.21 (श्रीमद्भागवतम् १.२.२१)",
+        "translation": "The knot of the heart is pierced, all doubts are severed, and one's karmas are exhausted when the Supreme Lord of the Self is directly beheld (dṛṣṭe)."
+      }
+    ],
+    "derived_words": [
+      { "word": "दर्शनम्", "meaning": "vision / sacred sight of the Deity / philosophical school" },
+      { "word": "दृष्टिः", "meaning": "sight / viewpoint / perception" },
+      { "word": "द्रष्टा", "meaning": "seer / witness" },
+      { "word": "दृष्टान्तः", "meaning": "illustration / example" }
+    ]
+  },
+  {
+    "id": "dhatu_057",
+    "batch": 6,
+    "dhatu": "श्रु",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "श्रवणे",
+    "artha_en": "to hear, listen, learn from scripture",
+    "lat_3sg": "शृणोति",
+    "examples": [
+      {
+        "quote_html": "आत्मा वा अरे द्रष्टव्यः <u>श्रोत</u>व्यो मन्तव्यो निदिध्यासितव्यः।",
+        "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 2.4.5 (बृहदारण्यकोपनिषत् २.४.५)",
+        "translation": "The Self is to be realized, heard about (śrotavyaḥ — from śru), reflected upon, and deeply meditated upon."
+      },
+      {
+        "quote_html": "<u>श्रुत</u>त्वाच्च।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.1.11 (१.१.११)",
+        "translation": "And because Brahman's omniscience and causality are directly declared/heard in the Śruti (śrutatvāt)."
+      },
+      {
+        "quote_html": "भूय एव महाबाहो <u>शृणु</u> मे परमं वचः।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.1 (श्रीमद्भगवद्गीता १०.१)",
+        "translation": "Once again, O mighty-armed Arjuna, hear (śṛṇu) My supreme word."
+      },
+      {
+        "quote_html": "<u>शृण्व</u>तां स्वकथाः कृष्णः पुण्य<u>श्रव</u>णकीर्तनः। हृद्यन्तःस्थो ह्यभद्राणि विधुनोति सुहृत्सताम्॥",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.17 (श्रीमद्भागवतम् १.२.१७)",
+        "translation": "Śrī Kṛṣṇa, the well-wisher of the saintly—whose hearing (śravaṇa) and glorification purify all—cleanses the heart of those who listen (śṛṇvatām) to His sacred narrations."
+      }
+    ],
+    "derived_words": [
+      { "word": "श्रुतिः", "meaning": "the Vedas (that which is heard by the ṛṣis)" },
+      { "word": "श्रवणम्", "meaning": "hearing / first limb of Navavidhā Bhakti" },
+      { "word": "श्रोता", "meaning": "listener / disciple" },
+      { "word": "शुश्रूषा", "meaning": "desire to hear / reverent service to a guru (desiderative of śru)" },
+      { "word": "विश्रुतः", "meaning": "widely renowned / celebrated" }
+    ]
+  },
+  {
+    "id": "dhatu_058",
+    "batch": 6,
+    "dhatu": "स्मृ",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "ghaṭādi",
+    "artha_sa": "चिन्तायाम्",
+    "artha_en": "to remember, recollect, meditate upon",
+    "lat_3sg": "स्मरति",
+    "examples": [
+      {
+        "quote_html": "आहारशुद्धौ सत्त्वशुद्धिः सत्त्वशुद्धौ ध्रुवा <u>स्मृ</u>तिः।",
+        "source": "Śruti (श्रुतिः) · Chāndogya Upaniṣad 7.26.2 (छान्दोग्योपनिषत् ७.२६.२)",
+        "translation": "When nourishment is pure, the inner being becomes pure; when the inner being is pure, remembrance of the Supreme (smṛtiḥ) becomes unwavering."
+      },
+      {
+        "quote_html": "<u>स्मृ</u>त्यनवकाशदोषप्रसङ्ग इति चेन्नान्य<u>स्मृ</u>त्यनवकाशदोषप्रसङ्गात्।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 2.1.1 (२.१.१)",
+        "translation": "If it be objected that Vedānta leaves no room for certain Smṛtis (smṛti — traditional texts remembered from Śruti), no—for accepting them would leave no room for authoritative Smṛtis aligned with Śruti."
+      },
+      {
+        "quote_html": "तस्मात्सर्वेषु कालेषु मामनु<u>स्मर</u> युध्य च।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.7 (श्रीमद्भगवद्गीता ८.७)",
+        "translation": "Therefore, at all times, constantly remember (anusmara) Me and perform your duty in battle."
+      },
+      {
+        "quote_html": "तस्माद्भारत सर्वात्मा भगवान् ईश्वरो हरिः। श्रोतव्यः कीर्तितव्यश्च <u>स्मर्त</u>व्यश्चेच्छताभयम्॥",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 2.1.5 (श्रीमद्भागवतम् २.१.५)",
+        "translation": "Therefore, O descendant of Bharata, one who desires freedom from fear must always hear of, glorify, and remember (smartavyaḥ) the Supreme Lord Hari."
+      }
+    ],
+    "derived_words": [
+      { "word": "स्मृतिः", "meaning": "memory / remembered sacred tradition (Gītā, Dharmaśāstras, Purāṇas)" },
+      { "word": "स्मरणम्", "meaning": "remembrance / third limb of Navavidhā Bhakti" },
+      { "word": "अनुस्मरणम्", "meaning": "continuous, unbroken remembrance of the Lord" },
+      { "word": "विस्मृतिः", "meaning": "forgetfulness / oblivion" }
+    ]
+  },
+  {
+    "id": "dhatu_059",
+    "batch": 6,
+    "dhatu": "भज",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "सेवायाम्",
+    "artha_en": "to serve, worship, resort to, share",
+    "lat_3sg": "भजति / भजते",
+    "examples": [
+      {
+        "quote_html": "यस्य देवे परा <u>भ</u>क्तिर्यथा देवे तथा गुरौ। तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः॥",
+        "source": "Śruti (श्रुतिः) · Śvetāśvatara Upaniṣad 6.23 (श्वेताश्वतरोपनिषत् ६.२३)",
+        "translation": "To that great soul who possesses supreme devotion (bhaktiḥ — from bhaj) to the Lord, and equal devotion to the Guru, all these scriptural truths shine forth clearly."
+      },
+      {
+        "quote_html": "ये यथा मां प्रपद्यन्ते तांस्तथैव <u>भजा</u>म्यहम्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.11 (श्रीमद्भगवद्गीता ४.११)",
+        "translation": "In whatever manner devotees surrender unto Me, in that very way I reciprocate and favor (bhajāmi — Parasmaipada) them."
+      },
+      {
+        "quote_html": "योगिनामपि सर्वेषां मद्गतेनान्तरात्मना। श्रद्धावान्<u>भज</u>ते यो मां स मे युक्ततमो मतः॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.47 (श्रीमद्भगवद्गीता ६.४७)",
+        "translation": "Among all yogīs, the one who with inner self absorbed in Me worships (bhajate — Ātmanepada) Me with faith is considered by Me to be the most united."
+      },
+      {
+        "quote_html": "अकामः सर्वकामो वा मोक्षकाम उदारधीः। तीव्रेण <u>भ</u>क्तियोगेन यजेत पुरुषं परम्॥",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 2.3.10 (श्रीमद्भागवतम् २.३.१०)",
+        "translation": "Whether free from all desires, full of desires, or seeking liberation, a person of broad intelligence should worship the Supreme Person through intense bhakti-yoga."
+      }
+    ],
+    "derived_words": [
+      { "word": "भक्तिः", "meaning": "loving devotion / wholehearted service to the Lord" },
+      { "word": "भक्तः", "meaning": "devotee / worshipper" },
+      { "word": "भगवान्", "meaning": "the Supreme Lord possessing six infinite opulences (bhaga)" },
+      { "word": "भजनम्", "meaning": "devotional worship / sacred service" },
+      { "word": "भागः / विभागः", "meaning": "portion / share / division" }
+    ]
+  },
+  {
+    "id": "dhatu_060",
+    "batch": 6,
+    "dhatu": "ष्ठा",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "गतिनिवृत्तौ",
+    "artha_en": "to stand, remain, abide, be established",
+    "lat_3sg": "तिष्ठति",
+    "examples": [
+      {
+        "quote_html": "उत्<u>तिष्ठ</u>त जाग्रत प्राप्य वरान्निबोधत।",
+        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.3.14 (कठोपनिषत् १.३.१४)",
+        "translation": "Arise (uttiṣṭhata — ud + sthā), awake, and approaching the great preceptors, realize the Truth."
+      },
+      {
+        "quote_html": "न <u>स्था</u>नतोऽपि परस्योभयलिङ्गं सर्वत्र हि।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 3.2.11 (३.२.११)",
+        "translation": "Even on account of limiting places/abodes (sthānataḥ — from sthā), twofold imperfections do not pertain to the Supreme Brahman, for scripture everywhere declares Him spotless."
+      },
+      {
+        "quote_html": "ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन <u>तिष्ठ</u>ति।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.61 (श्रीमद्भगवद्गीता १८.६१)",
+        "translation": "O Arjuna, the Supreme Lord abides (tiṣṭhati) in the heart-region of all living beings."
+      },
+      {
+        "quote_html": "ज्ञाने प्रयासमुदपास्य नमन्त एव जीवन्ति सन्मुखरितां भवदीयवार्ताम्। <u>स्था</u>ने <u>स्थि</u>ताः श्रुतिगतां तनुवाङ्मनोभिर्ये प्रायशोऽजित जितोऽप्यसि तैस्त्रिलोक्याम्॥",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 10.14.3 (श्रीमद्भागवतम् १०.१४.३)",
+        "translation": "Those who, remaining (sthitāḥ) in their own station (sthāne), give up dry speculation and humbly hear Your glories from the lips of saintly devotees conquer even You, O Unconquerable Lord."
+      }
+    ],
+    "derived_words": [
+      { "word": "स्थानम्", "meaning": "place / abode / position" },
+      { "word": "स्थितिः", "meaning": "steadiness / preservation / maintenance of the cosmos" },
+      { "word": "स्थिरः", "meaning": "firm / steady / unwavering" },
+      { "word": "प्रतिष्ठा", "meaning": "foundation / consecration / establishment" },
+      { "word": "प्रस्थानम्", "meaning": "departure / foundational canon (e.g., Prasthānatrayī)" }
+    ]
+  }
+]
