@@ -309,3 +309,47 @@ a.vocab-link {
 a.vocab-link:hover {
   background: var(--accent-soft);
 }
+
+/* Standalone Vocabulary Link & Section Routing */
+a.vocab-link {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: var(--surface-2);
+  border: 1px solid rgba(224, 169, 82, 0.45);
+  color: var(--accent);
+}
+a.vocab-link:hover { background: var(--accent-soft); }
+
+.nav-tab {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--muted);
+  padding: 0.35rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.nav-tab:hover { color: var(--text); }
+.nav-tab.active {
+  background: var(--accent-soft);
+  border-color: rgba(224, 169, 82, 0.4);
+  color: var(--accent);
+}
+
+.placeholder-panel {
+  max-width: 640px;
+  margin: 3rem auto;
+  padding: 2rem;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.placeholder-panel h2 { color: var(--accent); margin-bottom: 0.75rem; }
+.placeholder-panel p { color: var(--muted); margin-bottom: 1.5rem; line-height: 1.6; }

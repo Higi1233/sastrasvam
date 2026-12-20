@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
   <header class="topbar">
@@ -16,11 +16,11 @@
       <span class="brand-en">Śāstrasvam</span>
     </div>
     <nav class="module-nav" aria-label="Modules">
-      <button class="mod-btn active" data-module="dhatus">Dhātus</button>
-      <button class="mod-btn" disabled title="Phase 2">Tiṅ</button>
-      <button class="mod-btn" disabled title="Phase 3">Sup</button>
-      <button class="mod-btn" disabled title="Phase 4">Kṛt</button>
-      <button class="mod-btn" disabled title="Phase 5">Taddhita</button>
+      <button type="button" class="nav-tab" data-section="dhatu">Dhātus</button>
+      <button type="button" class="nav-tab" data-section="tin">Tiṅ</button>
+      <button type="button" class="nav-tab" data-section="sup">Sup</button>
+      <button type="button" class="nav-tab" data-section="krt">Kṛt</button>
+      <button type="button" class="nav-tab" data-section="taddhita">Taddhita</button>
     </nav>
     <div class="stats-pill" id="mastery-summary">0 / 0 Mastered</div>
   </header>
@@ -32,7 +32,7 @@
         <button class="mode-btn active" data-mode="flashcard">Flashcards</button>
         <button class="mode-btn" data-mode="mcq">MCQ Drill</button>
         <button class="mode-btn" data-mode="browse">Browse All</button>
-        <a class="mode-btn vocab-link" href="https://vakyatra.pages.dev/" target="_blank" rel="noopener noreferrer">Vocabulary ↗</a>
+        <a class="vocab-link" href="https://vakyatra.pages.dev/" target="_blank" rel="noopener noreferrer">Vocabulary ↗</a>
       </div>
 
       <div class="filters">
@@ -131,8 +131,14 @@
       <input type="search" id="browse-search" class="search-input" placeholder="Search by Devanāgarī root, Laṭ form, meaning, or derived word..." />
       <div id="browse-list" class="browse-list"></div>
     </section>
+  
+    <section id="section-placeholder" class="placeholder-panel hidden">
+      <h2 id="placeholder-title"></h2>
+      <p id="placeholder-desc"></p>
+      <button type="button" class="reveal-btn" id="btn-back-dhatu">Return to Dhātus (/dhatu)</button>
+    </section>
   </main>
 
-  <script src="app.js"></script>
+  <script src="/app.js"></script>
 </body>
 </html>

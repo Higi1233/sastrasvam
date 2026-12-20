@@ -1,0 +1,341 @@
+﻿[
+  {
+    "id": "dhatu_041",
+    "batch": 5,
+    "dhatu": "ईह",
+    "gana": 1,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "चेष्टायाम्",
+    "artha_en": "to strive, endeavor, desire, aim at",
+    "lat_3sg": "ईहते",
+    "examples": [
+      {
+        "quote_html": "<u>ईहा</u>मृग / अन<u>ीह</u>ः",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata (Śānti Parva) (महाभारतम् (शान्तिपर्व))",
+        "translation": "In the Mahābhārata, the sage established in the Self is described as anīhaḥ — free from worldly striving (īhā)."
+      },
+      {
+        "quote_html": "येन केनचित्प्रकारेण मनः कृष्णे निवेशयेत्... <u>ईह</u>ते।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.1.32 & 11.2.42 (श्रीमद्भागवतम् ७.१.३२ / ११.२.४२)",
+        "translation": "In the Bhāgavatam, īhā denotes eager endeavor or spiritual aspiration; a devotee's entire īhā is directed toward Lord Hari."
+      },
+      {
+        "quote_html": "निःस्पृहः शान्तमानसः अन<u>ीह</u>ः।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 11.8.6 (श्रीमद्भागवतम् ११.८.६)",
+        "translation": "The Avadhūta praises the python-like sage who remains peaceful and free from anxious striving (anīhaḥ)."
+      }
+    ],
+    "derived_words": [
+      { "word": "ईहा", "meaning": "effort / striving / desire / aspiration" },
+      { "word": "अनीहः", "meaning": "free from worldly desire or striving" },
+      { "word": "ईहितम्", "meaning": "striven for / intended / desired" }
+    ]
+  },
+  {
+    "id": "dhatu_042",
+    "batch": 5,
+    "dhatu": "उक्ष",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "सेचने",
+    "artha_en": "to sprinkle, moisten, consecrate",
+    "lat_3sg": "उक्षति",
+    "examples": [
+      {
+        "quote_html": "तं यज्ञं बर्हिषि प्र<u>ौक्ष</u>न् पुरुषं जातमग्रतः।",
+        "source": "Śruti (श्रुतिः) · Puruṣa Sūktam · Ṛgveda 10.90.7 (पुरुषसूक्तम् · ऋग्वेदः १०.९०.७)",
+        "translation": "They consecrated/sprinkled (praukṣan — pra + ukṣ) the Cosmic Puruṣa upon the sacred grass as the primeval sacrifice."
+      },
+      {
+        "quote_html": "प्र<u>ोक्ष</u>णम् / अभ्यु<u>क्ष</u>णम्।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 11.27.20 (श्रीमद्भागवतम् ११.२७.२०)",
+        "translation": "In Vaiṣṇava arcana (deity worship), prokṣaṇam (pra + ukṣ) is the ritual sprinkling of sanctified water to purify offerings."
+      }
+    ],
+    "derived_words": [
+      { "word": "प्रोक्षणम्", "meaning": "ritual sprinkling / consecration with water" },
+      { "word": "अभ्युक्षणम्", "meaning": "sprinkling upon for purification" },
+      { "word": "उक्षा", "meaning": "bull (the impregnator/sprinkler)" }
+    ]
+  },
+  {
+    "id": "dhatu_043",
+    "batch": 5,
+    "dhatu": "उच",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "समवाये",
+    "artha_en": "to be accustomed to, delight in, be fitting/proper",
+    "lat_3sg": "उच्यति",
+    "examples": [
+      {
+        "quote_html": "<u>उचि</u>तं कर्म कुर्वीत।",
+        "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (Ayodhyākāṇḍa) (वाल्मीकिरामायणम् (अयोध्याकाण्डम्))",
+        "translation": "One should perform what is proper and fitting (ucitam — past participle of uc) according to dharma."
+      },
+      {
+        "quote_html": "<u>ओक</u>ः (गृहम् / आश्रयः)।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 10.14.58 (श्रीमद्भागवतम् १०.१४.५८)",
+        "translation": "Okas (derived from uc — a familiar dwelling or refuge) is used in the Bhāgavatam for the soul's true home at the Lord's lotus feet."
+      }
+    ],
+    "derived_words": [
+      { "word": "उचितम्", "meaning": "proper / fitting / suitable" },
+      { "word": "अनुचितम्", "meaning": "improper / unbecoming" },
+      { "word": "औचित्यम्", "meaning": "propriety / appropriateness" },
+      { "word": "ओकः", "meaning": "dwelling / home / refuge" }
+    ]
+  },
+  {
+    "id": "dhatu_044",
+    "batch": 5,
+    "dhatu": "उज्झ",
+    "gana": 6,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "उत्सर्गे",
+    "artha_en": "to abandon, forsake, give up, cast off",
+    "lat_3sg": "उज्झति",
+    "examples": [
+      {
+        "quote_html": "प्रोज्<u>झि</u>तकैतवधर्मः परमो निर्मत्सराणां सताम्।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.1.2 (श्रीमद्भागवतम् १.१.२)",
+        "translation": "Completely rejecting/casting off (projjhita — pra + ujjh) all deceitful dharma, this Bhāgavatam propounds the highest truth for the pure-hearted."
+      },
+      {
+        "quote_html": "समु<u>ज्झ</u>्य लोकवेदौ च।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 10.29.32 (श्रीमद्भागवतम् १०.२९.३२)",
+        "translation": "Having forsaken (samujjhya) all worldly attachments, the Gopīs surrendered completely to Śrī Kṛṣṇa."
+      }
+    ],
+    "derived_words": [
+      { "word": "उज्झितः", "meaning": "abandoned / cast off / forsaken" },
+      { "word": "प्रोज्झितः", "meaning": "completely rejected / discarded (Bhāgavatam 1.1.2)" },
+      { "word": "उज्झनम्", "meaning": "abandoning / giving up" }
+    ]
+  },
+  {
+    "id": "dhatu_045",
+    "batch": 5,
+    "dhatu": "उन्द",
+    "gana": 7,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "क्लेदने",
+    "artha_en": "to wet, moisten, flow",
+    "lat_3sg": "उनत्ति",
+    "examples": [
+      {
+        "quote_html": "नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः। न चैनं क्लेदयन्त्यापो... (<u>उद</u>कम् / सम<u>ुद्र</u>ः)",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.23 & 2.70 (श्रीमद्भगवद्गीता २.२३ / २.७०)",
+        "translation": "Samudra (ocean — sam + ud + und, where waters swell and flow together) is the famous Gītā 2.70 metaphor for the steady sage."
+      },
+      {
+        "quote_html": "यथा नद्यः स्यन्दमानाः सम<u>ुद्रे</u>ऽस्तं गच्छन्ति नामरूपे विहाय।",
+        "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.2.8 (मुण्डकोपनिषत् ३.२.८)",
+        "translation": "Just as flowing rivers disappear into the ocean (samudre — derived from und), leaving behind name and form, so does the knower attain the Supreme Person."
+      },
+      {
+        "quote_html": "<u>उद</u>न्वतः / <u>उद</u>कम्।",
+        "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (Sundarakāṇḍa) (वाल्मीकिरामायणम् (सुन्दरकाण्डम्))",
+        "translation": "Udakam (water) and Udanvān (the ocean) are direct derivatives of und (to wet/flow)."
+      }
+    ],
+    "derived_words": [
+      { "word": "उदकम्", "meaning": "water" },
+      { "word": "समुद्रः", "meaning": "ocean (sam + udra)" },
+      { "word": "उत्सः", "meaning": "spring / fountain / source" },
+      { "word": "उन्नः", "meaning": "wetted / moistened" }
+    ]
+  },
+  {
+    "id": "dhatu_046",
+    "batch": 5,
+    "dhatu": "उष",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "दाहे",
+    "artha_en": "to burn, glow, shine",
+    "lat_3sg": "ओषति",
+    "examples": [
+      {
+        "quote_html": "<u>उषा</u> वा अश्वस्य मेध्यस्य शिरः।",
+        "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 1.1.1 (बृहदारण्यकोपनिषत् १.१.१)",
+        "translation": "Verily, the Dawn (Uṣāḥ — the glowing one, from uṣ) is the head of the cosmic sacrificial horse."
+      },
+      {
+        "quote_html": "पुष्णामि च<u>ौष</u>धीः सर्वाः सोमो भूत्वा रसात्मकः।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 15.13 (श्रीमद्भगवद्गीता १५.१३)",
+        "translation": "Becoming the ambrosial Moon, I nourish all medicinal herbs and plants (auṣadhīḥ — from oṣadhi, that which holds vital heat/uṣ)."
+      },
+      {
+        "quote_html": "<u>उष्ण</u>ं शीतं तथा।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.14 (श्रीमद्भगवद्गीता २.१४)",
+        "translation": "Sensory contacts give rise to cold and heat (uṣṇa — from uṣ), pleasure and pain; endure them, O Bhārata."
+      }
+    ],
+    "derived_words": [
+      { "word": "उष्णम्", "meaning": "heat / warm" },
+      { "word": "उषा / उषस्", "meaning": "dawn / glowing morning light" },
+      { "word": "ओषधिः / औषधम्", "meaning": "medicinal herb / medicine" },
+      { "word": "ऊष्मा", "meaning": "heat / steam / sibilant consonant in Vyākaraṇa" }
+    ]
+  },
+  {
+    "id": "dhatu_047",
+    "batch": 5,
+    "dhatu": "ऊह",
+    "gana": 1,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "वितर्के",
+    "artha_en": "to infer, reason, conjecture, deliberate",
+    "lat_3sg": "ऊहते",
+    "examples": [
+      {
+        "quote_html": "रक्षोहागमलघ्वसन्देहाः प्रयोजनम्। (<u>ऊह</u>ः = विभक्तिपरिणामः)",
+        "source": "Vyākaraṇa (व्याकरणम्) · Mahābhāṣya (Paspaśāhnika) (महाभाष्यम् (पस्पशाह्निकम्))",
+        "translation": "Patañjali lists Ūha (reasoned adaptation of Vedic mantras in rituals) as one of the five primary purposes of studying Vyākaraṇa."
+      },
+      {
+        "quote_html": "<u>ऊहा</u>पोहविशारदः।",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata & Vālmīki Rāmāyaṇa (महाभारतम् / वाल्मीकिरामायणम्)",
+        "translation": "Skilled in Ūhāpoha (ūha + apoha — logical reasoning, weighing pros and cons, and eliminating fallacies)."
+      }
+    ],
+    "derived_words": [
+      { "word": "ऊहः", "meaning": "inference / reasoning / mantra-adaptation" },
+      { "word": "अपोहः", "meaning": "logical exclusion / refutation (apa + ūha)" },
+      { "word": "ऊहापोहः", "meaning": "critical deliberation / pros and cons" }
+    ]
+  },
+  {
+    "id": "dhatu_048",
+    "batch": 5,
+    "dhatu": "ऋ",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतिप्रापणयोः",
+    "artha_en": "to go, move, reach, attain",
+    "lat_3sg": "ऋच्छति",
+    "examples": [
+      {
+        "quote_html": "<u>ऋतं</u> वदिष्यामि। सत्यं वदिष्यामि।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 1.1.1 (तैत्तिरीयोपनिषत् १.१.१)",
+        "translation": "I shall speak the cosmic order/truth (ṛtam — past participle of ṛ); I shall speak the truth."
+      },
+      {
+        "quote_html": "<u>ऋतं</u> पिबन्तौ सुकृतस्य लोके गुहां प्रविष्टौ परमे परार्धे।",
+        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.3.1 (कठोपनिषत् १.३.१)",
+        "translation": "The two (Jīva and Paramātmā) dwelling in the cave of the heart, experiencing the fruits of karma (ṛtam)."
+      },
+      {
+        "quote_html": "गुहां प्रविष्टावात्मानौ हि तद्दर्शनात्। (<u>ऋत</u>म्)",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.2.11 (१.२.११)",
+        "translation": "Discusses the Kaṭha Upaniṣad passage (ṛtaṁ pibantau), establishing that the two seated in the heart are the individual soul and the Supreme Self."
+      },
+      {
+        "quote_html": "अन<u>ार्य</u>जुष्टमस्वर्ग्यमकीर्तिकरमर्जुन।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.2 (श्रीमद्भगवद्गीता २.२)",
+        "translation": "Whence has this dejection come upon you, unbecoming of the noble (anārya — from ārya, derived from ṛ)?"
+      }
+    ],
+    "derived_words": [
+      { "word": "ऋतम्", "meaning": "cosmic order / eternal law / truth" },
+      { "word": "ऋतुः", "meaning": "season / fixed natural cycle" },
+      { "word": "आर्यः", "meaning": "noble / honorable / spiritually refined" },
+      { "word": "अर्पणम्", "meaning": "offering / dedicating (causative arpayati)" }
+    ]
+  },
+  {
+    "id": "dhatu_049",
+    "batch": 5,
+    "dhatu": "ऋध",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "वृद्धौ",
+    "artha_en": "to prosper, thrive, flourish, succeed",
+    "lat_3sg": "ऋध्यति",
+    "examples": [
+      {
+        "quote_html": "<u>ऋद्ध</u>ं राज्यमनिन्दितम्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.8 (Context) (श्रीमद्भगवद्गीता २.८ (प्रसङ्गः))",
+        "translation": "In Gītā 2.8, Arjuna says even an unrivaled, prosperous (ṛddham) kingdom on earth cannot dispel his sorrow."
+      },
+      {
+        "quote_html": "सम<u>ृद्ध</u>वेगो विशन्ति लोकास्तवापि वक्त्राणि।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.29 (श्रीमद्भगवद्गीता ११.२९)",
+        "translation": "With surging/flourishing speed (samṛddha-vegaḥ — sam + ṛdh), the worlds rush into Your blazing mouths."
+      },
+      {
+        "quote_html": "<u>ऋद्ध</u>ः स्पष्टाक्षरो मन्त्रः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Lord Viṣṇu is praised as Ṛddhaḥ — the One eternally full of infinite prosperity, dharma, and glory."
+      }
+    ],
+    "derived_words": [
+      { "word": "ऋद्धिः", "meaning": "prosperity / abundance / spiritual accomplishment" },
+      { "word": "समृद्धिः", "meaning": "flourishing / wealth / fullness" },
+      { "word": "ऋद्धः / समृद्धः", "meaning": "prosperous / abundant / Name of Viṣṇu" }
+    ]
+  },
+  {
+    "id": "dhatu_050",
+    "batch": 5,
+    "dhatu": "एध",
+    "gana": 1,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "ak",
+    "subgroup": "",
+    "artha_sa": "वृद्धौ",
+    "artha_en": "to grow, increase, prosper, flourish",
+    "lat_3sg": "एधते",
+    "examples": [
+      {
+        "quote_html": "श्रद्धया देवो देवत्वमश्नुते... <u>एध</u>ते।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Brāhmaṇa (तैत्तिरीयब्राह्मणम्)",
+        "translation": "Edhate (the very first Ātmanepada root in the Pāṇinian Dhātupāṭha after bhū) signifies steady growth and flourishing."
+      },
+      {
+        "quote_html": "यथ<u>ैधा</u>ंसि समिद्धोऽग्निर्भस्मसात्कुरुतेऽर्जुन।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.37 (श्रीमद्भगवद्गीता ४.३७)",
+        "translation": "Just as a blazing fire reduces fuel/firewood (edhāṁsi — that which makes fire grow) to ashes, so does the fire of knowledge consume all karmas."
+      },
+      {
+        "quote_html": "सत्येन<u>ैध</u>ते धर्मः।",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata (Udyoga Parva) (महाभारतम् (उद्योगपर्व))",
+        "translation": "Dharma grows and flourishes (edhate) through truthfulness."
+      }
+    ],
+    "derived_words": [
+      { "word": "एधनम्", "meaning": "growth / flourishing / prosperity" },
+      { "word": "एधस्", "meaning": "firewood / fuel (that which feeds fire)" },
+      { "word": "एधितः", "meaning": "grown / increased / nourished" }
+    ]
+  }
+]

@@ -21,7 +21,7 @@ function shuffle(arr) {
 
 async function init() {
   try {
-    const res = await fetch("data/dhatus.json", { cache: "no-store" });
+    const res = await fetch("/data/dhatus.json", { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     allDhatus = await res.json();
   } catch (err) {
@@ -281,6 +281,7 @@ function bindEvents() {
 
   document.querySelectorAll(".mode-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
+      if (!btn.dataset.mode) return;
       document.querySelectorAll(".mode-btn").forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
       currentMode = btn.dataset.mode;
@@ -301,4 +302,58 @@ function bindEvents() {
   });
 }
 
-init();
+
+/* Clean Path Routing (/dhatu, /tin, /sup, /krt, /taddhita) */
+const SECTION_INFO = {
+  dhatu: { title: "Dhātus (धातवः)", desc: "" },
+  tin: { title: "Tiṅ Pratyayas (तिङ्प्रत्ययाः)", desc: "Lakāra conjugation drills across Laṭ, Liṭ, Luṭ, Lṛṭ, Loṭ, Laṅ, Vidhiliṅ, Āśīrliṅ, Luṅ, and Lṛṅ — coming soon." },
+  sup: { title: "Sup Pratyayas (सुप्प्रत्ययाः)", desc: "Vibhakti declension tables and nominal stem mastery — coming soon." },
+  krt: { title: "Kṛt Pratyayas (कृत्प्रत्ययाः)", desc: "Primary verbal derivatives (Ktvā, Lyap, Tumun, Śatṛ, Śānac, Kta, Ktavatu, Tavyat) — coming soon." },
+  taddhita: { title: "Taddhita Pratyayas (तद्धितप्रत्ययाः)", desc: "Secondary nominal derivatives (Matup, Tva, Tal, Aṇ, Ṭhak) — coming soon." }
+};
+
+function navigateSection(slug, push = true) {
+  const key = SECTION_INFO[slug] ? slug : "dhatu";
+  if (push && window.location.pathname !== `/${key}`) {
+    window.history.pushState({}, "", `/${key}`);
+  }
+  document.querySelectorAll(".nav-tab").forEach((t) =>
+    t.classList.toggle("active", t.dataset.section === key)
+  );
+  const isDhatu = key === "dhatu";
+  const placeholder = el("section-placeholder");
+  document.querySelectorAll("main > *:not(#section-placeholder)").forEach((node) => {
+    if (isDhatu) {
+      if (node.classList.contains("view")) {
+        node.classList.toggle("hidden", node.id !== `view-${currentMode}`);
+      } else {
+        node.classList.remove("hidden");
+      }
+    } else {
+      node.classList.add("hidden");
+    }
+  });
+  if (placeholder) {
+    placeholder.classList.toggle("hidden", isDhatu);
+    if (!isDhatu) {
+      el("placeholder-title").textContent = SECTION_INFO[key].title;
+      el("placeholder-desc").textContent = SECTION_INFO[key].desc;
+    }
+  }
+}
+
+function initRouter() {
+  document.querySelectorAll(".nav-tab").forEach((tab) => {
+    tab.addEventListener("click", () => navigateSection(tab.dataset.section, true));
+  });
+  const backBtn = el("btn-back-dhatu");
+  if (backBtn) backBtn.addEventListener("click", () => navigateSection("dhatu", true));
+  window.addEventListener("popstate", () => {
+    const slug = window.location.pathname.replace(/^\/|\/$/g, "") || "dhatu";
+    navigateSection(slug, false);
+  });
+  const initialSlug = window.location.pathname.replace(/^\/|\/$/g, "") || "dhatu";
+  navigateSection(initialSlug, window.location.pathname === "/");
+}
+
+init().then(initRouter);
