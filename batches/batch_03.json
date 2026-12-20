@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "id": "dhatu_021",
     "batch": 3,
@@ -34,11 +34,26 @@
       }
     ],
     "derived_words": [
-      { "word": "अयनम्", "meaning": "path / course / refuge / abode" },
-      { "word": "नारायणः", "meaning": "Lord Viṣṇu (the refuge of all beings)" },
-      { "word": "रामायणम्", "meaning": "the sacred journey of Śrī Rāma" },
-      { "word": "उत्तरायणम्", "meaning": "northern solstice / sun's northward course" },
-      { "word": "पलायनम्", "meaning": "fleeing / retreating (parā + ayana)" }
+      {
+        "word": "अयनम्",
+        "meaning": "path / course / refuge / abode"
+      },
+      {
+        "word": "नारायणः",
+        "meaning": "Lord Viṣṇu (the refuge of all beings)"
+      },
+      {
+        "word": "रामायणम्",
+        "meaning": "the sacred journey of Śrī Rāma"
+      },
+      {
+        "word": "उत्तरायणम्",
+        "meaning": "northern solstice / sun's northward course"
+      },
+      {
+        "word": "पलायनम्",
+        "meaning": "fleeing / retreating (parā + ayana)"
+      }
     ]
   },
   {
@@ -76,11 +91,26 @@
       }
     ],
     "derived_words": [
-      { "word": "अर्चा", "meaning": "worship / consecrated deity form (Arcāvatāra)" },
-      { "word": "अर्चनम्", "meaning": "devotional worship / adoration" },
-      { "word": "अर्चकः", "meaning": "temple priest / worshipper" },
-      { "word": "अर्चिः", "meaning": "flame / ray of light / splendor" },
-      { "word": "अर्चितः", "meaning": "worshipped / honored" }
+      {
+        "word": "अर्चा",
+        "meaning": "worship / consecrated deity form (Arcāvatāra)"
+      },
+      {
+        "word": "अर्चनम्",
+        "meaning": "devotional worship / adoration"
+      },
+      {
+        "word": "अर्चकः",
+        "meaning": "temple priest / worshipper"
+      },
+      {
+        "word": "अर्चिः",
+        "meaning": "flame / ray of light / splendor"
+      },
+      {
+        "word": "अर्चितः",
+        "meaning": "worshipped / honored"
+      }
     ]
   },
   {
@@ -113,9 +143,18 @@
       }
     ],
     "derived_words": [
-      { "word": "अर्जनम् / उपार्जनम्", "meaning": "earning / acquiring / gaining" },
-      { "word": "अर्जितः", "meaning": "earned / acquired" },
-      { "word": "अर्जुनः", "meaning": "bright / pure / Pāṇḍava prince Arjuna" }
+      {
+        "word": "अर्जनम् / उपार्जनम्",
+        "meaning": "earning / acquiring / gaining"
+      },
+      {
+        "word": "अर्जितः",
+        "meaning": "earned / acquired"
+      },
+      {
+        "word": "अर्जुनः",
+        "meaning": "bright / pure / Pāṇḍava prince Arjuna"
+      }
     ]
   },
   {
@@ -153,11 +192,26 @@
       }
     ],
     "derived_words": [
-      { "word": "अर्थः", "meaning": "meaning / wealth / purpose / goal" },
-      { "word": "प्रार्थना", "meaning": "prayer / earnest entreaty" },
-      { "word": "पुरुषार्थः", "meaning": "the four goals of human life (dharma, artha, kāma, mokṣa)" },
-      { "word": "अर्थी / विद्यार्थी", "meaning": "seeker / student (seeker of knowledge)" },
-      { "word": "परमार्थः", "meaning": "the supreme spiritual truth" }
+      {
+        "word": "अर्थः",
+        "meaning": "meaning / wealth / purpose / goal"
+      },
+      {
+        "word": "प्रार्थना",
+        "meaning": "prayer / earnest entreaty"
+      },
+      {
+        "word": "पुरुषार्थः",
+        "meaning": "the four goals of human life (dharma, artha, kāma, mokṣa)"
+      },
+      {
+        "word": "अर्थी / विद्यार्थी",
+        "meaning": "seeker / student (seeker of knowledge)"
+      },
+      {
+        "word": "परमार्थः",
+        "meaning": "the supreme spiritual truth"
+      }
     ]
   },
   {
@@ -195,10 +249,22 @@
       }
     ],
     "derived_words": [
-      { "word": "अर्हः", "meaning": "worthy / deserving / venerable" },
-      { "word": "अर्हणम् / अर्हणा", "meaning": "homage / respectful worship" },
-      { "word": "अनर्हः", "meaning": "unworthy / undeserving" },
-      { "word": "पूजार्हः", "meaning": "worthy of worship (Gītā 2.4)" }
+      {
+        "word": "अर्हः",
+        "meaning": "worthy / deserving / venerable"
+      },
+      {
+        "word": "अर्हणम् / अर्हणा",
+        "meaning": "homage / respectful worship"
+      },
+      {
+        "word": "अनर्हः",
+        "meaning": "unworthy / undeserving"
+      },
+      {
+        "word": "पूजार्हः",
+        "meaning": "worthy of worship (Gītā 2.4)"
+      }
     ]
   },
   {
@@ -231,9 +297,18 @@
       }
     ],
     "derived_words": [
-      { "word": "अलम्", "meaning": "enough / sufficient / capable / stop!" },
-      { "word": "अलङ्कारः", "meaning": "ornament / poetic figure of speech" },
-      { "word": "अलङ्कृतः", "meaning": "adorned / decorated" }
+      {
+        "word": "अलम्",
+        "meaning": "enough / sufficient / capable / stop!"
+      },
+      {
+        "word": "अलङ्कारः",
+        "meaning": "ornament / poetic figure of speech"
+      },
+      {
+        "word": "अलङ्कृतः",
+        "meaning": "adorned / decorated"
+      }
     ]
   },
   {
@@ -266,10 +341,22 @@
       }
     ],
     "derived_words": [
-      { "word": "अवनम्", "meaning": "protection / preservation / favor" },
-      { "word": "अवनिः", "meaning": "the Earth (the sustainer)" },
-      { "word": "अविता", "meaning": "protector / guardian" },
-      { "word": "ओम् (प्रणवः)", "meaning": "the sacred syllable Oṁ (Uṇādi derivation from av — the universal protector)" }
+      {
+        "word": "अवनम्",
+        "meaning": "protection / preservation / favor"
+      },
+      {
+        "word": "अवनिः",
+        "meaning": "the Earth (the sustainer)"
+      },
+      {
+        "word": "अविता",
+        "meaning": "protector / guardian"
+      },
+      {
+        "word": "ओम् (प्रणवः)",
+        "meaning": "the sacred syllable Oṁ (Uṇādi derivation from av — the universal protector)"
+      }
     ]
   },
   {
@@ -302,10 +389,22 @@
       }
     ],
     "derived_words": [
-      { "word": "अंशः", "meaning": "portion / part / eternal fragment of the Lord (Gītā 15.7)" },
-      { "word": "अंशुः", "meaning": "ray of light / beam" },
-      { "word": "अंशुमान्", "meaning": "the radiant Sun (Gītā 10.21)" },
-      { "word": "अश्मन्", "meaning": "stone / rock" }
+      {
+        "word": "अंशः",
+        "meaning": "portion / part / eternal fragment of the Lord (Gītā 15.7)"
+      },
+      {
+        "word": "अंशुः",
+        "meaning": "ray of light / beam"
+      },
+      {
+        "word": "अंशुमान्",
+        "meaning": "the radiant Sun (Gītā 10.21)"
+      },
+      {
+        "word": "अश्मन्",
+        "meaning": "stone / rock"
+      }
     ]
   },
   {
@@ -338,10 +437,22 @@
       }
     ],
     "derived_words": [
-      { "word": "अशनम्", "meaning": "eating / food / meal" },
-      { "word": "अनशनम्", "meaning": "fasting / abstaining from food" },
-      { "word": "हुताशनः", "meaning": "Agni (Fire — consumer of sacrificial oblations)" },
-      { "word": "प्राशनम्", "meaning": "tasting / partaking (e.g., Annaprāśanam)" }
+      {
+        "word": "अशनम्",
+        "meaning": "eating / food / meal"
+      },
+      {
+        "word": "अनशनम्",
+        "meaning": "fasting / abstaining from food"
+      },
+      {
+        "word": "हुताशनः",
+        "meaning": "Agni (Fire — consumer of sacrificial oblations)"
+      },
+      {
+        "word": "प्राशनम्",
+        "meaning": "tasting / partaking (e.g., Annaprāśanam)"
+      }
     ]
   },
   {
@@ -379,11 +490,26 @@
       }
     ],
     "derived_words": [
-      { "word": "अस्त्रम्", "meaning": "missile / divine weapon (that which is hurled)" },
-      { "word": "अभ्यासः", "meaning": "repeated practice / spiritual discipline" },
-      { "word": "संन्यासः", "meaning": "renunciation / complete laying down of fruits" },
-      { "word": "न्यासः", "meaning": "placing / entrusting / self-surrender (Śaraṇāgati)" },
-      { "word": "व्यासः", "meaning": "Sage Vyāsa (the compiler/arranger — vi + as)" }
+      {
+        "word": "अस्त्रम्",
+        "meaning": "missile / divine weapon (that which is hurled)"
+      },
+      {
+        "word": "अभ्यासः",
+        "meaning": "repeated practice / spiritual discipline"
+      },
+      {
+        "word": "संन्यासः",
+        "meaning": "renunciation / complete laying down of fruits"
+      },
+      {
+        "word": "न्यासः",
+        "meaning": "placing / entrusting / self-surrender (Śaraṇāgati)"
+      },
+      {
+        "word": "व्यासः",
+        "meaning": "Sage Vyāsa (the compiler/arranger — vi + as)"
+      }
     ]
   }
 ]

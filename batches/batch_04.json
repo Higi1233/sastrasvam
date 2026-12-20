@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "id": "dhatu_031",
     "batch": 4,
@@ -34,10 +34,22 @@
       }
     ],
     "derived_words": [
-      { "word": "सत्", "meaning": "eternal existence / Ultimate Reality" },
-      { "word": "सत्यम्", "meaning": "truth / Supreme Brahman" },
-      { "word": "सत्त्वम्", "meaning": "goodness / purity / essence" },
-      { "word": "अस्तित्वम्", "meaning": "existence / being" }
+      {
+        "word": "सत्",
+        "meaning": "eternal existence / Ultimate Reality"
+      },
+      {
+        "word": "सत्यम्",
+        "meaning": "truth / Supreme Brahman"
+      },
+      {
+        "word": "सत्त्वम्",
+        "meaning": "goodness / purity / essence"
+      },
+      {
+        "word": "अस्तित्वम्",
+        "meaning": "existence / being"
+      }
     ]
   },
   {
@@ -75,11 +87,26 @@
       }
     ],
     "derived_words": [
-      { "word": "प्राप्तिः", "meaning": "attainment / achievement" },
-      { "word": "व्याप्तिः", "meaning": "pervasion / universal concomitance" },
-      { "word": "आप्तः", "meaning": "trustworthy authority / attained" },
-      { "word": "पर्याप्तम्", "meaning": "sufficient / ample" },
-      { "word": "समाप्तिः", "meaning": "completion / conclusion" }
+      {
+        "word": "प्राप्तिः",
+        "meaning": "attainment / achievement"
+      },
+      {
+        "word": "व्याप्तिः",
+        "meaning": "pervasion / universal concomitance"
+      },
+      {
+        "word": "आप्तः",
+        "meaning": "trustworthy authority / attained"
+      },
+      {
+        "word": "पर्याप्तम्",
+        "meaning": "sufficient / ample"
+      },
+      {
+        "word": "समाप्तिः",
+        "meaning": "completion / conclusion"
+      }
     ]
   },
   {
@@ -117,10 +144,22 @@
       }
     ],
     "derived_words": [
-      { "word": "आसनम्", "meaning": "seat / yogic posture" },
-      { "word": "उपासना", "meaning": "meditation / devotional worship (sitting near the Lord)" },
-      { "word": "उपासकः", "meaning": "worshipper / meditator" },
-      { "word": "आसीनः", "meaning": "seated / abiding" }
+      {
+        "word": "आसनम्",
+        "meaning": "seat / yogic posture"
+      },
+      {
+        "word": "उपासना",
+        "meaning": "meditation / devotional worship (sitting near the Lord)"
+      },
+      {
+        "word": "उपासकः",
+        "meaning": "worshipper / meditator"
+      },
+      {
+        "word": "आसीनः",
+        "meaning": "seated / abiding"
+      }
     ]
   },
   {
@@ -153,10 +192,22 @@
       }
     ],
     "derived_words": [
-      { "word": "इतिहासः", "meaning": "sacred history (Rāmāyaṇa & Mahābhārata)" },
-      { "word": "उदयः / अस्तमयः", "meaning": "rising / setting (from ud/asta + i)" },
-      { "word": "प्रत्ययः", "meaning": "grammatical suffix / conviction (prati + i)" },
-      { "word": "अन्वयः", "meaning": "logical connection / syntax / lineage (anu + i)" }
+      {
+        "word": "इतिहासः",
+        "meaning": "sacred history (Rāmāyaṇa & Mahābhārata)"
+      },
+      {
+        "word": "उदयः / अस्तमयः",
+        "meaning": "rising / setting (from ud/asta + i)"
+      },
+      {
+        "word": "प्रत्ययः",
+        "meaning": "grammatical suffix / conviction (prati + i)"
+      },
+      {
+        "word": "अन्वयः",
+        "meaning": "logical connection / syntax / lineage (anu + i)"
+      }
     ]
   },
   {
@@ -189,10 +240,22 @@
       }
     ],
     "derived_words": [
-      { "word": "अध्ययनम्", "meaning": "study / Vedic recitation" },
-      { "word": "अध्यायः", "meaning": "chapter / section of a scripture" },
-      { "word": "स्वाध्यायः", "meaning": "self-study of sacred scriptures" },
-      { "word": "अध्यापकः", "meaning": "teacher / preceptor" }
+      {
+        "word": "अध्ययनम्",
+        "meaning": "study / Vedic recitation"
+      },
+      {
+        "word": "अध्यायः",
+        "meaning": "chapter / section of a scripture"
+      },
+      {
+        "word": "स्वाध्यायः",
+        "meaning": "self-study of sacred scriptures"
+      },
+      {
+        "word": "अध्यापकः",
+        "meaning": "teacher / preceptor"
+      }
     ]
   },
   {
@@ -225,10 +288,22 @@
       }
     ],
     "derived_words": [
-      { "word": "इन्धनम्", "meaning": "fuel / firewood" },
-      { "word": "समिध्", "meaning": "sacrificial twig / firewood" },
-      { "word": "समिद्धः", "meaning": "kindled / brightly blazing" },
-      { "word": "इद्धः", "meaning": "ignited / luminous" }
+      {
+        "word": "इन्धनम्",
+        "meaning": "fuel / firewood"
+      },
+      {
+        "word": "समिध्",
+        "meaning": "sacrificial twig / firewood"
+      },
+      {
+        "word": "समिद्धः",
+        "meaning": "kindled / brightly blazing"
+      },
+      {
+        "word": "इद्धः",
+        "meaning": "ignited / luminous"
+      }
     ]
   },
   {
@@ -266,10 +341,22 @@
       }
     ],
     "derived_words": [
-      { "word": "इच्छा", "meaning": "desire / wish / will" },
-      { "word": "इष्टः", "meaning": "beloved / desired / chosen deity (Iṣṭadevatā)" },
-      { "word": "अनिष्टम्", "meaning": "undesired / misfortune" },
-      { "word": "अन्वेषणम्", "meaning": "search / inquiry (anu + iṣ)" }
+      {
+        "word": "इच्छा",
+        "meaning": "desire / wish / will"
+      },
+      {
+        "word": "इष्टः",
+        "meaning": "beloved / desired / chosen deity (Iṣṭadevatā)"
+      },
+      {
+        "word": "अनिष्टम्",
+        "meaning": "undesired / misfortune"
+      },
+      {
+        "word": "अन्वेषणम्",
+        "meaning": "search / inquiry (anu + iṣ)"
+      }
     ]
   },
   {
@@ -307,11 +394,26 @@
       }
     ],
     "derived_words": [
-      { "word": "ईक्षणम्", "meaning": "seeing / glance / creative will of the Lord" },
-      { "word": "परीक्षा", "meaning": "examination / test (pari + īkṣ)" },
-      { "word": "प्रतीक्षा", "meaning": "waiting / expectation (prati + īkṣ)" },
-      { "word": "उपेक्षा", "meaning": "indifference / overlooking (upa + īkṣ)" },
-      { "word": "अपेक्षा", "meaning": "expectation / dependence (apa + īkṣ)" }
+      {
+        "word": "ईक्षणम्",
+        "meaning": "seeing / glance / creative will of the Lord"
+      },
+      {
+        "word": "परीक्षा",
+        "meaning": "examination / test (pari + īkṣ)"
+      },
+      {
+        "word": "प्रतीक्षा",
+        "meaning": "waiting / expectation (prati + īkṣ)"
+      },
+      {
+        "word": "उपेक्षा",
+        "meaning": "indifference / overlooking (upa + īkṣ)"
+      },
+      {
+        "word": "अपेक्षा",
+        "meaning": "expectation / dependence (apa + īkṣ)"
+      }
     ]
   },
   {
@@ -344,9 +446,18 @@
       }
     ],
     "derived_words": [
-      { "word": "ईड्यः", "meaning": "praiseworthy / adorable (Gītā 11.44)" },
-      { "word": "ईडनम्", "meaning": "praising / glorification" },
-      { "word": "ईडितः", "meaning": "praised / glorified" }
+      {
+        "word": "ईड्यः",
+        "meaning": "praiseworthy / adorable (Gītā 11.44)"
+      },
+      {
+        "word": "ईडनम्",
+        "meaning": "praising / glorification"
+      },
+      {
+        "word": "ईडितः",
+        "meaning": "praised / glorified"
+      }
     ]
   },
   {
@@ -384,10 +495,22 @@
       }
     ],
     "derived_words": [
-      { "word": "ईशः / ईश्वरः", "meaning": "the Supreme Lord / Controller" },
-      { "word": "ऐश्वर्यम्", "meaning": "sovereignty / divine opulence / majesty" },
-      { "word": "ईशानः", "meaning": "Ruler / Controller / Northeast direction" },
-      { "word": "परमेश्वरः", "meaning": "the Supreme Sovereign Lord" }
+      {
+        "word": "ईशः / ईश्वरः",
+        "meaning": "the Supreme Lord / Controller"
+      },
+      {
+        "word": "ऐश्वर्यम्",
+        "meaning": "sovereignty / divine opulence / majesty"
+      },
+      {
+        "word": "ईशानः",
+        "meaning": "Ruler / Controller / Northeast direction"
+      },
+      {
+        "word": "परमेश्वरः",
+        "meaning": "the Supreme Sovereign Lord"
+      }
     ]
   }
 ]

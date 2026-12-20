@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "id": "dhatu_041",
     "batch": 5,
@@ -29,9 +29,18 @@
       }
     ],
     "derived_words": [
-      { "word": "ईहा", "meaning": "effort / striving / desire / aspiration" },
-      { "word": "अनीहः", "meaning": "free from worldly desire or striving" },
-      { "word": "ईहितम्", "meaning": "striven for / intended / desired" }
+      {
+        "word": "ईहा",
+        "meaning": "effort / striving / desire / aspiration"
+      },
+      {
+        "word": "अनीहः",
+        "meaning": "free from worldly desire or striving"
+      },
+      {
+        "word": "ईहितम्",
+        "meaning": "striven for / intended / desired"
+      }
     ]
   },
   {
@@ -59,9 +68,18 @@
       }
     ],
     "derived_words": [
-      { "word": "प्रोक्षणम्", "meaning": "ritual sprinkling / consecration with water" },
-      { "word": "अभ्युक्षणम्", "meaning": "sprinkling upon for purification" },
-      { "word": "उक्षा", "meaning": "bull (the impregnator/sprinkler)" }
+      {
+        "word": "प्रोक्षणम्",
+        "meaning": "ritual sprinkling / consecration with water"
+      },
+      {
+        "word": "अभ्युक्षणम्",
+        "meaning": "sprinkling upon for purification"
+      },
+      {
+        "word": "उक्षा",
+        "meaning": "bull (the impregnator/sprinkler)"
+      }
     ]
   },
   {
@@ -89,10 +107,22 @@
       }
     ],
     "derived_words": [
-      { "word": "उचितम्", "meaning": "proper / fitting / suitable" },
-      { "word": "अनुचितम्", "meaning": "improper / unbecoming" },
-      { "word": "औचित्यम्", "meaning": "propriety / appropriateness" },
-      { "word": "ओकः", "meaning": "dwelling / home / refuge" }
+      {
+        "word": "उचितम्",
+        "meaning": "proper / fitting / suitable"
+      },
+      {
+        "word": "अनुचितम्",
+        "meaning": "improper / unbecoming"
+      },
+      {
+        "word": "औचित्यम्",
+        "meaning": "propriety / appropriateness"
+      },
+      {
+        "word": "ओकः",
+        "meaning": "dwelling / home / refuge"
+      }
     ]
   },
   {
@@ -120,9 +150,18 @@
       }
     ],
     "derived_words": [
-      { "word": "उज्झितः", "meaning": "abandoned / cast off / forsaken" },
-      { "word": "प्रोज्झितः", "meaning": "completely rejected / discarded (Bhāgavatam 1.1.2)" },
-      { "word": "उज्झनम्", "meaning": "abandoning / giving up" }
+      {
+        "word": "उज्झितः",
+        "meaning": "abandoned / cast off / forsaken"
+      },
+      {
+        "word": "प्रोज्झितः",
+        "meaning": "completely rejected / discarded (Bhāgavatam 1.1.2)"
+      },
+      {
+        "word": "उज्झनम्",
+        "meaning": "abandoning / giving up"
+      }
     ]
   },
   {
@@ -155,10 +194,22 @@
       }
     ],
     "derived_words": [
-      { "word": "उदकम्", "meaning": "water" },
-      { "word": "समुद्रः", "meaning": "ocean (sam + udra)" },
-      { "word": "उत्सः", "meaning": "spring / fountain / source" },
-      { "word": "उन्नः", "meaning": "wetted / moistened" }
+      {
+        "word": "उदकम्",
+        "meaning": "water"
+      },
+      {
+        "word": "समुद्रः",
+        "meaning": "ocean (sam + udra)"
+      },
+      {
+        "word": "उत्सः",
+        "meaning": "spring / fountain / source"
+      },
+      {
+        "word": "उन्नः",
+        "meaning": "wetted / moistened"
+      }
     ]
   },
   {
@@ -191,10 +242,22 @@
       }
     ],
     "derived_words": [
-      { "word": "उष्णम्", "meaning": "heat / warm" },
-      { "word": "उषा / उषस्", "meaning": "dawn / glowing morning light" },
-      { "word": "ओषधिः / औषधम्", "meaning": "medicinal herb / medicine" },
-      { "word": "ऊष्मा", "meaning": "heat / steam / sibilant consonant in Vyākaraṇa" }
+      {
+        "word": "उष्णम्",
+        "meaning": "heat / warm"
+      },
+      {
+        "word": "उषा / उषस्",
+        "meaning": "dawn / glowing morning light"
+      },
+      {
+        "word": "ओषधिः / औषधम्",
+        "meaning": "medicinal herb / medicine"
+      },
+      {
+        "word": "ऊष्मा",
+        "meaning": "heat / steam / sibilant consonant in Vyākaraṇa"
+      }
     ]
   },
   {
@@ -222,9 +285,18 @@
       }
     ],
     "derived_words": [
-      { "word": "ऊहः", "meaning": "inference / reasoning / mantra-adaptation" },
-      { "word": "अपोहः", "meaning": "logical exclusion / refutation (apa + ūha)" },
-      { "word": "ऊहापोहः", "meaning": "critical deliberation / pros and cons" }
+      {
+        "word": "ऊहः",
+        "meaning": "inference / reasoning / mantra-adaptation"
+      },
+      {
+        "word": "अपोहः",
+        "meaning": "logical exclusion / refutation (apa + ūha)"
+      },
+      {
+        "word": "ऊहापोहः",
+        "meaning": "critical deliberation / pros and cons"
+      }
     ]
   },
   {
@@ -262,10 +334,22 @@
       }
     ],
     "derived_words": [
-      { "word": "ऋतम्", "meaning": "cosmic order / eternal law / truth" },
-      { "word": "ऋतुः", "meaning": "season / fixed natural cycle" },
-      { "word": "आर्यः", "meaning": "noble / honorable / spiritually refined" },
-      { "word": "अर्पणम्", "meaning": "offering / dedicating (causative arpayati)" }
+      {
+        "word": "ऋतम्",
+        "meaning": "cosmic order / eternal law / truth"
+      },
+      {
+        "word": "ऋतुः",
+        "meaning": "season / fixed natural cycle"
+      },
+      {
+        "word": "आर्यः",
+        "meaning": "noble / honorable / spiritually refined"
+      },
+      {
+        "word": "अर्पणम्",
+        "meaning": "offering / dedicating (causative arpayati)"
+      }
     ]
   },
   {
@@ -298,9 +382,18 @@
       }
     ],
     "derived_words": [
-      { "word": "ऋद्धिः", "meaning": "prosperity / abundance / spiritual accomplishment" },
-      { "word": "समृद्धिः", "meaning": "flourishing / wealth / fullness" },
-      { "word": "ऋद्धः / समृद्धः", "meaning": "prosperous / abundant / Name of Viṣṇu" }
+      {
+        "word": "ऋद्धिः",
+        "meaning": "prosperity / abundance / spiritual accomplishment"
+      },
+      {
+        "word": "समृद्धिः",
+        "meaning": "flourishing / wealth / fullness"
+      },
+      {
+        "word": "ऋद्धः / समृद्धः",
+        "meaning": "prosperous / abundant / Name of Viṣṇu"
+      }
     ]
   },
   {
@@ -333,9 +426,18 @@
       }
     ],
     "derived_words": [
-      { "word": "एधनम्", "meaning": "growth / flourishing / prosperity" },
-      { "word": "एधस्", "meaning": "firewood / fuel (that which feeds fire)" },
-      { "word": "एधितः", "meaning": "grown / increased / nourished" }
+      {
+        "word": "एधनम्",
+        "meaning": "growth / flourishing / prosperity"
+      },
+      {
+        "word": "एधस्",
+        "meaning": "firewood / fuel (that which feeds fire)"
+      },
+      {
+        "word": "एधितः",
+        "meaning": "grown / increased / nourished"
+      }
     ]
   }
 ]
