@@ -1265,8 +1265,31 @@
     "artha_en": "to go, move",
     "lat_3sg": "लिङ्गति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"आलिङ्गति सखायं स्नेहेन\" (वाल्मीकिरामायणे श्रीमद्भागवते च) (माधवीयधातुवृत्तौ — \"लिगि गतौ भ्वादिः; इदित्त्वान्नुमागमः — लिङ्गति; चुरादौ चित्रीकरणे लिङ्गयति; आलिङ्गति = परिष्वजते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Śrīmad Bhāgavatam · Nyāya Sūtra · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), lig[i] forms `लिङ्गति` / `आलिङ्गति` ('embraces warmly, goes, signifies, paints'). Yields आलिङ्गनम् (affectionate embrace) and लिङ्गम् (inferential mark/sign in Nyāya, grammatical gender in Vyākaraṇa, subtle body `लिङ्गशरीरम्`, and sacred Śivaliṅgam)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "आलिङ्गनम्",
+        "meaning": "warm embrace / hug"
+      },
+      {
+        "word": "लिङ्गम्",
+        "meaning": "identifying sign/mark (Gītā 14.21: कैर्लिङ्गैः) / grammatical gender / Śivaliṅgam"
+      },
+      {
+        "word": "लिङ्गशरीरम्",
+        "meaning": "the subtle body (sūkṣma-śarīra in Vedānta & Sāṅkhya)"
+      },
+      {
+        "word": "लिङ्गी",
+        "meaning": "one bearing an inferential mark / ascetic"
+      }
+    ],
     "iast": "lig[i]",
     "alpha_rank": 829,
     "alpha_aksara": "ल"
@@ -2591,8 +2614,23 @@
     "artha_en": "to shout, proclaim",
     "lat_3sg": "रटति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"हरिनाम रटति भक्तः\" (भक्तिपरम्परायाम् / माधवीयधातुवृत्तौ — \"रट परिभाषणे भ्वादिः परस्मैपदी सेट् — रटति; परिभाषणमुच्चैरुच्चारणम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to call out loudly, resound, or chant repeatedly (`रटति` — raṭati, Gaṇa 1P seṭ), this root yields रटनम् (loud recitation / repeated chanting — ancestor of Hindi 'raṭnā') and आराटः (loud cry/proclamation)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रटनम् / रटितम्",
+        "meaning": "loud chanting / repeated recitation / resounding"
+      },
+      {
+        "word": "आराटः",
+        "meaning": "loud cry / shout"
+      }
+    ],
     "iast": "raṭ[a]",
     "alpha_rank": 765,
     "alpha_aksara": "र"
@@ -3196,8 +3234,23 @@
     "artha_en": "to play, sport",
     "lat_3sg": "लडति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"लाडयति शिशुं माता\" (माधवीयधातुवृत्तौ — \"लड विलासे भ्वादिः परस्मैपदी — लडति; चुरादौ उपसेवायां लाडयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to sport playfully (`लडति` 1P) or fondle affectionately (`लाडयति` 10P — ancestor of Hindi 'lāḍ-pyār'), this root describes tender parental affection and playful grace."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "लाडनम्",
+        "meaning": "fondling / cherishing affectionately"
+      },
+      {
+        "word": "लडनम्",
+        "meaning": "sporting / swaying playfully"
+      }
+    ],
     "iast": "laḍ[a]",
     "alpha_rank": 813,
     "alpha_aksara": "ल"
@@ -3388,8 +3441,31 @@
     "artha_en": "to speak, chatter, lament",
     "lat_3sg": "लपति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"सल्लापः / विलापः\" (वाल्मीकिरामायणे / श्रीमद्भागवते) (माधवीयधातुवृत्तौ — \"लप व्यक्तायां वाचि भ्वादिः परस्मैपदी सेट् — लपति; आलपति = भाषते, विलपति = शोचति, प्रलपति = असम्बद्धं वदति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "A wonderfully expressive Gaṇa 1P seṭ verb of speech (`लपति` — lapati) whose prefixes transform its entire mood: आलापः (conversation / melodic rāga improvisation), सल्लापः (warm dialogue), विलापः (sorrowful lamentation), and प्रलापः (delirious/incoherent chatter)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "आलापः",
+        "meaning": "conversation / melodic rāga unfolding in Indian classical music"
+      },
+      {
+        "word": "विलापः",
+        "meaning": "lamentation / grieving cry"
+      },
+      {
+        "word": "सल्लापः / संलापः",
+        "meaning": "cordial dialogue / friendly discourse"
+      },
+      {
+        "word": "प्रलापः",
+        "meaning": "incoherent chatter / rambling talk"
+      }
+    ],
     "iast": "lap[a]",
     "alpha_rank": 816,
     "alpha_aksara": "ल"
@@ -3587,8 +3663,27 @@
     "artha_en": "to sound, ring",
     "lat_3sg": "रणति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"हत्वा वा प्राप्स्यसि स्वर्गं जित्वा वा भोक्ष्यसे महीम्\" / \"रणे\" (श्रीमद्भगवद्गीता १.३५, २.३५) (माधवीयधातुवृत्तौ — \"रण शब्दे भ्वादिः परस्मैपदी सेट् — रणति; रणः = सङ्ग्रामः शब्दश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to sound, ring, or clash loudly (`रणति` — raṇati, Gaṇa 1P seṭ), this root yields रणः / रणम् (battle, war-field — 'where weapons ring and clash', Bhagavad Gītā 2.35 `भयाद्रणादुपरतम्`), रणभूमिः (battlefield), and रणत् (ringing/tinkling)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रणः / रणम्",
+        "meaning": "battle / combat / clashing sound (Gītā 2.35)"
+      },
+      {
+        "word": "रणभूमिः / रणक्षेत्रम्",
+        "meaning": "battlefield"
+      },
+      {
+        "word": "रणधीरः / रणवीरः",
+        "meaning": "steadfast hero in battle"
+      }
+    ],
     "iast": "raṇ[a]",
     "alpha_rank": 766,
     "alpha_aksara": "र"
@@ -5605,6 +5700,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"धर्मो रक्षति रक्षितः।\" (मनुस्मृतिः ८.१५) तथा च वाल्मीकिरामायणे — \"रक्षति लोकान् राघवः\" (माधवीयधातुवृत्तौ — \"रक्ष पालने भ्वादिः परस्मैपदी सेट् — रक्षति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Manu Smṛti · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "The universal Sanskrit verb for protecting, guarding, and preserving (`रक्षति` — rakṣati, Gaṇa 1P seṭ), immortalized in the timeless maxim of Manu Smṛti 8.15: 'Dharma protects (rakṣati) those who protect (rakṣitaḥ) Dharma!' Yields रक्षा, रक्षकः, संरक्षणम्, and रक्षाबन्धनम्."
+      },
+      {
         "quote_html": "अपर्याप्तं तदस्माकं बलं भीष्माभि<u>रक्षि</u>तम्। पर्याप्तं त्विदमेतेषां बलं भीमाभि<u>रक्षि</u>तम्॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.10 (श्रीमद्भगवद्गीता १.१०)",
         "translation": "Immeasurable is this army of ours protected (abhirakṣitam) by Bhīṣma, whereas limited is their army protected (abhirakṣitam) by Bhīma."
@@ -5628,11 +5728,11 @@
     "derived_words": [
       {
         "word": "रक्षा / रक्षणम्",
-        "meaning": "protection / guardianship / preservation"
+        "meaning": "protection / guarding / sacred protective thread (रक्षाबन्धनम्)"
       },
       {
         "word": "रक्षकः",
-        "meaning": "protector / guardian"
+        "meaning": "protector / savior / guardian"
       },
       {
         "word": "सुरक्षितः",
@@ -5641,6 +5741,14 @@
       {
         "word": "राक्षसः",
         "meaning": "demon (traditionally glossed as one to be warded off)"
+      },
+      {
+        "word": "संरक्षणम्",
+        "meaning": "conservation / safeguarding / preservation"
+      },
+      {
+        "word": "रक्षितः / सुरक्षितः",
+        "meaning": "protected / safe / well-guarded"
       }
     ],
     "iast": "rakṣ[a]",
@@ -6286,8 +6394,23 @@
     "artha_en": "to hurt, kill",
     "lat_3sg": "रेषति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"मा नस्तोके तनये मा न आयुषि... रीरिषः।\" (ऋग्वेदः १.११४.८ — रुद्रसूक्तम्) (माधवीयधातुवृत्तौ — \"रिष हिंसायां दिवादौ रिष्यति, भ्वादौ रेषति सेट्; अरिष्टः = अकल्याणम् / सुरक्षितश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Ṛgveda · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to suffer harm or injure (`रिष्यति` 4P / `रेषति` 1P), echoed in the ancient Ṛgvedic Rudra prayer (`मा रीरिषः` — 'Do not harm our children or lifespan!'). Yields अरिष्टः (unharmed/safe, also ill omen, soapberry tree, and fermented Āyurvedic tonic like Aśokāriṣṭa)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अरिष्टम् / अरिष्टः",
+        "meaning": "uninjured / misfortune or omen / fermented Āyurvedic herbal wine"
+      },
+      {
+        "word": "रिष्टिः",
+        "meaning": "injury / double-edged sword"
+      }
+    ],
     "iast": "riṣ[a]",
     "alpha_rank": 788,
     "alpha_aksara": "र"
@@ -6662,8 +6785,35 @@
     "artha_en": "to sound, roar",
     "lat_3sg": "रसति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"रसो वै सः। रसं ह्येवायं लब्ध्वानन्दी भवति।\" (तैत्तिरीयोपनिषत् २.७.१) तथा च श्रीमद्भगवद्गीतायाम् ७.८ — \"रसोऽहमप्सु कौन्तेय\" (माधवीयधातुवृत्तौ — \"रस शब्दे भ्वादिः रसति; आस्वादनस्नेहनयोः चुरादिः कथादिः — रसयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Taittirīya Upaniṣad · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "In Gaṇa 1P (`रसति` — 'resounds, roars') and Gaṇa 10P kathādi (`रसयति` — 'tastes, savors, relishes'), this root crowns both Vedānta (Taittirīya Upaniṣad 2.7.1: 'He indeed is pure Rasa [raso vai saḥ]; attaining this Rasa, one becomes blissful!') and Indian aesthetics (Bharata's Rasa-śāstra & Bhakti-rasa)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रसः",
+        "meaning": "essence / spiritual nectar / taste / aesthetic Rasa (Taittirīya 2.7.1, Gītā 7.8)"
+      },
+      {
+        "word": "रसिकः / सरसः",
+        "meaning": "connoisseur of Rasa (Bhāgavatam 1.1.3) · juicy / eloquent / soulful"
+      },
+      {
+        "word": "रसना",
+        "meaning": "tongue / faculty of taste"
+      },
+      {
+        "word": "रसायनम्",
+        "meaning": "rejuvenating Āyurvedic elixir / chemistry"
+      },
+      {
+        "word": "नीरसः",
+        "meaning": "dry / flavorless / lacking aesthetic sensitivity"
+      }
+    ],
     "iast": "ras[a]",
     "alpha_rank": 774,
     "alpha_aksara": "र"
@@ -6682,8 +6832,31 @@
     "artha_en": "to shine, play, embrace",
     "lat_3sg": "लसति",
     "panini_note": "Pāṇinian DP: श्लेषणक्रीडनयोः (Jīva Gosvāmī: क्रीडायाम्)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"उल्लसति मनः आनन्देन\" (काव्येषु भक्तिस्तोत्रेषु च) (माधवीयधातुवृत्तौ — \"लस श्लेषणक्रीडनयोः भ्वादिः परस्मैपदी सेट् — लसति; विलासः = लीला, उल्लासः = हर्षः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Kāvya & Bhakti Tradition · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to shine, gleam, flash, or play joyfully (`लसति` — lasati, Gaṇa 1P seṭ), this luminous root yields विलासः (graceful play/divine līlā, e.g. `हरिभक्तिविलासः`), उल्लासः (exuberant joy/chapter of a kāvya treatise like Kāvyaprakāśa), and लसत् (gleaming/shining)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "उल्लासः",
+        "meaning": "exuberant joy / delight / chapter heading in poetic treatises"
+      },
+      {
+        "word": "विलासः",
+        "meaning": "graceful sport / divine pastime / splendor"
+      },
+      {
+        "word": "लसितः / उल्लसितः",
+        "meaning": "gleaming / thrilled with joy / radiant"
+      },
+      {
+        "word": "लासः / लास्यम्",
+        "meaning": "graceful feminine classical dance (paired with Tāṇḍava)"
+      }
+    ],
     "iast": "las[a]",
     "alpha_rank": 822,
     "alpha_aksara": "ल"
@@ -7033,8 +7206,31 @@
     "artha_en": "to abandon, leave",
     "lat_3sg": "रहति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"योगी युञ्जीत सततमात्मानं रहसि स्थितः।\" (श्रीमद्भगवद्गीता ६.१०) (माधवीयधातुवृत्तौ — \"रह त्यागे भ्वादिः — रहति; चुरादौ कथादिः रहयति; रहसि = एकान्ते, रहितः = वियुक्तः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to leave behind, forsake, or withdraw into solitude (`रहति` 1P / `रहयति` 10P), this root yields रहसि ('in quiet solitude' — Bhagavad Gītā 6.10), रहस्यम् (sacred mystery/secret — Gītā 4.3 `रहस्यं ह्येतदुत्तमम्`), विरहः (loving separation), and रहितः (free from / devoid of)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रहस्यम्",
+        "meaning": "sacred mystery / esoteric secret (Gītā 4.3)"
+      },
+      {
+        "word": "रहः / रहसि",
+        "meaning": "solitude / in a secluded place (Gītā 6.10)"
+      },
+      {
+        "word": "विरहः",
+        "meaning": "separation from the beloved (central to Bhakti-rasa)"
+      },
+      {
+        "word": "रहितः",
+        "meaning": "devoid of / free from (e.g. दोषरहितः)"
+      }
+    ],
     "iast": "rah[a]",
     "alpha_rank": 776,
     "alpha_aksara": "र"
@@ -9912,8 +10108,35 @@
     "artha_en": "to see, behold",
     "lat_3sg": "लोकते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"लोकसङ्ग्रहमेवापि सम्पश्यन्कर्तुमर्हसि।\" (श्रीमद्भगवद्गीता ३.२०) (माधवीयधातुवृत्तौ — \"लोकृ दर्शने भ्वादिः आत्मनेपदी सेट् — लोकते; चुरादौ लोकयति, अवलोकयति; लोक्यते दृश्यते इति लोकः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to behold, look upon, or perceive (`लोकते` 1A / `लोकयति` 10P, seṭ), this root yields लोकः (the world/cosmos/people — literally 'that which is beheld/experienced', as in Gītā 3.20 `लोकसङ्ग्रहम्` 'welfare of the world'), अवलोकनम् (observing/surveying), आलोकः (radiant light), and त्रैलोक्यम् (the three worlds)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "लोकः / लोकसङ्ग्रहः",
+        "meaning": "world / realm / humanity · upholding the welfare of the world (Gītā 3.20)"
+      },
+      {
+        "word": "अवलोकनम् / विलोकनम्",
+        "meaning": "observing / surveying / gracious glance"
+      },
+      {
+        "word": "आलोकः",
+        "meaning": "light / radiance / clarity (e.g. Dhvanyāloka)"
+      },
+      {
+        "word": "अलौकिकः / लौकिकः",
+        "meaning": "transcendental / extraordinary vs worldly / everyday"
+      },
+      {
+        "word": "त्रैलोक्यम्",
+        "meaning": "the three worlds (bhūḥ, bhuvaḥ, svaḥ)"
+      }
+    ],
     "iast": "lok[ṛ]",
     "alpha_rank": 847,
     "alpha_aksara": "ल"
@@ -9932,8 +10155,31 @@
     "artha_en": "to see, perceive",
     "lat_3sg": "लोचते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पर्यालोचयति तत्त्वम्\" (माधवीयधातुवृत्तौ — \"लोचृ दर्शने भ्वादिः आत्मनेपदी सेट् — लोचते; चुरादौ भाषायां/दर्शने लोचयति; लोचते पश्यत्यनेनेति लोचनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "Paired with लोकृ in Bhvādi (`लोचते` 1A / `लोचयति` 10P, 'sees, perceives, examines thoughtfully'), this root yields लोचनम् (eye — famed in `राजीवलोचनः` 'lotus-eyed Śrī Rāma'), आलोचना (critical reflection/review), and पर्यालोचनम् (thorough deliberation)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "लोचनम्",
+        "meaning": "eye (e.g. राजीवलोचनः, त्रिलोचनः Lord Śiva)"
+      },
+      {
+        "word": "आलोचना / समालोचना",
+        "meaning": "critical analysis / thoughtful review"
+      },
+      {
+        "word": "पर्यालोचनम्",
+        "meaning": "deep all-around deliberation"
+      },
+      {
+        "word": "सुलोचना",
+        "meaning": "lovely-eyed woman"
+      }
+    ],
     "iast": "loc[ṛ]",
     "alpha_rank": 849,
     "alpha_aksara": "ल"
@@ -10149,8 +10395,31 @@
     "artha_en": "to go, leap; to fast",
     "lat_3sg": "लङ्घते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"समुद्रं लङ्घयति हनुमान्\" (वाल्मीकिरामायणे सुन्दरकाण्डे १ — लङ्घयामास सागरम्) (माधवीयधातुवृत्तौ — \"लघि गत्यर्थे भ्वादिः आत्मनेपदी; इदित्त्वान्नुमागमः — लङ्घते; चुरादौ लङ्घयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Caraka Saṁhitā · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), lagh[i] forms `लङ्घते` / `लङ्घयति` ('leaps across, transcends, transgresses, or fasts therapeutically'). Immortalized in Hanumān's mighty leap across the ocean in the Sundarakāṇḍa, and in Āyurveda (`लङ्घनं परमौषधम्` — 'therapeutic fasting is the supreme medicine')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "लङ्घनम्",
+        "meaning": "leaping across / therapeutic fasting in Āyurveda"
+      },
+      {
+        "word": "उल्लङ्घनम्",
+        "meaning": "transgressing / crossing over a boundary or rule"
+      },
+      {
+        "word": "लघुः / लाघवम्",
+        "meaning": "light / swift / short syllable in Chandas · brevity & parsimony in Śāstra"
+      },
+      {
+        "word": "लघिमा",
+        "meaning": "yogic siddhi of weightlessness"
+      }
+    ],
     "iast": "lagh[i]",
     "alpha_rank": 810,
     "alpha_aksara": "ल"
@@ -11147,8 +11416,23 @@
     "artha_en": "to sound, speak",
     "lat_3sg": "रेभते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"रेभते शब्दायते स्तौति वा\" (ऋग्वेदे — \"रेभः\") (माधवीयधातुवृत्तौ — \"रेभृ शब्दे भ्वादिः आत्मनेपदी सेट् — रेभते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Ṛgveda · Mādhavīya Dhātuvṛtti",
+        "translation": "A Gaṇa 1A seṭ root meaning to sound, sing aloud, or chant Vedic praises (`रेभते` — rebhate), attested in the Ṛgveda where रेभः denotes a sacred bard/singer rescued by the Aśvins."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रेभः",
+        "meaning": "Vedic singer / chanter / sage Rebha"
+      },
+      {
+        "word": "रेभणम्",
+        "meaning": "resounding / chanting"
+      }
+    ],
     "iast": "rebh[ṛ]",
     "alpha_rank": 804,
     "alpha_aksara": "र"
@@ -13820,6 +14104,11 @@
     "panini_note": "With आङ्: आरभते",
     "examples": [
       {
+        "quote_html": "\"न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुते।\" (श्रीमद्भगवद्गीता ३.४) (पाणिनीयसूत्रे 'रभेरशब्लिटोः' ७.१.६३ नुमागमः — आरम्भः, आरम्भते; क्तप्रत्यये आरब्धः, प्रारब्धम्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1A root (`रभते` — 'undertakes eagerly, begins'; inserts nasal before vowel suffixes outside śap/Liṭ by Pāṇini 7.1.63 → `आरम्भः`, kta `आरब्धः`). Anchors Bhagavad Gītā 3.4 ('Not by abstaining from action [anārambhāt] does one reach freedom from karma') and Vedānta's crucial doctrine of प्रारब्धकर्म (karma already set in motion for this life)."
+      },
+      {
         "quote_html": "न कर्मणाम<u>नारम्भान्नै</u>ष्कर्म्यं पुरुषोऽश्नुते।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 3.4 (श्रीमद्भगवद्गीता ३.४)",
         "translation": "A person does not attain freedom from karma merely by non-commencement (anārambhāt — ā + rabh) of action."
@@ -13841,7 +14130,19 @@
       },
       {
         "word": "संरम्भः",
-        "meaning": "agitation / intense zeal / wrath"
+        "meaning": "vehement energy / agitation / wrathful zeal"
+      },
+      {
+        "word": "आरम्भः / प्रारम्भः",
+        "meaning": "beginning / commencement / undertaking (Gītā 3.4, 14.12)"
+      },
+      {
+        "word": "प्रारब्धम् (प्रारब्धकर्म)",
+        "meaning": "activated karma bearing fruit in the present life (Vedānta)"
+      },
+      {
+        "word": "रभसः",
+        "meaning": "impetuous speed / joy / eagerness"
       }
     ],
     "iast": "rabh[a]",
@@ -13863,6 +14164,11 @@
     "lat_3sg": "लभते",
     "panini_note": "",
     "examples": [
+      {
+        "quote_html": "\"श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः।\" (श्रीमद्भगवद्गीता ४.३९) तथा च गीतायाम् १८.७३ — \"नष्टो मोहः स्मृतिर्लब्धा\" (पाणिनीयसूत्रे 'लभेश्च' ७.१.६४ नुमागमः — लम्भः, प्रलम्भः; भ्वादिः आत्मनेपदी अनिट् — लभते, लब्धः, लप्स्यते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1A root (`लभते` — labhate, 'attains, gains, acquires'; kta `लब्धः`, future `लप्स्यते`). Anchors Bhagavad Gītā 4.39 ('The faithful, self-controlled seeker attains [labhate] wisdom'), Gītā 18.73 (`स्मृतिर्लब्धा`), and gives लाभः (gain), उपलब्धिः (attainment), सुलभः (easy to attain), and दुर्लभः (rare/precious)."
+      },
       {
         "quote_html": "नायमात्मा प्रवचनेन <u>लभ्यो</u> न मेधया न बहुना श्रुतेन।",
         "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.2.23 (कठोपनिषत् १.२.२३)",
@@ -13890,11 +14196,27 @@
       },
       {
         "word": "दुर्लभः / सुलभः",
-        "meaning": "rare, hard to attain / easily attained"
+        "meaning": "rare / hard to obtain (Gītā 7.19: सुदुर्लभः) vs easily accessible (Gītā 8.14)"
       },
       {
         "word": "उपलब्धिः",
         "meaning": "perception / direct realization"
+      },
+      {
+        "word": "लाभः / अलाभः",
+        "meaning": "gain / spiritual attainment vs loss (Gītā 2.38: लाभालाभौ)"
+      },
+      {
+        "word": "लब्धिः / उपलब्धिः",
+        "meaning": "attainment / realization / quotient in math"
+      },
+      {
+        "word": "लब्धः / उपलभ्यः",
+        "meaning": "obtained / regained (Gītā 18.73)"
+      },
+      {
+        "word": "आलम्भनम् / प्रलम्भः",
+        "meaning": "grasping / touching · deception"
       }
     ],
     "iast": "[ḍu]labh[aṣ]",
@@ -14018,6 +14340,11 @@
     "panini_note": "Pāṇinian DP: दीप्तावभिप्रीतौ च (Jīva Gosvāmī: दीप्तौ)",
     "examples": [
       {
+        "quote_html": "\"भक्ताय भक्तिर्हरये रोचते\" (पाणिनीयसूत्रे 'रुच्यर्थानां प्रीयमाणः' १.४.३३ — यः प्रीयते तस्य चतुर्थीविभक्तिः: \"हरये रोचते भक्तिः\") (माधवीयधातुवृत्तौ — \"रुच दीप्तावभिप्रीतौ च भ्वादिः आत्मनेपदी सेट् — रोचते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The textbook model for Pāṇini 1.4.33 (`रुच्यर्थानां प्रीयमाणः`): `रोचते` ('shines brightly, pleases, appeals to') puts the pleased person in the Dative (`हरये रोचते भक्तिः` — 'Devotion pleases Lord Hari'). Yields रुचिः (taste/interest/luster), रुचिरः (charming/radiant), and रोचकः (engaging/appetizing)."
+      },
+      {
         "quote_html": "<u>रुचि</u>राङ्गदः / <u>रोच</u>मानः।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Rucirāṅgadaḥ — adorned with radiant, charming armlets (rucira from ruc, 'to shine, please')."
@@ -14035,11 +14362,23 @@
       },
       {
         "word": "रुचिरः",
-        "meaning": "charming / radiant / pleasing"
+        "meaning": "charming / handsome / luminous"
       },
       {
         "word": "रोचनम्",
         "meaning": "brightening / pleasing"
+      },
+      {
+        "word": "रुचिः / सुरुचिः",
+        "meaning": "taste / spiritual relish / interest / radiance"
+      },
+      {
+        "word": "रोचनम् / गोरोचना",
+        "meaning": "brightening / pleasing / sacred yellow pigment"
+      },
+      {
+        "word": "रोचकः / रोचिष्णुः",
+        "meaning": "interesting / appetizing · ever-shining"
       }
     ],
     "iast": "ruc[a]",
@@ -14175,8 +14514,27 @@
     "artha_en": "to roll, wallow; to collapse in grief",
     "lat_3sg": "लोठते",
     "panini_note": "Pāṇinian DP: प्रतीघाते (Jīva Gosvāmī: शोकादिना पतने)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"भूमौ लुठति / लुण्ठति\" (माधवीयधातुवृत्तौ — \"लुठ संश्लेषणे तुदादिः लुठति; प्रतिघाते भ्वादिः लोठते; लुठि स्तेये लुण्ठति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to roll on the ground, wallow, or sway (`लुठति` 6P / `लोठते` 1A; with i-marker `लुठि → लुण्ठति` 'plunders/robs' — ancestor of Hindi 'lūṭnā' and English 'loot'!), used in bhakti texts for devotees rolling in the dust of Vṛndāvana."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "लुठनम् / विलुठनम्",
+        "meaning": "rolling on the ground / wallowing"
+      },
+      {
+        "word": "लुण्ठनम्",
+        "meaning": "plundering / looting (from लुठि)"
+      },
+      {
+        "word": "लुठितः",
+        "meaning": "rolled / tumbled"
+      }
+    ],
     "iast": "luṭh[a]",
     "alpha_rank": 840,
     "alpha_aksara": "ल"
@@ -15133,8 +15491,35 @@
     "artha_en": "to shine, rule over",
     "lat_3sg": "राजति / राजते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"राजविद्या राजगुह्यं पवित्रमिदमुत्तमम्।\" (श्रीमद्भगवद्गीता ९.२) (माधवीयधातुवृत्तौ — \"राजृ दीप्तौ भ्वादिः उभयपदी सेट् — राजति, राजते; लिटि विकल्पे रेजे / रराज ६.४.१२५; राजते दीप्यते इति राजा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "A seṭ Gaṇa 1U root meaning to shine forth regally, excel, or rule (`राजति / राजते`; Liṭ `रेजे / रराज` by Pāṇini 6.4.125). Gives राजा (king — 'he who shines with Dharma and delights citizens'), राज्यम् (kingdom), राजविद्या (sovereign wisdom, Gītā 9.2), विराजते (shines gloriously), and स्वराज्यम् (self-mastery)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "राजा (राजन्) / महाराजः",
+        "meaning": "king / sovereign / emperor"
+      },
+      {
+        "word": "राज्यम् / स्वराज्यम्",
+        "meaning": "kingdom / sovereignty / spiritual self-rule"
+      },
+      {
+        "word": "राजर्षिः",
+        "meaning": "royal sage (e.g. Janaka, Viśvāmitra — Gītā 4.2, 9.33)"
+      },
+      {
+        "word": "विराजमानः / विराजितः",
+        "meaning": "shining forth splendidly / presiding gloriously"
+      },
+      {
+        "word": "विराट्",
+        "meaning": "the Cosmic Form / universal manifestation (वि + राजृ)"
+      }
+    ],
     "iast": "rāj[ṛ]",
     "alpha_rank": 781,
     "alpha_aksara": "र"
@@ -15831,6 +16216,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"रमन्ते योगिनोऽनन्ते नित्यानन्दे चिदात्मनि। इति रामपदेनासौ परं ब्रह्माभिधीयते॥\" (पद्मपुराणम्) तथा च श्रीमद्भगवद्गीतायाम् १०.९ — \"तुष्यन्ति च रमन्ति च।\" (पाणिनीयसूत्रे 'व्याङ्परिभ्यो रमः' १.३.८३ — वि-आङ्-परिपूर्वे परस्मैपदम् विरमति; क्तप्रत्यये रतः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Padma Purāṇa · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the most sacred roots in Indian culture (`रमते` — ramate, 'delights in, sports joyfully'; switches to Parasmaipada after वि/आङ्/परि by Pāṇini 1.3.83 → `विरमति` 'ceases/rests'). Padma Purāṇa derives the supreme Name रामः (Śrī Rāma) directly from रमु: 'He in whom the yogīs eternally delight (ramante)!'"
+      },
+      {
         "quote_html": "मच्चित्ता मद्गतप्राणा बोधयन्तः परस्परम्। कथयन्तश्च मां नित्यं तुष्यन्ति च <u>रम</u>न्ति च॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.9 (श्रीमद्भगवद्गीता १०.९)",
         "translation": "Ever conversing about Me and enlightening one another, My devotees remain content and rejoice/delight (ramanti — Parasmaipada/Epic usage; standard 1A ramate)."
@@ -15844,7 +16234,7 @@
     "derived_words": [
       {
         "word": "रामः",
-        "meaning": "Śrī Rāma (He who delights all hearts)"
+        "meaning": "Lord Śrī Rāma — the Supreme Delight of yogīs and devotees (Padma Purāṇa)"
       },
       {
         "word": "रतिः",
@@ -15852,11 +16242,19 @@
       },
       {
         "word": "विरामः / विरतिः",
-        "meaning": "cessation / rest / detachment (vi + ram)"
+        "meaning": "pause / cessation / peaceful detachment (वि + रमु)"
       },
       {
         "word": "आरामः",
-        "meaning": "garden / place of spiritual delight"
+        "meaning": "pleasure-garden / grove / restful comfort"
+      },
+      {
+        "word": "रतिः / आत्मरतिः",
+        "meaning": "delight / loving attachment / delighting in the Self (Gītā 3.17)"
+      },
+      {
+        "word": "रमणीयः / रम्यः",
+        "meaning": "charming / delightful / enchanting"
       }
     ],
     "iast": "ram[u]",
@@ -16081,6 +16479,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"आरुरुक्षोर्मुनेर्योगं कर्म कारणमुच्यते। योगारूढस्य तस्यैव शमः कारणमुच्यते॥\" (श्रीमद्भगवद्गीता ६.३) (पाणिनीयसूत्रे 'रुहः पोऽन्यतरस्याम्' ७.३.४३ — णिचि रोपयति / रोहयति; भ्वादिः अनिट् — रोहति; क्तप्रत्यये रूढः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1P root meaning to grow, sprout, rise, or ascend (`रोहति` — rohati; kta `रूढः`; causative `रोपयति` 'plants/establishes' by Pāṇini 7.3.43). Anchors Bhagavad Gītā 6.3 (`आरुरुक्षुः` 'aspiring to climb Yoga' vs `योगारूढः` 'already ascended to the peak of Yoga') and gives आरोहणम्, अवरोहणम्, and रूढिः (conventional word-meaning)."
+      },
+      {
         "quote_html": "<u>आरुरुक्षोर्मु</u>नेर्योगं कर्म कारणमुच्यते। यो<u>गारूढस्य</u> तस्यैव शमः कारणमुच्यते॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.3 (श्रीमद्भगवद्गीता ६.३)",
         "translation": "For the sage wishing to ascend (ārurukṣoḥ — desiderative of ā + ruh) yoga, selfless action is the means; for one already ascended (yogārūḍhasya), serenity is the means."
@@ -16094,11 +16497,11 @@
     "derived_words": [
       {
         "word": "आरोहणम् / अवरोहणम्",
-        "meaning": "ascending / descending"
+        "meaning": "ascending / climbing · descending (also musical scales Āroha/Avaroha)"
       },
       {
         "word": "योगारूढः",
-        "meaning": "firmly established on the summit of yoga"
+        "meaning": "one who has ascended to the summit of Yoga (Gītā 6.3–4)"
       },
       {
         "word": "महीरुहः",
@@ -16107,6 +16510,18 @@
       {
         "word": "रोहणम्",
         "meaning": "rising / healing / growing"
+      },
+      {
+        "word": "महीरुहः / सरोरुहम्",
+        "meaning": "tree ('growing from earth') · lotus ('growing in a lake')"
+      },
+      {
+        "word": "रोपणम् / आरोपणम्",
+        "meaning": "planting / installing · attribution or accusation (7.3.43)"
+      },
+      {
+        "word": "रूढिः",
+        "meaning": "conventional established usage of a word (contrasted with योगः etymology)"
       }
     ],
     "iast": "ruh[a]",
@@ -16627,8 +17042,27 @@
     "artha_en": "to desire, long for",
     "lat_3sg": "लषति / लषते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"अभिलषति मोक्षम्\" (पाणिनीयसूत्रे 'वा भ्राशभ्लाश... लषः' ३.१.७० — भ्वादौ लषति/लषते, दिवादौ लष्यति/लष्यते सेट्; अभिलाषा = कामना)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The final root of Pāṇini 3.1.70 (conjugating optionally in Gaṇa 1 `लषति/लषते` and Gaṇa 4 `लष्यति/लष्यते`, 'desires, longs for, yearns'), giving the everyday words अभिलाषा (aspiration/wish), अभिलषितः (cherished desire), and लालसा (intense longing — intensive of लष!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अभिलाषा / अभिलाषः",
+        "meaning": "heartfelt desire / aspiration / wish"
+      },
+      {
+        "word": "अभिलषितः",
+        "meaning": "desired / longed for"
+      },
+      {
+        "word": "लालसा",
+        "meaning": "intense yearning / ardent longing (yaṅ-intensive of लष)"
+      }
+    ],
     "iast": "laṣ[a]",
     "alpha_rank": 820,
     "alpha_aksara": "ल"
@@ -17266,6 +17700,11 @@
     "panini_note": "Drops nasal in śap (6.4.26)",
     "examples": [
       {
+        "quote_html": "\"इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ।\" (श्रीमद्भगवद्गीता ३.३४) तथा च गीतायाम् ६.३५ — \"अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते।\" (पाणिनीयसूत्रे 'दंशसञ्जस्वञ्जां शपि' / 'रञ्जेश्च' ६.४.२६ — नलोपे रजति, दिवादौ रज्यति; क्तप्रत्यये रक्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "Dropping its nasal before śap/śyan by Pāṇini 6.4.26 (`रजति / रज्यते` — 'colors, dyes, delights, grows attached'; kta रक्तः), this root gives रागः (both musical rāga 'that which colors the mind with beauty' and worldly passion/attachment, Gītā 3.34), अनुरागः (deep devotional love), and वैराग्यम् (detachment, Gītā 6.35)."
+      },
+      {
         "quote_html": "न <u>रज्य</u>ति विषयेषु।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "The enlightened sage does not become colored/attached (na rajyati) by worldly objects."
@@ -17279,7 +17718,7 @@
     "derived_words": [
       {
         "word": "रागः",
-        "meaning": "color / passionate attachment / classical melodic mode"
+        "meaning": "attachment / passion (Gītā 3.34) · classical Indian musical rāga"
       },
       {
         "word": "अनुरागः",
@@ -17287,11 +17726,19 @@
       },
       {
         "word": "वैराग्यम्",
-        "meaning": "dispassion / detachment (vi + rāga)"
+        "meaning": "dispassion / spiritual detachment (Gītā 6.35, Yoga Sūtra 1.12)"
       },
       {
         "word": "रञ्जनम्",
         "meaning": "delighting / coloring"
+      },
+      {
+        "word": "रञ्जनम् / मनोरञ्जनम्",
+        "meaning": "delighting / coloring / entertainment"
+      },
+      {
+        "word": "रक्तः / अनुरक्तः",
+        "meaning": "red / colored / deeply devoted"
       }
     ],
     "iast": "rañj[a]",
@@ -18186,8 +18633,27 @@
     "artha_en": "to cry, roar, sound",
     "lat_3sg": "रौति / रवीति",
     "panini_note": "Optional ईट् (7.3.95)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"रौति कोकिलो वसन्ते\" (पाणिनीयसूत्रे 'तुस्तुशम्यमः सार्वधातुके' ७.३.८९ — ईडागमे रवीति, पक्षे रौति; अदादिः परस्मैपदी सेट्; रवः = ध्वनिः, रावणः = लोकरावणः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "A Gaṇa 2P seṭ root taking vṛddhi (`रौति`) or optional ईट्-augment (`रवीति`, Pāṇini 7.3.89) in the sense of crying aloud, humming, roaring, or singing. Yields रवः (sound/song of birds), भैरवः, and रावणः ('he who made the worlds cry out', Rāmāyaṇa Uttarakāṇḍa)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रवः / आरवः",
+        "meaning": "cry / sweet song of birds / roar / resonant sound"
+      },
+      {
+        "word": "रावणः",
+        "meaning": "Rāvaṇa ('causing the worlds to cry out' — causative of रु)"
+      },
+      {
+        "word": "विरावः / संरावः",
+        "meaning": "clamor / loud outcry"
+      }
+    ],
     "iast": "ru",
     "alpha_rank": 791,
     "alpha_aksara": "र"
@@ -18772,8 +19238,27 @@
     "artha_en": "to give, bestow",
     "lat_3sg": "राति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"राति ददाति धनम्\" (ऋग्वेदे बहुशः — \"रास्व नः\") (माधवीयधातुवृत्तौ — \"रा दाने अदादिः परस्मैपदी अनिट् — राति, रातः, रान्ति; रातिः = दानं मित्रं च, रत्नम् = मणिः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Ṛgveda · Mādhavīya Dhātuvṛtti",
+        "translation": "An ancient aniṭ Gaṇa 2P Vedic root meaning to grant, bestow generously, or yield (`राति` — rāti), heard across the Ṛgveda (`रास्व` — 'bestow upon us!'); yields रातिः (gift/generosity), अरातिः (enemy — 'non-giver/withholder'), and रयः / रायः (wealth/treasure)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रातिः",
+        "meaning": "gift / generosity / friend"
+      },
+      {
+        "word": "अरातिः",
+        "meaning": "adversary / foe ('one who withholds goodwill')"
+      },
+      {
+        "word": "रैः (रयिः)",
+        "meaning": "wealth / treasure (Praśna Upaniṣad 1.4: रयिं च प्राणं च)"
+      }
+    ],
     "iast": "rā",
     "alpha_rank": 779,
     "alpha_aksara": "र"
@@ -18792,8 +19277,23 @@
     "artha_en": "to take, receive; to give",
     "lat_3sg": "लाति",
     "panini_note": "Pāṇinian DP: आदाने (Jīva Gosvāmī: दाने)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"लाति गृह्णाति ददाति वा\" (माधवीयधातुवृत्तौ — \"ला आदाने अदादिः परस्मैपदी अनिट् — लाति, लातः, लान्ति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 2P root meaning to take, receive, or give (`लाति` — lāti, paired with रा 'to give' in Adādi), preserved in Pāṇinian Dhātuvṛtti and classical kāvya."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "लानम्",
+        "meaning": "taking / receiving / giving"
+      },
+      {
+        "word": "उल्लाघः",
+        "meaning": "recovered / agile (semantically associated in lexicons)"
+      }
+    ],
     "iast": "lā",
     "alpha_rank": 824,
     "alpha_aksara": "ल"
@@ -19255,6 +19755,11 @@
     "panini_note": "Takes इट् before consonant-initial sārvadhātuka (7.2.76)",
     "examples": [
       {
+        "quote_html": "\"रोदिति शोकेन\" (पाणिनीयसूत्रे 'रुदादिभ्यः सार्वधातुके' ७.२.७६ — रुदादिपञ्चधातुषु इडागमः: रोदिति, रुदितः, रुदन्ति; अदादिः परस्मैपदी सेट्; रुद्रः = दुःखं द्रावयति रोदयति वा)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Yajurveda · Mādhavīya Dhātuvṛtti",
+        "translation": "The eponymous lead root of the 5-root Rudādi subgroup in Gaṇa 2 (taking an iṭ-augment before consonant-initial endings by Pāṇini 7.2.76 → `रोदिति`, 'weeps, cries, laments'). Traditional nirukti links रुद्रः (Lord Śiva as Rudra — 'He who dispels sorrow or makes the wicked weep') to this root."
+      },
+      {
         "quote_html": "शोकसन्तप्तहृदयो <u>रोदि</u>ति।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Overwhelmed by separation from Śrī Rāma, the citizens of Ayodhyā wept (rudanti / arodīt)."
@@ -19268,11 +19773,19 @@
     "derived_words": [
       {
         "word": "रोदनम् / रुदितम्",
-        "meaning": "weeping / lamentation"
+        "meaning": "weeping / lamentation / crying"
       },
       {
         "word": "रुद्रः",
         "meaning": "Lord Śiva (Vedic etymology linked to rud)"
+      },
+      {
+        "word": "रुद्रः / रुद्राक्षः",
+        "meaning": "Lord Śiva as Rudra (Gītā 10.23) / sacred Rudrākṣa bead ('tears of Rudra')"
+      },
+      {
+        "word": "रुदादिः",
+        "meaning": "the 5-root Adādi subgroup (रुद्, स्वप्, श्वस्, अन्, जक्ष्) taking iṭ (7.2.76)"
       }
     ],
     "iast": "rud[ir]",
@@ -20602,6 +21115,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"लेलिह्यसे ग्रसमानः समन्ताल्लोकान्समग्रान्वदनैर्ज्वलद्भिः।\" (श्रीमद्भगवद्गीता ११.३० — यङन्तम् 'लेलिह्यसे') (पाणिनीयसूत्रे 'हो ढः' ८.२.३१ + 'ढ्रलोपे पूर्वस्य दीर्घोऽणः' ६.३.१११ — लेढि, लीढः, लिहन्ति / लीढे)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 2U root showcasing classic Pāṇinian phonology (`ह् → ढ्`, lengthening before elided `ढ्` → `लेढि / लीढे`, kta `लीढः`, 'licks, tastes, laps up'). Its intensive form `लेलिह्यसे` ('You repeatedly lick Your lips') paints the awesome Cosmic Form in Bhagavad Gītā 11.30; gives लेह्यम् (lickable food) and अवलेहः (Āyurvedic herbal jam like Cyavanaprāśa)."
+      },
+      {
         "quote_html": "<u>लेलिह्य</u>से ग्रसमानः समन्ताल्लोकान्समग्रान्वदनैर्ज्वलद्भिः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.30 (श्रीमद्भगवद्गीता ११.३०)",
         "translation": "Devouring all the worlds on every side with Your blazing mouths, You repeatedly lick/lap (lelihyase — intensive yaṅ of lih) them up."
@@ -20615,11 +21133,19 @@
     "derived_words": [
       {
         "word": "लेहनम् / लेह्यम्",
-        "meaning": "licking / soft nectarous food"
+        "meaning": "licking / food enjoyed by licking (one of 4 food types)"
       },
       {
         "word": "अवलेहः",
-        "meaning": "herbal confection / electuary"
+        "meaning": "Āyurvedic medicinal herbal confection/jam (e.g. Cyavanaprāśa)"
+      },
+      {
+        "word": "लीढः",
+        "meaning": "licked / tasted / engulfed (e.g. संसारदावानललीढलोक)"
+      },
+      {
+        "word": "मधुलिह्",
+        "meaning": "honeybee ('nectar-licker')"
       }
     ],
     "iast": "lih[a]",
@@ -22296,6 +22822,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"आराधनानां सर्वेषां विष्णोराराधनं परम्।\" (पद्मपुराणम्) तथा च देवीभागवते — \"आराधिता श्रीकृष्णेन इति राधा\" (माधवीयधातुवृत्तौ — \"राध संसिद्धौ स्वादिः राध्नोति, दिवादिः राध्यति अनिट्; 'अपराध्यति' = दोषं करोति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Padma Purāṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ root in Gaṇa 4P (`राध्यति`) and Gaṇa 5P (`राध्नोति`, 'accomplishes, succeeds, propitiates, worships deeply'; governs Dative in astrology/propitiation by Pāṇini 1.4.39 `राधीक्ष्योर्यस्य विप्रश्नः`). Gives आराधना (devotional worship), श्रीराधा (the supreme personification of devotion), and अपराधः (offense/missing the mark)."
+      },
+      {
         "quote_html": "आ<u>राध</u>नं सर्वेषां विष्णोरा<u>राध</u>नं परम्।",
         "source": "Purāṇa (पुराणम्) · Padma Purāṇa (पद्मपुराणम्)",
         "translation": "Of all forms of worship, the propitiation/worship (ārādhanam — ā + rādh) of Lord Viṣṇu is supreme."
@@ -22313,11 +22844,15 @@
       },
       {
         "word": "राधा",
-        "meaning": "Śrīmatī Rādhārāṇī (the supreme worshipper of Śrī Kṛṣṇa)"
+        "meaning": "Śrī Rādhā — supreme embodiment of selfless devotion (आराधिका)"
       },
       {
         "word": "अपराधः",
-        "meaning": "offense / transgression (apa + rādh)"
+        "meaning": "offense / transgression / fault (अप + राध)"
+      },
+      {
+        "word": "राद्धान्तः",
+        "meaning": "established philosophical conclusion (synonym of सिद्धान्तः)"
       }
     ],
     "iast": "rādh[a]",
@@ -22862,8 +23397,27 @@
     "artha_en": "to hurt, kill; to accomplish, subdue",
     "lat_3sg": "रध्यति",
     "panini_note": "Radhādi veṭ before t-initial ārdhadhātuka (7.2.45)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"रध्यति हिनस्ति पचति वा\" (पाणिनीयसूत्रे 'रधादिभ्यश्च' ७.२.४५ — रधादिगणस्यादिधातुः वेट्, रधिता/रद्धा; 'रधिजभोरचि' ७.१.६१ अजादौ नुमागमः — रन्धयति, रन्ध्रम्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The eponymous lead root of the 8-root Radhādi subgroup (Pāṇini 7.2.45, optional iṭ → Veṭ) and cited in 7.1.61 for inserting a nasal before vowel-initial suffixes (`रन्धयति` — 'cooks, prepares, subdues, injures'). Gives रन्ध्रम् (opening/aperture/weak point, as in `छिद्रान्वेषणम्`/`रन्ध्रान्वेषी`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रन्ध्रम्",
+        "meaning": "aperture / cavity / loophole / flaw"
+      },
+      {
+        "word": "रन्धनम्",
+        "meaning": "cooking / preparing food / subduing"
+      },
+      {
+        "word": "रधादिः",
+        "meaning": "the 8-root Divādi Veṭ subgroup headed by रध (Pāṇini 7.2.45)"
+      }
+    ],
     "iast": "radh[a]",
     "alpha_rank": 768,
     "alpha_aksara": "र"
@@ -24305,8 +24859,27 @@
     "artha_en": "to be angry, vexed",
     "lat_3sg": "रुष्यति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"रोषेण रुष्टः\" (वाल्मीकिरामायणे / महाभारते) (माधवीयधातुवृत्तौ — \"रुष रोषे दिवादौ रुष्यति, भ्वादौ हिंसायां रोषति; क्तप्रत्यये 'रुषाम...' ७.२.२८ विकल्पे रुष्टः / रुषितः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to be vexed, indignant, or enraged (`रुष्यति` 4P / `रोषति` 1P; kta `रुष्टः` or `रुषितः` by Pāṇini 7.2.28), this root gives रोषः (wrath/indignation) and रुष्टः (angered/offended)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रोषः / सरोषम्",
+        "meaning": "wrath / indignation / anger · wrathfully"
+      },
+      {
+        "word": "रुष्टः / रुषितः",
+        "meaning": "angered / displeased / offended (Pāṇini 7.2.28)"
+      },
+      {
+        "word": "रोषणः",
+        "meaning": "irascible / quick to anger"
+      }
+    ],
     "iast": "ruṣ[a]",
     "alpha_rank": 799,
     "alpha_aksara": "र"
@@ -24347,6 +24920,11 @@
     "panini_note": "Pāṇinian: akarmaka (Jīva Gosvāmī table: sak)",
     "examples": [
       {
+        "quote_html": "\"त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः। कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत्॥\" (श्रीमद्भगवद्गीता १६.२१) (पाणिनीयसूत्रे 'रधादिभ्यश्च' ७.२.४५ वेट् — लोभिता/लोब्धा; दिवादिः — लुभ्यति; क्तप्रत्यये लुब्धः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A Radhādi Gaṇa 4P Veṭ root meaning to covet greedily or be lured/enticed (`लुभ्यति` — lubhyati; kta `लुब्धः`; 6P `लुभति` 'bewilders'). Featured in Bhagavad Gītā 16.21 naming greed (`लोभः`) alongside lust and anger as the three gates to self-destruction, and Gītā 16.2 praising `अलोलुप्त्वम्` (freedom from covetousness)."
+      },
+      {
         "quote_html": "त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः। कामः क्रोधस्तथा <u>लोभ</u>स्तस्मादेतत्त्रयं त्यजेत्॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 16.21 (श्रीमद्भगवद्गीता १६.२१)",
         "translation": "Lust, anger, and greed (lobhaḥ — from lubh) are the threefold gate to hell, destructive of the self; therefore forsake these three."
@@ -24360,7 +24938,7 @@
     "derived_words": [
       {
         "word": "लोभः",
-        "meaning": "greed / covetousness"
+        "meaning": "greed / avarice (one of the 3 gates to ruin, Gītā 16.21)"
       },
       {
         "word": "लुब्धः",
@@ -24368,7 +24946,15 @@
       },
       {
         "word": "प्रलोभनम्",
-        "meaning": "temptation / allurement"
+        "meaning": "temptation / allurement / enticement"
+      },
+      {
+        "word": "लुब्धः / लुब्धकः",
+        "meaning": "greedy / covetous · hunter (who lures game)"
+      },
+      {
+        "word": "अलोलुप्त्वम्",
+        "meaning": "freedom from greed/covetousness (divine virtue, Gītā 16.2)"
       }
     ],
     "iast": "lubh[a]",
@@ -24819,8 +25405,23 @@
     "artha_en": "to trickle, flow, ooze",
     "lat_3sg": "रीयते",
     "panini_note": "Odit; Pāṇinian akarmaka (Jīva Gosvāmī table: sak)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"रीतिरात्मा काव्यस्य।\" (वामनस्य काव्यालङ्कारसूत्रम् १.२.६) (माधवीयधातुवृत्तौ — \"रीङ् स्रवणे दिवादिः आत्मनेपदी अनिट् — रीयते; क्र्यादौ री गतिरेषणयोः — रिणाति; रीतिः = मार्गः शैली च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Kāvyālaṅkāra Sūtra (Vāmana) · Mādhavīya Dhātuvṛtti",
+        "translation": "In Gaṇa 4A (`रीयते` — 'flows, drips, oozes') and Gaṇa 9P (`रिणाति` — 'flows/moves'), this root gives the celebrated Sanskrit word रीतिः (method, custom, flowing literary style — immortalized by Ācārya Vāmana as `रीतिरात्मा काव्यस्य`, 'Style is the soul of poetry!')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रीतिः",
+        "meaning": "custom / method / flowing poetic style (Vāmana's Rīti school)"
+      },
+      {
+        "word": "रीतिरिवाजः / सुरीतिः",
+        "meaning": "established tradition / noble way of conduct"
+      }
+    ],
     "iast": "rī[ṅ]",
     "alpha_rank": 790,
     "alpha_aksara": "र"
@@ -24841,6 +25442,11 @@
     "panini_note": "Odit; Pāṇinian akarmaka (Jīva Gosvāmī table: sak)",
     "examples": [
       {
+        "quote_html": "\"प्रभवः प्रलयः स्थानं निधानं बीजमव्ययम्।\" (श्रीमद्भगवद्गीता ९.१८) (माधवीयधातुवृत्तौ — \"लीङ् श्लेषणे दिवादिः आत्मनेपदी अनिट् — लीयते; क्तप्रत्यये लीनः; लयः = विलयः सङ्गीततालसाम्यं च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 4A root meaning to merge into, dissolve, adhere, or nestle deeply (`लीयते` — līyate; kta `लीनः`). Yields लयः (cosmic dissolution / rhythmic tempo in classical music), प्रलयः (universal dissolution, Gītā 9.18), तल्लीनः (totally absorbed in meditation/work), and आलयः (abode — `हिमालयः`, `देवालयः`)."
+      },
+      {
         "quote_html": "प्र<u>लयः</u> / प्र<u>लीय</u>न्ते।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.19 (श्रीमद्भगवद्गीता ८.१९)",
         "translation": "At the arrival of Brahmā's night, all manifested beings dissolve/merge (pralīyante — pra + lī) back into the unmanifest."
@@ -24854,15 +25460,23 @@
     "derived_words": [
       {
         "word": "लयः / प्रलयः",
-        "meaning": "dissolution / absorption / musical tempo"
+        "meaning": "merging / cosmic dissolution (Gītā 9.18) · rhythmic tempo in music"
       },
       {
         "word": "लीनः / तल्लीनः",
-        "meaning": "absorbed / deeply immersed"
+        "meaning": "merged / deeply absorbed / engrossed"
       },
       {
         "word": "आलयः",
         "meaning": "abode / dwelling (e.g., Himālaya, Devālaya)"
+      },
+      {
+        "word": "आलयः / हिमालयः / देवालयः",
+        "meaning": "abode / home ('abode of snow', 'temple of God')"
+      },
+      {
+        "word": "विलयः",
+        "meaning": "complete dissolution / disappearance"
       }
     ],
     "iast": "lī[ṅ]",
@@ -27538,6 +28152,11 @@
     "panini_note": "Inserts num before śa (7.1.59)",
     "examples": [
       {
+        "quote_html": "\"अदर्शनं लोपः।\" (पाणिनीयसूत्रम् १.१.६०) तथा च श्रीमद्भगवद्गीतायाम् १.४२ — \"लुप्तपिण्डोदकक्रियाः\" (पाणिनीयसूत्रे 'शे मुचादीनाम्' ७.१.५९ — लुम्पति, लुम्पते; तुदादिः उभयपदी अनिट्; क्तप्रत्यये लुप्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Śrīmad Bhagavad Gītā",
+        "translation": "A mucādi Gaṇa 6U aniṭ root inserting a nasal before śa (`लुम्पति / लुम्पते` — 'breaks, elides, vanishes, plunders'; kta `लुप्तः`). Immortalized in Pāṇini's foundational technical definition of grammatical zero/elision (1.1.60 `अदर्शनं लोपः` — 'Non-appearance is called Lopa!'), and in Gītā 1.42 (`लुप्तपिण्डोदकक्रियाः`)."
+      },
+      {
         "quote_html": "<u>लोपः</u> / अदर्शनं <u>लोपः</u>।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Pāṇini Aṣṭādhyāyī 1.1.60 (पाणिनीय-अष्टाध्यायी १.१.६०)",
         "translation": "In Pāṇinian grammar, lopaḥ (from lup) is the technical term for grammatical elision ('non-appearance')."
@@ -27551,7 +28170,7 @@
     "derived_words": [
       {
         "word": "लोपः",
-        "meaning": "disappearance / grammatical elision"
+        "meaning": "grammatical elision / zero-deletion (Pāṇini 1.1.60) / disappearance"
       },
       {
         "word": "लुप्तः",
@@ -27560,6 +28179,14 @@
       {
         "word": "अलोपः",
         "meaning": "preservation / non-omission"
+      },
+      {
+        "word": "लुप्तः / विलुप्तः",
+        "meaning": "elided / vanished / extinct / interrupted (Gītā 1.42)"
+      },
+      {
+        "word": "लोलुपः",
+        "meaning": "greedily coveting (intensive-flavored kin with लुभ)"
       }
     ],
     "iast": "lup[ḷ]",
@@ -27631,6 +28258,11 @@
     "panini_note": "Inserts num before śa (7.1.59)",
     "examples": [
       {
+        "quote_html": "\"न मां कर्माणि लिम्पन्ति न मे कर्मफले स्पृहा।\" (श्रीमद्भगवद्गीता ४.१४) तथा च ईशावास्योपनिषदि २ — \"न कर्म लिप्यते नरे।\" (पाणिनीयसूत्रे 'शे मुचादीनाम्' ७.१.५९ — लिम्पति, लिम्पते; तुदादिः उभयपदी अनिट्; क्तप्रत्यये लिप्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Īśāvāsya Upaniṣad · Pāṇini Aṣṭādhyāyī",
+        "translation": "A mucādi Gaṇa 6U aniṭ root inserting a nasal before śa by Pāṇini 7.1.59 (`लिम्पति / लिम्पते`, 'smears, anoints, stains, taints'; kta `लिप्तः`). Anchors the core principle of Karma Yoga in Bhagavad Gītā 4.14 ('Actions do not taint [na limpanti] Me') and Īśāvāsya Upaniṣad 2 (`न कर्म लिप्यते नरे`). Also yields लिपिः (script/writing system)."
+      },
+      {
         "quote_html": "न मां कर्माणि <u>लिम्प</u>न्ति न मे कर्मफले स्पृहा।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.14 (श्रीमद्भगवद्गीता ४.१४)",
         "translation": "Actions do not taint/bind (na limpanti) Me, nor have I any longing for the fruits of action."
@@ -27644,15 +28276,19 @@
     "derived_words": [
       {
         "word": "लेपः / प्रलेपः",
-        "meaning": "smearing / ointment / coating"
+        "meaning": "ointment / herbal poultice / plastering (Āyurveda)"
       },
       {
         "word": "लिप्तः / निर्लिप्तः",
-        "meaning": "tainted, involved / completely unattached"
+        "meaning": "smeared / entangled vs utterly untainted / detached (Gītā 5.7: न लिप्यते)"
       },
       {
         "word": "लिपिः",
-        "meaning": "script / writing system"
+        "meaning": "script / alphabet system (e.g. देवनागरी लिपिः)"
+      },
+      {
+        "word": "अनुलिप्तः",
+        "meaning": "anointed with fragrant sandalwood paste"
       }
     ],
     "iast": "lip[a]",
@@ -28693,6 +29329,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"रोगः / आरोग्यम्\" (चरकसंहितायां सूत्रस्थाने १ — \"धर्मार्थकाममोक्षाणामारोग्यं मूलमुत्तमम्\") (पाणिनीयसूत्रे 'ओदितश्च' ८.२.४५ क्तप्रत्यये रुग्णः; तुदादिः परस्मैपदी अनिट् — रुजति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Caraka Saṁhitā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 6P root marked with ओ ([o] → kta `रुग्णः` by Pāṇini 8.2.45), meaning to break down, afflict, or cause bodily pain (`रुजति` — rujati). Gives रोगः (disease — 'that which breaks down vitality'), रुग्णः (ill/broken), रुजा (pain), and आरोग्यम् (vibrant health — praised in Caraka Saṁhitā as the root of all four Puruṣārthas!)."
+      },
+      {
         "quote_html": "<u>रुजा</u> / नी<u>रोगः</u> / आ<u>रोग्य</u>म्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 17.8 (श्रीमद्भगवद्गीता १७.८)",
         "translation": "Roga (disease — that which breaks bodily harmony, from ruj) and ārogya (health, freedom from roga) come from ruj."
@@ -28710,7 +29351,7 @@
       },
       {
         "word": "आरोग्यम्",
-        "meaning": "health / well-being"
+        "meaning": "vibrant health / freedom from disease (Caraka Saṁhitā)"
       },
       {
         "word": "रुजा",
@@ -28718,7 +29359,15 @@
       },
       {
         "word": "रुग्णः",
-        "meaning": "sick / broken / afflicted"
+        "meaning": "diseased / broken / ailing ([o] → -न, Pāṇini 8.2.45)"
+      },
+      {
+        "word": "रोगः / रोगी",
+        "meaning": "disease / ailment · sick person"
+      },
+      {
+        "word": "रुजा / रुक्",
+        "meaning": "pain / affliction / sickness"
       }
     ],
     "iast": "ruj[o]",
@@ -29336,6 +29985,11 @@
     "panini_note": "Pāṇinian DP: अक्षरविन्यासे (Jīva Gosvāmī: विलेखने)",
     "examples": [
       {
+        "quote_html": "\"लिखति ग्रन्थं लेखकः\" (माधवीयधातुवृत्तौ — \"लिख अक्षरविन्यासे तुदादिः परस्मैपदी सेट् — लिखति; लेखः = पत्रम्, लिखितम् = लिपिबद्धम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "The standard Sanskrit verb for writing, inscribing, sketching, or painting (`लिखति` — likhati, Gaṇa 6P seṭ; literally 'inscribing syllables on palm-leaf/stone'). Gives लेखः (article/inscription), लेखकः (author/scribe), लेखनी (pen/stylus), आलेखः (drawing/portrait), and अभिलेखः (royal stone inscription)."
+      },
+      {
         "quote_html": "<u>लेख</u>को भारतस्यास्य भव त्वं गणनायक।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Ādi Parva 1.1.77 (महाभारतम् · आदिपर्व १.१.७७)",
         "translation": "Sage Vyāsa entreated: 'O Gaṇanāyaka (Gaṇeśa), please become the scribe (lekhakaḥ — from likh) of this Mahābhārata.'"
@@ -29371,6 +30025,22 @@
       {
         "word": "उल्लेखः",
         "meaning": "mention / citation / description (ud + likh)"
+      },
+      {
+        "word": "लेखः / लेखनम्",
+        "meaning": "writing / essay / written document"
+      },
+      {
+        "word": "लेखकः / लेखनी",
+        "meaning": "writer / author / scribe · pen or stylus"
+      },
+      {
+        "word": "लिखितः / लिखितम्",
+        "meaning": "written / inscribed / recorded"
+      },
+      {
+        "word": "अभिलेखः / आलेखः",
+        "meaning": "stone inscription / archive · sketch or painting"
       }
     ],
     "iast": "likh[a]",
@@ -30201,6 +30871,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"लज्जते साधुः अपकारे\" (माधवीयधातुवृत्तौ — \"ओलस्जी व्रीडायां तुदादिः आत्मनेपदी सेट्; ओदित्त्वाद् क्तप्रत्यये लग्नः / लज्जितः; लज्जा = ह्रीः व्रीडा च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Recorded in Pāṇini's Tudādi-gaṇa as `ओलस्जी` (`लज्जते` — lajjate, 'feels modest, shy, or ashamed'; assimilation of `स्ज् → ज्ज्`), this root yields लज्जा (modesty, bashfulness, dignity — praised in Devī Māhātmya `या देवी सर्वभूतेषु लज्जारूपेण संस्थिता`) and निर्लज्जः (shameless)."
+      },
+      {
         "quote_html": "<u>लज्जा</u> / न <u>लज्ज</u>ते।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "A noble person feels moral modesty/shame (lajjate) before improper conduct, yet never feels shy in praising God."
@@ -30214,7 +30889,7 @@
     "derived_words": [
       {
         "word": "लज्जा",
-        "meaning": "modesty / shyness / sense of shame"
+        "meaning": "modesty / bashfulness / sense of honor"
       },
       {
         "word": "लज्जितः",
@@ -30223,6 +30898,10 @@
       {
         "word": "निर्लज्जः",
         "meaning": "shameless / brazen"
+      },
+      {
+        "word": "लज्जितः / सलज्जः",
+        "meaning": "ashamed / abashed · modest"
       }
     ],
     "iast": "[o]lasj[ī]",
@@ -30244,6 +30923,11 @@
     "lat_3sg": "रुणद्धि / रुन्द्धे",
     "panini_note": "",
     "examples": [
+      {
+        "quote_html": "\"योगश्चित्तवृत्तिनिरोधः।\" (योगसूत्रम् १.२) तथा च श्रीमद्भगवद्गीतायाम् ६.२० — \"यत्रोपरमते चित्तं निरुद्धं योगसेवया।\" (माधवीयधातुवृत्तौ — \"रुधिर् आवरणे रुधादिगणस्यादिधातुः उभयपदी अनिट् — रुणद्धि, रुन्धे; क्तप्रत्यये रुद्धः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Yoga Sūtra · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "The eponymous lead root of Gaṇa 7 (Rudhādi-gaṇa, Ubhayapada aniṭ: `रुणद्धि / रुन्धे`, 'obstructs, checks, restrains, besieges'; kta रुद्धः). Crowns the single most famous definition of Yoga in history (Patañjali Yoga Sūtra 1.2: `योगश्चित्तवृत्तिनिरोधः` — 'Yoga is the stilling/restraint [nirodhaḥ] of the modifications of the mind!')."
+      },
       {
         "quote_html": "योगश्चित्तवृत्तिनि<u>रोधः</u>।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Patañjali Yoga Sūtra 1.2 (पातञ्जलयोगसूत्रम् १.२)",
@@ -30267,15 +30951,23 @@
       },
       {
         "word": "अवरोधः / विरोधः",
-        "meaning": "obstruction / opposition, contradiction"
+        "meaning": "obstruction / blockade · opposition / contradiction"
       },
       {
         "word": "अनिरुद्धः",
-        "meaning": "Unobstructed (Name of Lord Viṣṇu / Caturvyūha)"
+        "meaning": "Unobstructed — Lord Viṣṇu's Caturvyūha form & Kṛṣṇa's grandson"
       },
       {
         "word": "अनुरोधः",
-        "meaning": "compliance / earnest request"
+        "meaning": "earnest request / compliance / conformity"
+      },
+      {
+        "word": "निरोधः / निरुद्धः",
+        "meaning": "restraint / stilling of mind-waves (Yoga Sūtra 1.2, Gītā 6.20)"
+      },
+      {
+        "word": "रुधादिः",
+        "meaning": "the 7th Pāṇinian verb class (Rudhādi-gaṇa)"
       }
     ],
     "iast": "rudh[ir]",
@@ -30419,8 +31111,35 @@
     "artha_en": "to empty, purge, leave",
     "lat_3sg": "रिणक्ति / रिङ्क्ते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"रिणक्ति / अतिरिच्यते\" (माधवीयधातुवृत्तौ — \"रिचिर् विरेचने रुधादिः उभयपदी अनिट् — रिणक्ति, रिङ्क्ते; क्तप्रत्यये रिक्तः; अतिरिच्यते = अधिको भवति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Yoga & Āyurveda · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 7U (Rudhādi) root inserting śnam (`रिणक्ति / रिङ्क्ते` — 'empties, purges, leaves behind, surpasses'; kta रिक्तः). Gives रिक्तः (empty), अतिरिक्तः (additional/surpassing), रेचकः (exhalation in Prāṇāyāma), विरेचनम् (purgation therapy in Pañcakarma), and रिक्थम् (inherited estate)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रिक्तः / रिक्तहस्तः",
+        "meaning": "empty / vacant / empty-handed"
+      },
+      {
+        "word": "अतिरिक्तः",
+        "meaning": "additional / extra / surpassing"
+      },
+      {
+        "word": "रेचकः",
+        "meaning": "controlled exhalation in Prāṇāyāma (paired with पूरक & कुम्भक)"
+      },
+      {
+        "word": "विरेचनम्",
+        "meaning": "therapeutic purgation (one of the 5 Pañcakarma therapies in Āyurveda)"
+      },
+      {
+        "word": "रिक्थम्",
+        "meaning": "inherited property / legacy (Dharmaśāstra)"
+      }
+    ],
     "iast": "ric[ir]",
     "alpha_rank": 786,
     "alpha_aksara": "र"
@@ -31888,6 +32607,11 @@
     "panini_note": "Shortens vowel (7.3.80); lvādi takes न for क्त (8.2.44)",
     "examples": [
       {
+        "quote_html": "\"दात्रेण लुनाति सस्यम्\" (पाणिनीयसूत्रे 'प्वादीनां ह्रस्वः' ७.३.८० — लुनाति, लुनीते; 'ल्वादिभ्यः' ८.२.४४ क्तप्रत्यये नत्वम् — लूनः; क्र्यादिः उभयपदी सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The lead root of the lvādi subgroup (Pāṇini 8.2.44 `ल्वादिभ्यः` → kta takes `-न`: `लूनः` 'cut/reaped') and shortened in Gaṇa 9U by 7.3.80 (`लुनाति / लुनीते`, 'cuts, mows, harvests'). Gives लवः (a tiny cut/fragment/moment, and Śrī Rāma's son Lava), लवनम् (harvesting), and लवित्रम् (sickle)."
+      },
+      {
         "quote_html": "<u>लव</u>नम् / वि<u>लूनः</u>।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "Lavana means reaping/cutting a harvest; lūna (lvādi past participle taking -na by Pāṇini 8.2.44) means cut or severed."
@@ -31901,7 +32625,7 @@
     "derived_words": [
       {
         "word": "लवः",
-        "meaning": "small fragment / tiny fraction of time / Prince Lava"
+        "meaning": "tiny particle / split-second moment (Bhāgavatam 1.18.13) / Prince Lava"
       },
       {
         "word": "लवनम्",
@@ -31909,7 +32633,11 @@
       },
       {
         "word": "लूनः",
-        "meaning": "cut / reaped / severed"
+        "meaning": "cut / reaped / severed (Pāṇini 8.2.44)"
+      },
+      {
+        "word": "लवित्रम्",
+        "meaning": "sickle / reaping-hook"
       }
     ],
     "iast": "lū[ñ]",
@@ -32453,8 +33181,23 @@
     "artha_en": "to stick, adhere, dissolve",
     "lat_3sg": "लिनाति",
     "panini_note": "Shortens ई (7.3.80)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"लिनाति श्लेषणे\" (पाणिनीयसूत्रे 'प्वादीनां ह्रस्वः' ७.३.८० — लिनाति; 'विभाषा लीयतेः' ६.१.५१ विकल्पे आत्वम् — लातुम् / लेतुम्; क्र्यादिः परस्मैपदी अनिट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The Gaṇa 9P (Kryādi) entry of ली, shortened by Pāṇini 7.3.80 (`लिनाति` — lināti, 'adheres, clings, melts, dissolves') and taking optional आत्व in ārdhadhātuka by 6.1.51 (`लातुम् / लेतुम्`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "विलीनः",
+        "meaning": "melted / dissolved / vanished completely"
+      },
+      {
+        "word": "लिननम्",
+        "meaning": "clinging / dissolving"
+      }
+    ],
     "iast": "lī",
     "alpha_rank": 833,
     "alpha_aksara": "ल"
@@ -33296,6 +34039,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"लक्षयति पश्यति चिह्नयति च\" (श्रीमद्भागवते वेदान्ते च — \"जहदजहल्लक्षणा\") (माधवीयधातुवृत्तौ — \"लक्ष दर्शनाङ्कनयोः चुरादिः — लक्षयति; आलोकने आत्मनेपदे लक्षते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vedāntasāra · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to perceive, mark, characterize, or aim at (`लक्षयति` 10P / `लक्षते` 1A), this powerhouse root gives लक्ष्यम् (target/goal), लक्षणम् (defining characteristic/auspicious mark), लक्षणा (secondary/implied meaning in Vedānta & Alaṅkāraśāstra), लक्ष्मीः (Goddess of Fortune), and लक्ष्मणः (Śrī Rāma's devoted brother)."
+      },
+      {
         "quote_html": "प्रणवो धनुः शरो ह्यात्मा ब्रह्म त<u>ल्लक्ष्य</u>मुच्यते।",
         "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 2.2.4 (मुण्डकोपनिषत् २.२.४)",
         "translation": "Oṁ is the bow, the soul is the arrow, and Brahman is declared to be the target/aim (lakṣyam — from lakṣ)."
@@ -33309,7 +34057,7 @@
     "derived_words": [
       {
         "word": "लक्ष्यम्",
-        "meaning": "aim / goal / target"
+        "meaning": "aim / target / spiritual goal (Muṇḍaka Upaniṣad 2.2.4: ब्रह्म तल्लक्ष्यमुच्यते)"
       },
       {
         "word": "लक्षणम्",
@@ -33317,11 +34065,23 @@
       },
       {
         "word": "लक्ष्मीः",
-        "meaning": "Goddess Lakṣmī (radiant fortune & grace)"
+        "meaning": "Goddess Mahālakṣmī — Fortune, Grace, and Spiritual Wealth"
       },
       {
         "word": "उपलक्षणम्",
         "meaning": "synecdoche / secondary indication"
+      },
+      {
+        "word": "लक्षणम् / सुलक्षणम्",
+        "meaning": "defining characteristic / auspicious sign"
+      },
+      {
+        "word": "लक्षणा / उपलक्षणम्",
+        "meaning": "implied secondary meaning (Vedānta) · synecdoche / elliptical indicator"
+      },
+      {
+        "word": "लक्ष्मणः",
+        "meaning": "Śrī Lakṣmaṇa ('endowed with all auspicious marks')"
       }
     ],
     "iast": "lakṣ[a]",
@@ -37178,6 +37938,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"काव्यं रचयति कविः\" (माधवीयधातुवृत्तौ — \"रच प्रतियत्ने चुरादिः कथादिः परस्मैपदी सेट् — रचयति; प्रतियत्नः संस्करणं निर्माणं च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Kāvya Tradition",
+        "translation": "Belonging to the kathādi subgroup of Gaṇa 10 (no vṛddhi: `रचयति` — racayati, 'composes, arranges, fashions artfully'), this root is the standard colophon verb across Sanskrit literature (`श्रीव्यासविरचितम्`, `कालिदासविरचितम्`), yielding रचना (composition/creation) and संरचना (structure)."
+      },
+      {
         "quote_html": "वि<u>रचि</u>तः / <u>रच</u>ना।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Classical Śāstra Tradition (शास्त्रपरम्परा)",
         "translation": "Viracitaḥ (vi + rac + kta — composed/authored by) is the classic colophon formula of Sanskrit treatises (e.g., Śrīla Jīva Gosvāmī-viracitaḥ)."
@@ -37191,11 +37956,23 @@
     "derived_words": [
       {
         "word": "रचना",
-        "meaning": "composition / arrangement / creation"
+        "meaning": "composition / literary creation / artistic arrangement"
       },
       {
         "word": "विरचितः",
         "meaning": "composed / authored by"
+      },
+      {
+        "word": "विरचितः / रचितः",
+        "meaning": "composed / authored / crafted (standard colophon term)"
+      },
+      {
+        "word": "संरचना",
+        "meaning": "structure / architecture / design"
+      },
+      {
+        "word": "रचयिता",
+        "meaning": "author / creator / composer"
       }
     ],
     "iast": "raca",
@@ -38745,8 +39522,35 @@
     "artha_en": "to form, represent, examine, act",
     "lat_3sg": "रूपयति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पश्य मे पार्थ रूपाणि शतशोऽथ सहस्रशः।\" (श्रीमद्भगवद्गीता ११.५) (माधवीयधातुवृत्तौ — \"रूप रूपक्रियायां चुरादिः परस्मैपदी सेट् — रूपयति; निरूपयति = विचार्य स्थापयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Nāṭyaśāstra · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10P (`रूपयति` — rūpayati, 'beholds closely, enacts on stage, shapes, investigates'), this root yields रूपम् (form/beauty — Gītā 11.5 `विश्वरूपम्`), स्वरूपम् (true essential nature), निरूपणम् (philosophical exposition), and रूपकम् (drama / poetic metaphor)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रूपम् / विश्वरूपम्",
+        "meaning": "form / beauty / Lord Kṛṣṇa's Cosmic Form (Gītā Ch. 11)"
+      },
+      {
+        "word": "स्वरूपम्",
+        "meaning": "one's own true essential nature (Yoga Sūtra 1.3)"
+      },
+      {
+        "word": "निरूपणम्",
+        "meaning": "detailed philosophical exposition / ascertainment"
+      },
+      {
+        "word": "रूपकम्",
+        "meaning": "classical Sanskrit drama (10 Rūpakas) / metaphor (Alaṅkāra)"
+      },
+      {
+        "word": "अनुरूपः / प्रतिरूपम्",
+        "meaning": "conforming to / suitable · reflection / replica"
+      }
+    ],
     "iast": "rūpa",
     "alpha_rank": 803,
     "alpha_aksara": "र"
