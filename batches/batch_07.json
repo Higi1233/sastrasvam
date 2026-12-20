@@ -1,0 +1,420 @@
+﻿[
+  {
+    "id": "dhatu_061",
+    "batch": 7,
+    "dhatu": "रक्ष",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "पालने",
+    "artha_en": "to protect, guard, preserve",
+    "lat_3sg": "रक्षति",
+    "examples": [
+      {
+        "quote_html": "अपर्याप्तं तदस्माकं बलं भीष्माभि<u>रक्षि</u>तम्। पर्याप्तं त्विदमेतेषां बलं भीमाभि<u>रक्षि</u>तम्॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.10 (श्रीमद्भगवद्गीता १.१०)",
+        "translation": "Immeasurable is this army of ours protected (abhirakṣitam) by Bhīṣma, whereas limited is their army protected (abhirakṣitam) by Bhīma."
+      },
+      {
+        "quote_html": "धर्म एव हतो हन्ति धर्मो <u>रक्ष</u>ति <u>रक्षि</u>तः।",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Vana Parva 313.128 (महाभारतम् · वनपर्व ३१३.१२८)",
+        "translation": "Dharma destroys the one who violates it; dharma protects (rakṣati) the one who protects (rakṣitaḥ) it."
+      },
+      {
+        "quote_html": "वीरहा <u>रक्ष</u>णः सन्तो जीवनः पर्यवस्थितः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Lord Viṣṇu is praised as Rakṣaṇaḥ — the universal Protector of the three worlds through His sattva potency."
+      },
+      {
+        "quote_html": "हरिर्विदध्यान्मम सर्व<u>रक्षा</u>ं न्यस्ताङ्घ्रिपद्मः पतगेन्द्रपृष्ठे।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 6.8.12 (श्रीमद्भागवतम् ६.८.१२)",
+        "translation": "May Lord Hari, whose lotus feet rest upon the back of Garuḍa, grant me complete protection (sarvarakṣām)."
+      }
+    ],
+    "derived_words": [
+      { "word": "रक्षा / रक्षणम्", "meaning": "protection / guardianship / preservation" },
+      { "word": "रक्षकः", "meaning": "protector / guardian" },
+      { "word": "सुरक्षितः", "meaning": "well-protected / safe" },
+      { "word": "राक्षसः", "meaning": "demon (traditionally glossed as one to be warded off)" }
+    ]
+  },
+  {
+    "id": "dhatu_062",
+    "batch": 7,
+    "dhatu": "त्यज",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "हानौ",
+    "artha_en": "to abandon, renounce, give up",
+    "lat_3sg": "त्यजति",
+    "examples": [
+      {
+        "quote_html": "तेन <u>त्य</u>क्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्।",
+        "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 1 (ईशावास्योपनिषत् १)",
+        "translation": "Enjoy your allotted share through that spirit of renunciation (tyaktena); do not covet anyone's wealth."
+      },
+      {
+        "quote_html": "न कर्मणा न प्रजया धनेन <u>त्या</u>गेनैके अमृतत्वमानशुः।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Nārāyaṇa Upaniṣad 12.14 (तैत्तिरीयनारायणोपनिषत् १२.१४)",
+        "translation": "Not by rituals, progeny, or wealth—only by renunciation (tyāgena) have the wise attained immortality."
+      },
+      {
+        "quote_html": "सर्वधर्मान्परि<u>त्यज</u>्य मामेकं शरणं व्रज।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.66 (श्रीमद्भगवद्गीता १८.६६)",
+        "translation": "Abandoning (parityajya — pari + tyaj) all varieties of self-reliant dharma, take refuge in Me alone."
+      },
+      {
+        "quote_html": "<u>त्य</u>क्त्वा स्वधर्मं चरणाम्बुजं हरेर्भजन्नपक्वोऽथ पतेत्ततो यदि।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.5.17 (श्रीमद्भागवतम् १.५.१७)",
+        "translation": "Even if someone gives up (tyaktvā) ordinary duties to worship the lotus feet of Lord Hari and falls short before maturity, there is no real loss."
+      }
+    ],
+    "derived_words": [
+      { "word": "त्यागः", "meaning": "renunciation / relinquishment / charity" },
+      { "word": "त्यागी", "meaning": "renunciant (especially one who renounces fruits of action)" },
+      { "word": "परित्यागः", "meaning": "complete abandonment / total relinquishment" },
+      { "word": "त्याज्यम्", "meaning": "to be given up / worthy of rejection" }
+    ]
+  },
+  {
+    "id": "dhatu_063",
+    "batch": 7,
+    "dhatu": "वद",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "yajādi",
+    "artha_sa": "व्यक्तायां वाचि",
+    "artha_en": "to speak, say, tell, declare",
+    "lat_3sg": "वदति",
+    "examples": [
+      {
+        "quote_html": "सत्यं <u>वद</u>। धर्मं चर।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 1.11.1 (तैत्तिरीयोपनिषत् १.११.१)",
+        "translation": "Speak (vada) the truth; practice dharma."
+      },
+      {
+        "quote_html": "ऋतं <u>वदि</u>ष्यामि। सत्यं <u>वदि</u>ष्यामि।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 1.1.1 (तैत्तिरीयोपनिषत् १.१.१)",
+        "translation": "I shall speak (vadiṣyāmi) what is in harmony with cosmic order; I shall speak (vadiṣyāmi) the truth."
+      },
+      {
+        "quote_html": "अध्यात्मविद्या विद्यानां <u>वा</u>दः प्र<u>वद</u>तामहम्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.32 (श्रीमद्भगवद्गीता १०.३२)",
+        "translation": "Of all branches of learning I am the science of the Self, and among debaters (pravadatām) I am truth-seeking philosophical dialogue (vādaḥ)."
+      },
+      {
+        "quote_html": "<u>वद</u>न्ति तत्तत्त्वविदस्तत्त्वं यज्ज्ञानमद्वयम्।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.11 (श्रीमद्भागवतम् १.२.११)",
+        "translation": "Knowers of Reality declare (vadanti) that Absolute Truth to be non-dual Consciousness."
+      }
+    ],
+    "derived_words": [
+      { "word": "वादः", "meaning": "truth-seeking debate / philosophical doctrine (e.g., Vedānta-vāda)" },
+      { "word": "संवादः", "meaning": "sacred dialogue / conversation (Gītā 18.70)" },
+      { "word": "अपवादः", "meaning": "exception (in grammar/logic) / censure" },
+      { "word": "अनुवादः", "meaning": "restatement / repetition / translation" },
+      { "word": "वदनम्", "meaning": "face / mouth / speaking" }
+    ]
+  },
+  {
+    "id": "dhatu_064",
+    "batch": 7,
+    "dhatu": "वच",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "परिभाषणे",
+    "artha_en": "to speak, say, tell, declare",
+    "lat_3sg": "वक्ति",
+    "examples": [
+      {
+        "quote_html": "यतो <u>वा</u>चो निवर्तन्ते अप्राप्य मनसा सह।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.4.1 (तैत्तिरीयोपनिषत् २.४.१)",
+        "translation": "That Bliss of Brahman from which words (vācaḥ — from vac) turn back along with the mind, unable to reach It."
+      },
+      {
+        "quote_html": "विकरणत्वान्नेति चेत्तद<u>ुक्त</u>म्।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 2.1.31 (२.१.३१)",
+        "translation": "If it be objected that Brahman cannot act because It lacks material organs, no—that has already been answered/stated (uktam — vac + kta)."
+      },
+      {
+        "quote_html": "इमं विवस्वते योगं प्र<u>ोक्त</u>वानहमव्ययम्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.1 (श्रीमद्भगवद्गीता ४.१)",
+        "translation": "I declared (proktavān — pra + vac + ktavatu) this imperishable yoga to Vivasvān."
+      },
+      {
+        "quote_html": "कायेन <u>वा</u>चा मनसेन्द्रियैर्वा... नारायणायेति समर्पयेत्तत्।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 11.2.36 (श्रीमद्भागवतम् ११.२.३६)",
+        "translation": "Whatever one does by body, speech (vācā), mind, or senses, let one offer it all unto Lord Nārāyaṇa."
+      }
+    ],
+    "derived_words": [
+      { "word": "वाक्", "meaning": "speech / voice / sacred utterance" },
+      { "word": "वचनम्", "meaning": "statement / scriptural injunction / grammatical number" },
+      { "word": "वाक्यम्", "meaning": "sentence / Vedic statement" },
+      { "word": "वक्ता", "meaning": "speaker / expounder" },
+      { "word": "उक्तिः / सूक्तिः", "meaning": "utterance / well-spoken maxim" }
+    ]
+  },
+  {
+    "id": "dhatu_065",
+    "batch": 7,
+    "dhatu": "विद",
+    "gana": 2,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "ज्ञाने",
+    "artha_en": "to know, understand, realize",
+    "lat_3sg": "वेत्ति / वेद",
+    "examples": [
+      {
+        "quote_html": "ब्रह्म<u>वि</u>दाप्नोति परम्।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.1.1 (तैत्तिरीयोपनिषत् २.१.१)",
+        "translation": "The knower of Brahman (brahmavit) attains the Supreme."
+      },
+      {
+        "quote_html": "<u>वे</u>दाहमेतं पुरुषं महान्तमादित्यवर्णं तमसः परस्तात्। तमेव <u>विदि</u>त्वाति मृत्युमेति नान्यः पन्था विद्यतेऽयनाय॥",
+        "source": "Śruti (श्रुतिः) · Śvetāśvatara Upaniṣad 3.8 (श्वेताश्वतरोपनिषत् ३.८)",
+        "translation": "I know (veda) this Supreme Person, resplendent like the sun beyond darkness; only by knowing (viditvā) Him does one transcend death."
+      },
+      {
+        "quote_html": "जन्म कर्म च मे दिव्यमेवं यो <u>वे</u>त्ति तत्त्वतः।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.9 (श्रीमद्भगवद्गीता ४.९)",
+        "translation": "One who truly knows (vetti) in essence My divine appearance and deeds does not take rebirth."
+      },
+      {
+        "quote_html": "<u>वे</u>दैश्च सर्वैरहमेव <u>वे</u>द्यो <u>वे</u>दान्तकृद्<u>वे</u>द<u>वि</u>देव चाहम्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 15.15 (श्रीमद्भगवद्गीता १५.१५)",
+        "translation": "By all the Vedas (vedaiḥ) I alone am to be known (vedyaḥ); I am the author of Vedānta and the knower of the Veda (vedavit)."
+      }
+    ],
+    "derived_words": [
+      { "word": "वेदः", "meaning": "sacred knowledge / the eternal Vedic revelation" },
+      { "word": "विद्या", "meaning": "spiritual knowledge / learning / meditation" },
+      { "word": "विद्वान्", "meaning": "wise scholar / realized knower" },
+      { "word": "वेद्यः", "meaning": "that which is to be known (the Supreme Lord)" },
+      { "word": "संवित्", "meaning": "consciousness / awareness / understanding" }
+    ]
+  },
+  {
+    "id": "dhatu_066",
+    "batch": 7,
+    "dhatu": "मन",
+    "gana": 4,
+    "pada": "A",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "ज्ञाने",
+    "artha_en": "to think, reflect, consider, believe",
+    "lat_3sg": "मन्यते",
+    "examples": [
+      {
+        "quote_html": "आत्मा वा अरे द्रष्टव्यः श्रोतव्यो <u>मन</u>्तव्यो निदिध्यासितव्यः।",
+        "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 2.4.5 (बृहदारण्यकोपनिषत् २.४.५)",
+        "translation": "Verily, the Self is to be realized, heard about, reflected upon (mantavyaḥ — from man), and deeply meditated upon."
+      },
+      {
+        "quote_html": "नाहं <u>मन्ये</u> सुवेदेति नो न वेदेति वेद च।",
+        "source": "Śruti (श्रुतिः) · Kena Upaniṣad 2.2 (केनोपनिषत् २.२)",
+        "translation": "I do not think (na manye) that I know Brahman completely, nor do I think that I do not know It."
+      },
+      {
+        "quote_html": "अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते। इति <u>म</u>त्वा भजन्ते मां बुधा भावसमन्विताः॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.8 (श्रीमद्भगवद्गीता १०.८)",
+        "translation": "Knowing/considering (matvā — man + ktvā) that I am the source of all and everything proceeds from Me, the wise worship Me with heartfelt devotion."
+      },
+      {
+        "quote_html": "इति पुंसार्पिता विष्णौ भक्तिश्चेन्नवलक्षणा। क्रियेत भगवत्यद्धा तन्<u>मन्ये</u>ऽधीतमुत्तमम्॥",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.5.24 (श्रीमद्भागवतम् ७.५.२४)",
+        "translation": "If ninefold devotion is offered directly to the Supreme Lord Viṣṇu, that alone I consider (manye) the highest learning."
+      }
+    ],
+    "derived_words": [
+      { "word": "मनः", "meaning": "mind / inner faculty of thought and feeling" },
+      { "word": "मननम्", "meaning": "deep reflection / contemplation on Śruti" },
+      { "word": "मतिः", "meaning": "intellect / resolve / opinion / devotion" },
+      { "word": "मन्त्रः", "meaning": "sacred Vedic hymn / liberating incantation" },
+      { "word": "मुनिः", "meaning": "contemplative sage (one devoted to manana)" }
+    ]
+  },
+  {
+    "id": "dhatu_067",
+    "batch": 7,
+    "dhatu": "युजिर्",
+    "gana": 7,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "योगे",
+    "artha_en": "to join, yoke, unite, apply",
+    "lat_3sg": "युनक्ति / युङ्क्ते",
+    "examples": [
+      {
+        "quote_html": "यस्तु विज्ञानवान्भवति <u>यु</u>क्तेन मनसा सदा। तस्येन्द्रियाणि वश्यानि सदश्वा इव सारथेः॥",
+        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.3.6 (कठोपनिषत् १.३.६)",
+        "translation": "For one who has discernment and a constantly yoked/disciplined (yuktena) mind, the senses remain controlled like well-trained horses of a charioteer."
+      },
+      {
+        "quote_html": "एतेन <u>यो</u>गः प्रत्युक्तः।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 2.1.3 (२.१.३)",
+        "translation": "By this same reasoning, the independent dualism of Yoga Smṛti (yogaḥ — from yuj) is also refuted."
+      },
+      {
+        "quote_html": "योगी <u>युञ्जी</u>त सततमात्मानं रहसि स्थितः।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.10 (श्रीमद्भगवद्गीता ६.१०)",
+        "translation": "Abiding in solitude, the yogī should constantly unite/engage (yuñjīta — Vidhiliṅ of yuj 7A) the mind in the Self."
+      },
+      {
+        "quote_html": "एवं प्रसन्नमनसो भगवद्भक्ति<u>यो</u>गतः। भगवत्तत्त्वविज्ञानं मुक्तसङ्गस्य जायते॥",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.20 (श्रीमद्भागवतम् १.२.२०)",
+        "translation": "Thus, for one whose mind is serene through the yoga of devotion (bhakti-yogataḥ) to the Lord, direct realization of Bhagavān's truth arises."
+      }
+    ],
+    "derived_words": [
+      { "word": "योगः", "meaning": "union with the Supreme / spiritual discipline / connection" },
+      { "word": "युक्तः", "meaning": "harmonized / steadfast / united / fitting" },
+      { "word": "युक्तिः", "meaning": "logical reasoning / skillful means" },
+      { "word": "वियोगः / संयोगः", "meaning": "separation / union" },
+      { "word": "प्रयोगः", "meaning": "application / grammatical usage" }
+    ]
+  },
+  {
+    "id": "dhatu_068",
+    "batch": 7,
+    "dhatu": "ग्रह",
+    "gana": 9,
+    "pada": "U",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "उपादाने",
+    "artha_en": "to take, seize, grasp, accept",
+    "lat_3sg": "गृह्णाति / गृह्णीते",
+    "examples": [
+      {
+        "quote_html": "विज्ञानसारथिर्यस्तु मनःप्र<u>ग्र</u>हवान्नरः। सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम्॥",
+        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.3.9 (कठोपनिषत् १.३.९)",
+        "translation": "The person who has discernment as charioteer and holds the reins (pragraha — pra + grah) of the mind reaches the end of the journey—that supreme abode of Viṣṇu."
+      },
+      {
+        "quote_html": "आत्म<u>गृ</u>हीतिरितरवदुत्तरात्।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 3.3.16 (३.३.१६)",
+        "translation": "The Supreme Self is to be comprehended/grasped (gṛhītiḥ — from grah) here as in other texts, because of the concluding passage."
+      },
+      {
+        "quote_html": "वासांसि जीर्णानि यथा विहाय नवानि <u>गृह्णा</u>ति नरोऽपराणि।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.22 (श्रीमद्भगवद्गीता २.२२)",
+        "translation": "Just as a person casts off worn-out garments and takes on (gṛhṇāti) new ones, so does the embodied soul enter new bodies."
+      },
+      {
+        "quote_html": "यस्याहमनु<u>गृह्णा</u>मि हरिष्ये तद्धनं शनैः।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 10.88.8 (श्रीमद्भागवतम् १०.८८.८)",
+        "translation": "To whom I show special grace (anugṛhṇāmi — anu + grah), I gradually take away their material wealth so they turn wholeheartedly to Me."
+      }
+    ],
+    "derived_words": [
+      { "word": "ग्रहणम्", "meaning": "grasping / acceptance / comprehension / eclipse" },
+      { "word": "अनुग्रहः", "meaning": "divine grace / favor (anu + grah)" },
+      { "word": "निग्रहः", "meaning": "restraint / control of the mind and senses" },
+      { "word": "सङ्ग्रहः", "meaning": "compilation / collection (e.g., Dhātu-saṅgraha)" },
+      { "word": "ग्रहः", "meaning": "planet / seizing force / resolve" }
+    ]
+  },
+  {
+    "id": "dhatu_069",
+    "batch": 7,
+    "dhatu": "णीञ्",
+    "gana": 1,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "प्रापणे",
+    "artha_en": "to lead, guide, carry, bring",
+    "lat_3sg": "नयति / नयते",
+    "examples": [
+      {
+        "quote_html": "अग्ने <u>नय</u> सुपथा राये अस्मान् विश्वानि देव वयुनानि विद्वान्।",
+        "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 18 (ईशावास्योपनिषत् १८)",
+        "translation": "O Lord Agni, knower of all our deeds, lead (naya) us by the auspicious path toward spiritual felicity."
+      },
+      {
+        "quote_html": "अप्रतीकालम्बनान्<u>नय</u>तीति बादरायण उभयथाऽदोषात्तत्क्रतुश्च।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.3.15 (४.३.१५)",
+        "translation": "Bādarāyaṇa teaches that the divine guide leads (nayati) to Brahman those who meditate directly on the Supreme without relying on material symbols."
+      },
+      {
+        "quote_html": "ततस्ततो नियम्यैतदात्मन्येव वशं <u>नये</u>त्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.26 (श्रीमद्भगवद्गीता ६.२६)",
+        "translation": "Wherever the restless, unsteady mind wanders, restraining it from there, one should bring/lead (nayet) it back under the control of the Self."
+      },
+      {
+        "quote_html": "रामो विरामो विरतो मार्गो <u>ने</u>यो <u>नय</u>ोऽ<u>नय</u>ः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Lord Viṣṇu is praised as Neyaḥ (guided by pure devotees' love), Nayaḥ (the Supreme Leader of all), and Anayaḥ (having no master above Him)."
+      }
+    ],
+    "derived_words": [
+      { "word": "नीतिः", "meaning": "right conduct / ethics / statesmanship" },
+      { "word": "विनयः", "meaning": "humility / spiritual discipline (vi + nī)" },
+      { "word": "न्यायः", "meaning": "logic / justice / Vedāntic maxim (ni + ā + nī / i)" },
+      { "word": "नेता / नायकः", "meaning": "leader / guide / hero" },
+      { "word": "उपनयनम्", "meaning": "sacred thread initiation (leading the student to the Guru)" }
+    ]
+  },
+  {
+    "id": "dhatu_070",
+    "batch": 7,
+    "dhatu": "डुधाञ्",
+    "gana": 3,
+    "pada": "U",
+    "it_status": "aniṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "धारणपोषणयोः",
+    "artha_en": "to hold, place, sustain, bestow, make",
+    "lat_3sg": "दधाति / धत्ते",
+    "examples": [
+      {
+        "quote_html": "कविर्मनीषी परिभूः स्वयम्भूः याथातथ्यतोऽर्थान्व्य<u>दधा</u>च्छाश्वतीभ्यः समाभ्यः।",
+        "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 8 (ईशावास्योपनिषत् ८)",
+        "translation": "The omniscient, self-existent Supreme Lord has ordained/arranged (vyadadhāt — vi + dhā) all cosmic realities appropriately throughout eternal cycles."
+      },
+      {
+        "quote_html": "श्र<u>द्ध</u>त्स्व सौम्य।",
+        "source": "Śruti (श्रुतिः) · Chāndogya Upaniṣad 6.12.2 (छान्दोग्योपनिषत् ६.१२.२)",
+        "translation": "Have faith (śraddhatsva — śrat + dhā 3A), O dear Śvetaketu, that this subtle essence is the Self of all."
+      },
+      {
+        "quote_html": "मय्येव मन आ<u>ध</u>त्स्व मयि बुद्धिं निवेशय।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.8 (श्रीमद्भगवद्गीता १२.८)",
+        "translation": "Fix/place (ādhatsva — ā + dhā 3A) your mind on Me alone; let your intellect abide in Me."
+      },
+      {
+        "quote_html": "तज्जोषणादाश्वपवर्गवर्त्मनि श्र<u>द्धा</u> रतिर्भक्तिरनुक्रमिष्यति।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 3.25.25 (श्रीमद्भागवतम् ३.२५.२५)",
+        "translation": "By relishing narrations of the Lord in the company of saints, faith (śraddhā — placing trust), spiritual taste, and devotion rapidly follow on the path of liberation."
+      }
+    ],
+    "derived_words": [
+      { "word": "श्रद्धा", "meaning": "deep faith / spiritual conviction (śrat + dhā)" },
+      { "word": "विधिः", "meaning": "scriptural injunction / rule / Lord Brahmā (vi + dhā)" },
+      { "word": "समाधिः", "meaning": "deep meditative absorption (sam + ā + dhā)" },
+      { "word": "धाता / विधाता", "meaning": "Sustainer / Ordainer / Creator" },
+      { "word": "सन्धिः", "meaning": "euphonic junction / union (sam + dhā)" }
+    ]
+  }
+]
