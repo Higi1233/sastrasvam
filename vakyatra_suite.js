@@ -1530,7 +1530,7 @@
         sub.className = "vs-iast-sub";
         dhFrontWord.insertAdjacentElement("afterend", sub);
       }
-      sub.textContent = devToIast(devTxt);
+      const nextIast = devToIast(devTxt); if (sub.textContent !== nextIast) sub.textContent = nextIast;
 
       let spk = document.getElementById("vs-dh-front-speak");
       if (!spk) {
@@ -1593,18 +1593,39 @@
     }
   }
 
+  let syncScheduled = false;
+  function scheduleSync() {
+    if (syncScheduled) return;
+    syncScheduled = true;
+    requestAnimationFrame(() => {
+      syncScheduled = false;
+      syncDynamicIast();
+    });
+  }
+
   function attachWatchers() {
+    // 1. Observe class flips ONLY (no subtree/childList on card containers -> prevents infinite loop)
     ["card-front", "card-back", "avy-card-front", "avy-card-back"].forEach((id) => {
       const node = document.getElementById(id);
       if (!node) return;
       const obs = new MutationObserver(() => {
-        syncDynamicIast();
+        scheduleSync();
         if (prefs.autoSpeak && (id === "card-back" || id === "avy-card-back") && !node.classList.contains("hidden")) {
           const w = document.getElementById(id === "card-back" ? "back-dhatu" : "avy-back-word");
           if (w) speakSanskrit(w.textContent);
         }
       });
-      obs.observe(node, { attributes: true, childList: true, subtree: true, characterData: true });
+      obs.observe(node, { attributes: true, attributeFilter: ["class"] });
+    });
+
+    // 2. Observe leaf word nodes ONLY so sibling IAST/audio updates never re-trigger the observer
+    const dhFront = document.getElementById("card-front");
+    const dhFrontWord = document.getElementById("front-dhatu") || dhFront?.querySelector(".dhatu-main, .front-word, h1, h2");
+    const avFrontWord = document.getElementById("avy-front-word");
+    [dhFrontWord, avFrontWord].forEach((wordEl) => {
+      if (!wordEl) return;
+      const wObs = new MutationObserver(() => scheduleSync());
+      wObs.observe(wordEl, { childList: true, characterData: true, subtree: true });
     });
 
     document.addEventListener("keydown", (e) => {
