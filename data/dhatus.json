@@ -1617,8 +1617,41 @@
     "artha_en": "to read, recite, study",
     "lat_3sg": "पठति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": []
+    "examples": [
+      {
+        "quote_html": "नामान्यनन्तस्य हतत्रपः <u>पठ</u>न् गुह्यानि भद्राणि कृतानि च स्मरन्।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.6.26 (श्रीमद्भागवतम् १.६.२६)",
+        "translation": "Free from worldly hesitation, reciting/chanting (paṭhan — śatṛ of paṭh) the holy names of the Infinite Lord and remembering His auspicious pastimes, Nārada wandered the earth."
+      },
+      {
+        "quote_html": "रामरक्षां <u>पठे</u>त्प्राज्ञः पापघ्नीं सर्वकामदाम्।",
+        "source": "Stotra (स्तोत्रम्) · Śrī Rāmarakṣā Stotram (श्रीरामरक्षास्तोत्रम्)",
+        "translation": "The wise person should recite (paṭhet — Vidhiliṅ of paṭh) this Rāmarakṣā hymn, which destroys all sins and fulfills all auspicious aspirations."
+      },
+      {
+        "quote_html": "धातु<u>पाठ</u>ः / गण<u>पाठ</u>ः / पद<u>पाठ</u>ः।",
+        "source": "Vyākaraṇa (व्याकरणम्) · Pāṇinian Tradition (पाणिनीयपरम्परा)",
+        "translation": "Pāṭha (recitation/text-list, from paṭh) designates the canonical Vedic recitation modes (Padapāṭha, Kramapāṭha) and Pāṇini's authoritative root-list (Dhātupāṭha)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पाठः",
+        "meaning": "recitation / lesson / canonical reading (e.g., Dhātupāṭha)"
+      },
+      {
+        "word": "पठनम्",
+        "meaning": "reading / studying"
+      },
+      {
+        "word": "पाठकः",
+        "meaning": "reader / reciter / teacher"
+      },
+      {
+        "word": "पाठशाला",
+        "meaning": "traditional school / academy of learning"
+      }
+    ]
   },
   {
     "id": "jg_0088",
@@ -4194,8 +4227,41 @@
     "artha_en": "to drink",
     "lat_3sg": "पिबति",
     "panini_note": "Substitutes पिब in śit (Pāṇini 7.3.78)",
-    "examples": [],
-    "derived_words": []
+    "examples": [
+      {
+        "quote_html": "ऋतं <u>पिब</u>न्तौ सुकृतस्य लोके गुहां प्रविष्टौ परमे परार्धे।",
+        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.3.1 (कठोपनिषत् १.३.१)",
+        "translation": "The two (Jīva and Paramātmā), entered into the cave of the heart in the supreme abode, partake of / drink (pibantau) the fruits of righteous deeds."
+      },
+      {
+        "quote_html": "त्रैविद्या मां सोम<u>पा</u>ः पूतपापा यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.20 (श्रीमद्भगवद्गीता ९.२०)",
+        "translation": "The knowers of the three Vedas, drinkers of Soma (somapāḥ — soma + pā), purified of sin, worship Me through sacrifices and pray for the path to heaven."
+      },
+      {
+        "quote_html": "निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम्। <u>पिब</u>त भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः॥",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.1.3 (श्रीमद्भागवतम् १.१.३)",
+        "translation": "O connoisseurs of spiritual nectar on earth, drink (pibata — Loṭ of pā) again and again this Bhāgavatam, the ripened fruit of the Vedic wish-fulfilling tree steeped in nectar from Śukadeva's lips."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "पानम्",
+        "meaning": "drinking / beverage / relishing"
+      },
+      {
+        "word": "पानीयम्",
+        "meaning": "potable water / drink"
+      },
+      {
+        "word": "पात्रम्",
+        "meaning": "vessel / cup / worthy recipient"
+      },
+      {
+        "word": "पादपः",
+        "meaning": "tree (that which drinks water through its roots/feet)"
+      }
+    ]
   },
   {
     "id": "jg_0224",
@@ -9092,8 +9158,50 @@
     "artha_en": "to take, carry, remove, steal",
     "lat_3sg": "हरति / हरते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": []
+    "examples": [
+      {
+        "quote_html": "आ<u>हार</u>शुद्धौ सत्त्वशुद्धिः सत्त्वशुद्धौ ध्रुवा स्मृतिः।",
+        "source": "Śruti (श्रुतिः) · Chāndogya Upaniṣad 7.26.2 (छान्दोग्योपनिषत् ७.२६.२)",
+        "translation": "When nourishment/intake (āhāra — ā + hṛ) is pure, one's inner being becomes pure; from inner purity arises steady remembrance."
+      },
+      {
+        "quote_html": "यततो ह्यपि कौन्तेय पुरुषस्य विपश्चितः। इन्द्रियाणि प्रमाथीनि <u>हर</u>न्ति प्रसभं मनः॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.60 (श्रीमद्भगवद्गीता २.६०)",
+        "translation": "Even of a wise person who strives earnestly, O Kaunteya, the turbulent senses forcibly carry away (haranti) the mind."
+      },
+      {
+        "quote_html": "तदस्य <u>हर</u>ति प्रज्ञां वायुर्नावमिवाम्भसि।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.67 (श्रीमद्भगवद्गीता २.६७)",
+        "translation": "That roving sense carries away (harati) one's wisdom, just as a gale sweeps away a boat upon the waters."
+      },
+      {
+        "quote_html": "यस्याहमनुगृह्णामि <u>हरि</u>ष्ये तद्धनं शनैः।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 10.88.8 (श्रीमद्भागवतम् १०.८८.८)",
+        "translation": "To whom I show special grace, I gradually take away (hariṣye — Lṛṭ Ātmanepada of hṛñ) their material wealth."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "हरिः",
+        "meaning": "Lord Viṣṇu (He who removes sins and captivates the heart)"
+      },
+      {
+        "word": "आहारः",
+        "meaning": "food / nourishment / sensory intake"
+      },
+      {
+        "word": "विहारः",
+        "meaning": "recreation / pastime / wandering"
+      },
+      {
+        "word": "व्यवहारः",
+        "meaning": "conduct / worldly transaction / practice"
+      },
+      {
+        "word": "संहारः",
+        "meaning": "cosmic withdrawal / dissolution (sam + hṛ)"
+      }
+    ]
   },
   {
     "id": "jg_0486",
@@ -9109,8 +9217,45 @@
     "artha_en": "to bear, hold, support, nourish",
     "lat_3sg": "भरति / भरते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": []
+    "examples": [
+      {
+        "quote_html": "गतिर्<u>भ</u>र्ता प्रभुः साक्षी निवासः शरणं सुहृत्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.18 (श्रीमद्भगवद्गीता ९.१८)",
+        "translation": "I am the goal, the Sustainer (bhartā — from bhṛ), the Master, the Witness, the Abode, the Refuge, and the dearest Friend."
+      },
+      {
+        "quote_html": "अविभक्तं च भूतेषु विभक्तमिव च स्थितम्। भूत<u>भ</u>र्तृ च तज्ज्ञेयं ग्रसिष्णु प्रभविष्णु च॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 13.17 (श्रीमद्भगवद्गीता १३.१७)",
+        "translation": "Undivided yet abiding as if divided among beings, That Supreme Reality is to be known as the Supporter of all beings (bhūtabhartṛ), as well as their withdrawer and source."
+      },
+      {
+        "quote_html": "भूतकृद्भूत<u>भृ</u>द्भावो भूतात्मा भूतभावनः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Lord Viṣṇu is praised as Bhūtabhṛt — the One who bears and nourishes all living beings."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भरणम्",
+        "meaning": "nourishing / maintaining / supporting"
+      },
+      {
+        "word": "भर्ता",
+        "meaning": "sustainer / lord / husband"
+      },
+      {
+        "word": "भारः",
+        "meaning": "burden / load / responsibility"
+      },
+      {
+        "word": "भृत्यः",
+        "meaning": "servant / dependent (one to be maintained)"
+      },
+      {
+        "word": "भरतः",
+        "meaning": "Emperor Bharata (the sustainer of the realm)"
+      }
+    ]
   },
   {
     "id": "jg_0487",
@@ -9126,8 +9271,50 @@
     "artha_en": "to hold, support, bear",
     "lat_3sg": "धरति / धरते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": []
+    "examples": [
+      {
+        "quote_html": "एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ वि<u>धृ</u>तौ तिष्ठतः।",
+        "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 3.8.9 (बृहदारण्यकोपनिषत् ३.८.९)",
+        "translation": "Under the sovereign command of this Imperishable Reality, O Gārgī, the sun and moon stand upheld (vidhṛtau — vi + dhṛ) in their courses."
+      },
+      {
+        "quote_html": "अक्षरमम्बरान्त<u>धृ</u>तेः।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.3.10 (१.३.१०)",
+        "translation": "The Imperishable is the Supreme Brahman, because It supports/upholds (dhṛteḥ) everything up to space (ākāśa)."
+      },
+      {
+        "quote_html": "<u>धृ</u>त्या यया <u>धार</u>यते मनःप्राणेन्द्रियक्रियाः।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.33 (श्रीमद्भगवद्गीता १८.३३)",
+        "translation": "That unwavering firmness (dhṛtyā) by which one holds/regulates (dhārayate — causative of dhṛ) the activities of the mind, vital airs, and senses is sāttvika."
+      },
+      {
+        "quote_html": "स वै पुंसां परो <u>ध</u>र्मो यतो भक्तिरधोक्षजे।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.6 (श्रीमद्भागवतम् १.२.६)",
+        "translation": "The supreme dharma (dharmaḥ — that which upholds all, from dhṛ) for humanity is that by which loving devotion arises toward Lord Adhokṣaja."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "धर्मः",
+        "meaning": "eternal law / duty / righteousness (that which upholds)"
+      },
+      {
+        "word": "धृतिः",
+        "meaning": "fortitude / steadfastness / patience"
+      },
+      {
+        "word": "धारणा",
+        "meaning": "focused concentration / retention / mental steadiness"
+      },
+      {
+        "word": "धरा / धरणी",
+        "meaning": "the Earth (she who bears all beings)"
+      },
+      {
+        "word": "आधारः",
+        "meaning": "foundation / support / locus"
+      }
+    ]
   },
   {
     "id": "jg_0488",
@@ -9380,8 +9567,50 @@
     "artha_en": "to worship, sacrifice; to unite; to give",
     "lat_3sg": "यजति / यजते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": []
+    "examples": [
+      {
+        "quote_html": "<u>यज्ञे</u>न <u>यज्ञ</u>म<u>यज</u>न्त देवास्तानि धर्माणि प्रथमान्यासन्।",
+        "source": "Śruti (श्रुतिः) · Puruṣa Sūktam · Ṛgveda 10.90.16 (पुरुषसूक्तम् · ऋग्वेदः १०.९०.१६)",
+        "translation": "With sacrifice (yajñena) the devas worshipped (ayajanta — Laṅ 1A of yaj) the Supreme Sacrifice (Yajña-Puruṣa); those were the primeval dharmas."
+      },
+      {
+        "quote_html": "सर्वापेक्षा च <u>यज्ञा</u>दिश्रुतेरश्ववत्।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 3.4.26 (३.४.२६)",
+        "translation": "All prescribed spiritual duties are required as auxiliaries to knowledge, because Śruti enjoins sacrifice (yajñādi) and charity—just as a horse is needed for a journey."
+      },
+      {
+        "quote_html": "येऽप्यन्यदेवताभक्ता <u>यज</u>न्ते श्रद्धयान्विताः। तेऽपि मामेव कौन्तेय <u>यज</u>न्त्यविधिपूर्वकम्॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.23 (श्रीमद्भगवद्गीता ९.२३)",
+        "translation": "Even those devotees of other deities who worship (yajante) with faith really worship (yajanti) Me alone, O Kaunteya, though not according to the direct Vedic injunction."
+      },
+      {
+        "quote_html": "अकामः सर्वकामो वा मोक्षकाम उदारधीः। तीव्रेण भक्तियोगेन <u>यजे</u>त पुरुषं परम्॥",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 2.3.10 (श्रीमद्भागवतम् २.३.१०)",
+        "translation": "Whether desireless, full of desires, or seeking liberation, a person of expansive intelligence should worship (yajeta — Vidhiliṅ of yaj) the Supreme Person through intense bhakti-yoga."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "यज्ञः",
+        "meaning": "Vedic sacrifice / sacred offering / Name of Lord Viṣṇu"
+      },
+      {
+        "word": "यजमानः",
+        "meaning": "patron/host who performs a sacrifice"
+      },
+      {
+        "word": "याजकः",
+        "meaning": "officiating sacrificial priest"
+      },
+      {
+        "word": "इष्टिः",
+        "meaning": "Vedic sacrificial rite (samprasāraṇa of yaj + ktin)"
+      },
+      {
+        "word": "इज्या",
+        "meaning": "worship / sacrifice"
+      }
+    ]
   },
   {
     "id": "jg_0498",
@@ -9482,8 +9711,50 @@
     "artha_en": "to dwell, live, abide",
     "lat_3sg": "वसति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": []
+    "examples": [
+      {
+        "quote_html": "ईशा<u>वास्य</u>मिदं सर्वं यत्किञ्च जगत्यां जगत्।",
+        "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 1 (ईशावास्योपनिषत् १)",
+        "translation": "All this—whatever moves in this moving universe—is to be seen as indwelt/abided in (vāsyam — vas + ṇyat) by the Supreme Lord."
+      },
+      {
+        "quote_html": "गतिर्भर्ता प्रभुः साक्षी नि<u>वास</u>ः शरणं सुहृत्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.18 (श्रीमद्भगवद्गीता ९.१८)",
+        "translation": "I am the goal, the sustainer, the Lord, the witness, the ultimate Abode (nivāsaḥ — ni + vas), the refuge, and the dearest friend."
+      },
+      {
+        "quote_html": "मय्येव मन आधत्स्व मयि बुद्धिं निवेशय। नि<u>वसि</u>ष्यसि मय्येव अत ऊर्ध्वं न संशयः॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.8 (श्रीमद्भगवद्गीता १२.८)",
+        "translation": "Fix your mind on Me alone and let your intellect abide in Me; thereafter you shall certainly dwell (nivasiṣyasi — Lṛṭ of ni + vas) in Me alone—of this there is no doubt."
+      },
+      {
+        "quote_html": "<u>वासु</u>देवो बृहद्भानुरादिदेवः पुरन्दरः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Lord Viṣṇu is praised as Vāsudevaḥ — traditionally explained as the Supreme Lord who dwells (vasati) in all beings and in whom all beings dwell."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वासः / निवासः",
+        "meaning": "dwelling / residence / abode"
+      },
+      {
+        "word": "वासना",
+        "meaning": "subtle latent impression / lingering mental tendency"
+      },
+      {
+        "word": "उपवासः",
+        "meaning": "fasting / staying near the Lord in sacred observance"
+      },
+      {
+        "word": "वस्तु",
+        "meaning": "real substance / thing / essential reality (Uṇādi from vas)"
+      },
+      {
+        "word": "वासुदेवः",
+        "meaning": "Lord Kṛṣṇa / the all-indwelling Supreme Lord"
+      }
+    ]
   },
   {
     "id": "jg_0504",
@@ -9664,8 +9935,50 @@
     "artha_en": "to strike, kill; to go",
     "lat_3sg": "हन्ति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": []
+    "examples": [
+      {
+        "quote_html": "<u>ह</u>न्ता चेन्मन्यते <u>ह</u>न्तुं <u>ह</u>तश्चेन्मन्यते <u>ह</u>तम्। उभौ तौ न विजानीतो नायं <u>ह</u>न्ति न <u>ह</u>न्यते॥",
+        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.2.19 (कठोपनिषत् १.२.१९)",
+        "translation": "If the slayer (hantā) thinks he slays (hantum), and if the slain (hataḥ) thinks himself slain, neither of them truly knows: this Ātman neither slays (hanti) nor is slain (hanyate)."
+      },
+      {
+        "quote_html": "य एनं वेत्ति <u>ह</u>न्तारं यश्चैनं मन्यते <u>ह</u>तम्। उभौ तौ न विजानीतो नायं <u>ह</u>न्ति न <u>ह</u>न्यते॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.19 (श्रीमद्भगवद्गीता २.१९)",
+        "translation": "Both he who thinks the soul is a slayer (hantāram) and he who thinks it is slain (hatam) do not know the truth; the soul neither kills (hanti) nor is killed (hanyate)."
+      },
+      {
+        "quote_html": "एतान्न <u>ह</u>न्तुमिच्छामि <u>घ्न</u>तोऽपि मधुसूदन।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.35 (श्रीमद्भगवद्गीता १.३५)",
+        "translation": "O Madhusūdana, I do not wish to slay (hantum) them, even though they may slay (ghnataḥ — showing the Pāṇinian ghna-stem of han) me."
+      },
+      {
+        "quote_html": "धर्म एव <u>ह</u>तो <u>ह</u>न्ति धर्मो रक्षति रक्षितः।",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Vana Parva 313.128 (महाभारतम् · वनपर्व ३१३.१२८)",
+        "translation": "Dharma, when violated/struck down (hataḥ), destroys (hanti); dharma, when protected, protects."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "हन्ता",
+        "meaning": "slayer / destroyer"
+      },
+      {
+        "word": "आघातः / प्रहारः",
+        "meaning": "blow / strike (ā + han -> ghāta by 7.3.54)"
+      },
+      {
+        "word": "विघ्नः",
+        "meaning": "obstacle / impediment (vi + han)"
+      },
+      {
+        "word": "संहतिः",
+        "meaning": "compact union / assemblage (sam + han)"
+      },
+      {
+        "word": "पापघ्नः",
+        "meaning": "destroyer of sins"
+      }
+    ]
   },
   {
     "id": "jg_0510",
@@ -9918,8 +10231,46 @@
     "artha_en": "to go, move, attain",
     "lat_3sg": "याति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": []
+    "examples": [
+      {
+        "quote_html": "आसीनो दूरं व्रजति शयानो <u>या</u>ति सर्वतः।",
+        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.2.21 (कठोपनिषत् १.२.२१)",
+        "translation": "Though seated, the Supreme Self travels far; though reclining, He goes (yāti) everywhere."
+      },
+      {
+        "quote_html": "सत्यमेव जयते नानृतं सत्येन पन्था विततो देव<u>या</u>नः।",
+        "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.1.6 (मुण्डकोपनिषत् ३.१.६)",
+        "translation": "Truth alone triumphs, never falsehood; by truth is laid out the divine path (devayānaḥ — path of going to the Supreme)."
+      },
+      {
+        "quote_html": "अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम्। यः प्र<u>या</u>ति स मद्भावं <u>या</u>ति नास्त्यत्र संशयः॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.5 (श्रीमद्भगवद्गीता ८.५)",
+        "translation": "Whoever departs (prayāti — pra + yā) at the end of life leaving the body while remembering Me alone attains (yāti) My own transcendental state—of this there is no doubt."
+      },
+      {
+        "quote_html": "समं पश्यन्हि सर्वत्र समवस्थितमीश्वरम्। न हिनस्त्यात्मनात्मानं ततो <u>या</u>ति परां गतिम्॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 13.28 (श्रीमद्भगवद्गीता १३.२८)",
+        "translation": "Seeing the Supreme Lord equally abiding everywhere, one does not harm the Self by the self, and thus attains (yāti) the supreme destination."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "यानम्",
+        "meaning": "vehicle / path / journey (e.g., Devayāna)"
+      },
+      {
+        "word": "यात्रा",
+        "meaning": "pilgrimage / journey / sustenance of life (e.g., VakYatra)"
+      },
+      {
+        "word": "प्रयाणम्",
+        "meaning": "departure / final journey at death (Gītā 8.2)"
+      },
+      {
+        "word": "यायजूकः",
+        "meaning": "frequent sacrificer / constant mover"
+      }
+    ]
   },
   {
     "id": "jg_0523",
@@ -15134,8 +15485,45 @@
     "artha_en": "to write, draw",
     "lat_3sg": "लिखति",
     "panini_note": "Pāṇinian DP: अक्षरविन्यासे (Jīva Gosvāmī: विलेखने)",
-    "examples": [],
-    "derived_words": []
+    "examples": [
+      {
+        "quote_html": "<u>लेख</u>को भारतस्यास्य भव त्वं गणनायक।",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Ādi Parva 1.1.77 (महाभारतम् · आदिपर्व १.१.७७)",
+        "translation": "Sage Vyāsa entreated: 'O Gaṇanāyaka (Gaṇeśa), please become the scribe (lekhakaḥ — from likh) of this Mahābhārata.'"
+      },
+      {
+        "quote_html": "यदि मे <u>लेख</u>नी क्षणं <u>लिख</u>तो नावतिष्ठेत तदा स्यां <u>लेख</u>को ह्यहम्... अबुद्ध्वा मा <u>लिख</u> क्वचित्।",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Ādi Parva 1.1.78–79 (महाभारतम् · आदिपर्व १.१.७८–७९)",
+        "translation": "Gaṇeśa replied: 'If my stylus (lekhanī) does not pause for a moment while I am writing (likhataḥ), I shall be your scribe.' Vyāsa countered: 'Do not write (mā likha) a single verse without first understanding its meaning.'"
+      },
+      {
+        "quote_html": "आदिष्टवान्यथा स्वप्ने रामरक्षामिमां हरः। तथा <u>लिखि</u>तवान् प्रातः प्रबुद्धो बुधकौशिकः॥",
+        "source": "Stotra (स्तोत्रम्) · Śrī Rāmarakṣā Stotram (श्रीरामरक्षास्तोत्रम्)",
+        "translation": "Just as Lord Śiva revealed this Rāmarakṣā hymn in a dream, Sage Budhakauśika wrote it down (likhitavān — likh + ktavatu) upon waking at dawn."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "लेखः / आलेखः",
+        "meaning": "writing / document / inscription / painting"
+      },
+      {
+        "word": "लेखकः",
+        "meaning": "writer / scribe / author"
+      },
+      {
+        "word": "लेखनी",
+        "meaning": "pen / stylus"
+      },
+      {
+        "word": "लेखा",
+        "meaning": "line / streak / crescent (e.g., Candralekhā)"
+      },
+      {
+        "word": "उल्लेखः",
+        "meaning": "mention / citation / description (ud + likh)"
+      }
+    ]
   },
   {
     "id": "jg_0791",
