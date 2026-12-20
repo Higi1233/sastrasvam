@@ -401,6 +401,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"इदं च ते गदामि\" (श्रीमद्भागवते) तथा च पाणिनीयधातुपाठे — \"गद व्यक्तायां वाचि\" (माधवीयधातुवृत्तौ — \"भ्वादिः परस्मैपदी सेट् — गदति; निगदः = स्पष्टमुच्चारणम्; अगदः = औषधम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to speak clearly or articulate (गदति — gadati, Gaṇa 1P seṭ), this root yields गद्यम् (prose — clear speech not bound by meter), निगदः (recited Vedic formula), and गदा (mace, e.g. Lord Viṣṇu's Kaumodakī); as a homophonous stem in Āyurveda, गदः means disease and अगदः means antidote/medicine."
+      },
+      {
         "quote_html": "इदं च ते <u>गदा</u>मि / नि<u>गद</u>न्ति।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "With ni-, nigadati ('declares clearly, expounds') is a favorite narrative verb across the Purāṇas and epics."
@@ -414,15 +419,23 @@
     "derived_words": [
       {
         "word": "गद्यम्",
-        "meaning": "prose composition"
+        "meaning": "prose (clear, unmeasured speech)"
       },
       {
         "word": "निगदः",
-        "meaning": "clear utterance / Vedic prose formula"
+        "meaning": "loudly recited Vedic prose formula / speech"
       },
       {
         "word": "गदा",
-        "meaning": "mace (Lord Viṣṇu's Kaumodakī gadā)"
+        "meaning": "mace / club (weapon of Viṣṇu and Bhīma)"
+      },
+      {
+        "word": "गदः / अगदः",
+        "meaning": "disease / medicine or antidote (Āyurveda: Agada-tantra)"
+      },
+      {
+        "word": "गदितः",
+        "meaning": "spoken / declared"
       }
     ],
     "iast": "gad[a]",
@@ -2168,8 +2181,27 @@
     "artha_en": "to hum, buzz",
     "lat_3sg": "गुञ्जति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"गुञ्जन्ति मधुपाः पद्मेषु\" (काव्यप्रयोगे / श्रीमद्भागवते दशमस्कन्धे वृन्दावनवर्णने) (माधवीयधातुवृत्तौ — \"गुजि अव्यक्ते शब्दे भ्वादिः; इदित्त्वान्नुमागमः — गुञ्जति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), guj[i] forms गुञ्जति (guñjati — hums, buzzes, murmurs sweetly), evoking bees humming over blooming lotuses in Vṛndāvana."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "गुञ्जनम् / गुञ्जितम्",
+        "meaning": "humming / buzzing of bees / soft echoing sound"
+      },
+      {
+        "word": "गुञ्जा",
+        "meaning": "red-and-black Abrus berry (guñjā-mālā) / soft hum"
+      },
+      {
+        "word": "अनुगुञ्जः",
+        "meaning": "echo / reverberation"
+      }
+    ],
     "iast": "guj[i]",
     "alpha_rank": 238,
     "alpha_aksara": "ग"
@@ -2208,8 +2240,31 @@
     "artha_en": "to roar, thunder",
     "lat_3sg": "गर्जति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"गर्जति मेघः / सिंहो गर्जति\" (माधवीयधातुवृत्तौ — \"गर्ज शब्दे भ्वादिः परस्मैपदी सेट् — गर्जति; चुरादौ गर्जयति\") तथा च वाल्मीकिरामायणे युद्धकाण्डे महाभारते च — \"गर्जमानः / सिंहगर्जना\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to roar, thunder, or bellow loudly (गर्जति — garjati, Gaṇa 1P seṭ), this root describes thunderclouds in monsoon poetry and the fearless battle-roar of heroes and lions (siṁha-garjanā) across the Rāmāyaṇa and Mahābhārata."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "गर्जनम् / गर्जना",
+        "meaning": "roaring / thundering / war-cry"
+      },
+      {
+        "word": "गर्जितम्",
+        "meaning": "thunderclap / roar of an elephant or lion"
+      },
+      {
+        "word": "सिंहगर्जना",
+        "meaning": "lion's roar / bold proclamation"
+      },
+      {
+        "word": "अवगर्जनम्",
+        "meaning": "loud rebuke / roaring down"
+      }
+    ],
     "iast": "garj[a]",
     "alpha_rank": 221,
     "alpha_aksara": "ग"
@@ -2819,8 +2874,31 @@
     "artha_en": "to protect, hide",
     "lat_3sg": "गोपायति",
     "panini_note": "Takes आय प्रत्यय (Pāṇini 3.1.28)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"स्वधर्मं गोपायति राजा\" (माधवीयधातुवृत्तौ — \"गुपू रक्षणे भ्वादिः; 'गुपूधूपविच्छिपणपनिभ्य आयः' ३.१.२८ इति आयप्रत्ययः — गोपायति; पक्षे गोपिता/गोप्ता — वेट्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "By Pāṇini 3.1.28, गुपू takes the special present suffix -आय to form गोपायति (gopāyati — protects, guards, cherishes); from it come गोपः / गोपालः (protector/cowherd — Name of Lord Kṛṣṇa) and गुप्तिः (protection/preservation)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "गोपः / गोपालः",
+        "meaning": "protector / cowherd / Lord Kṛṣṇa"
+      },
+      {
+        "word": "गुप्तः / सुरक्षितः",
+        "meaning": "protected / guarded / hidden"
+      },
+      {
+        "word": "गुप्तिः",
+        "meaning": "protection / guarding / concealment"
+      },
+      {
+        "word": "गोपनम्",
+        "meaning": "guarding / keeping confidential"
+      }
+    ],
     "iast": "gup[ū]",
     "alpha_rank": 240,
     "alpha_aksara": "ग"
@@ -4012,8 +4090,31 @@
     "artha_en": "to swallow, drip",
     "lat_3sg": "गलति",
     "panini_note": "Pāṇinian DP: अदने (Jīva Gosvāmī adds शंसने)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम्।\" (श्रीमद्भागवतम् १.१.३) (माधवीयधातुवृत्तौ — \"गल अदने/स्रवणे भ्वादिः परस्मैपदी सेट् — गलति; गलितं परिपक्वतया पतितम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Immortalized in the opening benediction of Śrīmad Bhāgavatam 1.1.3, this 1st-class root (गलति — galati, 'trickles, melts, drops off when ripe') forms गलितम् (galitam): 'O taste this fully ripened fruit dropped (galitam) from the wish-fulfilling tree of the Vedas, sweetened by the nectar of Śukadeva's lips!'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "गलितः / गलितम्",
+        "meaning": "dropped off (like ripe fruit) / melted / decayed / leaked"
+      },
+      {
+        "word": "गलनम्",
+        "meaning": "melting / dripping / dissolving"
+      },
+      {
+        "word": "विगलितः",
+        "meaning": "loosened / melted away (e.g. tears or attachments)"
+      },
+      {
+        "word": "गलः",
+        "meaning": "throat / neck (also linked to गॄ)"
+      }
+    ],
     "iast": "gal[a]",
     "alpha_rank": 229,
     "alpha_aksara": "ग"
@@ -4537,8 +4638,31 @@
     "artha_en": "to be proud",
     "lat_3sg": "गर्वति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"गर्वं त्यजति धीरः\" (नीतिशास्त्रे / माधवीयधातुवृत्तौ — \"गर्व दर्पे भ्वादिः परस्मैपदी सेट् — गर्वति; चुरादौ गर्वयति; दर्पो मानः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Classical Nīti",
+        "translation": "Meaning to be proud, haughty, or arrogant (गर्वति / गर्वयति — garvati / garvayati), this root yields गर्वः (garvaḥ — pride/arrogance) and गर्वितः (proud/puffed up), contrasted with नम्रता (humility) in Dharmaśāstra and Nīti literature."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "गर्वः",
+        "meaning": "pride / haughtiness / conceit"
+      },
+      {
+        "word": "गर्वितः",
+        "meaning": "proud / arrogant"
+      },
+      {
+        "word": "निर्गर्वः / अगर्वः",
+        "meaning": "free from pride / humble"
+      },
+      {
+        "word": "गर्वनम्",
+        "meaning": "acting proudly"
+      }
+    ],
     "iast": "garv[a]",
     "alpha_rank": 225,
     "alpha_aksara": "ग"
@@ -4729,8 +4853,31 @@
     "artha_en": "to sound, resound",
     "lat_3sg": "घोषति",
     "panini_note": "Pāṇinian DP: अविशब्दने (Jīva Gosvāmī: शब्दे)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत्।\" (श्रीमद्भगवद्गीता १.१९) (माधवीयधातुवृत्तौ — \"घुषिर् अविशब्दे भ्वादिः — घोषति; चुरादौ विशब्दे — घोषयति, उद्घोषयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to resound loudly (1P घोषति) or proclaim publicly (10P घोषयति / उद्घोषयति), this root drives Bhagavad Gītā 1.19: 'That tumultuous sound/roar (sa ghoṣaḥ) of the Pāṇḍava conches rent the hearts of Dhṛtarāṣṭra's sons.' In Sanskrit phonetics, घोषवत् denotes voiced consonants!"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "घोषः / निर्घोषः",
+        "meaning": "loud roar / sound / herdsmen's village (e.g. Vraja-ghoṣa)"
+      },
+      {
+        "word": "उद्घोषः / घोषणा",
+        "meaning": "public proclamation / announcement"
+      },
+      {
+        "word": "घोषवत्",
+        "meaning": "voiced consonant (in Pāṇinian phonetics / Śikṣā)"
+      },
+      {
+        "word": "उद्घोषकः",
+        "meaning": "herald / announcer"
+      }
+    ],
     "iast": "ghuṣ[ir]",
     "alpha_rank": 277,
     "alpha_aksara": "घ"
@@ -5531,8 +5678,27 @@
     "artha_en": "to rub, grind",
     "lat_3sg": "घर्षति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"सङ्घर्षेण वह्निः प्रजायते\" (नीतिशास्त्रे / माधवीयधातुवृत्तौ — \"घृषु सङ्घर्षे भ्वादिः परस्मैपदी सेट् — घर्षति; घर्षणं निघर्षः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Classical Nīti",
+        "translation": "Meaning to rub, grind, polish, or clash in rivalry (घर्षति — gharṣati, Gaṇa 1P seṭ), this root produces घर्षणम् (friction/grinding), सङ्घर्षः (struggle/conflict/competition), and घृष्टः (rubbed/polished)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सङ्घर्षः",
+        "meaning": "struggle / clash / friction / rivalry"
+      },
+      {
+        "word": "घर्षणम् / निघर्षः",
+        "meaning": "friction / rubbing / grinding"
+      },
+      {
+        "word": "घृष्टः / सुघृष्टः",
+        "meaning": "rubbed / worn smooth / polished"
+      }
+    ],
     "iast": "ghṛṣ[u]",
     "alpha_rank": 282,
     "alpha_aksara": "घ"
@@ -6078,8 +6244,27 @@
     "artha_en": "to be dejected, tired",
     "lat_3sg": "ग्लायति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"यदा यदा हि धर्मस्य ग्लानिर्भवति भारत। अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥\" (श्रीमद्भगवद्गीता ४.७) (माधवीयधातुवृत्तौ — \"ग्लै हर्षक्षये भ्वादिः अनिट् — ग्लायति; आत्वे ग्लानिः, ग्लानः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to droop, fade, or lose vitality (ग्लायति — glāyati, Gaṇa 1P aniṭ), this root powers one of the most famous verses in the Bhagavad Gītā (4.7): 'Whenever there is a decline/fading (glāniḥ) of Dharma, O Bhārata, I manifest Myself!'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ग्लानिः",
+        "meaning": "decline / fading / languor / exhaustion (Gītā 4.7)"
+      },
+      {
+        "word": "ग्लानः",
+        "meaning": "weary / faded / depressed"
+      },
+      {
+        "word": "अम्लानः / अग्लानः",
+        "meaning": "unfading / fresh / unwearied"
+      }
+    ],
     "iast": "glai",
     "alpha_rank": 266,
     "alpha_aksara": "ग"
@@ -6175,6 +6360,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"बृहत्साम तथा साम्नां गायत्री छन्दसामहम्।\" (श्रीमद्भगवद्गीता १०.३५) (माधवीयधातुवृत्तौ — \"गै शब्दे भ्वादिः अनिट्; 'आदेच उपदेशेऽशिति' ६.१.४५ इति आत्वम्; निष्ठायाम् 'घुमास्थागापा...' ६.४.६६ इति ईत्वम् — गीतम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "Meaning to sing or chant melodiously (गायति — gāyati), गै replaces ऐ with आ before non-śit suffixes (6.1.45 → गाता, गातुम्) and with ई in kta (6.4.66 → गीतम्), giving the timeless words गीता (Bhagavad Gītā — 'Song of the Lord') and गायत्री (Gāyatrī — 'that which protects the singer', Gītā 10.35)."
+      },
+      {
         "quote_html": "एतत्साम <u>गाय</u>न्नास्ते हावु हावु हावु।",
         "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 3.10.5 (तैत्तिरीयोपनिषत् ३.१०.५)",
         "translation": "Realizing unity with Brahman, the liberated sage sits singing (gāyan) this chant of pure joy."
@@ -6193,7 +6383,7 @@
     "derived_words": [
       {
         "word": "गीतम् / गीता",
-        "meaning": "song / sacred hymn (e.g., Bhagavad Gītā)"
+        "meaning": "song / sacred hymn / Śrīmad Bhagavad Gītā"
       },
       {
         "word": "गानम्",
@@ -6201,11 +6391,15 @@
       },
       {
         "word": "गायकः",
-        "meaning": "singer / chanter"
+        "meaning": "singer / vocalist"
       },
       {
         "word": "गायत्री",
         "meaning": "the sacred Vedic Gāyatrī mantra (she who protects the chanter)"
+      },
+      {
+        "word": "गानम् / सङ्गीतम्",
+        "meaning": "singing / classical music (gīta, vādya, nṛtya)"
       }
     ],
     "iast": "gai",
@@ -6496,6 +6690,11 @@
     "panini_note": "Substitutes जिघ्र in śit (Pāṇini 7.3.78)",
     "examples": [
       {
+        "quote_html": "\"पश्यञ्शृण्वन्स्पृशञ्जिघ्रन्नश्नन्गच्छन्स्वपञ्श्वसन्।\" (श्रीमद्भगवद्गीता ५.८) (पाणिनीयसूत्रे 'पाघ्राध्मास्थाम्ना...' ७.३.७८ इति जिघ्रादेशः — जिघ्रति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "By Pāṇini 7.3.78, घ्रा substitutes जिघ्र in the present system to form जिघ्रति (jighrati — smells, sniffs). In Bhagavad Gītā 5.8, the enlightened yogī knows 'I do nothing at all' even while seeing, hearing, touching, smelling (jighran), eating, moving, sleeping, and breathing."
+      },
+      {
         "quote_html": "नैव किञ्चित्करोमीति युक्तो मन्येत तत्त्ववित्। पश्यञ्शृण्वन्स्पृश<u>ञ्जिघ्र</u>न्नश्नन्गच्छन्स्वपञ्श्वसन्॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 5.8 (श्रीमद्भगवद्गीता ५.८)",
         "translation": "Seeing, hearing, touching, smelling (jighran — śatṛ of ghrā), eating, walking, sleeping, and breathing—the knower of truth realizes 'I do nothing at all.'"
@@ -6509,7 +6708,7 @@
     "derived_words": [
       {
         "word": "घ्राणम्",
-        "meaning": "sense of smell / nose"
+        "meaning": "nose / sense of smell (one of the five jñānendriyas)"
       },
       {
         "word": "आघ्राणम्",
@@ -6518,6 +6717,14 @@
       {
         "word": "जिघ्रति",
         "meaning": "he smells (irregular śit stem)"
+      },
+      {
+        "word": "आघ्रातः",
+        "meaning": "smelled / kissed gently on the forehead as a parental blessing (मूर्ध्नि आघ्रातः)"
+      },
+      {
+        "word": "घ्रातव्यम्",
+        "meaning": "that which is to be smelled"
       }
     ],
     "iast": "ghrā",
@@ -7142,6 +7349,11 @@
     "panini_note": "Substitutes गच्छ in śit (Pāṇini 7.3.77)",
     "examples": [
       {
+        "quote_html": "\"न हि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति।\" (श्रीमद्भगवद्गीता ६.४०) तथा च गीतायाम् ६.३७ — \"अप्राप्य योगसंसिद्धिं कां गतिं कृष्ण गच्छति।\" (पाणिनीयसूत्रे 'इषुगमियमां छः' ७.३.७७ — गच्छति; सकारादौ आर्धधातुके 'गमेः परस्मैपदेषु' ७.२.५८ — गमिष्यति; क्तप्रत्यये 'अनुदात्तोपदेश...' ६.४.३७ — गतः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the core verbs of Sanskrit: Pāṇini 7.3.77 replaces म् with च्छ् in the present system (गच्छति), while Lṛṭ takes iṭ in Parasmaipada by 7.2.58 (गमिष्यति) and kta/ktvā/ktin drop म् by 6.4.37 (गतः, गत्वा, गतिः). In Bhagavad Gītā 6.40, Kṛṣṇa assures Arjuna: 'One who does good never goes (na gacchati) to a miserable state.'"
+      },
+      {
         "quote_html": "असतो मा स<u>द्गम</u>य। तमसो मा ज्योति<u>र्गम</u>य।",
         "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad 1.3.28 (बृहदारण्यकोपनिषत् १.३.२८)",
         "translation": "Lead me (gamaya — causative of gam) from the unreal to the Real; lead me from darkness to Light."
@@ -7169,19 +7381,31 @@
       },
       {
         "word": "आगमः",
-        "meaning": "sacred scripture / arrival / grammatical augment"
+        "meaning": "arrival / authoritative scripture / grammatical augment"
       },
       {
         "word": "निगमः",
-        "meaning": "Vedic scripture / Śruti"
+        "meaning": "the Veda / logical conclusion in Nyāya"
       },
       {
         "word": "सङ्गमः",
-        "meaning": "confluence / sacred meeting"
+        "meaning": "confluence / union / association (e.g. Triveṇī-saṅgama)"
       },
       {
         "word": "सुगमः / दुर्गमः",
         "meaning": "easy to reach / difficult to reach"
+      },
+      {
+        "word": "गतिः / दुर्गतिः / सद्गतिः",
+        "meaning": "gait / path / spiritual destination / liberation"
+      },
+      {
+        "word": "गमनम् / आगमनम्",
+        "meaning": "going / departure / arrival"
+      },
+      {
+        "word": "गतः / गत्वा / गन्तुम्",
+        "meaning": "gone / having gone / in order to go"
       }
     ],
     "iast": "gam[ḷ]",
@@ -7681,8 +7905,27 @@
     "artha_en": "to stand firm; to seek; to string",
     "lat_3sg": "गाधते",
     "panini_note": "Pāṇinian DP: प्रतिष्ठालिप्सयोर्ग्रन्थे च (Jīva Gosvāmī: प्रतिष्ठायाम्)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"अगाधजलसञ्चारी न गर्वं याति रोहितः।\" (सुभाषितम्) (माधवीयधातुवृत्तौ — \"गाधृ प्रतिष्ठालिप्सयोर्ग्रन्थे च भ्वादिः आत्मनेपदी सेट् — गाधते; प्रतिष्ठा स्थानम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Classical Subhāṣita",
+        "translation": "Meaning to stand firm, seek a footing, or fathom the depth of water (गाधते — gādhate), this 1st-class root gives गाधः (shallow ford / footing) and the famous adjective अगाधः (agādhaḥ — bottomless, unfathomable, e.g. ocean of knowledge or mercy)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अगाधः",
+        "meaning": "unfathomable / bottomless / profoundly deep"
+      },
+      {
+        "word": "गाधः / गाधम्",
+        "meaning": "ford / firm footing / depth"
+      },
+      {
+        "word": "अगाधता",
+        "meaning": "unfathomable depth"
+      }
+    ],
     "iast": "gādh[ṛ]",
     "alpha_rank": 234,
     "alpha_aksara": "ग"
@@ -8753,8 +8996,27 @@
     "artha_en": "to shake, stir",
     "lat_3sg": "घट्टते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"विघट्टयति कपाटम् / सङ्घट्टते\" (माधवीयधातुवृत्तौ — \"घट्ट चलने भ्वादिः आत्मनेपदी — घट्टते; चुरादौ घट्टयति; घट्टः = नदीतीरे सोपानमार्गः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to stir, rub against, strike, or shake (घट्टते / घट्टयति — ghaṭṭate / ghaṭṭayati), this root yields सङ्घट्टः (clash/collision/close contact), उद्घट्टनम् (striking/opening), and घट्टः (stepped river-landing — ghāṭ)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "घट्टः",
+        "meaning": "riverbank steps / bathing ghāṭ (e.g. Daśāśvamedha-ghāṭ)"
+      },
+      {
+        "word": "सङ्घट्टः",
+        "meaning": "collision / friction / clash"
+      },
+      {
+        "word": "घट्टनम् / उद्घट्टनम्",
+        "meaning": "rubbing / striking / opening"
+      }
+    ],
     "iast": "ghaṭṭ[a]",
     "alpha_rank": 269,
     "alpha_aksara": "घ"
@@ -9487,8 +9749,27 @@
     "artha_en": "to be bold, confident",
     "lat_3sg": "गल्भते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"प्रगल्भते सभायां विद्वान्\" (माधवीयधातुवृत्तौ — \"गल्भ धार्ष्ट्ये भ्वादिः आत्मनेपदी सेट् — गल्भते; प्रपूर्वः — प्रगल्भते; धार्ष्ट्यं कौशलं निर्भयता वा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to be bold, confident, or eloquent (गल्भते — galbhate, especially with प्र → प्रगल्भते), this root produces प्रगल्भः (pragalbhaḥ — confident, brilliant, mature in speech/debate) and प्रागल्भ्यम् (eloquence, boldness)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्रगल्भः",
+        "meaning": "bold / eloquent / confident / mature"
+      },
+      {
+        "word": "प्रागल्भ्यम्",
+        "meaning": "eloquence / boldness / mastery in assembly"
+      },
+      {
+        "word": "अप्रगल्भः",
+        "meaning": "shy / timid / inexperienced"
+      }
+    ],
     "iast": "galbh[a]",
     "alpha_rank": 230,
     "alpha_aksara": "ग"
@@ -10761,8 +11042,31 @@
     "artha_en": "to eat, swallow, devour",
     "lat_3sg": "ग्रसते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"लेलिह्यसे ग्रसमानः समन्ताल्लोकान्समग्रान्वदनैर्ज्वलद्भिः।\" (श्रीमद्भगवद्गीता ११.३०) (माधवीयधातुवृत्तौ — \"ग्रसु अदने भ्वादिः आत्मनेपदी सेट् — ग्रसते; क्तप्रत्यये ग्रस्तः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to swallow, engulf, or seize (ग्रसते — grasate, Gaṇa 1A), this root vividly portrays the Cosmic Form in Bhagavad Gītā 11.30: 'You are licking Your lips, devouring (grasamānaḥ) all the worlds on every side with Your blazing mouths.' Its past participle is ग्रस्तः (afflicted/seized/eclipsed)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ग्रासः",
+        "meaning": "morsel / mouthful / eclipse (when a planet is 'swallowed')"
+      },
+      {
+        "word": "ग्रस्तः",
+        "meaning": "seized / afflicted / eclipsed (e.g. रोगग्रस्तः, राहुग्रस्तः)"
+      },
+      {
+        "word": "ग्रसनम्",
+        "meaning": "swallowing / engulfing"
+      },
+      {
+        "word": "उपग्रासः",
+        "meaning": "partial eclipse / bite"
+      }
+    ],
     "iast": "gras[u]",
     "alpha_rank": 259,
     "alpha_aksara": "ग"
@@ -10914,8 +11218,31 @@
     "artha_en": "to criticize, blame",
     "lat_3sg": "गर्हते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"विगर्हितं कर्म\" (मनुस्मृतौ धर्मशास्त्रे च बहुशः) (माधवीयधातुवृत्तौ — \"गर्ह कुत्सायां भ्वादिः आत्मनेपदी — गर्हते; चुरादौ गर्हयति; कुत्सा निन्दा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Manu Smṛti · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to blame, censure, or reproach (गर्हते / गर्हयति — garhate / garhayati), this root is common in Dharmaśāstra through its past participles गर्हितः and विगर्हितः ('censured, condemned, forbidden conduct')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "गर्हा",
+        "meaning": "censure / reproach / blame"
+      },
+      {
+        "word": "गर्हितः / विगर्हितः",
+        "meaning": "blamed / condemned / despicable"
+      },
+      {
+        "word": "गर्हणीयः / गर्ह्यः",
+        "meaning": "reprehensible / blameworthy"
+      },
+      {
+        "word": "अगर्हितः",
+        "meaning": "blameless / irreproachable"
+      }
+    ],
     "iast": "garh[a]",
     "alpha_rank": 227,
     "alpha_aksara": "ग"
@@ -11023,8 +11350,27 @@
     "artha_en": "to dive into, penetrate",
     "lat_3sg": "गाहते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"अवगाहते गङ्गायां मुनिः\" (माधवीयधातुवृत्तौ — \"गाहू विलोडने भ्वादिः आत्मनेपदी; ऊदित्त्वाद् वेट् — गाहितुम् / गाढुम्; क्तप्रत्यये गाढः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Marked with long ū (ūdit → Veṭ: infinitive गाहितुम् or गाढुम्), गाहू (गाहते — gāhate) means to plunge into, bathe, dive, or immerse oneself deeply (especially with अव → अवगाहते); its past participle is गाढः (gāḍhaḥ — deep, dense, firm)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अवगाहः / अवगाहनम्",
+        "meaning": "plunging / bathing / deep immersion in a subject"
+      },
+      {
+        "word": "गाढः",
+        "meaning": "deep / firm / intense (e.g. गाढनिद्रा, गाढभक्तिः)"
+      },
+      {
+        "word": "विगाहनम्",
+        "meaning": "diving into / penetrating / pervading"
+      }
+    ],
     "iast": "gāh[ū]",
     "alpha_rank": 235,
     "alpha_aksara": "ग"
@@ -11187,8 +11533,23 @@
     "artha_en": "to go, move",
     "lat_3sg": "गाते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"गाते पन्थानम्\" (माधवीयधातुवृत्तौ — \"गाङ् गतौ भ्वादिः आत्मनेपदी अनिट् — गाते, गान्ते; लुङि अगास्त; 'इणो गा लुङि' २.४.४५ इति तु इण्धातोरादेशः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ 1st-class Ātmanepada root meaning to go (गाते — gāte), notable in Pāṇinian grammar for its distinct aorist (अगास्त) and for contrasting with the substitute गा replacing इण् in Luṅ (Pāṇini 2.4.45: अगात्)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अगात्",
+        "meaning": "went (Luṅ aorist of इण् via गा-substitution, 2.4.45)"
+      },
+      {
+        "word": "गाः",
+        "meaning": "one who goes (at the end of compounds, e.g. सुगा)"
+      }
+    ],
     "iast": "gā[ṅ]",
     "alpha_rank": 233,
     "alpha_aksara": "ग"
@@ -11399,8 +11760,31 @@
     "artha_en": "to despise, loathe; (to hide)",
     "lat_3sg": "जुगुप्सते",
     "panini_note": "Takes सन् (Pāṇini 3.1.5: गुप्तिज्किद्भ्यः सन्)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति। सर्वभूतेषु चात्मानं ततो न विजुगुप्सते॥\" (ईशावास्योपनिषत् ६) (पाणिनीयसूत्रे 'गुप्तिज्किद्भ्यः सन्' ३.१.५ — निन्दायां नित्यं सन् जुगुप्सते; चुरादौ भाषायां/संवरणे गोपयति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Īśāvāsya Upaniṣad · Pāṇini Aṣṭādhyāyī",
+        "translation": "By Pāṇini 3.1.5 (guptijkidbhyaḥ san), गुप obligatorily takes the desiderative suffix san in the sense of abhorring/shrinking from to form जुगुप्सते (jugupsate — governs Ablative). In Īśāvāsya Upaniṣad 6: 'One who sees all beings in the Self and the Self in all beings no longer shrinks from or despises (na vijugupsate) anything.'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "जुगुप्सा",
+        "meaning": "aversion / disgust / abhorrence (governing Pañcamī / Bībhatsa-rasa)"
+      },
+      {
+        "word": "जुगुप्सितः",
+        "meaning": "despised / abhorred / censured"
+      },
+      {
+        "word": "गोपनीयः / गोप्यः",
+        "meaning": "confidential / to be kept secret (Curādi गोपयति)"
+      },
+      {
+        "word": "गोपितः",
+        "meaning": "hidden / concealed / kept safe"
+      }
+    ],
     "iast": "gup[a]",
     "alpha_rank": 239,
     "alpha_aksara": "ग"
@@ -11748,8 +12132,23 @@
     "artha_en": "to return, turn back",
     "lat_3sg": "घोटते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"घोटते परिवर्तते\" (माधवीयधातुवृत्तौ — \"घुट परिवर्तने भ्वादिः आत्मनेपदी — घोटते; तुदादौ घुटति प्रतिघाते; घोटकः = अश्वः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to roll, turn around, or strike back (घोटते 1A / घुटति 6P), this root is traditionally connected to घोटकः (ghoṭakaḥ — horse, 'swiftly wheeling/rebounding', ancestor of Hindi 'ghoṛā')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "घोटकः / घोटकी",
+        "meaning": "horse / mare"
+      },
+      {
+        "word": "घोटनम्",
+        "meaning": "rolling / turning back / rubbing down"
+      }
+    ],
     "iast": "ghuṭ[a]",
     "alpha_rank": 272,
     "alpha_aksara": "घ"
@@ -12113,6 +12512,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"घटते कार्यम् / न घटते\" (वेदान्तन्यायशास्त्रेषु बहुशः प्रयुक्तम् — \"तस्यैतत्सङ्घटते\") (माधवीयधातुवृत्तौ — \"घट चेष्टायां भ्वादिः आत्मनेपदी; घटादिः मित् — 'मितां ह्रस्वः' ६.४.९२ इति णिचि घटयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "As the lead root of the ghaṭādi subgroup (mit → Pāṇini 6.4.92), its causative keeps a short vowel (घटयति, NOT *घाटयति). In Gaṇa 1A, घटते means 'strives / occurs / is logically possible' — omnipresent in Śāstra debate (sambhavati / ghaṭate) — and gives the classic Vedāntic pot metaphor घटः (ghaṭākāśaḥ)."
+      },
+      {
         "quote_html": "तस्यैतत्स<u>ङ्घट</u>ते।",
         "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · Brahma Sūtra Bhāṣya Tradition (ब्रह्मसूत्रभाष्यम्)",
         "translation": "In Vedāntic logic, ghaṭate ('it holds good / is logically consistent') and na ghaṭate ('it is untenable') are core analytical verbs."
@@ -12126,15 +12530,19 @@
     "derived_words": [
       {
         "word": "घटना",
-        "meaning": "occurrence / event / uniting"
+        "meaning": "event / occurrence / happening"
       },
       {
         "word": "सङ्घटनम्",
-        "meaning": "organization / bringing together"
+        "meaning": "organization / union / harmonious assembly"
       },
       {
         "word": "घटः",
-        "meaning": "earthen pot / vessel"
+        "meaning": "clay pot / pitcher (Vedānta: ghaṭākāśaḥ — space inside a pot)"
+      },
+      {
+        "word": "विघटनम् / उद्घाटनम्",
+        "meaning": "dissolution / inauguration (opening)"
       }
     ],
     "iast": "ghaṭ[a]",
@@ -13996,6 +14404,11 @@
     "panini_note": "Lengthens उ to ऊ in śit (6.4.89)",
     "examples": [
       {
+        "quote_html": "\"इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया।\" (श्रीमद्भगवद्गीता १८.६३) तथा च कठोपनिषदि १.२.२० — \"अणोरणीयान्महतो महीयानात्मास्य जन्तोर्निहितो गुहायाम्।\" (पाणिनीयसूत्रे 'ऊदुपधाया गोहः' ६.४.८९ — गूहति, गूहते; ऊदित्त्वाद् वेट् — गूढः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Kaṭha Upaniṣad · Pāṇini Aṣṭādhyāyī",
+        "translation": "By Pāṇini 6.4.89, the penultimate उ of गुहू lengthens to ऊ in गूहति / गूहते ('conceals, hides, keeps secret'). In Bhagavad Gītā 18.63, Kṛṣṇa shares knowledge 'more secret than all secrets' (guhyād guhyataram), and Kaṭha Upaniṣad 1.2.20 locates the Ātman within the cave of the heart (guhāyām)."
+      },
+      {
         "quote_html": "<u>गुहा</u>यां निहितं गह्वरेष्ठम्।",
         "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.2.12 (कठोपनिषत् १.२.१२)",
         "translation": "The ancient Supreme Self is seated hidden in the secret cave (guhāyām — from guh) of the heart."
@@ -14014,7 +14427,7 @@
     "derived_words": [
       {
         "word": "गुहा",
-        "meaning": "cave / inner chamber of the heart"
+        "meaning": "cave / secret recess of the heart (guhāyām)"
       },
       {
         "word": "गुह्यम्",
@@ -14022,7 +14435,19 @@
       },
       {
         "word": "गूढः",
-        "meaning": "hidden / profound / esoteric"
+        "meaning": "hidden / concealed / esoteric (e.g. गूढार्थः)"
+      },
+      {
+        "word": "गुह्यम् / गुह्यतमम्",
+        "meaning": "secret / confidential / most sacred mystery"
+      },
+      {
+        "word": "गुहः",
+        "meaning": "Lord Skanda / Kārtikeya (and Guha of Niṣāda in the Rāmāyaṇa)"
+      },
+      {
+        "word": "निगूहनम्",
+        "meaning": "concealment"
       }
     ],
     "iast": "guh[ū]",
@@ -20826,8 +21251,31 @@
     "artha_en": "to covet, be greedy for",
     "lat_3sg": "गृध्यति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"तेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्।\" (ईशावास्योपनिषत् १) (माधवीयधातुवृत्तौ — \"गृधु अभिकाङ्क्षायां दिवादिः परस्मैपदी सेट् — गृध्यति; माङ्-योगे लुङ् — मा गृधः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Īśāvāsya Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "Immortalized in the very first mantra of the Īśāvāsya Upaniṣad: 'Enjoy through renunciation; do not covet (mā gṛdhaḥ — unaugmented Luṅ aorist with mā) anyone else's wealth!' From this root also comes गृध्रः (vulture — e.g. the noble Jaṭāyu)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "गृध्रः",
+        "meaning": "vulture (also the heroic Jaṭāyu, Gṛdhrarāja, in the Rāmāyaṇa)"
+      },
+      {
+        "word": "गृध्नुः",
+        "meaning": "greedy / covetous / eagerly desirous"
+      },
+      {
+        "word": "गार्ध्यम्",
+        "meaning": "greed / covetousness"
+      },
+      {
+        "word": "गृद्धः",
+        "meaning": "eagerly attached / greedy"
+      }
+    ],
     "iast": "gṛdh[u]",
     "alpha_rank": 248,
     "alpha_aksara": "ग"
@@ -23695,6 +24143,11 @@
     "panini_note": "Substitutes इर् (7.1.100); optional ल (8.2.21)",
     "examples": [
       {
+        "quote_html": "\"उद्गिरति / निगिरति\" (माधवीयधातुवृत्तौ — \"गॄ निगरणे तुदादिः; 'ऋत इद्धातोः' ७.१.१०० इति इत्त्वे रपरत्वे च — गिरति, पक्षे गिलति; अजं गिरतीति अजगरः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "In Gaṇa 6 (Tudādi), long ॠ becomes इर् by Pāṇini 7.1.100 to form गिरति (optionally गिलति — 'swallows, devours'); with उत् (उद्गिरति) it means 'emits, pours forth' (giving उद्गारः). Note अजगरः (python — literally 'goat-swallower')."
+      },
+      {
         "quote_html": "उ<u>द्गिर</u>ति / नि<u>गिर</u>ति।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "With ni-, nigirati means swallows; with ud-, udgirati means emits or pours forth (like nectarous speech)."
@@ -23717,6 +24170,14 @@
       {
         "word": "गलः",
         "meaning": "throat / neck"
+      },
+      {
+        "word": "अजगरः",
+        "meaning": "python ('goat-swallower')"
+      },
+      {
+        "word": "गीर्णः / निगीर्णः",
+        "meaning": "swallowed / absorbed"
       }
     ],
     "iast": "gṝ",
@@ -23865,8 +24326,23 @@
     "artha_en": "to tie, string together",
     "lat_3sg": "गुफति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"मालां गुम्फति मालाकारः\" (माधवीयधातुवृत्तौ — \"गुफ ग्रन्थे तुदादिः मुचादिः; मुचादित्वात् शितो नुमागमः — गुम्फति; गुम्फः = ग्रन्थनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to the mucādi subgroup of Gaṇa 6 (Tudādi), गुफ inserts a nasal before śa to form गुम्फति (gumphati — strings together, braids, weaves garlands or elegant prose/poetry)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "गुम्फः / गुम्फनम्",
+        "meaning": "stringing together / weaving a garland / literary composition"
+      },
+      {
+        "word": "गुम्फितः",
+        "meaning": "strung / braided / finely woven (e.g. शब्दगुम्फितम्)"
+      }
+    ],
     "iast": "guph[a]",
     "alpha_rank": 241,
     "alpha_aksara": "ग"
@@ -24112,8 +24588,27 @@
     "artha_en": "to roll, reel, whirl",
     "lat_3sg": "घुणति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"घुणाक्षरन्यायः\" (प्रसिद्धो लौकिकन्यायः) (माधवीयधातुवृत्तौ — \"घुण भ्रमणे भ्वादौ घोणते, तुदादौ घुणति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Classical Nyāya",
+        "translation": "Meaning to whirl, spin, or bore in circles (घोणते 1A / घुणति 6P), this root yields घुणः (woodworm) and the beloved Sanskrit maxim घुणाक्षरन्यायः (ghuṇākṣara-nyāyaḥ — a woodworm boring into timber by sheer chance in the exact shape of a written letter, illustrating pure coincidence)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "घुणः",
+        "meaning": "woodworm / boring insect"
+      },
+      {
+        "word": "घुणाक्षरन्यायः",
+        "meaning": "maxim of pure accidental coincidence (woodworm-letter)"
+      },
+      {
+        "word": "घोणनम्",
+        "meaning": "whirling / revolving"
+      }
+    ],
     "iast": "ghuṇ[a]",
     "alpha_rank": 275,
     "alpha_aksara": "घ"
@@ -24132,8 +24627,27 @@
     "artha_en": "to roll, reel, whirl",
     "lat_3sg": "घूर्णति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"घूर्णते चक्रम् / घूर्णितनयनः\" (महाभारते / काव्येषु) (माधवीयधातुवृत्तौ — \"घूर्ण भ्रमणे भ्वादौ घूर्णते, तुदादौ घूर्णति सेट्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to spin, revolve, reel, or roll (घूर्णति / घूर्णते — ghūrṇati / ghūrṇate), this root describes spinning wheels, whirling eddies, and swaying intoxicated eyes in classical Sanskrit epics and kāvya."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "घूर्णनम्",
+        "meaning": "rotation / spinning / reeling"
+      },
+      {
+        "word": "घूर्णितः / विघूर्णितः",
+        "meaning": "whirling / swaying / dizzy"
+      },
+      {
+        "word": "घूर्णिः",
+        "meaning": "whirlpool / rolling motion"
+      }
+    ],
     "iast": "ghūrṇ[a]",
     "alpha_rank": 280,
     "alpha_aksara": "घ"
@@ -24671,8 +25185,27 @@
     "artha_en": "to frighten; to sound, roar",
     "lat_3sg": "घुरति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"घुरति भीमार्थे शब्दे\" (माधवीयधातुवृत्तौ — \"घुर भीमार्थशब्दयोः तुदादिः परस्मैपदी — घुरति; घोरः = भयानकः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to make a terrifying sound, roar, or growl (घुरति — ghurati, Gaṇa 6P), this root yields घोरः (ghoraḥ — dreadful, formidable, intense, e.g. ghoraṁ tapaḥ in Gītā 17.5) and अघोरः (gentle, auspicious — Name of Lord Śiva)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "घोरः",
+        "meaning": "terrible / formidable / intense (e.g. घोरं तपः)"
+      },
+      {
+        "word": "अघोरः",
+        "meaning": "non-terrifying / gentle / auspicious Name of Lord Śiva"
+      },
+      {
+        "word": "घुरघुरितम्",
+        "meaning": "snoring / deep growling sound"
+      }
+    ],
     "iast": "ghur[a]",
     "alpha_rank": 276,
     "alpha_aksara": "घ"
@@ -25286,8 +25819,27 @@
     "artha_en": "to endeavor, lift up",
     "lat_3sg": "गुरते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"अवगुरते शत्रुम्\" (मनुस्मृतौ — \"अवगूर्य द्विजातिम्\") (माधवीयधातुवृत्तौ — \"गुरी उद्यमने तुदादिः आत्मनेपदी सेट् — गुरते; उद्यमनमुत्क्षेपणम्; क्तप्रत्यये गूर्णः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Manu Smṛti · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to raise up (a weapon) threateningly or exert oneself (गुरते — gurate, Gaṇa 6A), this root forms अवगुरते (threatens to strike) and the past participle अवगूर्णः (with raised weapon)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अवगोरणम्",
+        "meaning": "threatening by raising a weapon"
+      },
+      {
+        "word": "अवगूर्णः",
+        "meaning": "threatened / having raised a weapon"
+      },
+      {
+        "word": "गुरणम्",
+        "meaning": "exertion / effort / raising"
+      }
+    ],
     "iast": "gur[ī]",
     "alpha_rank": 244,
     "alpha_aksara": "ग"
@@ -27203,6 +27755,11 @@
     "panini_note": "Pāṇinian: seṭ with दीर्घ ईट् (7.2.37; JG table: veṭ); samprasāraṇa (6.1.16)",
     "examples": [
       {
+        "quote_html": "\"वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि।\" (श्रीमद्भगवद्गीता २.२२) तथा च गीतायाम् ६.३५ — \"अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते।\" (पाणिनीयसूत्रे 'ग्रहिज्या...' ६.१.१६ इति सम्प्रसारणे गृह्णाति; 'ग्रहोऽलिटि दीर्घः' ७.२.३७ — ग्रहीतुम्, गृहीतः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the most important Gaṇa 9 (Ubhayapada) roots: samprasāraṇa (6.1.16) gives गृह्णाति/गृह्णीते, and Pāṇini 7.2.37 lengthens iṭ outside Liṭ (ग्रहीतुम्, गृहीतः, ग्रहीष्यति). In Gītā 2.22 the soul takes on (gṛhṇāti) new bodies like new clothes, and in Gītā 6.35 the restless mind is mastered (gṛhyate) by practice and detachment."
+      },
+      {
         "quote_html": "विज्ञानसारथिर्यस्तु मनःप्र<u>ग्र</u>हवान्नरः। सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम्॥",
         "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.3.9 (कठोपनिषत् १.३.९)",
         "translation": "The person who has discernment as charioteer and holds the reins (pragraha — pra + grah) of the mind reaches the end of the journey—that supreme abode of Viṣṇu."
@@ -27226,7 +27783,7 @@
     "derived_words": [
       {
         "word": "ग्रहणम्",
-        "meaning": "grasping / acceptance / comprehension / eclipse"
+        "meaning": "grasping / learning / acceptance / solar or lunar eclipse"
       },
       {
         "word": "अनुग्रहः",
@@ -27242,7 +27799,15 @@
       },
       {
         "word": "ग्रहः",
-        "meaning": "planet / seizing force / resolve"
+        "meaning": "planet (e.g. Navagraha) / grasp / insistence (आग्रहः)"
+      },
+      {
+        "word": "निग्रहः / दुर्निग्रहः",
+        "meaning": "restraint / control / hard to control (Gītā 6.35)"
+      },
+      {
+        "word": "आग्रहः / परिग्रहः",
+        "meaning": "earnest insistence / hoarding or possession (Yoga Sūtra)"
       }
     ],
     "iast": "grah[a]",
@@ -27506,8 +28071,31 @@
     "artha_en": "to speak, praise, call out",
     "lat_3sg": "गृणाति",
     "panini_note": "Shortens ॠ (7.3.80)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"गृणन्ति ते गुणान्मुनयः\" (श्रीमद्भागवते) (माधवीयधातुवृत्तौ — \"गॄ शब्दे क्र्यादिः परस्मैपदी; 'प्वादीनां ह्रस्वः' ७.३.८० इति ह्रस्वत्वम् — गृणाति; प्रतिगृणाति = प्रतिवक्ति, अनुमोदते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "In Gaṇa 9 (Kryādi), गॄ shortens its vowel by Pāṇini 7.3.80 to form गृणाति (gṛṇāti — proclaims, chants, praises, invokes); in the Śrīmad Bhāgavatam, sages continually chant/glorify (gṛṇanti) the Lord's qualities, and with प्रति (प्रतिगृणाति) it means to respond affirmatively in ritual/greeting."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "गीः / गिर्",
+        "meaning": "speech / voice / Vedic hymn (Nom. Sg. गीः, Inst. गिरा)"
+      },
+      {
+        "word": "गृणत्",
+        "meaning": "chanting / praising / proclaiming"
+      },
+      {
+        "word": "प्रतिगरः",
+        "meaning": "ritual responsive formula"
+      },
+      {
+        "word": "गीर्वाणः",
+        "meaning": "Deva / deity ('whose speech is divine hymn' — Sanskrit: gīrvāṇa-bhāṣā)"
+      }
+    ],
     "iast": "gṝ",
     "alpha_rank": 251,
     "alpha_aksara": "ग"
@@ -27763,6 +28351,11 @@
     "panini_note": "Drops nasal before śnā (6.4.24)",
     "examples": [
       {
+        "quote_html": "\"भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः।\" (मुण्डकोपनिषत् २.२.८) (माधवीयधातुवृत्तौ — \"ग्रन्थ सन्दर्भे क्र्यादिः — ग्रथ्नाति, ग्रथ्नीतः, ग्रथ्नन्ति; चुरादौ कथादिः ग्रन्थयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Muṇḍaka Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "In Gaṇa 9 (ग्रथ्नाति — drops its nasal before weak/consonantal endings), ग्रन्थ means to tie, string together, or compose a treatise; it yields ग्रन्थः (book/treatise — words woven together) and ग्रन्थिः (knot, immortalized in Muṇḍaka Upaniṣad 2.2.8: 'The knot of the heart [hṛdaya-granthiḥ] is pierced')."
+      },
+      {
         "quote_html": "भिद्यते हृदय<u>ग्रन्थि</u>श्छिद्यन्ते सर्वसंशयाः।",
         "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 2.2.8 (मुण्डकोपनिषत् २.२.८)",
         "translation": "When the Supreme Lord is realized, the knot of the heart (hṛdaya-granthiḥ — from granth) is pierced."
@@ -27784,7 +28377,11 @@
       },
       {
         "word": "ग्रथितः",
-        "meaning": "strung together / composed"
+        "meaning": "tied / strung together / composed"
+      },
+      {
+        "word": "ग्रन्थकारः",
+        "meaning": "author / compiler of a treatise"
       }
     ],
     "iast": "granth[a]",
@@ -31455,6 +32052,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"गणानां त्वा गणपतिं हवामहे।\" (ऋग्वेदः २.२३.१) तथा च श्रीमद्भागवते १०.३५ — \"अगणितगुणः\" (माधवीयधातुवृत्तौ — \"गण संख्याने चुरादिः कथादिः; अदन्तत्वाद् वृद्ध्यभावः — गणयति; संख्यानं गणनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Ṛgveda · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to the kathādi subgroup of Gaṇa 10 (Curādi), गण retains its short vowel (no *gāṇayati) to form गणयति (gaṇayati — counts, reckons, regards); from it come गणः (host/group), गणपतिः (Lord Gaṇeśa, Ṛgveda 2.23.1), गणना (calculation), and गणितम् (mathematics)."
+      },
+      {
         "quote_html": "न <u>गण</u>यति दुःखम्।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "A resolute soul does not even count/heed (na gaṇayati) minor hardships on the path of dharma."
@@ -31468,15 +32070,27 @@
     "derived_words": [
       {
         "word": "गणना / गणितम्",
-        "meaning": "counting, reckoning / mathematics"
+        "meaning": "counting / calculation / mathematics"
       },
       {
         "word": "गणः",
-        "meaning": "group / host / verbal conjugation class (10 gaṇas)"
+        "meaning": "group / host / troop of attendants / syllabic foot in Chandas"
       },
       {
         "word": "अगणितः",
         "meaning": "countless / immeasurable"
+      },
+      {
+        "word": "गणपतिः / गणेशः",
+        "meaning": "Lord Gaṇeśa — Leader of the Gaṇas"
+      },
+      {
+        "word": "अगणितः / अगण्यः",
+        "meaning": "innumerable / priceless / beyond reckoning"
+      },
+      {
+        "word": "परिगणनम्",
+        "meaning": "enumeration / complete tally"
       }
     ],
     "iast": "gaṇa",
@@ -32054,6 +32668,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"सत्यं गवेषयति मुमुक्षुः\" (माधवीयधातुवृत्तौ — \"गवेष मार्गणे चुरादिः कथादिः — गवेषयति; गवामन्वेषणमिव मार्गणम् — अवङ् आदेशः ६.१.१२३\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to the kathādi subgroup of Gaṇa 10 (no vṛddhi: गवेषयति — gaveṣayati, 'seeks, searches earnestly'), this vivid root literally comes from 'searching for lost cattle' (गो + एष — av-substitution by Pāṇini 6.1.123), and now denotes scholarly research and truth-seeking."
+      },
+      {
         "quote_html": "सत्यं <u>गवेष</u>यति।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa · Kiṣkindhākāṇḍa (वाल्मीकिरामायणम् · किष्किन्धाकाण्डम्)",
         "translation": "Gaveṣa (etymologically 'searching for lost cows' -> searching earnestly) describes the vānaras searching (gaveṣayantaḥ) for Sītā."
@@ -32071,7 +32690,11 @@
       },
       {
         "word": "गवेषकः",
-        "meaning": "seeker / researcher"
+        "meaning": "researcher / seeker / investigator"
+      },
+      {
+        "word": "गवेषितः",
+        "meaning": "sought / searched out / investigated"
       }
     ],
     "iast": "gaveṣa",
