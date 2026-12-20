@@ -2436,8 +2436,31 @@
     "artha_en": "to clot, become entangled",
     "lat_3sg": "जटति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"जटाधरः शङ्करः\" / \"जटावल्कलधारिणः\" (वाल्मीकिरामायणे अयोध्याकाण्डे) (माधवीयधातुवृत्तौ — \"जट झट सङ्घाते भ्वादिः परस्मैपदी सेट् — जटति; सङ्घातः संहतिः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to clot, mat together, or become entangled (जटति — jaṭati, Gaṇa 1P seṭ), this root yields जटा (the matted ascetic locks of Lord Śiva and forest sages, worn by Śrī Rāma in the Rāmāyaṇa) and जटिलः (complex, intricate, or wearing matted locks)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "जटा / जटाजूटः",
+        "meaning": "matted locks of an ascetic / Lord Śiva's crown of locks"
+      },
+      {
+        "word": "जटिलः",
+        "meaning": "intricate / complex / tangled / wearing matted hair"
+      },
+      {
+        "word": "जटायुः",
+        "meaning": "the noble vulture-king Jaṭāyu of the Vālmīki Rāmāyaṇa"
+      },
+      {
+        "word": "जटनम्",
+        "meaning": "entangling / clotting together"
+      }
+    ],
     "iast": "jaṭ[a]",
     "alpha_rank": 333,
     "alpha_aksara": "ज"
@@ -3115,8 +3138,31 @@
     "artha_en": "to speak, chatter",
     "lat_3sg": "जल्पति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"वादो जल्पो वितण्डा च\" (न्यायसूत्रम् १.२.१–२) तथा च श्रीमद्भागवते — \"प्रजल्पः\" (माधवीयधातुवृत्तौ — \"जल्प व्यक्तायां वाचि भ्वादिः परस्मैपदी सेट् — जल्पति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Nyāya Sūtra · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to speak volubly, chatter, or debate aggressively (जल्पति — jalpati, Gaṇa 1P seṭ), this root defines a core debate category in Gautama's Nyāya Sūtra 1.2.2: जल्पः (jalpaḥ — disputation aimed at winning victory rather than pure truth-seeking vāda), and gives प्रजल्पः (idle mundane gossip)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "जल्पः",
+        "meaning": "wrangling debate for victory (Nyāya Sūtra 1.2.2) / chatter"
+      },
+      {
+        "word": "प्रजल्पः",
+        "meaning": "idle mundane talk / gossip (avoided by sādhakas)"
+      },
+      {
+        "word": "जल्पकः",
+        "meaning": "talkative person / chatterbox"
+      },
+      {
+        "word": "जल्पनम् / जल्पितम्",
+        "meaning": "prattling / voluble talk"
+      }
+    ],
     "iast": "jalp[a]",
     "alpha_rank": 339,
     "alpha_aksara": "ज"
@@ -3137,6 +3183,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"यज्ञानां जपयज्ञोऽस्मि स्थावराणां हिमालयः।\" (श्रीमद्भगवद्गीता १०.२५) तथा च मनुस्मृतौ २.८५ — \"विधियज्ञाज्जपयज्ञो विशिष्टो दशभिर्गुणैः।\" (माधवीयधातुवृत्तौ — \"जप व्यक्तायां वाचि मानसे च भ्वादिः परस्मैपदी सेट् — जपति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Manu Smṛti · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to chant softly, repeat mantras, or meditate upon sacred names (जपति — japati, Gaṇa 1P seṭ), this root is extolled by Lord Kṛṣṇa in Bhagavad Gītā 10.25 ('Of sacrifices, I am the sacrifice of mantra-japa [japa-yajño'smi]') and in Manu Smṛti 2.85."
+      },
+      {
         "quote_html": "यज्ञानां <u>जप</u>यज्ञोऽस्मि स्थावराणां हिमालयः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.25 (श्रीमद्भगवद्गीता १०.२५)",
         "translation": "Among all sacrifices, I am the sacrifice of sacred chanting (japa-yajñaḥ); among immovable things, the Himālaya."
@@ -3154,11 +3205,19 @@
       },
       {
         "word": "जपमाला",
-        "meaning": "prayer beads / rosary"
+        "meaning": "prayer rosary / chanting beads"
       },
       {
         "word": "प्रजपनम्",
         "meaning": "whispering / muttering prayers"
+      },
+      {
+        "word": "जपः / जपयज्ञः",
+        "meaning": "meditative repetition of sacred mantras / divine names (Gītā 10.25)"
+      },
+      {
+        "word": "उपांशुजपः / मानसजपः",
+        "meaning": "whispered japa / silent mental japa"
       }
     ],
     "iast": "jap[a]",
@@ -3559,8 +3618,23 @@
     "artha_en": "to eat",
     "lat_3sg": "जमति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"जमति भक्षयति\" (माधवीयधातुवृत्तौ — \"जमु अदने भ्वादिः परस्मैपदी सेट् — जमति; जमदग्निः = प्रज्वलिताग्निः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "A 1st-class root meaning to eat or consume (जमति — jamati, seṭ), linked in Vedic etymology to the great Ṛṣi जमदग्निः (Jamadagni — father of Paraśurāma, whose sacred fire consumes oblations) and जम्बू (rose-apple tree, giving Jambūdvīpa)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "जमदग्निः",
+        "meaning": "Sage Jamadagni (one of the Saptarṣis, father of Paraśurāma)"
+      },
+      {
+        "word": "जमनम्",
+        "meaning": "eating / consuming"
+      }
+    ],
     "iast": "jam[u]",
     "alpha_rank": 338,
     "alpha_aksara": "ज"
@@ -4523,6 +4597,11 @@
     "panini_note": "Pāṇinian: sakarmaka (Jīva Gosvāmī table: ak)",
     "examples": [
       {
+        "quote_html": "\"सत्यमेव जयते नानृतम्।\" (मुण्डकोपनिषत् ३.१.६) तथा च श्रीमद्भगवद्गीतायाम् १८.७८ — \"तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम॥\" (पाणिनीयसूत्रे 'विपराभ्यां जेः' १.३.१९ — वि-परापूर्वे आत्मनेपदम्: विजयते, पराजयते; अन्यत्र जयति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Muṇḍaka Upaniṣad · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1 root meaning to conquer or triumph (जयति — jayati; switches to Ātmanepada after वि and परा by Pāṇini 1.3.19 → विजयते, पराजयते). Anchors India's national motto from Muṇḍaka Upaniṣad 3.1.6 ('Truth alone triumphs [satyameva jayate]') and the closing verse of the Bhagavad Gītā (18.78)."
+      },
+      {
         "quote_html": "सत्यमेव <u>जय</u>ते नानृतम्।",
         "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.1.6 (मुण्डकोपनिषत् ३.१.६)",
         "translation": "Truth alone triumphs (jayate — Vedic/middle form of ji), never falsehood."
@@ -4541,7 +4620,7 @@
     "derived_words": [
       {
         "word": "जयः / विजयः",
-        "meaning": "victory / triumph / glory"
+        "meaning": "victory / triumph (Gītā 18.78; also Arjuna's name Vijaya)"
       },
       {
         "word": "जेता",
@@ -4549,11 +4628,19 @@
       },
       {
         "word": "अजितः",
-        "meaning": "unconquerable (Name of Lord Viṣṇu)"
+        "meaning": "Unconquerable — Name of Lord Viṣṇu / Kṛṣṇa"
       },
       {
         "word": "जितेन्द्रियः",
-        "meaning": "one who has conquered the senses"
+        "meaning": "one who has conquered the senses (Gītā 5.7, 6.8)"
+      },
+      {
+        "word": "पराजयः",
+        "meaning": "defeat (परा + जि)"
+      },
+      {
+        "word": "जेता / जिगीषा",
+        "meaning": "conqueror / desire for victory (desiderative)"
       }
     ],
     "iast": "ji",
@@ -4575,6 +4662,11 @@
     "lat_3sg": "जीवति",
     "panini_note": "",
     "examples": [
+      {
+        "quote_html": "\"ममैवांशो जीवलोके जीवभूतः सनातनः।\" (श्रीमद्भगवद्गीता १५.७) तथा च श्रीमद्भागवते १.१३.४७ — \"अहस्तानि सहस्तानामपदानि चतुष्पदाम्। फल्गूनि तत्र महतां जीवो जीवस्य जीवनम्॥\" (माधवीयधातुवृत्तौ — \"जीव प्राणधारणे भ्वादिः परस्मैपदी सेट् — जीवति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to live or sustain vital breath (जीवति — jīvati, Gaṇa 1P seṭ), this root is foundational across all Indian philosophy: जीवः (the individual living soul — Bhagavad Gītā 15.7), जीवनम् (life / water — Śrīmad Bhāgavatam 1.13.47: 'One living being is the sustenance [jīvanam] of another'), and सञ्जीवनी (life-restoring herb)."
+      },
       {
         "quote_html": "कुर्वन्नेवेह कर्माणि जि<u>जीवि</u>षेच्छतं समाः।",
         "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 2 (ईशावास्योपनिषत् २)",
@@ -4598,7 +4690,7 @@
       },
       {
         "word": "जीवनम्",
-        "meaning": "life / vitality / water"
+        "meaning": "life / vitality / livelihood / water"
       },
       {
         "word": "जीविका",
@@ -4607,6 +4699,22 @@
       {
         "word": "सञ्जीवनम्",
         "meaning": "reviving / restoring to life"
+      },
+      {
+        "word": "जीवः / जीवात्मा",
+        "meaning": "individual embodied soul / living being (Gītā 15.7)"
+      },
+      {
+        "word": "जीविका / आजीविका",
+        "meaning": "livelihood / means of subsistence"
+      },
+      {
+        "word": "सञ्जीवनम् / सञ्जीवनी",
+        "meaning": "reviving / life-restoring herb brought by Hanumān"
+      },
+      {
+        "word": "चिरञ्जीवी",
+        "meaning": "immortal / long-lived (blessing)"
       }
     ],
     "iast": "jīv[a]",
@@ -9952,8 +10060,27 @@
     "artha_en": "to yawn, gape, expand",
     "lat_3sg": "जृम्भते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"विजृम्भते माया / जृम्भते सिंहः\" (श्रीमद्भागवते महाभारते च) (माधवीयधातुवृत्तौ — \"जृभि गात्रविनामे भ्वादिः आत्मनेपदी सेट्; इदित्त्वान्नुमागमः — जृम्भते; विपूर्वः — विजृम्भते = विस्तारं याति प्रसरति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), jṛbh[i] forms जृम्भते (jṛmbhate — yawns, stretches, opens wide); with वि (विजृम्भते — vijṛmbhate), it powerfully describes something expanding, unfolding, or displaying full majesty (e.g. Māyā, valour, or devotion)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "जृम्भा / जृम्भणम्",
+        "meaning": "yawning / stretching / opening out"
+      },
+      {
+        "word": "विजृम्भणम् / विजृम्भितम्",
+        "meaning": "unfolding / expansion / majestic manifestation"
+      },
+      {
+        "word": "जृम्भितः",
+        "meaning": "expanded / blossomed / yawned"
+      }
+    ],
     "iast": "jṛbh[i]",
     "alpha_rank": 347,
     "alpha_aksara": "ज"
@@ -12981,8 +13108,27 @@
     "artha_en": "to be feverish, distressed",
     "lat_3sg": "ज्वरति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः।\" (श्रीमद्भगवद्गीता ३.३०) (माधवीयधातुवृत्तौ — \"ज्वर रोगे भ्वादिः परस्मैपदी सेट् — ज्वरति; ज्वरः = सन्तापः रोगो वा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to suffer fever or mental burning/distress (ज्वरति — jvarati, Gaṇa 1P seṭ), this root appears in Bhagavad Gītā 3.30 where Lord Kṛṣṇa counsels Arjuna: 'Free from hope of selfish gain and possessiveness, fight free from mental fever/anxiety (vigata-jvaraḥ)!'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ज्वरः",
+        "meaning": "fever / mental agitation / distress (Āyurveda & Gītā 3.30)"
+      },
+      {
+        "word": "विगतज्वरः",
+        "meaning": "free from mental fever / calm and detached (Gītā 3.30)"
+      },
+      {
+        "word": "ज्वरितः",
+        "meaning": "feverish / afflicted with fever"
+      }
+    ],
     "iast": "jvar[a]",
     "alpha_rank": 355,
     "alpha_aksara": "ज"
@@ -13123,6 +13269,11 @@
     "panini_note": "Optional mit without upasarga",
     "examples": [
       {
+        "quote_html": "\"लेलिह्यसे ग्रसमानः समन्ताल्लोकान्समग्रान्वदनैर्ज्वलद्भिः।\" (श्रीमद्भगवद्गीता ११.३०) (माधवीयधातुवृत्तौ — \"ज्वल दीप्तौ भ्वादिः ज्वलादिः परस्मैपदी सेट् — ज्वलति; 'ज्वलितिकसन्तेभ्यो णः' ३.१.१४० — ज्वालः / ज्वलः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The lead root of the jvalādi subgroup (Pāṇini 3.1.140), ज्वलति (jvalati — blazes, burns brightly, shines) paints the awe-inspiring Cosmic Form in Bhagavad Gītā 11.30 ('with blazing mouths [vadanair jvaladbhiḥ]') and gives ज्वाला (flame), उज्ज्वलः (radiant/spotless), and प्रज्वलितः (kindled brightly)."
+      },
+      {
         "quote_html": "यथा प्रदीप्तं <u>ज्वल</u>नं पतङ्गा विशन्ति नाशाय समृद्धवेगाः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.29 (श्रीमद्भगवद्गीता ११.२९)",
         "translation": "Just as moths rush at full speed into a blazing fire (jvalanam — from jval) to their destruction."
@@ -13136,19 +13287,23 @@
     "derived_words": [
       {
         "word": "ज्वाला",
-        "meaning": "flame / blaze"
+        "meaning": "flame / blaze of fire"
       },
       {
         "word": "ज्वलनः",
-        "meaning": "fire / blazing"
+        "meaning": "fire / Agni / blazing (Gītā 11.29)"
       },
       {
         "word": "उज्ज्वलः",
-        "meaning": "bright / radiant / pure (ud + jval)"
+        "meaning": "radiant / spotless / luminous (उत् + ज्वल)"
       },
       {
         "word": "प्रज्वलितः",
         "meaning": "kindled / brightly blazing"
+      },
+      {
+        "word": "ज्वालामुखी",
+        "meaning": "volcano ('flame-mouthed')"
       }
     ],
     "iast": "jval[a]",
@@ -17186,8 +17341,31 @@
     "artha_en": "to eat; to laugh",
     "lat_3sg": "जक्षिति",
     "panini_note": "Abhyasta-saṁjñā (6.1.6); takes इट् (7.2.76)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"जक्षिति हसति भक्षति वा\" (पाणिनीयसूत्रे 'जक्षित्यादयः षट्' ६.१.६ — \"अभ्यस्तसंज्ञायाम् 3rd Pl. जक्षति; 'रुदादिभ्यः सार्वधातुके' ७.२.७६ इति इडागमे जक्षिति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The lead root of the famous 6-root jakṣityādi subgroup in Gaṇa 2 (Pāṇini 6.1.6), जक्ष takes an iṭ-augment in strong forms (जक्षिति) and behaves like a reduplicated stem in the 3rd plural (जक्षति — 'eats, consumes, or laughs'). Its past participle is जग्धः (eaten)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "जक्षिः",
+        "meaning": "eating / food / consumption"
+      },
+      {
+        "word": "जग्धः",
+        "meaning": "eaten / consumed (also used as kta of अद् via Pāṇini 2.4.36)"
+      },
+      {
+        "word": "जग्धिः",
+        "meaning": "eating together / feast (e.g. सग्धिः)"
+      },
+      {
+        "word": "जक्षित्यादिः",
+        "meaning": "the 6-root Pāṇinian Adādi subgroup headed by जक्ष"
+      }
+    ],
     "iast": "jakṣ[a]",
     "alpha_rank": 332,
     "alpha_aksara": "ज"
@@ -17208,6 +17386,11 @@
     "panini_note": "Abhyasta-saṁjñā (6.1.6)",
     "examples": [
       {
+        "quote_html": "\"या निशा सर्वभूतानां तस्यां जागर्ति संयमी।\" (श्रीमद्भगवद्गीता २.६९) तथा च कठोपनिषदि १.३.१४ — \"उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत।\" (पाणिनीयसूत्रे 'जक्षित्यादयः षट्' ६.१.६ तथा 'जाग्रोऽविचिण्णल्ङित्सु' ७.३.८५ — जागर्ति, जागृतः, जाग्रति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Kaṭha Upaniṣad · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the 6 jakṣityādi Gaṇa 2 roots (Pāṇini 6.1.6 & 7.3.85 → जागर्ति, 3rd pl. जाग्रति, Loṭ 2nd pl. जाग्रत). Immortalized in Bhagavad Gītā 2.69 ('In what is night for all beings, the self-controlled sage is awake [jāgarti]') and Kaṭha Upaniṣad 1.3.14 ('Arise! Awake [jāgrata]!')."
+      },
+      {
         "quote_html": "उत्तिष्ठत <u>जाग्र</u>त प्राप्य वरान्निबोधत।",
         "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.3.14 (कठोपनिषत् १.३.१४)",
         "translation": "Arise, awake (jāgrata — Loṭ of jāgṛ), and approaching great teachers, realize the Self."
@@ -17225,11 +17408,19 @@
       },
       {
         "word": "जाग्रत्",
-        "meaning": "waking state of consciousness"
+        "meaning": "the waking state of consciousness (Māṇḍūkya Upaniṣad)"
       },
       {
         "word": "जागरूकः",
-        "meaning": "alert / watchful / vigilant"
+        "meaning": "vigilant / alert / ever-watchful"
+      },
+      {
+        "word": "जागरणम् / जागृतिः",
+        "meaning": "waking / spiritual awakening / night-long vigil"
+      },
+      {
+        "word": "प्रजागरः",
+        "meaning": "sleeplessness / intense watchfulness (e.g. Vidura-prajāgara in Mahābhārata)"
       }
     ],
     "iast": "jāgṛ",
@@ -18663,8 +18854,31 @@
     "artha_en": "to be born, produce",
     "lat_3sg": "जजन्ति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"जनयति लोकान् प्रजापतिः\" (माधवीयधातुवृत्तौ — \"जन जनने जुहोत्यादिः परस्मैपदी — जजन्ति; णिचि जनयति, यत्तु दिवादौ 'जनी प्रादुर्भावे' — जायते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 3 (Juhotyādi, जजन्ति — 'begets, produces'), this transitive root is the counterpart to the far more common Gaṇa 4A intransitive जनी (जायते — 'is born'). Its causative जनयति ('gives birth to / generates') is ubiquitous across Sanskrit."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "जनकः",
+        "meaning": "father / progenitor / Philosopher-King Janaka of Mithilā (Gītā 3.20)"
+      },
+      {
+        "word": "जननी",
+        "meaning": "mother ('she who gives birth')"
+      },
+      {
+        "word": "जननम्",
+        "meaning": "birth / generation / creation"
+      },
+      {
+        "word": "जनयिता",
+        "meaning": "creator / begetter / father"
+      }
+    ],
     "iast": "jan[a]",
     "alpha_rank": 334,
     "alpha_aksara": "ज"
@@ -19424,6 +19638,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि।\" (श्रीमद्भगवद्गीता २.२२) तथा च गीतायाम् ७.२९ — \"जरामरणमोक्षाय\" (पाणिनीयसूत्रे 'ऋत इद्धातोः' ७.१.१०० + 'हलि च' ८.२.७७ — जीर्यति, जीर्णः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "In Gaṇa 4 (Divādi), long ॠ turns to ईर् by Pāṇini 7.1.100 & 8.2.77 to form जीर्यति (jīryati — grows old, wears out, digests) and जीर्णः (jīrṇaḥ — worn out/aged). Immortalized in Bhagavad Gītā 2.22 ('Just as a person casts off worn-out [jīrṇāni] garments...')."
+      },
+      {
         "quote_html": "वासांसि <u>जीर्णा</u>नि यथा विहाय नवानि गृह्णाति नरोऽपराणि।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.22 (श्रीमद्भगवद्गीता २.२२)",
         "translation": "Just as a person discards worn-out/aged (jīrṇāni — jṝ + kta) garments and puts on new ones."
@@ -19437,15 +19656,23 @@
     "derived_words": [
       {
         "word": "जरा",
-        "meaning": "old age / decay"
+        "meaning": "old age / aging / decay (Gītā 7.29, 13.9)"
       },
       {
         "word": "जीर्णः",
-        "meaning": "worn out / aged / digested"
+        "meaning": "worn out / aged / digested (Gītā 2.22)"
       },
       {
         "word": "अजरः",
-        "meaning": "ageless / eternally youthful (the Ātman / Lord)"
+        "meaning": "ageless / ever-youthful (attribute of the Self & Devas)"
+      },
+      {
+        "word": "जीर्णोद्धारः",
+        "meaning": "restoration / renovation of an ancient temple"
+      },
+      {
+        "word": "अजीर्णम्",
+        "meaning": "indigestion (Āyurveda)"
       }
     ],
     "iast": "jṝ[ṣ]",
@@ -20829,8 +21056,23 @@
     "artha_en": "to release, liberate",
     "lat_3sg": "जस्यति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"जस्यति मुञ्चति; उज्जासयति हिनस्ति\" (माधवीयधातुवृत्तौ — \"जसु मोक्षणे दिवादिः — जस्यति; चुरादौ ताडने — जासयति; हिंसायां 'जसिनिप्रहणनाट...' २.३.५६\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "In Gaṇa 4 (जस्यति — releases, frees, becomes exhausted) and Gaṇa 10 (जासयति — strikes, subdues), this root is cited in Pāṇini 2.3.56 (`चौरस्य उज्जासयति`) as a classic example of verbs of injury taking the Genitive case."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "जसनम्",
+        "meaning": "release / exhaustion"
+      },
+      {
+        "word": "उज्जासनम्",
+        "meaning": "striking down / subduing (Pāṇini 2.3.56)"
+      }
+    ],
     "iast": "jas[u]",
     "alpha_rank": 340,
     "alpha_aksara": "ज"
@@ -21953,6 +22195,11 @@
     "panini_note": "Substitutes जा before śyan (7.3.79)",
     "examples": [
       {
+        "quote_html": "\"न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः।\" (श्रीमद्भगवद्गीता २.२०) तथा च गीतायाम् २.६२ — \"ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते।\" (पाणिनीयसूत्रे 'ज्ञाजनोर्जा' ७.३.७९ — जायते; क्तप्रत्यये जातः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "By Pāṇini 7.3.79 (jñājanor jā), जनी substitutes जा before śyan to form जायते (jāyate — is born, arises, comes into being). Immortalized in Bhagavad Gītā 2.20: 'The soul is never born (na jāyate) nor does it ever die,' and Gītā 2.62 on how attachment arises (upajāyate) from brooding on sense objects."
+      },
+      {
         "quote_html": "यतो वा इमानि भूतानि <u>जाय</u>न्ते।",
         "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 3.1.1 (तैत्तिरीयोपनिषत् ३.१.१)",
         "translation": "Seek to know That from which all these beings are born (jāyante)."
@@ -21984,6 +22231,22 @@
       {
         "word": "जननी",
         "meaning": "mother (she who gives birth)"
+      },
+      {
+        "word": "जन्म / जन्मन्",
+        "meaning": "birth / origin / incarnation (Gītā 4.9)"
+      },
+      {
+        "word": "जनः / प्रजा",
+        "meaning": "person / people / citizens / offspring"
+      },
+      {
+        "word": "जातिः",
+        "meaning": "birth / species / universal class in Nyāya"
+      },
+      {
+        "word": "जातः / सहजातः",
+        "meaning": "born / arisen / innate (e.g. सहजम्, द्विजः)"
       }
     ],
     "iast": "jan[ī]",
@@ -26442,6 +26705,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"अनार्यजुष्टमस्वर्ग्यमकीर्तिकरमर्जुन।\" (श्रीमद्भगवद्गीता २.२) तथा च श्रीमद्भागवते १.२.८ — \"तज्जोषणादाश्वपवर्गवर्त्मनि\" (माधवीयधातुवृत्तौ — \"जुषी प्रीतिसेवनयोः तुदादिः आत्मनेपदी सेट् — जुषते; क्तप्रत्यये जुष्टः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to cherish, delight in, enjoy, or devote oneself to (जुषते — juṣate, Gaṇa 6A), this root appears in Bhagavad Gītā 2.2 ('unworthy, cherished by the ignoble [anārya-juṣṭam]') and in Śrīmad Bhāgavatam ('relishing/serving [joṣaṇa] the Lord's glories')."
+      },
+      {
         "quote_html": "कुतस्त्वा कश्मलमिदं विषमे समुपस्थितम्। अनार्य<u>जुष्ट</u>मस्वर्ग्यमकीर्तिकरमर्जुन॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.2 (श्रीमद्भगवद्गीता २.२)",
         "translation": "Whence has this faint-heartedness come upon you, not practiced/cherished (anāryajuṣṭam — juṣ + kta) by the noble?"
@@ -26459,7 +26727,15 @@
       },
       {
         "word": "जुष्टः",
-        "meaning": "practiced / frequented / favored / served"
+        "meaning": "cherished / practiced / frequented / endowed with (Gītā 2.2)"
+      },
+      {
+        "word": "जोषणम् / जोषः",
+        "meaning": "delight / relishing / loving devotion / silence (जोषमास्ते)"
+      },
+      {
+        "word": "सञ्जुष्टः",
+        "meaning": "deeply pleased / well-served"
       }
     ],
     "iast": "juṣ[ī]",
@@ -28374,8 +28650,27 @@
     "artha_en": "to grow old, decay",
     "lat_3sg": "जिनाति",
     "panini_note": "Samprasāraṇa (6.1.16) and shortening (7.3.80)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"जिनाति जीर्यति\" (पाणिनीयसूत्रे 'ग्रहिज्यावयिव्यधिवष्टि...' ६.१.१६ इति सम्प्रसारणे — जिनाति; क्तप्रत्यये जीनः; ज्या = धनुर्गुणः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Undergoing samprasāraṇa (या → इ) by Pāṇini 6.1.16 to form जिनाति (jināti — grows old, overpowers, decays) and past participle जीनः (aged). The homophonous noun ज्या (jyā — bowstring) also became the foundational word for 'chord / sine' in Indian astronomy and trigonometry (Āryabhaṭa's ardha-jyā → Arabic jība → Latin sinus → English 'sine')!"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "जीनः",
+        "meaning": "aged / old / decayed (kta of ज्या via samprasāraṇa)"
+      },
+      {
+        "word": "ज्या / अर्धज्या",
+        "meaning": "bowstring / trigonometric sine (origin of the English word 'sine' via Āryabhaṭa)"
+      },
+      {
+        "word": "ज्यायान् / ज्येष्ठः",
+        "meaning": "elder / senior / superior (irregular comparatives used for प्रशस्य/वृद्ध)"
+      }
+    ],
     "iast": "jyā",
     "alpha_rank": 354,
     "alpha_aksara": "ज"
@@ -28394,8 +28689,27 @@
     "artha_en": "to grow old, decay",
     "lat_3sg": "जृणाति",
     "panini_note": "Shortens ॠ (7.3.80)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"जृणाति वयोहानौ\" (माधवीयधातुवृत्तौ — \"जॄ वयोहानौ क्र्यादिः; 'प्वादीनां ह्रस्वः' ७.३.८० — जृणाति; भ्वादौ जरति; जरन् = वृद्धः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The Gaṇa 9 (जृणाति, shortened by Pāṇini 7.3.80) and Gaṇa 1 (जरति) counterpart of जॄष् (4P जीर्यति), meaning to grow old, waste away, or make aged; yields जरत् (aged/old, as in जरद्गवः) and जरठा (hardened/aged)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "जरत्",
+        "meaning": "aged / decrepit (e.g. जरद्गवः, old vulture in Hitopadeśa)"
+      },
+      {
+        "word": "जरठः",
+        "meaning": "aged / mature / hard"
+      },
+      {
+        "word": "जरणम्",
+        "meaning": "aging / decaying / digestive cumin (जीरकम्)"
+      }
+    ],
     "iast": "jṝ",
     "alpha_rank": 348,
     "alpha_aksara": "ज"
@@ -28598,6 +28912,11 @@
     "panini_note": "Substitutes जा before śnā (7.3.79)",
     "examples": [
       {
+        "quote_html": "\"न हि ज्ञानेन सदृशं पवित्रमिह विद्यते।\" (श्रीमद्भगवद्गीता ४.३८) तथा च ब्रह्मसूत्रे १.१.१ — \"अथातो ब्रह्मजिज्ञासा।\" (पाणिनीयसूत्रे 'ज्ञाजनोर्जा' ७.३.७९ — जानाति, जानीते; सन्प्रत्यये जिज्ञासते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Brahma Sūtra · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the supreme roots of Indian civilization: Pāṇini 7.3.79 replaces ज्ञा with जा before śnā to form जानाति / जानीते ('knows, realizes, recognizes'). Anchors Bhagavad Gītā 4.38 ('There is nothing in this world as purifying as knowledge [jñānena]') and Brahma Sūtra 1.1.1 ('Now therefore, the inquiry [jijñāsā] into Brahman')."
+      },
+      {
         "quote_html": "सत्यं <u>ज्ञा</u>नमनन्तं ब्रह्म।",
         "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.1.1 (तैत्तिरीयोपनिषत् २.१.१)",
         "translation": "Brahman is Truth (Satyam), Knowledge/Consciousness (Jñānam), and Infinite (Anantam)."
@@ -28638,6 +28957,30 @@
       {
         "word": "सर्वज्ञः",
         "meaning": "omniscient (epithet of the Supreme Lord)"
+      },
+      {
+        "word": "ज्ञानम् / विज्ञानम्",
+        "meaning": "transcendental knowledge / realized experiential wisdom (Gītā 4.38, 7.2)"
+      },
+      {
+        "word": "जिज्ञासा / जिज्ञासुः",
+        "meaning": "earnest desire to know / seeker of Truth (Brahma Sūtra 1.1.1, Gītā 7.16)"
+      },
+      {
+        "word": "प्रज्ञा / स्थितप्रज्ञः",
+        "meaning": "steady wisdom / sage of unwavering insight (Gītā 2.54)"
+      },
+      {
+        "word": "आज्ञा / अनुज्ञा",
+        "meaning": "command / permission"
+      },
+      {
+        "word": "संज्ञा / प्रतिज्ञा",
+        "meaning": "name or technical term in Vyākaraṇa / solemn vow"
+      },
+      {
+        "word": "सर्वज्ञः / कृतज्ञः",
+        "meaning": "omniscient Lord / grateful person"
       }
     ],
     "iast": "jñā",
@@ -30339,8 +30682,27 @@
     "artha_en": "to know, inform, kill, satisfy, sharpen",
     "lat_3sg": "ज्ञपयति",
     "panini_note": "Ghaṭādi mit: shortens penultimate अ (6.4.92)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"विज्ञपयति गुरुम् / प्रज्ञप्तिः\" (पाणिनीयसूत्रे 'मितां ह्रस्वः' ६.४.९२ — \"ज्ञप ज्ञाने मारणतोषणनिशामनेषु च मित् — ज्ञपयति; अन्यत्र ज्ञापयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Classified as a mit root in Pāṇini 6.4.92 (shortening its vowel to form ज्ञपयति — jñapayati, 'makes known, informs, instructs, gratifies'), alongside the standard causative ज्ञापयति ('informs/requests'); yields विज्ञापनम् (humble petition/announcement) and प्रज्ञप्तिः (declaration/teaching)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ज्ञप्तिः / प्रज्ञप्तिः",
+        "meaning": "understanding / instruction / formal declaration"
+      },
+      {
+        "word": "विज्ञापनम् / विज्ञप्तिः",
+        "meaning": "humble petition / announcement / communiqué"
+      },
+      {
+        "word": "ज्ञापनम्",
+        "meaning": "making known / informing / memorandum"
+      }
+    ],
     "iast": "jñap[a]",
     "alpha_rank": 351,
     "alpha_aksara": "ज"
