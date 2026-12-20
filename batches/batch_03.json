@@ -1,0 +1,389 @@
+﻿[
+  {
+    "id": "dhatu_021",
+    "batch": 3,
+    "dhatu": "अय",
+    "gana": 1,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "गतौ",
+    "artha_en": "to go, move, proceed",
+    "lat_3sg": "अयते",
+    "examples": [
+      {
+        "quote_html": "नान्यः पन्था विद्यतेऽ<u>य</u>नाय।",
+        "source": "Śruti (श्रुतिः) · Śvetāśvatara Upaniṣad 3.8 (श्वेताश्वतरोपनिषत् ३.८)",
+        "translation": "There is no other path for going (ayanāya — attaining liberation) than knowing the Supreme Person."
+      },
+      {
+        "quote_html": "अग्निज्योतिरहः शुक्लः षण्मासा उत्तर<u>ाय</u>णम्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.24 (श्रीमद्भगवद्गीता ८.२४)",
+        "translation": "Fire, light, daytime, the bright fortnight, and the six months of the northern course (uttarāyaṇam — uttara + ayanam)."
+      },
+      {
+        "quote_html": "नार<u>ाय</u>णो नरोऽसंख्येयोऽप्रमेयात्मा विशिष्टः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Nārāyaṇa — the ultimate refuge and abode (ayana) of all beings (nārāḥ), and the One who moves upon the cosmic waters."
+      },
+      {
+        "quote_html": "चरितं रघुनाथस्य शतकोटिप्रविस्तरम्... राम<u>ाय</u>णम्।",
+        "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
+        "translation": "Rāmāyaṇa literally means the sacred journey, path, or refuge (ayana) of Śrī Rāma."
+      }
+    ],
+    "derived_words": [
+      { "word": "अयनम्", "meaning": "path / course / refuge / abode" },
+      { "word": "नारायणः", "meaning": "Lord Viṣṇu (the refuge of all beings)" },
+      { "word": "रामायणम्", "meaning": "the sacred journey of Śrī Rāma" },
+      { "word": "उत्तरायणम्", "meaning": "northern solstice / sun's northward course" },
+      { "word": "पलायनम्", "meaning": "fleeing / retreating (parā + ayana)" }
+    ]
+  },
+  {
+    "id": "dhatu_022",
+    "batch": 3,
+    "dhatu": "अर्च",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "पूजायाम्",
+    "artha_en": "to worship, honor, praise",
+    "lat_3sg": "अर्चति",
+    "examples": [
+      {
+        "quote_html": "यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम्। स्वकर्मणा तमभ्य<u>र्च्य</u> सिद्धिं विन्दति मानवः॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 18.46 (श्रीमद्भगवद्गीता १८.४६)",
+        "translation": "By worshipping (abhyarcya — abhi + arc) Him, from whom all beings arise and by whom all this is pervaded, through one's own duty, a person attains perfection."
+      },
+      {
+        "quote_html": "अ<u>र्चि</u>ष्मान<u>र्चि</u>तः कुम्भो विशुद्धात्मा विशोधनः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Lord Viṣṇu is praised as Arciṣmān (radiant with splendor) and Arcitaḥ (worshipped by all the devas and sages)."
+      },
+      {
+        "quote_html": "श्रवणं कीर्तनं विष्णोः स्मरणं पादसेवनम्। अ<u>र्च</u>नं वन्दनं दास्यं सख्यमात्मनिवेदनम्॥",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.5.23 (श्रीमद्भागवतम् ७.५.२३)",
+        "translation": "Hearing, chanting, remembering Viṣṇu, serving His lotus feet, ritual worship (arcanam), offering prayers, servitude, friendship, and complete self-surrender."
+      },
+      {
+        "quote_html": "अ<u>र्चि</u>रादिना तत्प्रथितेः।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.3.1 (४.३.१)",
+        "translation": "The liberated soul departs by the path beginning with light (arcir-ādinā — from arc), as is well established in the Upaniṣads."
+      }
+    ],
+    "derived_words": [
+      { "word": "अर्चा", "meaning": "worship / consecrated deity form (Arcāvatāra)" },
+      { "word": "अर्चनम्", "meaning": "devotional worship / adoration" },
+      { "word": "अर्चकः", "meaning": "temple priest / worshipper" },
+      { "word": "अर्चिः", "meaning": "flame / ray of light / splendor" },
+      { "word": "अर्चितः", "meaning": "worshipped / honored" }
+    ]
+  },
+  {
+    "id": "dhatu_023",
+    "batch": 3,
+    "dhatu": "अर्ज",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "अर्जने",
+    "artha_en": "to earn, acquire, procure",
+    "lat_3sg": "अर्जति",
+    "examples": [
+      {
+        "quote_html": "संयच्छति यद<u>र्जि</u>तं कर्मणा।",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata (Śānti Parva) (महाभारतम् (शान्तिपर्व))",
+        "translation": "Arjita (acquired/earned through one's actions) is a standard epic term for accumulated merit, wealth, or karma."
+      },
+      {
+        "quote_html": "एवमुक्त्व<u>ार्जु</u>नः संख्ये रथोपस्थ उपाविशत्।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.47 (श्रीमद्भगवद्गीता १.४७)",
+        "translation": "Having spoken thus on the battlefield, Arjuna (etymologically linked to arj — bright, pure, and acquirer of glory) sank down on the seat of his chariot."
+      },
+      {
+        "quote_html": "उप<u>ार्जि</u>तानां वित्तानां त्याग एव हि रक्षणम्।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam Tradition (श्रीमद्भागवतप्रसङ्गः)",
+        "translation": "With upa-, upārjana means earning or acquiring; true protection of acquired wealth (upārjita) lies in charity."
+      }
+    ],
+    "derived_words": [
+      { "word": "अर्जनम् / उपार्जनम्", "meaning": "earning / acquiring / gaining" },
+      { "word": "अर्जितः", "meaning": "earned / acquired" },
+      { "word": "अर्जुनः", "meaning": "bright / pure / Pāṇḍava prince Arjuna" }
+    ]
+  },
+  {
+    "id": "dhatu_024",
+    "batch": 3,
+    "dhatu": "अर्थ",
+    "gana": 10,
+    "pada": "A",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "āgarvīya",
+    "artha_sa": "उपयाच्ञायाम्",
+    "artha_en": "to request, seek, pray for",
+    "lat_3sg": "अर्थयते",
+    "examples": [
+      {
+        "quote_html": "अथातो ब्रह्मजिज्ञासा... <u>अर्थ</u>वत्त्वात्।",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 1.1.1 / 1.3.26 (१.१.१ / १.३.२६)",
+        "translation": "Artha (meaning, purpose, or goal sought) is foundational to Brahma Sūtra exegesis."
+      },
+      {
+        "quote_html": "चतुर्विधा भजन्ते मां जनाः सुकृतिनोऽर्जुन। आर्तो जिज्ञासुर<u>र्थार्थी</u> ज्ञानी च भरतर्षभ॥",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 7.16 (श्रीमद्भगवद्गीता ७.१६)",
+        "translation": "Four kinds of virtuous people worship Me, O Arjuna: the distressed, the seeker of knowledge, the seeker of wealth/objects (arthārthī), and the wise."
+      },
+      {
+        "quote_html": "<u>अर्थो</u>ऽन<u>र्थो</u> महाकोशो महाभोगो महाधनः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Lord Viṣṇu is praised as Arthaḥ (the supreme goal sought by all) and Anarthaḥ (having no unfulfilled desire of His own)."
+      },
+      {
+        "quote_html": "न धनं न जनं न सुन्दरीं कवितां वा जगदीश कामये... प्र<u>ार्थ</u>यामि।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.9.43 (Context) (श्रीमद्भागवतम् ७.९.४३ (प्रसङ्गः))",
+        "translation": "With pra-, prārthayate means to pray fervently or entreat the Lord."
+      }
+    ],
+    "derived_words": [
+      { "word": "अर्थः", "meaning": "meaning / wealth / purpose / goal" },
+      { "word": "प्रार्थना", "meaning": "prayer / earnest entreaty" },
+      { "word": "पुरुषार्थः", "meaning": "the four goals of human life (dharma, artha, kāma, mokṣa)" },
+      { "word": "अर्थी / विद्यार्थी", "meaning": "seeker / student (seeker of knowledge)" },
+      { "word": "परमार्थः", "meaning": "the supreme spiritual truth" }
+    ]
+  },
+  {
+    "id": "dhatu_025",
+    "batch": 3,
+    "dhatu": "अर्ह",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "पूजायाम्",
+    "artha_en": "to deserve, merit, be worthy of; to be able",
+    "lat_3sg": "अर्हति",
+    "examples": [
+      {
+        "quote_html": "नान्यस्तत्प्रवक्तुम<u>र्ह</u>ति।",
+        "source": "Śruti (श्रुतिः) · Kaṭha Upaniṣad 1.1.22 (कठोपनिषत् १.१.२२)",
+        "translation": "No one else is worthy or able (arhati) to expound this subtle truth like you, O Yama."
+      },
+      {
+        "quote_html": "तस्मादपरिहार्येऽर्थे न त्वं शोचितुम<u>र्ह</u>सि।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.27 (श्रीमद्भगवद्गीता २.२७)",
+        "translation": "Therefore, you ought not (na... arhasi) to grieve over that which is inevitable."
+      },
+      {
+        "quote_html": "अ<u>र्ह</u>ः प्रियकृत्प्रीतिवर्धनः।",
+        "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
+        "translation": "Lord Viṣṇu is praised as Arhaḥ — the supremely worthy recipient of all worship and offerings."
+      },
+      {
+        "quote_html": "स भवान् सर्वलोकानां शरण्यः शरणं मम... रक्षितुम<u>र्ह</u>सि।",
+        "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (Yuddhakāṇḍa) (वाल्मीकिरामायणम् (युद्धकाण्डम्))",
+        "translation": "In polite scriptural entreaties, arhasi ('you are worthy/ought to') is the standard respectful way to say 'please'."
+      }
+    ],
+    "derived_words": [
+      { "word": "अर्हः", "meaning": "worthy / deserving / venerable" },
+      { "word": "अर्हणम् / अर्हणा", "meaning": "homage / respectful worship" },
+      { "word": "अनर्हः", "meaning": "unworthy / undeserving" },
+      { "word": "पूजार्हः", "meaning": "worthy of worship (Gītā 2.4)" }
+    ]
+  },
+  {
+    "id": "dhatu_026",
+    "batch": 3,
+    "dhatu": "अल",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "भूषणपर्याप्तिवारणेषु",
+    "artha_en": "to adorn; to be sufficient/competent; to ward off",
+    "lat_3sg": "अलति",
+    "examples": [
+      {
+        "quote_html": "तद्वै तद<u>लं</u> ब्रह्मणे।",
+        "source": "Śruti (श्रुतिः) · Bṛhadāraṇyaka Upaniṣad (Context) (बृहदारण्यकोपनिषत् (प्रसङ्गः))",
+        "translation": "Alam (derived from alati) signifies sufficiency, competence, and adornment in Vedic usage."
+      },
+      {
+        "quote_html": "अपर्याप्तं तदस्माकं बलं भीष्माभिरक्षितम्। पर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम्॥ (<u>अल</u>म् = पर्याप्तम्)",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 1.10 (Context) (श्रीमद्भगवद्गीता १.१० (प्रसङ्गः))",
+        "translation": "Pāṇini (2.3.16) notes that alam (from ala) governs the dative in the sense of sufficiency/match (e.g., daityebhyo harir alam — Hari is more than a match for the demons)."
+      },
+      {
+        "quote_html": "अ<u>ल</u>ङ्कृतां शुभैर्माल्यैः... अयोध्याम्।",
+        "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (Bālakāṇḍa) (वाल्मीकिरामायणम् (बालकाण्डम्))",
+        "translation": "Alaṅkṛtām (adorned, from alam + kṛ) describes Ayodhyā decorated with auspicious garlands."
+      }
+    ],
+    "derived_words": [
+      { "word": "अलम्", "meaning": "enough / sufficient / capable / stop!" },
+      { "word": "अलङ्कारः", "meaning": "ornament / poetic figure of speech" },
+      { "word": "अलङ्कृतः", "meaning": "adorned / decorated" }
+    ]
+  },
+  {
+    "id": "dhatu_027",
+    "batch": 3,
+    "dhatu": "अव",
+    "gana": 1,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "रक्षणगतिकान्तिप्रीतिषु (रक्षणादिषु)",
+    "artha_en": "to protect, guard; to favor, please, satisfy",
+    "lat_3sg": "अवति",
+    "examples": [
+      {
+        "quote_html": "सह नाव<u>व</u>तु। सह नौ भुनक्तु।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.1.1 (तैत्तिरीयोपनिषत् २.१.१)",
+        "translation": "May the Supreme Lord protect (avatu) both of us (teacher and student) together; may He nourish us together."
+      },
+      {
+        "quote_html": "य एक ईशो जगदात्मलीलया सृजत्य<u>व</u>त्यत्ति न तत्र सज्जते।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.10.24 (श्रीमद्भागवतम् १.१०.२४)",
+        "translation": "The one Supreme Lord who by His own pastime creates, protects/maintains (avati), and withdraws the universe, yet remains unattached."
+      },
+      {
+        "quote_html": "अ<u>व</u>निपालः / अ<u>व</u>निः",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata & Vālmīki Rāmāyaṇa (महाभारतम् / वाल्मीकिरामायणम्)",
+        "translation": "Avaniḥ (the Earth — that which protects and sustains all beings, from avati) is a classic epic name for Mother Earth."
+      }
+    ],
+    "derived_words": [
+      { "word": "अवनम्", "meaning": "protection / preservation / favor" },
+      { "word": "अवनिः", "meaning": "the Earth (the sustainer)" },
+      { "word": "अविता", "meaning": "protector / guardian" },
+      { "word": "ओम् (प्रणवः)", "meaning": "the sacred syllable Oṁ (Uṇādi derivation from av — the universal protector)" }
+    ]
+  },
+  {
+    "id": "dhatu_028",
+    "batch": 3,
+    "dhatu": "अशू",
+    "gana": 5,
+    "pada": "A",
+    "it_status": "veṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "व्याप्तौ संघाते च",
+    "artha_en": "to pervade; to attain, reach, enjoy",
+    "lat_3sg": "अश्नुते",
+    "examples": [
+      {
+        "quote_html": "विद्ययामृतम<u>श्नु</u>ते।",
+        "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 11 (ईशावास्योपनिषत् ११)",
+        "translation": "Through spiritual knowledge (vidyā), one attains/enjoys (aśnute) immortality."
+      },
+      {
+        "quote_html": "सोऽ<u>श्नु</u>ते सर्वान् कामान् सह ब्रह्मणा विपश्चिता।",
+        "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.1.1 (तैत्तिरीयोपनिषत् २.१.१)",
+        "translation": "He who knows Brahman attains/enjoys (aśnute) all auspicious desires together with the omniscient Brahman."
+      },
+      {
+        "quote_html": "यो हि न व्यथयन्त्येते पुरुषं पुरुषर्षभ... सोऽमृतत्वाय कल्पते... सुखम<u>श्नु</u>ते।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.28 (Context) (श्रीमद्भगवद्गीता ६.२८ (प्रसङ्गः))",
+        "translation": "In Gītā 6.28, the yogī easily attains/enjoys (aśnute) the infinite bliss of contact with Brahman (brahma-saṁsparśam atyantaṁ sukham aśnute)."
+      }
+    ],
+    "derived_words": [
+      { "word": "अंशः", "meaning": "portion / part / eternal fragment of the Lord (Gītā 15.7)" },
+      { "word": "अंशुः", "meaning": "ray of light / beam" },
+      { "word": "अंशुमान्", "meaning": "the radiant Sun (Gītā 10.21)" },
+      { "word": "अश्मन्", "meaning": "stone / rock" }
+    ]
+  },
+  {
+    "id": "dhatu_029",
+    "batch": 3,
+    "dhatu": "अश",
+    "gana": 9,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "भोजने",
+    "artha_en": "to eat, consume, partake of",
+    "lat_3sg": "अश्नाति",
+    "examples": [
+      {
+        "quote_html": "तयोरन्यः पिप्पलं स्वाद्वत्ति अन<u>श्न</u>न्नन्यो अभिचाकशीति।",
+        "source": "Śruti (श्रुतिः) · Muṇḍaka Upaniṣad 3.1.1 (मुण्डकोपनिषत् ३.१.१)",
+        "translation": "Of the two birds, one eats the sweet fruit of karma, while the other (Paramātmā) looks on without eating (anaśnan — na + aśnan)."
+      },
+      {
+        "quote_html": "नात्य<u>श्न</u>तस्तु योगोऽस्ति न चैकान्तमन<u>श्न</u>तः।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.16 (श्रीमद्भगवद्गीता ६.१६)",
+        "translation": "Yoga is not for one who eats too much (atyaśnataḥ), nor for one who abstains completely from eating (anaśnataḥ)."
+      },
+      {
+        "quote_html": "तद<u>श्ना</u>मि प्रयतात्मनः।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.26 (श्रीमद्भगवद्गीता ९.२६)",
+        "translation": "Whatever leaf, flower, fruit, or water is offered to Me with devotion, that I accept and partake of (aśnāmi) from the pure-hearted devotee."
+      }
+    ],
+    "derived_words": [
+      { "word": "अशनम्", "meaning": "eating / food / meal" },
+      { "word": "अनशनम्", "meaning": "fasting / abstaining from food" },
+      { "word": "हुताशनः", "meaning": "Agni (Fire — consumer of sacrificial oblations)" },
+      { "word": "प्राशनम्", "meaning": "tasting / partaking (e.g., Annaprāśanam)" }
+    ]
+  },
+  {
+    "id": "dhatu_030",
+    "batch": 3,
+    "dhatu": "असु",
+    "gana": 4,
+    "pada": "P",
+    "it_status": "seṭ",
+    "karma": "sak",
+    "subgroup": "",
+    "artha_sa": "क्षेपणे",
+    "artha_en": "to throw, cast, hurl; to put aside",
+    "lat_3sg": "अस्यति",
+    "examples": [
+      {
+        "quote_html": "अभ्य<u>ास</u>योगयुक्तेन चेतसा नान्यगामिना।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 8.8 (श्रीमद्भगवद्गीता ८.८)",
+        "translation": "With the mind steadied by the yoga of constant practice (abhyāsa — abhi + as, repeatedly casting the mind onto the Lord), one attains the Supreme."
+      },
+      {
+        "quote_html": "मयि सर्वाणि कर्माणि संन्य<u>स्या</u>ध्यात्मचेतसा।",
+        "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 3.30 (श्रीमद्भगवद्गीता ३.३०)",
+        "translation": "Surrendering/casting (sannyasya — sam + ni + as) all actions unto Me with a mind centered on the Self, fight free from fever."
+      },
+      {
+        "quote_html": "आवृत्तिरसकृदुपदेशात्... (अभ्य<u>ास</u>ः)",
+        "source": "Brahma Sūtra (ब्रह्मसूत्रम्) · 4.1.1 (४.१.१)",
+        "translation": "Repetition of meditation (abhyāsa — from abhi + as) is required because the Śruti teaches it repeatedly."
+      },
+      {
+        "quote_html": "ब्रह्मा<u>स्त्र</u>ं समुद<u>स्य</u>त्।",
+        "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.7.19 (श्रीमद्भागवतम् १.७.१९)",
+        "translation": "Astra (a missile/weapon that is cast or discharged, from asyati) is used throughout the Bhāgavatam, Rāmāyaṇa, and Mahābhārata."
+      }
+    ],
+    "derived_words": [
+      { "word": "अस्त्रम्", "meaning": "missile / divine weapon (that which is hurled)" },
+      { "word": "अभ्यासः", "meaning": "repeated practice / spiritual discipline" },
+      { "word": "संन्यासः", "meaning": "renunciation / complete laying down of fruits" },
+      { "word": "न्यासः", "meaning": "placing / entrusting / self-surrender (Śaraṇāgati)" },
+      { "word": "व्यासः", "meaning": "Sage Vyāsa (the compiler/arranger — vi + as)" }
+    ]
+  }
+]
