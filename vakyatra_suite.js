@@ -770,6 +770,92 @@
     return out;
   }
 
+
+  const VS_VOWEL_EXC = new Set(["जागृ", "दरिद्रा", "ऊर्णु"]);
+  const VS_O_PRE = new Set(["ओवै", "ओप्यायी", "ओहाक्", "ओहाङ्", "ओव्रश्चू", "ओविजी", "ओलजी", "ओलस्जी", "ओलडि"]);
+
+  function countDevSyllables(dev) {
+    const chars = Array.from(dev || "");
+    let syl = 0;
+    for (let i = 0; i < chars.length; i++) {
+      const ch = chars[i], nxt = chars[i + 1] || "";
+      if (DEV_VOWELS[ch]) syl++;
+      else if (DEV_CONSONANTS[ch]) {
+        if (nxt === "्") i++;
+        else if (DEV_MATRAS[nxt]) { syl++; i++; }
+        else syl++;
+      }
+    }
+    return syl;
+  }
+
+  function formatDhatuIast(dev, subgroup = "") {
+    let s = (dev || "").trim();
+    if (!s) return "";
+    const isKathadi = /kathādi/i.test(subgroup || "");
+    const paren = s.match(/^([^\(]+)\(([^\)]+)\)$/);
+    if (paren) return `${formatDhatuIast(paren[1], subgroup)} (${formatDhatuIast(paren[2], subgroup)})`;
+    if (s.includes("+")) {
+      const idx = s.indexOf("+");
+      const pre = s.slice(0, idx), rest = s.slice(idx + 1);
+      return `${pre === "आङ्" ? "ā[ṅ]" : devToIast(pre)}+${formatDhatuIast(rest, subgroup)}`;
+    }
+    if (s.includes(" ")) {
+      const parts = s.split(/\s+/);
+      return parts.slice(0, -1).map(devToIast).concat(formatDhatuIast(parts[parts.length - 1], subgroup)).join(" ");
+    }
+    if (isKathadi) return devToIast(s);
+
+    let preIt = "";
+    if (s.startsWith("टुओ")) { preIt = "[ṭu][o]"; s = s.slice("टुओ".length); }
+    else if (s.startsWith("टु")) { preIt = "[ṭu]"; s = s.slice("टु".length); }
+    else if (s.startsWith("डु")) { preIt = "[ḍu]"; s = s.slice("डु".length); }
+    else if (s.startsWith("ञि")) { preIt = "[ñi]"; s = s.slice("ञि".length); }
+    else if (VS_O_PRE.has(s)) { preIt = "[o]"; s = s.slice(1); }
+    else if (s === "ईशुचिर्") { preIt = "[ī]"; s = s.slice(1); }
+
+    let sufIt = "";
+    const multiSufs = [["िर्","[ir]"],["िङ्","[iṅ]"],["ऊष्","[ūṣ]"],["ूष्","[ūṣ]"],["उष्","[uṣ]"],["ुष्","[uṣ]"]];
+    let matched = false;
+    for (const [dsuf, bsuf] of multiSufs) {
+      if (s.endsWith(dsuf)) { s = s.slice(0, -dsuf.length) + "्"; sufIt = bsuf; matched = true; break; }
+    }
+    if (!matched) {
+      if (s.endsWith("ष्") && s.length >= 3) {
+        const prev = s[s.length - 3];
+        if (DEV_MATRAS[prev] || DEV_VOWELS[prev]) { s = s.slice(0, -2); sufIt = "[ṣ]"; }
+        else { s = s.slice(0, -2) + "्"; sufIt = "[aṣ]"; }
+      } else if (s.endsWith("ॢ")) { s = s.slice(0, -1) + "्"; sufIt = "[ḷ]"; }
+      else if (s.endsWith("ञ्")) { s = s.slice(0, -2); sufIt = "[ñ]"; }
+      else if (s.endsWith("ङ्")) { s = s.slice(0, -2); sufIt = "[ṅ]"; }
+      else if (s.endsWith("ण्")) { s = s.slice(0, -2); sufIt = "[ṇ]"; }
+      else if (s.endsWith("क्")) { s = s.slice(0, -2); sufIt = "[k]"; }
+      else if (s.endsWith("प्")) { s = s.slice(0, -2); sufIt = "[p]"; }
+      else if (s.endsWith("ट्")) { s = s.slice(0, -2); sufIt = "[ṭ]"; }
+      else if (!VS_VOWEL_EXC.has(s) && countDevSyllables(s) >= 2) {
+        const last = s[s.length - 1];
+        if (DEV_MATRAS[last]) { sufIt = `[${DEV_MATRAS[last]}]`; s = s.slice(0, -1) + "्"; }
+        else if (DEV_CONSONANTS[last]) { sufIt = "[a]"; s = s + "्"; }
+      }
+    }
+    return preIt + devToIast(s) + sufIt;
+  }
+
+  function lookupDhatuIast(devTxt, metaTxt = "") {
+    const clean = (devTxt || "").trim();
+    if (!clean) return "";
+    const m = (metaTxt || "").match(/(\d+)\s*([PAU])/i);
+    if (m && datasets.dhatu.length) {
+      const hit = datasets.dhatu.find((c) => c.dhatu === clean && String(c.gana) === m[1] && c.pada === m[2].toUpperCase());
+      if (hit) return hit.iast || formatDhatuIast(hit.dhatu, hit.subgroup);
+    }
+    if (datasets.dhatu.length) {
+      const hit = datasets.dhatu.find((c) => c.dhatu === clean);
+      if (hit) return hit.iast || formatDhatuIast(hit.dhatu, hit.subgroup);
+    }
+    return formatDhatuIast(clean, "");
+  }
+
   /* -------------------- Context-Aware Sanskrit Audio Engine -------------------- */
   let cachedVoice = null;
   function pickSanskritVoice() {
@@ -875,7 +961,7 @@
     if (kind === "dhatu_m") {
       const dists = shuffle(pool.filter((x) => x.id !== item.id && x.artha_en !== item.artha_en)).slice(0, 3);
       return {
-        prompt: `<span class="sa">${escapeHtml(item.dhatu)}</span> <span style="font-size:0.95rem;opacity:.75">(${devToIast(item.dhatu)} · ${item.gana}${item.pada})</span>`,
+        prompt: `<span class="sa">${escapeHtml(item.dhatu)}</span> <span style="font-size:0.95rem;opacity:.75">(${(item.iast || formatDhatuIast(item.dhatu, item.subgroup))} · ${item.gana}${item.pada})</span>`,
         sub: `Conjugation: <span class="sa">${escapeHtml(item.lat_3sg)}</span>`,
         opts: shuffle([item, ...dists]).map((c) => ({ ok: c.id === item.id, html: `<span class="sa">${escapeHtml(c.artha_sa)}</span> — ${escapeHtml(c.artha_en)}` })),
         exp: `<span class="sa">${escapeHtml(item.dhatu)}</span> (${item.gana}${item.pada}, ${item.it_status}): <span class="sa">${escapeHtml(item.artha_sa)}</span> — ${escapeHtml(item.artha_en)}`
@@ -1517,9 +1603,10 @@
   }
 
   function syncDynamicIast() {
-    // 1. Dhātu Front: add dynamic IAST subtitle + Audio button
+    // 1. Dhātu Front: bracketed [it] IAST subtitle + Audio button
     const dhFront = document.getElementById("card-front");
     const dhFrontWord = document.getElementById("front-dhatu") || dhFront?.querySelector(".dhatu-main, .front-word, h1, h2");
+    const dhMetaTxt = (document.getElementById("back-meta")?.textContent || document.getElementById("front-meta")?.textContent || "").trim();
     if (dhFront && dhFrontWord) {
       dhFrontWord.classList.add("vs-hide-in-iast");
       const devTxt = (dhFrontWord.textContent || "").trim();
@@ -1530,7 +1617,8 @@
         sub.className = "vs-iast-sub";
         dhFrontWord.insertAdjacentElement("afterend", sub);
       }
-      const nextIast = devToIast(devTxt); if (sub.textContent !== nextIast) sub.textContent = nextIast;
+      const nextIast = lookupDhatuIast(devTxt, dhMetaTxt);
+      if (sub.textContent !== nextIast) sub.textContent = nextIast;
 
       let spk = document.getElementById("vs-dh-front-speak");
       if (!spk) {
@@ -1544,18 +1632,39 @@
       spk.onclick = (e) => { e.stopPropagation(); speakSanskrit(dhFrontWord.textContent); };
     }
 
-    // 2. Dhātu Back: add audio button beside back-dhatu
+    // 2. Dhātu Back: group root + bracketed [it] IAST + audio button cleanly on the left
     const dhBackWord = document.getElementById("back-dhatu");
     if (dhBackWord) {
+      let grp = document.getElementById("vs-dh-back-left");
+      if (!grp) {
+        grp = document.createElement("span");
+        grp.id = "vs-dh-back-left";
+        grp.className = "vs-back-left-group";
+        dhBackWord.parentNode.insertBefore(grp, dhBackWord);
+        grp.appendChild(dhBackWord);
+      }
+      let bIast = document.getElementById("vs-dh-back-iast");
+      if (!bIast) {
+        bIast = document.createElement("span");
+        bIast.id = "vs-dh-back-iast";
+        bIast.className = "vs-back-iast-inline";
+        grp.appendChild(bIast);
+      }
+      const nextBackIast = lookupDhatuIast(dhBackWord.textContent, dhMetaTxt);
+      if (bIast.textContent !== nextBackIast) bIast.textContent = nextBackIast;
+
       let spkB = document.getElementById("vs-dh-back-speak");
       if (!spkB) {
         spkB = document.createElement("button");
         spkB.type = "button";
         spkB.id = "vs-dh-back-speak";
         spkB.className = "vs-speak-btn";
-        spkB.style.margin = "0 0 0 0.5rem";
+        spkB.style.margin = "0";
         spkB.textContent = "🔊";
-        dhBackWord.insertAdjacentElement("afterend", spkB);
+        grp.appendChild(spkB);
+      } else if (spkB.parentNode !== grp) {
+        spkB.style.margin = "0";
+        grp.appendChild(spkB);
       }
       spkB.onclick = (e) => { e.stopPropagation(); speakSanskrit(dhBackWord.textContent); };
     }
@@ -1679,7 +1788,8 @@
     openGrammarGuide,
     openSettingsModal,
     speakSanskrit,
-    devToIast
+    devToIast,
+    formatDhatuIast
   };
 
   if (document.readyState === "loading") {

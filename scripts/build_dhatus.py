@@ -1,4 +1,4 @@
-﻿import json
+import json
 import math
 import re
 import sys
@@ -113,6 +113,16 @@ def main() -> None:
             unmatched_rich.append(r)
 
     final_list = core + unmatched_rich
+
+    try:
+        import sys as _sys
+        _sys.path.insert(0, str(ROOT))
+        from polish_cards_and_iast import format_dhatu_iast as _fmt_iast
+        for _item in final_list:
+            _item["iast"] = _fmt_iast(_item.get("dhatu", ""), _item.get("subgroup", ""))
+    except Exception:
+        pass
+
     OUTPUT_FILE.write_text(
         json.dumps(final_list, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8"

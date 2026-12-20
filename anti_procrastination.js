@@ -139,7 +139,7 @@
     if (deck === "dhatu") {
       return {
         main: card.dhatu,
-        sub: `${card.gana}${card.pada} · ${card.it_status} · ${card.lat_3sg}`,
+        sub: `${card.iast ? card.iast + " · " : ""}${card.gana}${card.pada} · ${card.it_status} · ${card.lat_3sg}`,
         meaning: `${card.artha_sa} — ${card.artha_en}`,
       };
     }
@@ -420,8 +420,11 @@
     }
 
     saveState();
+    hideLegacyRatingButtons();
     renderHud();
     renderLockOverlays();
+    renderInlineGradeBar("dhatu");
+    renderInlineGradeBar("avyaya");
 
     // Advance card if no gate just locked the deck
     if (!getActiveGate(deck)) {
@@ -504,7 +507,7 @@
           format: "meaning",
           badge: "Dhātu → Meaning",
           promptMain: `<span class="sa">${escapeHtml(card.dhatu)}</span>`,
-          promptSub: `${card.gana}${card.pada} · ${card.it_status} · ${card.lat_3sg}`,
+          promptSub: `${card.iast ? card.iast + " · " : ""}${card.gana}${card.pada} · ${card.it_status} · ${card.lat_3sg}`,
           options: opts,
           explanation: `<span class="sa">${escapeHtml(card.dhatu)}</span> (${card.gana}${card.pada}): <span class="sa">${escapeHtml(card.artha_sa)}</span> — ${escapeHtml(card.artha_en)} (<span class="sa">${escapeHtml(card.lat_3sg)}</span>)`,
         };
@@ -864,8 +867,11 @@
     const bd = document.getElementById("ap-modal-backdrop");
     if (bd) bd.classList.add("hidden");
     modalSession = null;
+    hideLegacyRatingButtons();
     renderHud();
     renderLockOverlays();
+    renderInlineGradeBar("dhatu");
+    renderInlineGradeBar("avyaya");
   }
 
   function heartsHtml(alive, max) {
@@ -1221,8 +1227,11 @@
       </div>`;
     if (nextAction) document.getElementById("ap-done-next").onclick = nextAction.fn;
     document.getElementById("ap-done-close").onclick = closeModal;
+    hideLegacyRatingButtons();
     renderHud();
     renderLockOverlays();
+    renderInlineGradeBar("dhatu");
+    renderInlineGradeBar("avyaya");
   }
 
   /* -------------------- Error Log Inspector & Analytics Modal -------------------- */
@@ -1595,24 +1604,71 @@
     return null;
   }
 
+  function hideLegacyRatingButtons() {
+    // Hide Dhātu "Still Learning (1)" & "Mastered (2)" buttons outside the card
+    const dhView = document.getElementById("view-flashcards");
+    if (dhView) {
+      dhView.querySelectorAll("button").forEach((b) => {
+        if (b.closest(".ap-grade-wrap") || b.closest("#card-back") || b.closest("#card-front")) return;
+        const txt = (b.textContent || "").trim();
+        if (/still learning|mastered/i.test(txt)) {
+          b.classList.add("ap-legacy-hidden");
+          b.setAttribute("aria-hidden", "true");
+          b.tabIndex = -1;
+        }
+      });
+    }
+    // Hide Avyaya "Mark Mastered" button outside the card
+    const avMaster = document.getElementById("avy-btn-master");
+    if (avMaster) {
+      avMaster.classList.add("ap-legacy-hidden");
+      avMaster.setAttribute("aria-hidden", "true");
+      avMaster.tabIndex = -1;
+    }
+  }
+
+  function getCardHostElement(deck) {
+    if (deck === "avyaya") return document.getElementById("avy-card");
+    const backEl = document.getElementById("card-back");
+    if (!backEl) return null;
+    return backEl.closest(".card, .flashcard, #flashcard") || backEl.parentElement;
+  }
+
   function renderInlineGradeBar(deck) {
-    const backEl = document.getElementById(deck === "dhatu" ? "card-back" : "avy-card-back");
-    if (!backEl || backEl.classList.contains("hidden")) return;
-
-    const card = deck === "dhatu" ? identifyDisplayedDhatu() : identifyDisplayedAvyaya();
-    if (!card) return;
-
+    hideLegacyRatingButtons();
     const barId = deck === "dhatu" ? "ap-grade-dhatu" : "ap-grade-avyaya";
+    const backEl = document.getElementById(deck === "dhatu" ? "card-back" : "avy-card-back");
+    const cardHost = getCardHostElement(deck);
+    if (!cardHost) return;
+
+    // Remove any previously injected inner bar if it lived inside backEl
     let bar = document.getElementById(barId);
+    if (bar && backEl && backEl.contains(bar)) {
+      bar.remove();
+      bar = null;
+    }
+
     if (!bar) {
       bar = document.createElement("div");
       bar.id = barId;
-      bar.className = "ap-grade-wrap";
-      const anchor = backEl.querySelector(".reveal-bar");
-      if (anchor) backEl.insertBefore(bar, anchor);
-      else backEl.appendChild(bar);
+      bar.className = "ap-grade-wrap ap-grade-outside";
+      cardHost.insertAdjacentElement("afterend", bar);
     }
 
+    const isFlipped = !!(backEl && !backEl.classList.contains("hidden"));
+    if (!isFlipped) {
+      bar.classList.add("hidden");
+      bar.dataset.cardId = "";
+      return;
+    }
+
+    const card = deck === "dhatu" ? identifyDisplayedDhatu() : identifyDisplayedAvyaya();
+    if (!card) {
+      bar.classList.add("hidden");
+      return;
+    }
+
+    bar.classList.remove("hidden");
     const ds = state.decks[deck];
     const prev = ds.srs[card.id];
     const err = ds.errorLog[card.id];
@@ -1688,8 +1744,8 @@
         const obs = new MutationObserver(() => {
           if (!backEl.classList.contains("hidden")) {
             lastFlipTs = Date.now();
-            renderInlineGradeBar(deck);
           }
+          renderInlineGradeBar(deck);
         });
         obs.observe(backEl, { attributes: true, attributeFilter: ["class"] });
       }
@@ -1738,9 +1794,10 @@
       const cardId = bar?.dataset.cardId;
       if (cardId) {
         e.preventDefault();
+        e.stopImmediatePropagation();
         gradeCard(deck, cardId, grade);
       }
-    });
+    }, true);
   }
 
   async function init() {
@@ -1767,8 +1824,11 @@
     }
 
     attachObservers();
+    hideLegacyRatingButtons();
     renderHud();
     renderLockOverlays();
+    renderInlineGradeBar("dhatu");
+    renderInlineGradeBar("avyaya");
 
     // Delayed second pass in case app.js / avyaya.js finishes async init slightly after
     setTimeout(() => {
