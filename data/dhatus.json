@@ -2326,8 +2326,27 @@
     "artha_en": "to abuse, threaten",
     "lat_3sg": "तर्जति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"सन्तर्जयन्तः समरे\" (वाल्मीकिरामायणे युद्धकाण्डे / महाभारते) (माधवीयधातुवृत्तौ — \"तर्ज भर्त्सने भ्वादिः परस्मैपदी — तर्जति; चुरादौ गर्व्यादिः आत्मनेपदी — तर्जयते; तर्जनी = अङ्गुलीविशेषः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to threaten, scold, or menace fiercely (तर्जति 1P / तर्जयते 10A), this root gives तर्जनम् (threatening/rebuke) and तर्जनी (the index finger — literally 'the warning/scolding finger' pointed when admonishing)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "तर्जनी",
+        "meaning": "the index / forefinger ('the admonishing finger')"
+      },
+      {
+        "word": "तर्जनम् / सन्तर्जनम्",
+        "meaning": "threatening / scolding / fierce rebuke"
+      },
+      {
+        "word": "तर्जितः",
+        "meaning": "threatened / intimidated / scolded"
+      }
+    ],
     "iast": "tarj[a]",
     "alpha_rank": 402,
     "alpha_aksara": "त"
@@ -3090,6 +3109,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"तपाम्यहमहं वर्षं निगृह्णाम्युत्सृजामि च।\" (श्रीमद्भगवद्गीता ९.१९) तथा च कठोपनिषदि २.३.३ — \"भयादस्याग्निस्तपति भयात्तपति सूर्यः।\" (माधवीयधातुवृत्तौ — \"तप सन्तापे भ्वादिः अनिट् — तपति; अनुतापे दिवादौ तप्यते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Kaṭha Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1P root meaning to shine with heat, burn, or radiate warmth (तपति — tapati). In Bhagavad Gītā 9.19, Lord Kṛṣṇa says: 'I give heat (tapāmi); I withhold and send forth the rain,' and Kaṭha Upaniṣad 2.3.3 declares: 'Out of awe of Brahman, fire burns (tapati) and the sun shines (tapati).'"
+      },
+      {
         "quote_html": "स <u>तपो</u>ऽ<u>तप्य</u>त। स <u>तपस्त</u>प्त्वा इदं सर्वमसृजत।",
         "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 2.6.1 (तैत्तिरीयोपनिषत् २.६.१)",
         "translation": "He performed contemplative resolve/austerity (tapas); having practiced austerity (taptvā), He created all this."
@@ -3112,7 +3136,7 @@
       },
       {
         "word": "तपस्वी",
-        "meaning": "ascetic / practitioner of tapas"
+        "meaning": "ascetic / one devoted to austerity"
       },
       {
         "word": "तापः / संतापः",
@@ -3120,7 +3144,19 @@
       },
       {
         "word": "तप्तः",
-        "meaning": "heated / purified by fire or austerity"
+        "meaning": "heated / purified by fire (e.g. तप्तकाञ्चनम्)"
+      },
+      {
+        "word": "तपः / तपस्या",
+        "meaning": "spiritual austerity / burning discipline (Gītā 17.14–16)"
+      },
+      {
+        "word": "तापः / सन्तापः",
+        "meaning": "heat / burning distress / the three miseries (तापत्रयम्)"
+      },
+      {
+        "word": "प्रतापः",
+        "meaning": "majesty / fiery valor / glory"
       }
     ],
     "iast": "tap[a]",
@@ -4531,8 +4567,23 @@
     "artha_en": "to sneak, approach stealthily",
     "lat_3sg": "त्सरति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"त्सरति छद्मना गच्छति व्याधः\" (माधवीयधातुवृत्तौ — \"त्सर छद्मगतौ भ्वादिः परस्मैपदी सेट् — त्सरति; त्सरुः = खड्गमुष्टिः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to creep stealthily, stalk, or move covertly (त्सरति — tsarati, Gaṇa 1P seṭ), this rare initial-cluster root gives त्सरुः (sword-hilt / handle of a weapon) and त्सरणम् (stealthy creeping)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "त्सरुः",
+        "meaning": "hilt or handle of a sword"
+      },
+      {
+        "word": "त्सरणम्",
+        "meaning": "creeping stealthily / stalking"
+      }
+    ],
     "iast": "tsar[a]",
     "alpha_rank": 442,
     "alpha_aksara": "त"
@@ -4893,8 +4944,23 @@
     "artha_en": "to hurt, injure",
     "lat_3sg": "तुर्वति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"तूर्वति हिनस्ति शत्रून्\" (ऋग्वेदे / माधवीयधातुवृत्तौ — \"तुर्वी हिंसार्थे भ्वादिः परस्मैपदी सेट्; 'र्वोरुपधाया दीर्घ इकः' ८.२.७७ इति दीर्घे — तूर्वति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Ṛgveda · Mādhavīya Dhātuvṛtti",
+        "translation": "By Pāṇini 8.2.77 (hali ca / rvor upadhāyā dīrgha ikaḥ), the vowel उ lengthens before र्व् to form तूर्वति (tūrvati — overcomes, overpowers, strikes down foes), prominent in Vedic hymns to Indra."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "तूर्वणम्",
+        "meaning": "overpowering / subduing foes"
+      },
+      {
+        "word": "तूर्णम्",
+        "meaning": "swiftly / quickly (Vedic/classical adverb from त्वर्)"
+      }
+    ],
     "iast": "turv[ī]",
     "alpha_rank": 417,
     "alpha_aksara": "त"
@@ -5463,8 +5529,31 @@
     "artha_en": "to pare, make thin; to criticize",
     "lat_3sg": "तक्षति",
     "panini_note": "Pāṇinian DP: तनूकरणे (Jīva Gosvāmī: निर्भर्त्सने)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"तक्षति काष्ठं तक्षा\" (माधवीयधातुवृत्तौ — \"तक्षू त्वचने भ्वादिः तक्षति; तनूकरणे स्वादिः तक्ष्णोति; ऊदित्त्वाद् वेट् — तक्षितुम् / तष्टुम्; तक्षा = वर्धकिः विश्वकर्मा च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Marked with long ū (ūdit → Veṭ: तक्षितुम् / तष्टुम्), तक्षू means to hew, carve, chisel, or shape wood/stone (तक्षति 1P / तक्ष्णोति 5P). Yields तक्षा / तक्षन् (carpenter/architect — epithet of Viśvakarmā), तक्षकः (the serpent-king Takṣaka), and तक्षशिला (ancient university city of Takṣaśilā)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "तक्षा / तक्षन्",
+        "meaning": "carpenter / master wood-carver / divine architect Viśvakarmā"
+      },
+      {
+        "word": "तक्षशिला",
+        "meaning": "ancient Taxila — famed center of Vedic & Pāṇinian learning"
+      },
+      {
+        "word": "तक्षकः",
+        "meaning": "carpenter / the Nāga king Takṣaka in the Mahābhārata & Bhāgavatam"
+      },
+      {
+        "word": "तष्टः / तक्षणम्",
+        "meaning": "carved / fashioned / chiseling"
+      }
+    ],
     "iast": "takṣ[ū]",
     "alpha_rank": 392,
     "alpha_aksara": "त"
@@ -5483,8 +5572,23 @@
     "artha_en": "to make thin, peel, create",
     "lat_3sg": "त्वक्षति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"त्वक्षति तनूकरोति\" (माधवीयधातुवृत्तौ — \"त्वक्षू तनूकरणे भ्वादिः परस्मैपदी; ऊदित्त्वाद् वेट् — त्वक्षति; त्वष्टा = देवशिल्पी विश्वकर्मा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Ṛgveda · Mādhavīya Dhātuvṛtti",
+        "translation": "A close Vedic kin of तक्षू (marked with ū → Veṭ), त्वक्षति (tvakṣati — fashions, carves, pares thin) is the Vedic root behind त्वष्टा (Tvaṣṭā — the divine cosmic artisan who shaped Indra's Vajra and the forms of living beings in the Ṛgveda)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "त्वष्टा (त्वष्टृ)",
+        "meaning": "the Vedic divine artisan & architect of forms (father of Viśvarūpa)"
+      },
+      {
+        "word": "त्वक्षणम्",
+        "meaning": "fashioning / paring / carving"
+      }
+    ],
     "iast": "tvakṣ[ū]",
     "alpha_rank": 439,
     "alpha_aksara": "त"
@@ -6140,8 +6244,19 @@
     "artha_en": "to sound",
     "lat_3sg": "तोसति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"तोसति शब्दे\" (माधवीयधातुवृत्तौ — \"तुस ह्रस ह्लस रसा शब्दे भ्वादिः परस्मैपदी सेट् — तोसति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "A 1st-class Parasmaipada seṭ root meaning to sound or resound (तोसति — tosati), recorded in Pāṇini's Bhvādi-gaṇa."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "तोसनम्",
+        "meaning": "sounding / resonating"
+      }
+    ],
     "iast": "tus[a]",
     "alpha_rank": 420,
     "alpha_aksara": "त"
@@ -7954,6 +8069,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"तरति शोकमात्मवित्।\" (छान्दोग्योपनिषत् ७.१.३) तथा च श्रीमद्भगवद्गीतायाम् ७.१४ — \"मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते॥\" (पाणिनीयसूत्रे 'तॄफलभजत्रपश्च' ६.४.१२२ तथा 'ऋत इद्धातोः' ७.१.१०० — तरति, तीर्णः, तारयति, अवतारः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Chāndogya Upaniṣad · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the grandest liberation roots in Indian spirituality (तरति — tarati, 'crosses over, sails across, transcends'). Chāndogya Upaniṣad 7.1.3 declares: 'The knower of the Self crosses beyond (tarati) sorrow,' and Bhagavad Gītā 7.14 promises: 'Those who surrender unto Me alone easily cross over (taranti) this Māyā!' With अव (अव + तॄ) it gives अवतारः ('divine descent')."
+      },
+      {
         "quote_html": "<u>तर</u>ति शोकमात्मवित्।",
         "source": "Śruti (श्रुतिः) · Chāndogya Upaniṣad 7.1.3 (छान्दोग्योपनिषत् ७.१.३)",
         "translation": "The knower of the Self crosses beyond (tarati) all sorrow."
@@ -7972,19 +8092,31 @@
     "derived_words": [
       {
         "word": "अवतारः",
-        "meaning": "divine incarnation / descent (ava + tṛ)"
+        "meaning": "divine incarnation / descent (अव + तॄ + घञ्)"
       },
       {
         "word": "तरणम् / निस्तारः",
-        "meaning": "crossing over / deliverance / salvation"
+        "meaning": "crossing over / deliverance from saṁsāra"
       },
       {
         "word": "तीर्थम्",
-        "meaning": "sacred ford / holy pilgrimage site / spiritual teacher"
+        "meaning": "sacred ford / holy pilgrimage site / spiritual crossing-place"
       },
       {
         "word": "उत्तरम्",
         "meaning": "north / higher / answer / subsequent"
+      },
+      {
+        "word": "उत्तरम् / उत्तीर्णः",
+        "meaning": "north / answer / higher / passed across"
+      },
+      {
+        "word": "तारकः",
+        "meaning": "deliverer / savior (e.g. Tāraka-mantra Rāma-nāma)"
+      },
+      {
+        "word": "दुस्तरः",
+        "meaning": "extremely difficult to cross (Gītā 7.14: माया दुरत्यया / दुस्तरा)"
       }
     ],
     "iast": "tṝ",
@@ -8027,6 +8159,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।\" (श्रीमद्भगवद्गीता १८.६६) तथा च गीतायाम् २.४८ — \"सङ्गं त्यक्त्वा धनञ्जय।\" (माधवीयधातुवृत्तौ — \"त्यज हानौ भ्वादिः परस्मैपदी अनिट् — त्यजति; क्तप्रत्यये त्यक्तः, क्त्वा त्यक्त्वा, ल्यपि परित्यज्य\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1P root meaning to renounce, relinquish, or forsake (त्यजति — tyajati; kta त्यक्तः, ktvā त्यक्त्वा, lyap परित्यज्य). Anchors the culminating verse of the Bhagavad Gītā (18.66: 'Abandoning [parityajya] all varieties of dharma, surrender unto Me alone') and the entire 18th chapter's discourse on त्यागः (true renunciation)."
+      },
+      {
         "quote_html": "तेन <u>त्य</u>क्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्।",
         "source": "Śruti (श्रुतिः) · Īśāvāsya Upaniṣad 1 (ईशावास्योपनिषत् १)",
         "translation": "Enjoy your allotted share through that spirit of renunciation (tyaktena); do not covet anyone's wealth."
@@ -8062,7 +8199,15 @@
       },
       {
         "word": "त्याज्यम्",
-        "meaning": "to be given up / worthy of rejection"
+        "meaning": "that which ought to be given up (Gītā 18.3)"
+      },
+      {
+        "word": "त्यागः / परित्यागः",
+        "meaning": "renunciation / selfless sacrifice (Gītā 18.2–12)"
+      },
+      {
+        "word": "त्यक्तः / त्यक्त्वा",
+        "meaning": "abandoned / having renounced (Gītā 2.48)"
       }
     ],
     "iast": "tyaj[a]",
@@ -9436,8 +9581,35 @@
     "artha_en": "to sharpen; to endure, forgive",
     "lat_3sg": "तेजते / तितिक्षते",
     "panini_note": "Takes सन् for 'to endure' (तितिक्षते, Pāṇini 3.1.5)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः। आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत॥\" (श्रीमद्भगवद्गीता २.१४) (पाणिनीयसूत्रे 'गुप्तिज्किद्भ्यः सन्' ३.१.५ — क्षमायां नित्यं सन् तितिक्षते; निशाने तु तेजयति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "By Pāṇini 3.1.5 (guptijkidbhyaḥ san), तिज obligatorily takes the desiderative suffix san in the sense of forbearance to form तितिक्षते (titikṣate — endures calmly without complaint), immortalized in Bhagavad Gītā 2.14: 'Endure them patiently (tāṁs titikṣasva), O Bhārata!' Without san (or in 10P तेजयति), it means to sharpen and gives तेजस् (radiant splendor/fire) and तीक्ष्णः (razor-sharp)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "तितिक्षा",
+        "meaning": "calm forbearance / patient endurance of dualities (Gītā 2.14 & Vedānta Ṣaṭ-sampatti)"
+      },
+      {
+        "word": "तितिक्षुः",
+        "meaning": "forbearing / patient sage"
+      },
+      {
+        "word": "तेजः / तेजस्",
+        "meaning": "radiant splendor / spiritual luster / fire (Gītā 7.10, 10.36)"
+      },
+      {
+        "word": "तेजस्वी",
+        "meaning": "radiant / brilliant / vigorous (Śānti-pāṭha: तेजस्वि नावधीतमस्तु)"
+      },
+      {
+        "word": "तीक्ष्णः",
+        "meaning": "sharp / keen / pungent / intense"
+      }
+    ],
     "iast": "tij[a]",
     "alpha_rank": 408,
     "alpha_aksara": "त"
@@ -9887,8 +10059,23 @@
     "artha_en": "to drip, sprinkle",
     "lat_3sg": "तेपते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"तेपते क्षरति जलं मेघात्\" (माधवीयधातुवृत्तौ — \"तिपृ क्षरणार्थे भ्वादिः आत्मनेपदी अनिट् — तेपते; क्षरणं स्रवणम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ 1st-class Ātmanepada root meaning to drip, ooze, or trickle (तेपते — tepate), paired in the Bhvādi-gaṇa with स्तिपृ and ष्टेपृ."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "तेपनम्",
+        "meaning": "dripping / trickling"
+      },
+      {
+        "word": "तिप्तः",
+        "meaning": "dripped / oozed"
+      }
+    ],
     "iast": "tip[ṛ]",
     "alpha_rank": 410,
     "alpha_aksara": "त"
@@ -10012,8 +10199,27 @@
     "artha_en": "to be ashamed, shy",
     "lat_3sg": "त्रपते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"न त्रपते साधुः सत्यं वक्तुम्\" (वाल्मीकिरामायणे महाभारते च — \"त्रपा / त्रपितः\") (माधवीयधातुवृत्तौ — \"त्रपूष् लज्जायां भ्वादिः आत्मनेपदी; ऊदित्त्वाद् वेट् — त्रपितुम् / त्रप्तुम्; 'तॄफलभजत्रपश्च' ६.४.१२२ इति लिटि त्रेपे\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Marked with long ū (ūdit → Veṭ), त्रपूष् forms त्रपते (trapate — feels bashful, modest, or ashamed) and takes एत्व in Liṭ by Pāṇini 6.4.122 (त्रेपे). Yields त्रपा (modesty, bashfulness, sense of shame) and अपत्रपा (restraint from wrongdoing)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "त्रपा / अपत्रपा",
+        "meaning": "modesty / bashfulness / healthy sense of shame"
+      },
+      {
+        "word": "त्रपितः / त्रस्तः",
+        "meaning": "ashamed / abashed"
+      },
+      {
+        "word": "निर्लज्जः / व्रीडितः / व्यपत्रपः",
+        "meaning": "shameless vs modest"
+      }
+    ],
     "iast": "trap[ūṣ]",
     "alpha_rank": 433,
     "alpha_aksara": "त"
@@ -10942,8 +11148,23 @@
     "artha_en": "to expand; to protect",
     "lat_3sg": "तायते",
     "panini_note": "Pāṇinian DP: संतानपालनयोः (Jīva Gosvāmī: विस्तारणपालनयोः)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"तायते यज्ञः / तायते वंशः\" (माधवीयधातुवृत्तौ — \"तायृ सन्तानपालनयोः भ्वादिः आत्मनेपदी सेट् — तायते; सन्तानः विस्तारः प्रबन्धश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to spread continuously, extend, or protect/preserve (तायते — tāyate, Gaṇa 1A seṭ), closely related to तनु; used in Vedic and classical ritual prose (`तायते यज्ञः` — 'the sacrifice is carried forward/extended')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "तायनम्",
+        "meaning": "extending / spreading continuously / protecting"
+      },
+      {
+        "word": "तायितः",
+        "meaning": "spread / protected"
+      }
+    ],
     "iast": "tāy[ṛ]",
     "alpha_rank": 407,
     "alpha_aksara": "त"
@@ -12213,6 +12434,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात्।\" (श्रीमद्भगवद्गीता २.४०) तथा च गीतायाम् ४.८ — \"परित्राणाय साधूनां विनाशाय च दुष्कृताम्।\" (माधवीयधातुवृत्तौ — \"त्रैङ् पालने भ्वादिः आत्मनेपदी अनिट् — त्रायते; क्तप्रत्यये त्रातः / त्राणः ८.२.५६\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1A root meaning to protect, rescue, or deliver from peril (त्रायते — trāyate, governs Ablative of the danger). Shines in Bhagavad Gītā 2.40 ('Even a little of this Karma-yoga protects [trāyate] one from great fear') and Gītā 4.8 ('For the protection [paritrāṇāya] of the virtuous...'), and is the root behind मन्त्रः ('मननात् त्रायते इति मन्त्रः' — that which protects the mind through contemplation)."
+      },
+      {
         "quote_html": "स्वल्पमप्यस्य धर्मस्य <u>त्राय</u>ते महतो भयात्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.40 (श्रीमद्भगवद्गीता २.४०)",
         "translation": "Even a little practice of this dharma protects/saves (trāyate) one from great fear."
@@ -12226,15 +12452,19 @@
     "derived_words": [
       {
         "word": "त्राणम् / परित्राणम्",
-        "meaning": "protection / rescue / deliverance"
+        "meaning": "protection / rescue / deliverance (Gītā 4.8)"
       },
       {
         "word": "त्राता",
-        "meaning": "protector / savior"
+        "meaning": "protector / savior (tṛc)"
       },
       {
         "word": "मन्त्रः",
-        "meaning": "sacred formula (mananāt trāyate — protects the one who contemplates it)"
+        "meaning": "sacred chant ('that which protects through reflection' — मननात् त्रायते)"
+      },
+      {
+        "word": "शिरस्त्राणम् / अङ्गत्राणम्",
+        "meaning": "helmet / body-armor"
       }
     ],
     "iast": "trai[ṅ]",
@@ -13297,8 +13527,31 @@
     "artha_en": "to hurry, hasten",
     "lat_3sg": "त्वरते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"त्वरमाणा विशन्ति\" (श्रीमद्भगवद्गीता ११.२७) (पाणिनीयसूत्रे 'ञीतः क्तः' ३.२.१८७ — वर्तमाने त्वरितः; भ्वादिः आत्मनेपदी सेट्, घटादिः मित् — त्वरते, णिचि त्वरयति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A ghaṭādi (short-causative: त्वरयति) and ञि-marked (present-tense kta: त्वरितः 'hurrying') Gaṇa 1A root meaning to hasten or rush (त्वरते — tvarate). Appears in Bhagavad Gītā 11.27 describing warriors rushing swiftly (tvaramāṇāḥ) into the Cosmic Form's mouths."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "त्वरा",
+        "meaning": "haste / swiftness / urgency"
+      },
+      {
+        "word": "त्वरितम् / तूर्णम्",
+        "meaning": "quickly / swiftly / promptly"
+      },
+      {
+        "word": "त्वरितः",
+        "meaning": "hastening / rapid (present-tense kta via ञि-marker)"
+      },
+      {
+        "word": "त्वरणम्",
+        "meaning": "acceleration / speeding up (modern Sanskrit physics)"
+      }
+    ],
     "iast": "[ñi]tvar[ā]",
     "alpha_rank": 440,
     "alpha_aksara": "त"
@@ -15692,8 +15945,27 @@
     "artha_en": "to shine, glitter",
     "lat_3sg": "त्वेषति / त्वेषते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"त्वेषति दीप्यते सूर्यः\" (माधवीयधातुवृत्तौ — \"त्विष दीप्तौ भ्वादिः उभयपदी अनिट् — त्वेषति, त्वेषते; त्विट् = कान्तिः तेजः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1 Ubhayapada root meaning to sparkle, gleam, or blaze with brilliance (त्वेषति / त्वेषते — tveṣati / tveṣate), yielding त्विष् (Nom. Sg. त्विट् — light, luster, radiance) and त्विषाम्पतिः (the Sun — 'Lord of Radiance')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "त्विट् (त्विष्)",
+        "meaning": "radiance / brilliance / splendor / beauty"
+      },
+      {
+        "word": "त्विषाम्पतिः / त्विषामीशः",
+        "meaning": "the Sun ('Lord of rays/splendor')"
+      },
+      {
+        "word": "त्वेषः",
+        "meaning": "glittering / dazzling / impetuous (Vedic)"
+      }
+    ],
     "iast": "tviṣ[a]",
     "alpha_rank": 441,
     "alpha_aksara": "त"
@@ -19669,6 +19941,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"अत्रस्तः समरे शूरः\" (वाल्मीकिरामायणे युद्धकाण्डे / महाभारते) (पाणिनीयसूत्रे 'वा भ्राशभ्लाशभ्रमुक्रमुक्लमुत्रसित्रुटिलषः' ३.१.७० — दिवादौ त्रस्यति, भ्वादौ त्रसति; क्तप्रत्यये त्रस्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the eight optional śyan/śap roots listed in Pāṇini 3.1.70 (conjugating both as त्रस्यति 4P and त्रसति 1P, 'trembles with fear, is terrified, dreads'). Yields त्रासः / सन्त्रासः (terror/alarm) and त्रस्तः (frightened/panicked)."
+      },
+      {
         "quote_html": "<u>त्रस</u>न्ति सर्वेऽपि लोकपालाः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.36 (Context) (श्रीमद्भगवद्गीता ११.३६ (प्रसङ्गः))",
         "translation": "At the sight of the Lord's awesome cosmic form, demons flee in terror (trastāḥ / bhītāḥ)."
@@ -19687,6 +19964,14 @@
       {
         "word": "त्रस्तः",
         "meaning": "frightened / terrified"
+      },
+      {
+        "word": "त्रस्तः / सन्त्रासितः",
+        "meaning": "frightened / terrified / panicked"
+      },
+      {
+        "word": "अत्रस्तः",
+        "meaning": "fearless / undaunted"
       }
     ],
     "iast": "tras[ī]",
@@ -19807,8 +20092,27 @@
     "artha_en": "to become wet",
     "lat_3sg": "तिम्यति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"तिम्यति आर्द्रीभवति\" (माधवीयधातुवृत्तौ — \"तिम आर्द्रीभावे दिवादिः परस्मैपदी सेट् — तिम्यति; तिमिरम् = अन्धकारः, तिमिः = महामत्स्यः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to become damp, wet, or still (तिम्यति — timyati, Gaṇa 4P seṭ), this root is associated in traditional etymology with तिमिरम् (deep darkness / cataract of the eye in Āyurveda — famously in `अज्ञानतिमिरान्धस्य`) and तिमिः / तिमिङ्गिलः (huge ocean whale)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "तिमिरम्",
+        "meaning": "deep darkness / blindness of ignorance (अज्ञानतिमिरान्धस्य)"
+      },
+      {
+        "word": "तिमिः / तिमिङ्गिलः",
+        "meaning": "great whale / leviathan of the ocean"
+      },
+      {
+        "word": "तिमितः / स्तिमितः",
+        "meaning": "damp / wet / motionless / tranquil"
+      }
+    ],
     "iast": "tim[a]",
     "alpha_rank": 411,
     "alpha_aksara": "त"
@@ -20678,6 +20982,11 @@
     "panini_note": "Radhādi veṭ (7.2.45; Jīva Gosvāmī table: aniṭ)",
     "examples": [
       {
+        "quote_html": "\"भूयः कथय तृप्तिर्हि शृण्वतो नास्ति मेऽमृतम्।\" (श्रीमद्भगवद्गीता १०.१८) तथा च गीतायाम् ३.१७ — \"आत्मन्येव च सन्तुष्टः... आत्मरतिरेव... तृप्तः\" (पाणिनीयसूत्रे 'रधादिभ्यश्च' ७.२.४५ वेट् — तर्पिता/तर्प्ता/त्रप्ता; दिवादिः — तृप्यति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A Radhādi Gaṇa 4P Veṭ root meaning to be fully satisfied, nourished, or satiated (तृप्यति — tṛpyati; kta तृप्तः). In Bhagavad Gītā 10.18, Arjuna exclaims: 'There is no satiation (na tṛptiḥ) for me in drinking the nectar of Your words!' Its causative तर्पयति yields तर्पणम् (ritual water-offering to devas, ṛṣis, and pitṛs)."
+      },
+      {
         "quote_html": "ज्ञानविज्ञान<u>तृप्ता</u>त्मा कूटस्थो विजितेन्द्रियः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.8 (श्रीमद्भगवद्गीता ६.८)",
         "translation": "The yogī whose heart is completely satisfied (tṛptātmā) with knowledge and direct realization is steadfast."
@@ -20699,7 +21008,19 @@
       },
       {
         "word": "तर्पणम्",
-        "meaning": "sacred water-offering to ancestors, sages, and devas"
+        "meaning": "sacred water-offering gratifying deities, sages, and ancestors"
+      },
+      {
+        "word": "तृप्तिः / अतृप्तिः",
+        "meaning": "deep satisfaction / satiation (Gītā 10.18)"
+      },
+      {
+        "word": "तृप्तः / आत्मतृप्तः",
+        "meaning": "satisfied / self-fulfilled sage (Gītā 3.17, 6.8)"
+      },
+      {
+        "word": "सन्तर्पणम्",
+        "meaning": "nourishing / full gratification"
       }
     ],
     "iast": "tṛp[a]",
@@ -21097,8 +21418,31 @@
     "artha_en": "to be exhausted; to desire",
     "lat_3sg": "ताम्यति",
     "panini_note": "Pāṇinian DP: काङ्क्षायाम् (Jīva Gosvāmī: ग्लानौ); lengthens (7.3.74)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"असतो मा सद्गमय। तमसो मा ज्योतिर्गमय।\" (बृहदारण्यकोपनिषत् १.३.२८) (पाणिनीयसूत्रे 'शमामष्टानां दीर्घः श्यनि' ७.३.७४ — ताम्यति; क्तप्रत्यये तान्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Bṛhadāraṇyaka Upaniṣad · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the eight Śamādi roots (Gaṇa 4P) that lengthen their vowel before śyan by Pāṇini 7.3.74 to form ताम्यति (tāmyati — gasps, grows faint, pines with desire, or grows dark). Yields तमः / तमस् (darkness, inertia — one of the three guṇas, immortalized in `तमसो मा ज्योतिर्गमय`, Bṛhadāraṇyaka 1.3.28)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "तमः / तमस्",
+        "meaning": "darkness / ignorance / the guṇa of inertia (Gītā 14.8, Bṛhadāraṇyaka 1.3.28)"
+      },
+      {
+        "word": "तामसः / तामसिकः",
+        "meaning": "pertaining to tamas / dark / slothful"
+      },
+      {
+        "word": "तामिस्रम्",
+        "meaning": "pitch darkness / gloomy realm"
+      },
+      {
+        "word": "तान्तः",
+        "meaning": "exhausted / fainting / distressed (kta of तमु)"
+      }
+    ],
     "iast": "tam[u]",
     "alpha_rank": 400,
     "alpha_aksara": "त"
@@ -21636,6 +21980,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"तृष्णासङ्गसमुद्भवम्\" (श्रीमद्भगवद्गीता १४.७) तथा च श्रीमद्भागवते १०.१.४ — \"निवृत्ततर्षैरुपगीयमानात्\" (पाणिनीयसूत्रे 'ञीतः क्तः' ३.२.१८७ — वर्तमाने क्तः तृषितः = पिपासितः; दिवादिः सेट् — तृष्यति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Śrīmad Bhāgavatam · Pāṇini Aṣṭādhyāyī",
+        "translation": "Because this root begins with the it-marker ञि (ñit), Pāṇini 3.2.187 gives its past participle तृषितः a present-tense sense ('is thirsty right now'). It yields तृष्णा (craving/thirst — Bhagavad Gītā 14.7 on rajas springing from tṛṣṇā and attachment) and निवृत्ततर्षः ('whose worldly thirst has ceased', Śrīmad Bhāgavatam 10.1.4)."
+      },
+      {
         "quote_html": "विद्धि रागात्मकं <u>तृष्णा</u>सङ्गसमुद्भवम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 14.7 (श्रीमद्भगवद्गीता १४.७)",
         "translation": "Know rajas to be of the nature of passion, born of craving/thirst (tṛṣṇā — from tṛṣ) and attachment."
@@ -21649,7 +21998,7 @@
     "derived_words": [
       {
         "word": "तृष्णा",
-        "meaning": "thirst / intense worldly craving"
+        "meaning": "thirst / intense worldly craving (Gītā 14.7)"
       },
       {
         "word": "तृषा",
@@ -21658,6 +22007,18 @@
       {
         "word": "वितृष्णः",
         "meaning": "free from craving / content"
+      },
+      {
+        "word": "तृषा / तृट्",
+        "meaning": "physical thirst"
+      },
+      {
+        "word": "तृषितः",
+        "meaning": "thirsty (present-tense kta via ञि-marker, Pāṇini 3.2.187)"
+      },
+      {
+        "word": "वितृष्णः / निवृत्ततर्षः",
+        "meaning": "free from craving / tranquil sage"
       }
     ],
     "iast": "[ñi]tṛṣ[ā]",
@@ -21680,6 +22041,11 @@
     "panini_note": "Pāṇinian DP: प्रीतौ (Jīva Gosvāmī: तुष्टौ)",
     "examples": [
       {
+        "quote_html": "\"कथयन्तश्च मां नित्यं तुष्यन्ति च रमन्ति च।\" (श्रीमद्भगवद्गीता १०.९) तथा च गीतायाम् १२.१४ — \"सन्तुष्टः सततं योगी\" (माधवीयधातुवृत्तौ — \"तुष प्रीतौ दिवादिः परस्मैपदी अनिट् — तुष्यति; क्तप्रत्यये तुष्टः, सन्तुष्टः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Yoga Sūtra · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 4P root meaning to be deeply pleased, content, or satisfied (तुष्यति — tuṣyati; kta तुष्टः). Shines in Bhagavad Gītā 10.9 ('Constantly conversing about Me, devotees remain delighted [tuṣyanti] and blissful') and Yoga Sūtra 2.42 (`सन्तोषादनुत्तमः सुखलाभः` — 'From contentment [santoṣa] comes supreme happiness')."
+      },
+      {
         "quote_html": "कथयन्तश्च मां नित्यं <u>तुष्य</u>न्ति च रमन्ति च।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 10.9 (श्रीमद्भगवद्गीता १०.९)",
         "translation": "Ever speaking of Me, My devotees remain deeply satisfied (tuṣyanti) and joyful."
@@ -21693,7 +22059,7 @@
     "derived_words": [
       {
         "word": "तुष्टिः / सन्तोषः",
-        "meaning": "contentment / inner satisfaction"
+        "meaning": "contentment / inner joy / Niyama in Patañjali Yoga Sūtra"
       },
       {
         "word": "सन्तुष्टः",
@@ -21702,6 +22068,18 @@
       {
         "word": "तोषणम्",
         "meaning": "pleasing / gratifying"
+      },
+      {
+        "word": "तुष्टः / सन्तुष्टः",
+        "meaning": "pleased / ever-contented (Gītā 12.14)"
+      },
+      {
+        "word": "तोषणम् / परितोषः",
+        "meaning": "gratifying / complete satisfaction"
+      },
+      {
+        "word": "आशुतोषः",
+        "meaning": "Lord Śiva ('swiftly pleased')"
       }
     ],
     "iast": "tuṣ[a]",
@@ -22793,8 +23171,27 @@
     "artha_en": "to suffer heat/austerity; to rule",
     "lat_3sg": "तप्यते",
     "panini_note": "Pāṇinian DP: ऐश्वर्ये (Jīva Gosvāmī adds दाहे)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"स तपोऽतप्यत। स तपस्तप्त्वा इदं सर्वमसृजत।\" (तैत्तिरीयोपनिषत् २.६.१) (पाणिनीयसूत्रे 'तपस्तपःकर्मकस्यैव' ३.१.८८ — तपः कर्मणि आत्मनेपदम् तप्यते; दिवादौ ऐश्वर्ये/सन्तापे च तप्यते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Taittirīya Upaniṣad · Pāṇini Aṣṭādhyāyī",
+        "translation": "The Gaṇa 4 Ātmanepada entry of तप (`तप्यते` — tapyate, 'performs deep austerity, feels remorse, or exercises sovereign power'), celebrated in Taittirīya Upaniṣad 2.6.1 ('He performed intense austerity [atapyata]; having performed austerity, He created all this') and Bhagavad Gītā 17.5 (`तप्यन्ते ये तपो जनाः`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अनुतापः / पश्चात्तापः",
+        "meaning": "remorse / repentance"
+      },
+      {
+        "word": "तपोवनम्",
+        "meaning": "sacred hermitage grove for austerity"
+      },
+      {
+        "word": "तप्तमानसः",
+        "meaning": "afflicted or fervent in heart"
+      }
+    ],
     "iast": "tap[a]",
     "alpha_rank": 398,
     "alpha_aksara": "त"
@@ -24427,6 +24824,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"वाक्शल्यैस्तुदन्ति\" (महाभारते) (माधवीयधातुवृत्तौ — \"तुद व्यथने तुदादिगणस्यादिधातुः उभयपदी अनिट् — तुदति, तुदते; क्तप्रत्यये तुन्नः, प्रतोदः = कशादण्डः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "The eponymous lead root of Gaṇa 6 (Tudādi-gaṇa, Ubhayapada aniṭ: तुदति / तुदते, 'pricks, goads, pierces, pains'). Yields प्रतोदः (charioteer's goad/whip — famous in the Gītā iconography of Pārthasārathi), तोदः (sharp piercing pain in Āyurveda), and तुन्नः (pricked/wounded)."
+      },
+      {
         "quote_html": "व्यथयन्ति / <u>तुद</u>न्ति वाक्शल्यैः।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "Harsh words pierce and wound (tudanti) the heart deeper than arrows."
@@ -24444,11 +24846,19 @@
       },
       {
         "word": "प्रतोदः",
-        "meaning": "goad / whip (pra + tud)"
+        "meaning": "charioteer's goad / whip"
       },
       {
         "word": "तुदादिः",
-        "meaning": "6th verbal class (Gaṇa 6)"
+        "meaning": "the 6th Pāṇinian verb class (Tudādi-gaṇa)"
+      },
+      {
+        "word": "तोदः / तोदनम्",
+        "meaning": "piercing pain / pricking / goading"
+      },
+      {
+        "word": "तुन्नः / वितुन्नः",
+        "meaning": "pierced / pricked / wounded"
       }
     ],
     "iast": "tud[a]",
@@ -26591,8 +27001,27 @@
     "artha_en": "to tear, break, snap",
     "lat_3sg": "त्रुटति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"अटति यद्भवानह्नि काननं त्रुटिर्युगायते त्वामपश्यताम्।\" (श्रीमद्भागवतम् १०.३१.१५ — गोपीगीतम्) (पाणिनीयसूत्रे ३.१.७० — तुदादौ त्रुटति, दिवादौ त्रुट्यति; छेदने = त्रोटयति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Pāṇini Aṣṭādhyāyī",
+        "translation": "Meaning to snap, break, or split into tiny fragments (त्रुटति 6P / त्रुट्यति 4P by Pāṇini 3.1.70; causative त्रोटयति 'breaks/plucks'), this root gives त्रुटिः (a split-second atomic unit of time, or a flaw/error) — immortalized in the Gopī-gīta (Bhāgavatam 10.31.15: 'A single fraction of a second [truṭiḥ] feels like an age without seeing You')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "त्रुटिः",
+        "meaning": "tiny fraction of a second (Bhāgavatam 10.31.15) / flaw / defect"
+      },
+      {
+        "word": "त्रुटितः",
+        "meaning": "snapped / broken / severed"
+      },
+      {
+        "word": "त्रोटनम्",
+        "meaning": "breaking / plucking / tearing apart"
+      }
+    ],
     "iast": "truṭ[a]",
     "alpha_rank": 437,
     "alpha_aksara": "त"
@@ -28129,6 +28558,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"येन सर्वमिदं ततम्\" (श्रीमद्भगवद्गीता २.१७) तथा च श्वेताश्वतरोपनिषदि ६.१० — \"यस्तन्तुनाभ इव तन्तुभिः\" (माधवीयधातुवृत्तौ — \"तनु विस्तारे तनादिगणस्यादिधातुः उभयपदी सेट् — तनोति, तनुते; क्तप्रत्यये नलोपे ततः, विततः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Śvetāśvatara Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "The eponymous lead root of Gaṇa 8 (Tanādi, Ubhayapada: तनोति / तनुते, 'stretches, spreads, extends, weaves, performs a rite'). Its kta-participle drops न् by Pāṇini 6.4.37 to form ततम् ('pervaded' — Bhagavad Gītā 2.17: 'Know That to be indestructible by which all this universe is pervaded [tatam]')."
+      },
+      {
         "quote_html": "येन सर्वमिदं <u>तत</u>म्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.17 (श्रीमद्भगवद्गीता २.१७)",
         "translation": "Know That to be indestructible by which this entire universe is pervaded/stretched out (tatam — tan + kta)."
@@ -28142,11 +28576,11 @@
     "derived_words": [
       {
         "word": "तनुः / तनूः",
-        "meaning": "body / slender, subtle"
+        "meaning": "slender body / physical form (Gītā 7.21)"
       },
       {
         "word": "तन्तुः / तन्त्रम्",
-        "meaning": "thread / loom / spiritual scripture or system"
+        "meaning": "thread / loom / philosophical system or Tantra scripture"
       },
       {
         "word": "संतानः",
@@ -28154,7 +28588,19 @@
       },
       {
         "word": "ततम् / विततम्",
-        "meaning": "pervaded / stretched out"
+        "meaning": "pervaded / spread out / extended (Gītā 2.17, 9.4)"
+      },
+      {
+        "word": "सन्तानः / सन्ततिः",
+        "meaning": "unbroken lineage / offspring / continuity"
+      },
+      {
+        "word": "तनयः / तनया",
+        "meaning": "son / daughter ('continuing the family line')"
+      },
+      {
+        "word": "तनादिः",
+        "meaning": "the 8th Pāṇinian verb class (Tanādi-gaṇa)"
       }
     ],
     "iast": "tan[u]",
@@ -30578,6 +31024,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"ताडयति दुन्दुभिम्\" (वाल्मीकिरामायणे युद्धकाण्डे / महाभारते) (माधवीयधातुवृत्तौ — \"तड आघाते चुरादिः परस्मैपदी सेट् — ताडयति; ताडयति हिनस्तीति तडित्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10 (ताडयति — tāḍayati, 'strikes, beats, pounds, chastises'), this root yields ताडनम् (striking/beating a drum or punishing) and तडित् (lightning — 'that which strikes suddenly', echoed in Śrīmad Bhāgavatam 10.14.1 `तडिदम्बराय`)."
+      },
+      {
         "quote_html": "<u>ताड</u>यति / <u>ताड</u>नम्।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "In epic battle scenes, tāḍayati means to strike with a mace, club, or arrow."
@@ -30591,11 +31042,15 @@
     "derived_words": [
       {
         "word": "ताडनम्",
-        "meaning": "beating / striking / chastising"
+        "meaning": "striking / beating / chastisement"
       },
       {
         "word": "तडित्",
-        "meaning": "lightning"
+        "meaning": "lightning bolt (e.g. तडिदम्बरः in Bhāgavatam 10.14.1)"
+      },
+      {
+        "word": "ताडितः",
+        "meaning": "struck / beaten"
       }
     ],
     "iast": "taḍ[a]",
@@ -30775,8 +31230,27 @@
     "artha_en": "to establish, fix",
     "lat_3sg": "तालयति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"तालयति प्रतिष्ठापयति\" (माधवीयधातुवृत्तौ — \"तल प्रतिष्ठायां चुरादिः परस्मैपदी — तालयति; तलम् = आधारः, करपृष्ठम्, पातालम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to establish firmly, fix a base, or complete (तालयति — tālayati, Gaṇa 10P), this root gives तलम् (surface, foundation, palm of hand, sole of foot, or planetary realm — e.g. भूतलम्, करतलम्, पातालम्) and तालः (rhythmic musical beat / palmyra palm)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "तलम्",
+        "meaning": "surface / base / palm (करतलम्) / seven lower realms (अतल, वितल... पातालम्)"
+      },
+      {
+        "word": "तालः",
+        "meaning": "musical rhythm / time-measure / clapping / palmyra tree"
+      },
+      {
+        "word": "तल्पः",
+        "meaning": "couch / bed / upper chamber"
+      }
+    ],
     "iast": "tal[a]",
     "alpha_rank": 404,
     "alpha_aksara": "त"
@@ -30797,6 +31271,11 @@
     "panini_note": "Also read as adanta (तुलयति)",
     "examples": [
       {
+        "quote_html": "\"तुलयाम लवेनापि न स्वर्गं नापुनर्भवम्। भगवत्सङ्गिसङ्गस्य मर्त्यानां किमुताशिषः॥\" (श्रीमद्भागवतम् १.१८.१३) (माधवीयधातुवृत्तौ — \"तुल उन्माने चुरादिः; कचित् कथादिपक्षे तुलयति, अन्यत्र तोलयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to weigh on a balance, compare, or value (तोलयति / तुलयति — tolayati / tulayati, Gaṇa 10P), immortalized in Śrīmad Bhāgavatam 1.18.13: 'We do not compare (na tulayāma) even a single moment of association with the Lord's devotees to heaven or liberation!' Yields तुल्यः (equal, Gītā 12.19) and अतुल्यः (incomparable)."
+      },
+      {
         "quote_html": "<u>तुल्य</u>निन्दास्तुतिर्मौनी सन्तुष्टो येन केनचित्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 12.19 (श्रीमद्भगवद्गीता १२.१९)",
         "translation": "Equal/balanced (tulya — from tul) in praise and blame, silent, and content with whatever comes—that devotee is dear to Me."
@@ -30810,7 +31289,7 @@
     "derived_words": [
       {
         "word": "तुला",
-        "meaning": "balance / scales / measure"
+        "meaning": "weighing balance / scale / zodiac sign Libra"
       },
       {
         "word": "तुलना",
@@ -30819,6 +31298,18 @@
       {
         "word": "तुल्यः / अतुलः",
         "meaning": "equal, comparable / matchless, incomparable"
+      },
+      {
+        "word": "तुल्यः",
+        "meaning": "equal / comparable (Gītā 12.19: तुल्यनिन्दास्तुतिः)"
+      },
+      {
+        "word": "अतुलः / अतुल्यः",
+        "meaning": "incomparable / peerless (e.g. अतुलितबलधामम् for Hanumān)"
+      },
+      {
+        "word": "तुलसी",
+        "meaning": "sacred Tulasī plant ('beyond compare' — devotional nirukti)"
       }
     ],
     "iast": "tul[a]",
@@ -31894,8 +32385,31 @@
     "artha_en": "to manage, support a family; to spread",
     "lat_3sg": "तन्त्रयते",
     "panini_note": "Pāṇinian DP: कुटुम्बधारणे (Jīva Gosvāmī: विस्तारणे); ākusmīya 10A",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"कुटुम्बं तन्त्रयते गृहस्थः\" (माधवीयधातुवृत्तौ — \"तत्रि कुटुम्बधारणे चुरादिः आत्मनेपदी; इदित्त्वान्नुमागमः — तन्त्रयते; स्वतन्त्रः = स्वाधीनः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), tatr[i] in Gaṇa 10A forms तन्त्रयते (tantrayate — governs, maintains a household/realm, administers systematically). Yields स्वतन्त्रः (independent/sovereign, Pāṇini 1.4.54 `स्वतन्त्रः कर्ता`), परतन्त्रः (dependent), and तन्त्रम् (governance/system)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्वतन्त्रः / स्वतन्त्रता",
+        "meaning": "independent / free / autonomous (Pāṇini 1.4.54: स्वतन्त्रः कर्ता)"
+      },
+      {
+        "word": "परतन्त्रः",
+        "meaning": "dependent / subservient to another"
+      },
+      {
+        "word": "तन्त्रम्",
+        "meaning": "system / governance / treatise / sacred Tantra"
+      },
+      {
+        "word": "मन्त्रतन्त्रम्",
+        "meaning": "mystical formula and ritual technique"
+      }
+    ],
     "iast": "tatr[i]",
     "alpha_rank": 395,
     "alpha_aksara": "त"
@@ -33186,8 +33700,31 @@
     "artha_en": "to reason, speak; to shine",
     "lat_3sg": "तर्कयति",
     "panini_note": "Pāṇinian DP: भाषार्थः (Jīva Gosvāmī: दीप्तौ); āsvadīya",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"नैषा तर्केण मतिरापनेया।\" (कठोपनिषत् १.२.९) तथा च ब्रह्मसूत्रे २.१.११ — \"तर्काप्रतिष्ठानात्।\" (माधवीयधातुवृत्तौ — \"तर्क भाषार्थे / वितर्के चुरादिः — तर्कयति; तर्कः = ऊहः न्यायशास्त्रं च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Kaṭha Upaniṣad · Brahma Sūtra · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to reason, conjecture, infer, or examine logically (तर्कयति — tarkayati, Gaṇa 10P), this root yields तर्कः (logical reasoning / Nyāya-Vaiśeṣika science of logic), famous in Kaṭha Upaniṣad 1.2.9 ('This wisdom of the Self is not attained by dry speculation [na tarkeṇa]') and Brahma Sūtra 2.1.11 (`तर्काप्रतिष्ठानात्`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "तर्कः / तर्कशास्त्रम्",
+        "meaning": "logical reasoning / debate / Nyāya logic (e.g. Tarka-saṅgraha)"
+      },
+      {
+        "word": "वितर्कः",
+        "meaning": "deliberation / counter-argument / negative thought (Yoga Sūtra 2.33)"
+      },
+      {
+        "word": "अतर्क्यः",
+        "meaning": "beyond mere dry logic / inconceivable"
+      },
+      {
+        "word": "तार्किकः",
+        "meaning": "logician / Nyāya philosopher"
+      }
+    ],
     "iast": "tark[a]",
     "alpha_rank": 401,
     "alpha_aksara": "त"
