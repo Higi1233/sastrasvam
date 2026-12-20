@@ -21,6 +21,7 @@
       <button type="button" class="nav-tab" data-section="sup">Sup</button>
       <button type="button" class="nav-tab" data-section="krt">Kṛt</button>
       <button type="button" class="nav-tab" data-section="taddhita">Taddhita</button>
+        <button type="button" class="nav-tab" data-section="avyaya">Avyayas</button>
     </nav>
     <div class="stats-pill" id="mastery-summary">0 / 0 Mastered</div>
   </header>
@@ -133,6 +134,118 @@
       <div id="browse-list" class="browse-list"></div>
     </section>
   
+    <section id="section-avyaya" class="avy-section hidden">
+      <div class="avy-topbar">
+        <div class="avy-mode-group">
+          <button type="button" class="avy-mode-btn active" data-avy-mode="flashcards">Flashcards</button>
+          <button type="button" class="avy-mode-btn" data-avy-mode="mcq">MCQ Drill</button>
+          <button type="button" class="avy-mode-btn" data-avy-mode="browse">Browse All</button>
+        </div>
+        <div class="avy-mastery-pill" id="avy-mastery-pill">0 / 358 Mastered</div>
+      </div>
+
+      <div class="avy-filters">
+        <select id="avy-cat-filter" class="avy-select" aria-label="Filter by category">
+          <option value="all">All Categories (358)</option>
+          <option value="time">Time · कालवाचकाः</option>
+          <option value="place">Place &amp; Direction · स्थानदिग्वाचकाः</option>
+          <option value="manner">Manner, Degree &amp; Measure · रीतिपरिमाणवाचकाः</option>
+          <option value="conj">Conjunctions &amp; Prepositions · संयोजकोपपदाः</option>
+          <option value="neg_q">Negation, Emphasis &amp; Question · निषेधावधारणप्रश्नाः</option>
+          <option value="voc_rit">Vocatives, Interjections &amp; Ritual · सम्बोधनविस्मयमन्त्राः</option>
+        </select>
+
+        <select id="avy-group-filter" class="avy-select" aria-label="Filter by starting letter">
+          <option value="all">All Akṣaras (अ–ह)</option>
+          <option value="vowels">अ–औ (Vowels)</option>
+          <option value="ka">क–घ (Ka-varga)</option>
+          <option value="ca">च–झ (Ca-varga)</option>
+          <option value="ta">त–न (Ta-varga)</option>
+          <option value="pa">प–म (Pa-varga)</option>
+          <option value="ya">य–व (Antaḥstha)</option>
+          <option value="sa">श–ह (Ūṣman)</option>
+        </select>
+
+        <label class="avy-check"><input type="checkbox" id="avy-toggle-tags" /> Show tags on front</label>
+        <label class="avy-check"><input type="checkbox" id="avy-toggle-quoted" /> Scriptural quotes only</label>
+        <label class="avy-check"><input type="checkbox" id="avy-toggle-unmastered" /> Unmastered only</label>
+      </div>
+
+      <!-- Flashcards View -->
+      <div id="avy-view-flashcards" class="avy-view">
+        <div class="avy-progress-row">
+          <span id="avy-counter">Card 0 of 0</span>
+          <span id="avy-deck-hint">Click card or press Space to flip</span>
+        </div>
+
+        <div class="avy-card" id="avy-card" tabindex="0" role="button" aria-label="Flip Avyaya flashcard">
+          <div class="avy-card-front" id="avy-card-front">
+            <div class="avy-front-tags hidden" id="avy-front-tags"></div>
+            <div class="avy-front-word sa" id="avy-front-word"></div>
+            <div class="avy-front-iast" id="avy-front-iast"></div>
+            <div class="avy-flip-hint">Tap to reveal meaning</div>
+          </div>
+
+          <div class="avy-card-back hidden" id="avy-card-back">
+            <div class="avy-back-header">
+              <div>
+                <span class="avy-back-word sa" id="avy-back-word"></span>
+                <span class="avy-back-iast" id="avy-back-iast"></span>
+              </div>
+              <span class="avy-back-meta" id="avy-back-meta"></span>
+            </div>
+
+            <div class="avy-core-line" id="avy-back-core"></div>
+            <div class="panini-note hidden" id="avy-panini-note"></div>
+
+            <div class="reveal-bar">
+              <button type="button" class="reveal-btn hidden" id="avy-btn-toggle-examples">Show Scriptural Usage</button>
+            </div>
+
+            <div class="section-block hidden" id="avy-sec-examples">
+              <div class="section-label">Scriptural Usage</div>
+              <div id="avy-back-examples" class="examples-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="avy-controls">
+          <button type="button" class="avy-ctrl-btn" id="avy-btn-prev">← Prev</button>
+          <button type="button" class="avy-ctrl-btn avy-master-btn" id="avy-btn-master">Mark Mastered</button>
+          <button type="button" class="avy-ctrl-btn" id="avy-btn-shuffle">Shuffle</button>
+          <button type="button" class="avy-ctrl-btn" id="avy-btn-next">Next →</button>
+        </div>
+      </div>
+
+      <!-- MCQ Drill View -->
+      <div id="avy-view-mcq" class="avy-view hidden">
+        <div class="avy-mcq-card">
+          <div class="avy-mcq-top">
+            <span id="avy-mcq-meta">Avyaya MCQ Drill</span>
+            <span id="avy-mcq-score">Score: 0 / 0 · Streak: 0</span>
+          </div>
+          <div class="avy-mcq-prompt">
+            <div class="avy-mcq-word sa" id="avy-mcq-word"></div>
+            <div class="avy-mcq-iast" id="avy-mcq-iast"></div>
+          </div>
+          <div class="avy-mcq-options" id="avy-mcq-options"></div>
+          <div class="avy-mcq-feedback hidden" id="avy-mcq-feedback"></div>
+          <div class="avy-mcq-actions">
+            <button type="button" class="avy-ctrl-btn avy-primary-btn" id="avy-mcq-next">Next Question →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Browse All View -->
+      <div id="avy-view-browse" class="avy-view hidden">
+        <div class="avy-browse-bar">
+          <input type="search" id="avy-browse-search" class="avy-search" placeholder="Search Avyaya in Devanāgarī, IAST, Sanskrit, or English..." />
+          <span class="avy-browse-count" id="avy-browse-count"></span>
+        </div>
+        <div class="avy-browse-grid" id="avy-browse-grid"></div>
+      </div>
+    </section>
+
     <section id="section-placeholder" class="placeholder-panel hidden">
       <h2 id="placeholder-title"></h2>
       <p id="placeholder-desc"></p>
@@ -141,5 +254,6 @@
   </main>
 
   <script src="/app.js"></script>
+  <script src="/avyaya.js"></script>
 </body>
 </html>

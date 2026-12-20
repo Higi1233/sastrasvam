@@ -323,6 +323,7 @@ const SECTION_INFO = {
   tin: { title: "Tiṅ Pratyayas (तिङ्प्रत्ययाः)", desc: "Lakāra conjugation drills across Laṭ, Liṭ, Luṭ, Lṛṭ, Loṭ, Laṅ, Vidhiliṅ, Āśīrliṅ, Luṅ, and Lṛṅ — coming soon." },
   sup: { title: "Sup Pratyayas (सुप्प्रत्ययाः)", desc: "Vibhakti declension tables and nominal stem mastery — coming soon." },
   krt: { title: "Kṛt Pratyayas (कृत्प्रत्ययाः)", desc: "Primary verbal derivatives (Ktvā, Lyap, Tumun, Śatṛ, Śānac, Kta, Ktavatu, Tavyat) — coming soon." },
+  avyaya: { title: "Avyayas (अव्ययानि)", desc: "" },
   taddhita: { title: "Taddhita Pratyayas (तद्धितप्रत्ययाः)", desc: "Secondary nominal derivatives (Matup, Tva, Tal, Aṇ, Ṭhak) — coming soon." }
 };
 
@@ -335,8 +336,10 @@ function navigateSection(slug, push = true) {
     t.classList.toggle("active", t.dataset.section === key)
   );
   const isDhatu = key === "dhatu";
+  const isAvyaya = key === "avyaya";
   const placeholder = el("section-placeholder");
-  document.querySelectorAll("main > *:not(#section-placeholder)").forEach((node) => {
+  const avyayaSec = el("section-avyaya");
+  document.querySelectorAll("main > *:not(#section-placeholder):not(#section-avyaya)").forEach((node) => {
     if (isDhatu) {
       if (node.classList.contains("view")) {
         node.classList.toggle("hidden", node.id !== `view-${currentMode}`);
@@ -347,9 +350,15 @@ function navigateSection(slug, push = true) {
       node.classList.add("hidden");
     }
   });
+  if (avyayaSec) {
+    avyayaSec.classList.toggle("hidden", !isAvyaya);
+    if (isAvyaya && typeof window.initAvyayaView === "function") {
+      window.initAvyayaView();
+    }
+  }
   if (placeholder) {
-    placeholder.classList.toggle("hidden", isDhatu);
-    if (!isDhatu) {
+    placeholder.classList.toggle("hidden", isDhatu || isAvyaya);
+    if (!isDhatu && !isAvyaya) {
       el("placeholder-title").textContent = SECTION_INFO[key].title;
       el("placeholder-desc").textContent = SECTION_INFO[key].desc;
     }
