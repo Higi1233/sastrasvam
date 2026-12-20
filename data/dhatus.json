@@ -77,6 +77,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"इन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना।\" (श्रीमद्भगवद्गीता १०.२२) तथा च वेदान्तशास्त्रे — \"सच्चिदानन्दः\" (माधवीयधातुवृत्तौ — \"चिती सञ्ज्ञाने भ्वादिः परस्मैपदी सेट् — चेतति; चेततीति चित्, चेतना, चित्तम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the supreme philosophical roots of Vedānta (चेतति — cetati, 'perceives, is conscious, knows'): it yields चित् (pure Consciousness in Sat-Cit-Ānanda), चित्तम् (the deep mind-stuff / heart), and चेतना (living consciousness — Bhagavad Gītā 10.22: 'Of living beings, I am consciousness [cetanā]')."
+      },
+      {
         "quote_html": "सच्चिदानन्दः (सत् + <u>चित्</u> + आनन्दः)।",
         "source": "Śruti (श्रुतिः) · Upaniṣad & Vedānta Tradition (उपनिषद्वेदान्तपरम्परा)",
         "translation": "Cit (pure self-luminous Consciousness, from citī) is the middle pillar of Brahman's nature as Sat-Cit-Ānanda."
@@ -90,19 +95,23 @@
     "derived_words": [
       {
         "word": "चित् / चितिः",
-        "meaning": "pure Consciousness / awareness"
+        "meaning": "pure Consciousness / awareness (Sat-Cit-Ānanda)"
       },
       {
         "word": "चित्तम्",
-        "meaning": "mind-stuff / heart / inner consciousness"
+        "meaning": "mind-field / heart / seat of impressions (Yoga Sūtra 1.2)"
       },
       {
         "word": "चेतना",
-        "meaning": "sentience / conscious awareness"
+        "meaning": "living consciousness / sentience (Gītā 10.22)"
       },
       {
         "word": "सचेतः / अचेतनः",
-        "meaning": "conscious, alert / insentient"
+        "meaning": "conscious / sentient vs insentient / inert"
+      },
+      {
+        "word": "प्रचेताः",
+        "meaning": "Lord Varuṇa / wise one ('of exalted awareness')"
       }
     ],
     "iast": "cit[ī]",
@@ -202,8 +211,23 @@
     "artha_en": "to pour on, wet, drip",
     "lat_3sg": "च्योतति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"च्योतति मधु वृक्षात्\" (माधवीयधातुवृत्तौ — \"च्युतिर् आसेचने भ्वादिः परस्मैपदी सेट्; इरित्वाद् लुङि अङ् वा — अच्युतत् / अच्योतीत्\") तथा च आयुर्वेदे — \"आश्च्योतनम्\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Āyurveda",
+        "translation": "Taking guṇa to form च्योतति (cyotati — drips, trickles, oozes), this इर्-marked root allows optional aṅ in Luṅ (अच्युतत् / अच्योतीत्) and gives the Āyurvedic clinical therapy आश्च्योतनम् (āścyotanam — instilling herbal eye-drops)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "च्योतनम्",
+        "meaning": "dripping / trickling / oozing"
+      },
+      {
+        "word": "आश्च्योतनम्",
+        "meaning": "instilling medicinal eye-drops in Āyurveda (Śālākya-tantra)"
+      }
+    ],
     "iast": "cyut[ir]",
     "alpha_rank": 319,
     "alpha_aksara": "च"
@@ -727,8 +751,31 @@
     "artha_en": "to be glad; to shine",
     "lat_3sg": "चन्दति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"आह्लादयति दीप्यते च इति चन्द्रः\" (उणादिसूत्रे / माधवीयधातुवृत्तौ — \"चदि आह्लादने दीप्तौ च भ्वादिः; इदित्त्वान्नुमागमः — चन्दति\") तथा च श्रीमद्भगवद्गीतायाम् १०.२१ — \"नक्षत्राणामहं शशी\" / १५.१२ — \"यच्चन्द्रमसि यच्चाग्नौ\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), cad[i] forms चन्दति (candati — gladdens, delights, shines serenely); from it derive the beloved Sanskrit words चन्द्रः (the Moon — that which delights and shines), चन्द्रमाः, चन्द्रिका (moonlight), and चन्दनम् (cooling sandalwood)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चन्द्रः / चन्द्रमाः",
+        "meaning": "the Moon ('gladdening and luminous')"
+      },
+      {
+        "word": "चन्द्रिका",
+        "meaning": "moonlight / title of classic commentaries"
+      },
+      {
+        "word": "चन्दनम्",
+        "meaning": "fragrant cooling sandalwood paste"
+      },
+      {
+        "word": "चन्द्रशेखरः",
+        "meaning": "Lord Śiva — bearing the crescent moon on His crest"
+      }
+    ],
     "iast": "cad[i]",
     "alpha_rank": 290,
     "alpha_aksara": "च"
@@ -1605,8 +1652,27 @@
     "artha_en": "to speak, discuss; to threaten",
     "lat_3sg": "चर्चति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"शास्त्रं चर्चति विद्वान्\" (माधवीयधातुवृत्तौ — \"चर्च अध्ययने चुरादिः — चर्चयति; भ्वादौ परिभाषणभर्त्सनयोः — चर्चति\") तथा च श्रीमद्भागवते — \"चन्दनचर्चितः\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to discuss thoroughly, study word-by-word, or anoint/smear (चर्चति 1P / चर्चयति 10P), this root yields चर्चा (scholarly discussion / Vedic Pada-pāṭha repetition) and चर्चितः (discussed widely, or anointed as in candana-carcitaḥ — anointed with sandalwood paste)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चर्चा",
+        "meaning": "discussion / deliberation / repetition in Vedic recitation"
+      },
+      {
+        "word": "चर्चितः",
+        "meaning": "discussed / renowned / anointed (e.g. चन्दनचर्चितः)"
+      },
+      {
+        "word": "विचर्चा",
+        "meaning": "detailed investigation / reflection"
+      }
+    ],
     "iast": "carc[a]",
     "alpha_rank": 293,
     "alpha_aksara": "च"
@@ -2430,8 +2496,27 @@
     "artha_en": "to send",
     "lat_3sg": "चेटति",
     "panini_note": "Pāṇinian DP: चिट परप्रैष्ये",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"चेटति परप्रेष्ये\" (माधवीयधातुवृत्तौ — \"चिट परप्रेष्ये भ्वादिः परस्मैपदी सेट् — चेटति; प्रेष्यते इति चेटः, चेटी\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to send out on errands or serve as an attendant (चेटति — ceṭati, Gaṇa 1P seṭ), this root yields चेटः / चेटकः (male attendant/servant) and चेटी / चेटिका (maidservant), common stock characters in classical Sanskrit drama."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चेटः / चेटकः",
+        "meaning": "attendant / servant / messenger"
+      },
+      {
+        "word": "चेटी / चेटिका",
+        "meaning": "female attendant / maid in Sanskrit drama"
+      },
+      {
+        "word": "चेटनम्",
+        "meaning": "sending on an errand"
+      }
+    ],
     "iast": "ciṭ[a]",
     "alpha_rank": 301,
     "alpha_aksara": "च"
@@ -3134,8 +3219,27 @@
     "artha_en": "to kiss",
     "lat_3sg": "चुम्बति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"मूर्ध्नि चुम्बति बालकम्\" (श्रीमद्भागवते दशमस्कन्धे वात्सल्यलीलासु) (माधवीयधातुवृत्तौ — \"चुबि वक्त्रसंयोगे भ्वादिः; इदित्त्वान्नुमागमः — चुम्बति; चुरादौ चुम्बयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), cub[i] forms चुम्बति (cumbati — kisses, touches gently); beyond affection (चुम्बनम्), it gives the scientific term चुम्बकः (magnet — literally 'that which kisses/draws iron')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चुम्बनम्",
+        "meaning": "kiss / gentle touch"
+      },
+      {
+        "word": "चुम्बकः",
+        "meaning": "magnet / lodestone ('that which attracts/kisses iron')"
+      },
+      {
+        "word": "चुम्बितः / परिचुम्बितः",
+        "meaning": "kissed / gently touched (e.g. sky-kissing peak: गगनचुम्बी)"
+      }
+    ],
     "iast": "cub[i]",
     "alpha_rank": 309,
     "alpha_aksara": "च"
@@ -3412,8 +3516,31 @@
     "artha_en": "to eat, sip",
     "lat_3sg": "चमति",
     "panini_note": "With आङ्: आचामति (Pāṇini 7.3.75)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"त्रिरप आचामेत्\" (मनुस्मृतिः २.६० — नित्यमाचमनविधिः) (पाणिनीयसूत्रे 'ष्ठिवुक्लमुचमां शिति' ७.३.७५ आङि चम इति वार्त्तिकेन दीर्घः — आचामति, अन्यत्र चमति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Manu Smṛti · Pāṇini Aṣṭādhyāyī",
+        "translation": "Meaning to sip or partake (चमति — camati), this 1st-class root lengthens its vowel specifically after the prefix आङ् (Pāṇini 7.3.75 vārttika → आचामति, 'sips water ritually'), giving आचमनम् (ācamanam — ritual purification by sipping water thrice before prayer, Manu Smṛti 2.60) and चमसः (Vedic Soma cup)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "आचमनम्",
+        "meaning": "ritual sipping of water for purification before Vedic rites"
+      },
+      {
+        "word": "आचमनी",
+        "meaning": "small ritual copper/silver spoon for ācamana"
+      },
+      {
+        "word": "चमसः",
+        "meaning": "Vedic Soma drinking vessel / ladle"
+      },
+      {
+        "word": "आचान्तः",
+        "meaning": "one who has performed ācamana"
+      }
+    ],
     "iast": "cam[u]",
     "alpha_rank": 291,
     "alpha_aksara": "च"
@@ -4010,8 +4137,23 @@
     "artha_en": "to flirt, sport",
     "lat_3sg": "चुल्लति",
     "panini_note": "Pāṇinian DP: भावकरणे (Jīva Gosvāmī: हावकरणे)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"चुल्लति भावकरणे\" (माधवीयधातुवृत्तौ — \"चुल्ल भावकरणे भ्वादिः परस्मैपदी सेट् — चुल्लति\") तथा च मनुस्मृतौ ३.६८ — \"पञ्च सूना गृहस्थस्य चुल्ली पेषण्युपस्करः\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Manu Smṛti · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to sport, dally, or gesture playfully (चुल्लति — cullati, Gaṇa 1P seṭ), preserved in Dhātuvṛtti; the homophonous word चुल्ली (cullī — domestic hearth/fireplace, Manu Smṛti 3.68) is the direct ancestor of Hindi 'cūlhā'."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चुल्ली",
+        "meaning": "hearth / cooking stove (Manu Smṛti 3.68)"
+      },
+      {
+        "word": "चुल्लनम्",
+        "meaning": "playful gesturing / sporting"
+      }
+    ],
     "iast": "cull[a]",
     "alpha_rank": 313,
     "alpha_aksara": "च"
@@ -4291,6 +4433,11 @@
     "panini_note": "Pāṇinian DP: गतिभक्षणयोः (Jīva Gosvāmī: गतौ)",
     "examples": [
       {
+        "quote_html": "\"सत्यं वद। धर्मं चर।\" (तैत्तिरीयोपनिषत् १.११.१) तथा च श्रीमद्भगवद्गीतायाम् २.७१ — \"विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः।\" (माधवीयधातुवृत्तौ — \"चर गतौ भक्षणे च भ्वादिः परस्मैपदी सेट् — चरति; आचरति = अनुतिष्ठति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Taittirīya Upaniṣad · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the ethical pillars of Sanskrit scripture (चरति — carati, 'walks, moves, conducts oneself, practices'): Taittirīya Upaniṣad 1.11.1 commands 'Speak truth; walk in Dharma (dharmaṁ cara),' and Bhagavad Gītā 2.71 praises the sage who moves (carati) free from longing. With आङ् (आचरति) it gives आचारः (conduct) and आचार्यः (preceptor who embodies Dharma)."
+      },
+      {
         "quote_html": "सत्यं वद। धर्मं <u>चर</u>।",
         "source": "Śruti (श्रुतिः) · Taittirīya Upaniṣad 1.11.1 (तैत्तिरीयोपनिषत् १.११.१)",
         "translation": "Speak the truth; practice/walk in (cara) dharma."
@@ -4313,15 +4460,27 @@
       },
       {
         "word": "आचार्यः",
-        "meaning": "preceptor (one who teaches by personal conduct)"
+        "meaning": "spiritual preceptor ('one who establishes and lives right conduct')"
       },
       {
         "word": "चरितम् / चरित्रम्",
-        "meaning": "sacred biography / character / deeds"
+        "meaning": "character / sacred biography (e.g. Rāmacaritam)"
       },
       {
         "word": "ब्रह्मचर्यम्",
-        "meaning": "celibacy / student life devoted to Brahman"
+        "meaning": "student life of Vedic study and self-restraint"
+      },
+      {
+        "word": "आचारः / सदाचारः",
+        "meaning": "right conduct / ethical practice / tradition"
+      },
+      {
+        "word": "चराचरम्",
+        "meaning": "the entire universe of moving and unmoving beings"
+      },
+      {
+        "word": "विचारः",
+        "meaning": "discriminating inquiry / reflection (vi + car)"
       }
     ],
     "iast": "car[a]",
@@ -4583,8 +4742,27 @@
     "artha_en": "to chew",
     "lat_3sg": "चर्वति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"चर्वितचर्वणम्\" (प्रसिद्धो न्यायः) (माधवीयधातुवृत्तौ — \"चर्व अदने भ्वादिः परस्मैपदी — चर्वति; चुरादौ चर्वयति; चर्वणम् = भक्षणम् / रसास्वादनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Alaṅkāraśāstra",
+        "translation": "Meaning to chew, masticate, or savor deeply (चर्वति 1P / चर्वयति 10P), this root is famous both for the idiom चर्वितचर्वणम् ('chewing the already chewed' — pointless repetition) and in Sanskrit aesthetics (Alaṅkāraśāstra) as रसचर्वणा (savoring aesthetic/devotional rasa)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चर्वणम् / रसचर्वणा",
+        "meaning": "chewing / savoring aesthetic or devotional rasa"
+      },
+      {
+        "word": "चर्वितचर्वणम्",
+        "meaning": "pointless repetition ('chewing the chewed')"
+      },
+      {
+        "word": "चर्व्यम्",
+        "meaning": "chewable solid food"
+      }
+    ],
     "iast": "carv[a]",
     "alpha_rank": 296,
     "alpha_aksara": "च"
@@ -5099,8 +5277,27 @@
     "artha_en": "to drink, suck",
     "lat_3sg": "चूषति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"भक्ष्यभोज्यलेह्यचोष्याणि\" (आयुर्वेदे श्रीमद्भागवते च चतुर्विधान्नप्रसङ्गे) (माधवीयधातुवृत्तौ — \"चूष पाने भ्वादिः परस्मैपदी सेट् — चूषति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to suck, sip, or draw in liquid (चूषति — cūṣati, Gaṇa 1P seṭ), this root defines one of the four traditional categories of food in Bhagavad Gītā 15.14 commentary and Śrīmad Bhāgavatam: चोष्यम् (coṣyam — foods enjoyed by sucking, such as sugarcane or mangoes)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चोष्यम्",
+        "meaning": "food to be sucked (one of the 4 food types: bhakṣya, bhojya, lehya, coṣya)"
+      },
+      {
+        "word": "चूषणम्",
+        "meaning": "sucking / absorbing"
+      },
+      {
+        "word": "चूषितः",
+        "meaning": "sucked / absorbed"
+      }
+    ],
     "iast": "cūṣ[a]",
     "alpha_rank": 316,
     "alpha_aksara": "च"
@@ -9055,8 +9252,31 @@
     "artha_en": "to act, endeavor",
     "lat_3sg": "चेष्टते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"सदृशं चेष्टते स्वस्याः प्रकृतेर्ज्ञानवानपि।\" (श्रीमद्भगवद्गीता ३.३३) तथा च गीतायाम् १७.१२ — \"विचेष्टितम्\" (माधवीयधातुवृत्तौ — \"चेष्ट चेष्टायां भ्वादिः आत्मनेपदी सेट् — चेष्टते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to act, strive, exert oneself, or move (चेष्टते — ceṣṭate, Gaṇa 1A seṭ), this root delivers a sharp psychological insight in Bhagavad Gītā 3.33: 'Even a person of knowledge acts (ceṣṭate) in accordance with his own inner nature (prakṛti).'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चेष्टा",
+        "meaning": "effort / endeavor / bodily gesture / activity"
+      },
+      {
+        "word": "चेष्टितम् / विचेष्टितम्",
+        "meaning": "deed / behavior / doings"
+      },
+      {
+        "word": "प्रचेष्टा",
+        "meaning": "earnest striving / active attempt"
+      },
+      {
+        "word": "निश्चेष्टः",
+        "meaning": "motionless / powerless / still"
+      }
+    ],
     "iast": "ceṣṭ[a]",
     "alpha_rank": 317,
     "alpha_aksara": "च"
@@ -9202,8 +9422,31 @@
     "artha_en": "to be angry",
     "lat_3sg": "चण्डते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"चण्डते कुप्यति\" (माधवीयधातुवृत्तौ — \"चडि कोपे भ्वादिः आत्मनेपदी; इदित्त्वान्नुमागमः — चण्डते; चुरादौ चण्डयति\") तथा च महाभारते देवीमाहात्म्ये च — \"प्रचण्डः / चण्डिका\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), caḍ[i] forms चण्डते (1A) and चण्डयति (10P — 'is fierce, wrathful, blazing'); it yields चण्डः (fierce/intense), प्रचण्डः (mighty/terrible), and चण्डिका (Goddess Caṇḍikā, fierce vanquisher of asuras)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चण्डः",
+        "meaning": "fierce / fiery / intense / wrathful"
+      },
+      {
+        "word": "प्रचण्डः",
+        "meaning": "mighty / vehement / blazing (e.g. प्रचण्डसूर्यः)"
+      },
+      {
+        "word": "चण्डी / चण्डिका",
+        "meaning": "Goddess Durgā in Her fierce demon-slaying form"
+      },
+      {
+        "word": "मार्तण्डः / चण्डांशुः",
+        "meaning": "the fierce-rayed Sun"
+      }
+    ],
     "iast": "caḍ[i]",
     "alpha_rank": 289,
     "alpha_aksara": "च"
@@ -11473,8 +11716,31 @@
     "artha_en": "to fall, deviate, trickle",
     "lat_3sg": "च्यवते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"सेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत।\" (श्रीमद्भगवद्गीता १.२१) तथा च गीतायाम् ९.२४ — \"न तु मामभिजानन्ति तत्त्वेनातश्च्यवन्ति ते।\" (माधवीयधातुवृत्तौ — \"च्युङ् गतौ भ्वादिः आत्मनेपदी अनिट् — च्यवते; न च्यवते इति अच्युतः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ 1st-class Ātmanepada root meaning to fall, slip, deviate, or perish (च्यवते — cyavate). It gives Lord Viṣṇu/Kṛṣṇa's immortal Name अच्युतः (Acyuta — the Infallible One who never slips from His glory or forsakes His devotee, Gītā 1.21) and Gītā 9.24 ('Not knowing Me in truth, they fall [cyavanti]')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अच्युतः",
+        "meaning": "the Infallible Supreme Lord Viṣṇu / Kṛṣṇa (Gītā 1.21, 18.73)"
+      },
+      {
+        "word": "च्युतिः",
+        "meaning": "falling / slipping / moral or spiritual lapse"
+      },
+      {
+        "word": "च्युतः / पदच्युतः",
+        "meaning": "fallen / deviated / removed from office"
+      },
+      {
+        "word": "च्यवनः",
+        "meaning": "Vedic Sage Cyavana (rejuvenated by the Aśvins — Cyavanaprāśa)"
+      }
+    ],
     "iast": "cyu[ṅ]",
     "alpha_rank": 318,
     "alpha_aksara": "च"
@@ -13185,6 +13451,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"चञ्चलं हि मनः कृष्ण प्रमाथि बलवद्दृढम्।\" (श्रीमद्भगवद्गीता ६.३४) तथा च गीतायाम् ६.२२ — \"यस्मिन्स्थितो न दुःखेन गुरुणापि विचाल्यते।\" (माधवीयधातुवृत्तौ — \"चल कम्पने भ्वादिः परस्मैपदी सेट् — चलति; तुदादौ चलति विलसने\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to move, stir, tremble, or swerve (चलति — calati, Gaṇa 1P seṭ), this root drives Bhagavad Gītā 6.34 ('Restless [cañcalam] indeed is the mind, O Kṛṣṇa') and Gītā 6.22 ('Established in which, one is not shaken [na vicālyate] even by heavy sorrow'), while अचलः means an immovable mountain."
+      },
+      {
         "quote_html": "<u>चञ्चलं</u> हि मनः कृष्ण प्रमाथि बलवद्दृढम्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 6.34 (श्रीमद्भगवद्गीता ६.३४)",
         "translation": "For the mind is restless/fickle (cañcalam — intensive of cal), O Kṛṣṇa, turbulent, powerful, and obstinate."
@@ -13202,15 +13473,19 @@
       },
       {
         "word": "अचलः / निश्चलः",
-        "meaning": "immovable / steadfast / mountain"
+        "meaning": "immovable / mountain / rock-steady mind"
       },
       {
         "word": "चञ्चलः",
-        "meaning": "restless / flickering / unsteady"
+        "meaning": "restless / flickering / unsteady (Gītā 6.34)"
       },
       {
         "word": "विचलितः",
-        "meaning": "shaken / deviated"
+        "meaning": "shaken / deviated / perturbed"
+      },
+      {
+        "word": "चलाचलम्",
+        "meaning": "fleeting / ever-changing world"
       }
     ],
     "iast": "cal[a]",
@@ -16995,8 +17270,27 @@
     "artha_en": "to shine, gleam",
     "lat_3sg": "चकास्ति",
     "panini_note": "Abhyasta-saṁjñā (6.1.6)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"चकास्ति चन्द्रः शरदि व्योम्नि\" (माधवीयधातुवृत्तौ — \"चकासृ दीप्तौ अदादिः परस्मैपदी सेट्; जक्षित्यादिः — चकास्ति, चकास्तः, चकासति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Pāṇini Aṣṭādhyāyī",
+        "translation": "Belonging to the jakṣityādi subgroup of Gaṇa 2 (Adādi), चकासृ takes the reduplicated-style 3rd pl. ending -अति (चकास्ति, चकासति — 'shines brilliantly, radiates splendor'), favored in classical Mahākāvya and Vedānta commentary."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चकासत्",
+        "meaning": "shining brightly / radiant (present participle)"
+      },
+      {
+        "word": "चकासनम्",
+        "meaning": "brilliant shining / splendor"
+      },
+      {
+        "word": "विचकासितः",
+        "meaning": "resplendent / brightly illuminated"
+      }
+    ],
     "iast": "cakās[ṛ]",
     "alpha_rank": 285,
     "alpha_aksara": "च"
@@ -17070,6 +17364,11 @@
     "panini_note": "Replaced by ख्याञ् in ārdhadhātuka (2.4.54); Jīva Gosvāmī table: seṭ",
     "examples": [
       {
+        "quote_html": "\"दिव्यं ददामि ते चक्षुः पश्य मे योगमैश्वरम्।\" (श्रीमद्भगवद्गीता ११.८) तथा च गीतायाम् १५.१० — \"पश्यन्ति ज्ञानचक्षुषः।\" (पाणिनीयसूत्रे 'चक्षिङः ख्याञ्' २.४.५४ — आर्धधातुके ख्याञादेशः; लटि चष्टे, चक्षाते, चक्षते; आचष्टे = कथयति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A flagship Gaṇa 2 Ātmanepada root (चष्टे — caṣṭe, 'speaks clearly, tells, perceives'; replaced by ख्याञ् in ārdhadhātuka by Pāṇini 2.4.54). In Bhagavad Gītā 11.8, Lord Kṛṣṇa grants Arjuna divine sight (divyaṁ cakṣuḥ), and Gītā 15.10 praises those who perceive with eyes of wisdom (jñāna-cakṣuṣaḥ)."
+      },
+      {
         "quote_html": "<u>चक्षु</u>षा मनसा वाचा कर्मणा च चतुर्विधम्।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "Cakṣus (the eye / faculty of sight) derives from cakṣ ('to see/speak clearly')."
@@ -17087,11 +17386,23 @@
       },
       {
         "word": "आचक्षाणः",
-        "meaning": "narrating / declaring"
+        "meaning": "narrating / explaining clearly (with आङ्)"
       },
       {
         "word": "चक्षुष्मान्",
         "meaning": "endowed with sight / discerning"
+      },
+      {
+        "word": "चक्षुः / चक्षुस्",
+        "meaning": "eye / sight / spiritual vision (Gītā 11.8)"
+      },
+      {
+        "word": "ज्ञानचक्षुः",
+        "meaning": "eye of transcendental knowledge (Gītā 15.10)"
+      },
+      {
+        "word": "विचक्षणः",
+        "meaning": "discerning / wise / keen-sighted scholar"
       }
     ],
     "iast": "cakṣ[iṅ]",
@@ -19175,8 +19486,27 @@
     "artha_en": "to cut",
     "lat_3sg": "छ्यति",
     "panini_note": "Drops ओ before śyan (7.3.71)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"छ्यति छिनत्ति\" (पाणिनीयसूत्रे 'ओतः श्यनि' ७.३.७१ इति ओकारलोपे छ्यति; 'शाच्छोरन्यतरस्याम्' ७.४.४१ इति क्तप्रत्यये छितः / छातः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the four classic ओ-ending Gaṇa 4 roots (alongside शो, सो, दो) that drop final ओ before śyan by Pāṇini 7.3.71 to form छ्यति (chyati — cuts off, slices, trims). By Pāṇini 7.4.41, its past participle takes two valid forms: छितः or छातः ('cut off / thin / slender')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "छातः / छितः",
+        "meaning": "cut off / pared / slender (Pāṇini 7.4.41)"
+      },
+      {
+        "word": "छातोदरी",
+        "meaning": "slender-waisted woman (in classical kāvya)"
+      },
+      {
+        "word": "अवच्छानम्",
+        "meaning": "cutting off / paring"
+      }
+    ],
     "iast": "cho",
     "alpha_rank": 331,
     "alpha_aksara": "छ"
@@ -22673,6 +23003,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"निश्चयं शृणु मे तत्र त्यागे भरतसत्तम।\" (श्रीमद्भगवद्गीता १८.४) तथा च तैत्तिरीयसंहितायाम् — \"अग्निं चिनोति\" (माधवीयधातुवृत्तौ — \"चिञ् चयने स्वादिः उभयपदी अनिट् — चिनोति, चिनुते; निश्चयः = दृढनिर्णयः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Taittirīya Saṁhitā · Mādhavīya Dhātuvṛtti",
+        "translation": "A core Gaṇa 5 Ubhayapada aniṭ root (चिनोति / चिनुते — 'gathers, piles up, selects, ascertains'), originally famous for building the Vedic fire-altar (agni-cayana). Prefixed with निस्, सम्, परि, उप, and अप it creates essential vocabulary: निश्चयः (certainty, Gītā 18.4), सञ्चयः (accumulation), परिचयः (familiarity), उपचयः (growth), and अपचयः (decline)."
+      },
+      {
         "quote_html": "अग्निं <u>चिनो</u>ति / सं<u>चयः</u>।",
         "source": "Śruti (श्रुतिः) · Taittirīya Saṁhitā (तैत्तिरीयसंहिता)",
         "translation": "In Vedic ritual, cinoti means piling/constructing the sacred fire-altar (agnicayana)."
@@ -22690,15 +23025,31 @@
       },
       {
         "word": "निश्चयः",
-        "meaning": "firm resolve / certainty (nis + ci)"
+        "meaning": "firm conviction / certainty / decision (Gītā 18.4)"
       },
       {
         "word": "परिचयः",
-        "meaning": "acquaintance / familiarity (pari + ci)"
+        "meaning": "acquaintance / familiarity / introduction"
       },
       {
         "word": "अपचयः / उपचयः",
         "meaning": "decrease / increase"
+      },
+      {
+        "word": "सञ्चयः",
+        "meaning": "accumulation / collection / store"
+      },
+      {
+        "word": "चयः / चयनम्",
+        "meaning": "gathering / selection / piling the Vedic fire-altar"
+      },
+      {
+        "word": "उपचयः / अपचयः",
+        "meaning": "increase / growth vs decrease / decline"
+      },
+      {
+        "word": "कायः",
+        "meaning": "physical body ('accumulation of elements' — चिनोति → कायः via Pāṇini 3.3.41)"
       }
     ],
     "iast": "ci[ñ]",
@@ -24884,8 +25235,23 @@
     "artha_en": "to touch",
     "lat_3sg": "छुपति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"छुपति स्पृशति\" (माधवीयधातुवृत्तौ — \"छुप स्पर्शे तुदादिः परस्मैपदी अनिट् — छुपति; क्तप्रत्यये छुप्तः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 6 (Tudādi) root meaning to touch (छुपति — chupati), the etymological ancestor of Hindi 'chūnā' (to touch); its past participle is छुप्तः (touched)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "छुपनम्",
+        "meaning": "touching"
+      },
+      {
+        "word": "छुप्तः",
+        "meaning": "touched"
+      }
+    ],
     "iast": "chup[a]",
     "alpha_rank": 328,
     "alpha_aksara": "छ"
@@ -25535,8 +25901,27 @@
     "artha_en": "to cut, inlay",
     "lat_3sg": "छुरति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"छुरति छिनत्ति लिम्पति वा\" (माधवीयधातुवृत्तौ — \"छुर छेदने तुदादिः परस्मैपदी सेट् — छुरति; छुरिका = क्षुरिका\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to cut, incise, or besmear/inlay (छुरति — churati, Gaṇa 6P seṭ), this root yields छुरिका (dagger / small knife, ancestor of Hindi 'churī') and छुरितः (inlaid / smeared / streaked, common in poetry)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "छुरिका",
+        "meaning": "knife / dagger"
+      },
+      {
+        "word": "छुरितः / विच्छुरितः",
+        "meaning": "streaked / smeared / inlaid (e.g. rays or colors in kāvya)"
+      },
+      {
+        "word": "छुरणम्",
+        "meaning": "cutting / smearing"
+      }
+    ],
     "iast": "chur[a]",
     "alpha_rank": 329,
     "alpha_aksara": "छ"
@@ -26298,6 +26683,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः।\" (श्रीमद्भगवद्गीता २.२३) तथा च गीतायाम् ४.४२ — \"छित्त्वैनं संशयं योगमातिष्ठोत्तिष्ठ भारत।\" तथा च मुण्डकोपनिषदि २.२.८ — \"छिद्यन्ते सर्वसंशयाः।\" (माधवीयधातुवृत्तौ — \"छिदिर् द्वैधीकरणे रुधादिः उभयपदी अनिट् — छिनत्ति, छिन्त्ते; क्तप्रत्यये छिन्नः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Muṇḍaka Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "A flagship Gaṇa 7 (Rudhādi, Ubhayapada aniṭ) root inserting śnam to form छिनत्ति / छिन्त्ते ('cuts, splits, severs'). Immortalized across Vedānta: Gītā 2.23 ('Weapons cannot cut [na chindanti] the Self'), Gītā 4.42 ('Having cut asunder [chittvā] this doubt with the sword of knowledge, arise!'), and Muṇḍaka 2.2.8 ('All doubts are severed [chidyante]')."
+      },
+      {
         "quote_html": "नैनं <u>छिन्द</u>न्ति शस्त्राणि नैनं दहति पावकः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.23 (श्रीमद्भगवद्गीता २.२३)",
         "translation": "Weapons cannot cut/cleave (na chindanti) this eternal Ātman."
@@ -26316,7 +26706,7 @@
     "derived_words": [
       {
         "word": "छेदः / विच्छेदः",
-        "meaning": "cutting / severance / separation"
+        "meaning": "cutting / severance / separation (e.g. सन्धिविच्छेदः)"
       },
       {
         "word": "छिन्नः",
@@ -26324,7 +26714,19 @@
       },
       {
         "word": "परिच्छेदः",
-        "meaning": "delimitation / section / chapter"
+        "meaning": "chapter / section / exact definition or boundary"
+      },
+      {
+        "word": "छिन्नः / अच्छिन्नः",
+        "meaning": "cut / severed vs unbroken / continuous"
+      },
+      {
+        "word": "अच्छेद्यः",
+        "meaning": "indivisible / incapable of being cut (Gītā 2.24)"
+      },
+      {
+        "word": "उच्छेदः",
+        "meaning": "total eradication / uprooting"
       }
     ],
     "iast": "chid[ir]",
@@ -28714,6 +29116,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"चोरयति द्रव्यम्\" (माधवीयधातुवृत्तौ — \"चुर स्तेये चुरादिगणस्यादिधातुः; 'सत्यापपाश...' ३.१.२५ इति स्वार्थे णिच् — चोरयति\") तथा च भक्तिपरम्परायाम् — \"नवनीतचोरः / चित्तचोरः\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The eponymous lead root of the 10th class (Curādi-gaṇa), taking obligatory svārthe ṇic (Pāṇini 3.1.25) to form चोरयति (corayati — steals); in Kṛṣṇa-bhakti poetry, it yields the endearing titles नवनीतचोरः (Butter-Thief) and चित्तचोरः (Stealer of Hearts)."
+      },
+      {
         "quote_html": "<u>चोर</u>यति / अ<u>स्तेय</u>म्।",
         "source": "Śāstra / Vyākaraṇa (शास्त्रव्याकरणम्) · Pāṇinian Dhātupāṭha (Curādi) (पाणिनीयधातुपाठः (चुरादिः))",
         "translation": "Cura ('to steal', corayati) is the head root of the 10th conjugation (Curādi-gaṇa), taking svārtha ṇic."
@@ -28731,11 +29138,19 @@
       },
       {
         "word": "चौर्यम्",
-        "meaning": "theft"
+        "meaning": "theft / stealing"
       },
       {
         "word": "चुरादिः",
-        "meaning": "10th verbal class (Gaṇa 10)"
+        "meaning": "the 10th Pāṇinian verb class (Curādi-gaṇa)"
+      },
+      {
+        "word": "चोरः / चौरः",
+        "meaning": "thief / stealer (e.g. नवनीतचोरः, चित्तचोरः)"
+      },
+      {
+        "word": "चोरितः",
+        "meaning": "stolen"
       }
     ],
     "iast": "cur[a]",
@@ -28758,6 +29173,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते। तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥\" (श्रीमद्भगवद्गीता ९.२२) (माधवीयधातुवृत्तौ — \"चिति स्मृत्यां चुरादिः; इदित्त्वान्नुमागमः — चिन्तयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), cit[i] in Gaṇa 10 forms चिन्तयति (cintayati — thinks deeply, meditates upon, reflects). In Bhagavad Gītā 9.22, Lord Kṛṣṇa vows: 'To those who meditate (cintayantaḥ) on Me with undivided devotion, I personally carry what they lack and preserve what they have.'"
+      },
+      {
         "quote_html": "अनन्या<u>श्चिन्त</u>यन्तो मां ये जनाः पर्युपासते।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.22 (श्रीमद्भगवद्गीता ९.२२)",
         "translation": "Those exclusive devotees who constantly meditate/think (cintayantaḥ — śatṛ of citi 10P) upon Me, I personally protect."
@@ -28775,15 +29195,19 @@
       },
       {
         "word": "चिन्तनम्",
-        "meaning": "reflection / constant remembrance"
+        "meaning": "deep reflection / contemplation / meditation"
       },
       {
         "word": "अचिन्त्यः",
-        "meaning": "inconceivable (beyond limited human logic)"
+        "meaning": "inconceivable / beyond material thought (Gītā 2.25, 8.9)"
       },
       {
         "word": "निश्चिन्तः",
-        "meaning": "free from anxiety"
+        "meaning": "free from worry / serene"
+      },
+      {
+        "word": "चिन्तामणिः",
+        "meaning": "wish-fulfilling philosopher's gem"
       }
     ],
     "iast": "cit[i]",
@@ -29268,6 +29692,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"नाहं प्रकाशः सर्वस्य योगमायासमावृतः\" (श्रीमद्भगवद्गीता ७.२५ संदर्भः — \"आच्छादयति\") तथा च श्रीमद्भागवते — \"आच्छादितः\" (माधवीयधातुवृत्तौ — \"छद अपवारणे/संवरणे चुरादिः — छादयति, आच्छादयति; क्तप्रत्यये छन्नः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to cover, veil, conceal, or shelter (छादयति / आच्छादयति — chādayati / ācchādayati), this root yields आच्छादनम् (covering/clothing), छत्रम् (umbrella/royal parasol), छद्म (disguise/deception), and छन्नः (covered/concealed)."
+      },
+      {
         "quote_html": "नाहं प्रकाशः सर्वस्य योगमायासमावृतः... आ<u>च्छाद</u>यति।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 7.25 (Context) (श्रीमद्भगवद्गीता ७.२५ (प्रसङ्गः))",
         "translation": "In Vedānta, ācchādana (ā + chad) describes the veiling potency of ignorance covering the true Self."
@@ -29285,11 +29714,23 @@
       },
       {
         "word": "छत्रम्",
-        "meaning": "royal umbrella / parasol"
+        "meaning": "umbrella / royal parasol (symbol of protection & sovereignty)"
       },
       {
         "word": "छद्म",
         "meaning": "disguise / pretext / deceit"
+      },
+      {
+        "word": "छद्म / छद्मन्",
+        "meaning": "disguise / pretext / deception (e.g. छद्मवेशः)"
+      },
+      {
+        "word": "छन्नः / प्रच्छन्नः",
+        "meaning": "covered / hidden / incognito"
+      },
+      {
+        "word": "छदः / परिच्छदः",
+        "meaning": "leaf / wing / retinue or attire"
       }
     ],
     "iast": "chad[a]",
@@ -29783,6 +30224,11 @@
     "panini_note": "Pāṇinian DP: सञ्चोदने (Jīva Gosvāmī: प्रेरणाक्षेपयोः)",
     "examples": [
       {
+        "quote_html": "\"तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि। धियो यो नः प्रचोदयात्॥\" (ऋग्वेदः ३.६२.१० — गायत्रीमन्त्रः) तथा च मीमांसासूत्रे १.१.२ — \"चोदनालक्षणोऽर्थो धर्मः।\" (माधवीयधातुवृत्तौ — \"चुद प्रेरणे चुरादिः — चोदयति, प्रचोदयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Ṛgveda (Gāyatrī) · Mīmāṁsā Sūtra · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to impel, inspire, direct, or command (चोदयति — codayati, Gaṇa 10P), this root crowns the sacred Gāyatrī Mantra (Ṛgveda 3.62.10: 'May He inspire/illuminate [pracodayāt] our intellects!') and defines Dharma in Jaimini's Mīmāṁsā Sūtra 1.1.2 (codanā-lakṣaṇo'rtho dharmaḥ — 'Dharma is that good enjoined by Vedic injunction [codanā]')."
+      },
+      {
         "quote_html": "तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि। धियो यो नः प्र<u>चोद</u>यात्॥",
         "source": "Śruti (श्रुतिः) · Gāyatrī Mantra · Ṛgveda 3.62.10 (गायत्रीमन्त्रः · ऋग्वेदः ३.६२.१०)",
         "translation": "We meditate upon the adorable splendor of the Divine Savitṛ; may He illumine and inspire/impel (pracodayāt — pra + cud) our intellects!"
@@ -29796,11 +30242,19 @@
     "derived_words": [
       {
         "word": "चोदना",
-        "meaning": "Vedic injunction / prompting / inspiration"
+        "meaning": "Vedic injunction / scriptural command (Mīmāṁsā Sūtra 1.1.2)"
       },
       {
         "word": "प्रचोदनम्",
-        "meaning": "inspiring / awakening / impelling"
+        "meaning": "inspiration / urging forward / stimulation"
+      },
+      {
+        "word": "चोदितः / प्रचोदितः",
+        "meaning": "impelled / inspired / directed"
+      },
+      {
+        "word": "परिचोदना",
+        "meaning": "instigation / urging"
       }
     ],
     "iast": "cud[a]",
@@ -30128,8 +30582,27 @@
     "artha_en": "to grind, powder; to contract",
     "lat_3sg": "चूर्णयति",
     "panini_note": "Pāṇinian DP: सङ्कोचने (Jīva Gosvāmī: पेषणे)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"चूर्णयति शत्रून् गदया\" (महाभारते युद्धप्रसङ्गेषु) तथा च आयुर्वेदे — \"त्रिफलाचूर्णम्\" (माधवीयधातुवृत्तौ — \"चूर्ण सङ्कोचने/प्रेरणे चुरादिः — चूर्णयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Āyurveda · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10 (चूर्णयति — cūrṇayati, 'crushes to powder, shatters, pulverizes'), this root is ubiquitous both in epic mace-duels (shattering enemy chariots) and in Āyurvedic pharmacology (चूर्णम् — medicinal herbal powder such as Triphalā-cūrṇam)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चूर्णम्",
+        "meaning": "fine powder / medicinal herbal powder in Āyurveda"
+      },
+      {
+        "word": "चूर्णितः / विचूर्णितः",
+        "meaning": "pulverized / shattered to dust"
+      },
+      {
+        "word": "चूर्णनम्",
+        "meaning": "crushing / grinding into powder"
+      }
+    ],
     "iast": "cūrṇ[a]",
     "alpha_rank": 315,
     "alpha_aksara": "च"
@@ -30376,8 +30849,27 @@
     "artha_en": "to vomit, emit",
     "lat_3sg": "छर्दयति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"छर्दयति वमति\" (चरकसंहितायां चिकित्सास्थाने २० — \"छर्दिचिकित्सितम्\") (माधवीयधातुवृत्तौ — \"छर्द वमने चुरादिः परस्मैपदी सेट् — छर्दयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Caraka Saṁhitā · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10 (छर्दयति — chardayati, 'vomits, ejects, emits'), this root is a standard medical term in Caraka and Suśruta Saṁhitā, yielding छर्दिः (vomiting/nausea) and छर्दनम् (emetic therapy)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "छर्दिः",
+        "meaning": "vomiting / nausea (Āyurvedic pathology)"
+      },
+      {
+        "word": "छर्दनम्",
+        "meaning": "vomiting / emesis"
+      },
+      {
+        "word": "छर्दितः",
+        "meaning": "vomited / ejected"
+      }
+    ],
     "iast": "chard[a]",
     "alpha_rank": 325,
     "alpha_aksara": "छ"
@@ -30516,8 +31008,27 @@
     "artha_en": "to cover, veil",
     "lat_3sg": "छन्दयति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"छन्दोभिः स्तुवन्ति देवान्\" (वेदे / निरुक्तम् ७.१२ — \"छन्दांसि छादनात्\") (माधवीयधातुवृत्तौ — \"छदि संवरणे चुरादिः युजादिः; इदित्त्वान्नुमागमः — छन्दयति, पक्षे छन्दति; प्रीणयति वा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Nirukta · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), chad[i] forms छन्दयति (chandayati — covers, protects, pleases, invites); it gives छन्दः / छन्दस् (Vedic hymn/meter — 'that which protects/covers the reciter', Nirukta 7.12) and स्वच्छन्दः (acting by one's own free will)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "छन्दः / छन्दस्",
+        "meaning": "Vedic meter / prosody (one of the 6 Vedāṅgas) / the Vedas"
+      },
+      {
+        "word": "स्वच्छन्दः",
+        "meaning": "self-willed / spontaneous / independent"
+      },
+      {
+        "word": "छन्दःशास्त्रम्",
+        "meaning": "Pingala's science of Sanskrit poetic meters"
+      }
+    ],
     "iast": "chad[i]",
     "alpha_rank": 323,
     "alpha_aksara": "छ"
@@ -31228,8 +31739,27 @@
     "artha_en": "to break, split",
     "lat_3sg": "चाटयति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"चटति भिनत्ति\" (माधवीयधातुवृत्तौ — \"चट भेदे चुरादिः — चाटयति; भ्वादौ वर्षावरणयोः — चटति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to split, pierce, or break open (चटति 1P / चाटयति 10P), this root is associated in classical lexicons with चटकः / चटका (sparrow), चटुलः (tremulous, charmingly quick), and चाटुः (flattering/sweet speech)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चटुलः",
+        "meaning": "tremulous / nimble / charmingly unsteady (e.g. glances)"
+      },
+      {
+        "word": "चटकः / चटका",
+        "meaning": "sparrow"
+      },
+      {
+        "word": "चाटुः / चाटूक्तिः",
+        "meaning": "sweet or flattering speech"
+      }
+    ],
     "iast": "caṭ[a]",
     "alpha_rank": 288,
     "alpha_aksara": "च"
@@ -32318,8 +32848,23 @@
     "artha_en": "to inspect; to deceive",
     "lat_3sg": "चहयति",
     "panini_note": "Pāṇinian DP: परिकल्कने (Jīva Gosvāmī: आलोचने)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"चहति परिकल्कने\" (माधवीयधातुवृत्तौ — \"चह परिकल्कने भ्वादिः — चहति; चुरादौ चहयति; परिकल्कनं शाठ्यं दर्पो वा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to be deceitful, wicked, or proud (परिकल्कनम् — चहति 1P / चहयति 10P), preserved mainly in the Pāṇinian Dhātupāṭha and Mādhavīya Dhātuvṛtti."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चहनम्",
+        "meaning": "deceit / cunning"
+      },
+      {
+        "word": "चहितः",
+        "meaning": "deceived / tricked"
+      }
+    ],
     "iast": "caha",
     "alpha_rank": 298,
     "alpha_aksara": "च"
@@ -33340,8 +33885,31 @@
     "artha_en": "to paint; to behold a wonder",
     "lat_3sg": "चित्रयति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"चित्रयति भित्तिं चित्रकारः\" (माधवीयधातुवृत्तौ — \"चित्र चित्रीकरणे कदाचिद्दर्शने च चुरादिः कथादिः — चित्रयति\") तथा च वाल्मीकिरामायणे — \"चित्रकूटः\" तथा च श्रीमद्भागवते — \"विचित्रवीर्यः / चित्रकेतुः\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to the kathādi subgroup of Gaṇa 10 (चित्रयति — citrayati, 'paints, adorns with colors, beholds as marvelous'), this root yields चित्रम् (painting / picture / wondrous thing) and विचित्रः (variegated, marvelous, extraordinary)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चित्रम्",
+        "meaning": "painting / picture / marvel / variegated color"
+      },
+      {
+        "word": "विचित्रः",
+        "meaning": "wonderful / variegated / astonishing"
+      },
+      {
+        "word": "चित्रकारः",
+        "meaning": "painter / artist"
+      },
+      {
+        "word": "चित्रकूटः",
+        "meaning": "sacred Citrakūṭa mountain where Śrī Rāma resided"
+      }
+    ],
     "iast": "citra",
     "alpha_rank": 305,
     "alpha_aksara": "च"
