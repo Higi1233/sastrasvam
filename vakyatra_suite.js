@@ -1349,7 +1349,7 @@
         <div class="ap-tabs">
           <button type="button" class="ap-tab-btn ${tab === "dhatu" ? "active" : ""}" data-mit="dhatu">10 Gaṇas (${datasets.dhatu.length})</button>
           <button type="button" class="ap-tab-btn ${tab === "avyaya" ? "active" : ""}" data-mit="avyaya">Avyayas (${datasets.avyaya.length})</button>
-          <button type="button" class="ap-tab-btn ${["grammar","tin","sup","krt","taddhita"].includes(tab) ? "active" : ""}" data-mit="grammar">Tiṅ / Sup / Kṛt / Taddhita (260)</button>
+          <button type="button" class="ap-tab-btn ${["grammar","tin","sup","krt","taddhita"].includes(tab) ? "active" : ""}" data-mit="grammar">Tiṅ / Sup / Kṛt / Taddhita (300)</button>
           <button type="button" class="ap-tab-btn ${tab === "cards" ? "active" : ""}" data-mit="cards">Card-Level Inspector</button>
         </div>`;
 

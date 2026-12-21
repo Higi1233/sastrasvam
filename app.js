@@ -357,9 +357,9 @@ const SECTION_INFO = {
   dhatu: { title: "Dhātus (धातवः)", desc: "" },
   tin: { title: "Tiṅ Pratyayas (तिङ्प्रत्ययाः)", desc: "All 10 Pāṇinian Lakāras, 18 Tiṅ Pratyayas, 10-Gaṇa paradigms, 65 flashcards & active conjugation drills." },
   sup: { title: "Sup Pratyayas (सुप्प्रत्ययाः)", desc: "20 complete nominal & pronominal declension tables, 21 Sup Pratyayas, Kāraka/Upapada rules & 65 flashcards." },
-  krt: { title: "Kṛt Pratyayas (कृत्प्रत्ययाः)", desc: "20×7 Kṛdanta Root Matrix, all 22 Upasargas, 24 Kṛt Pratyayas & 65 mastery flashcards." },
+  krt: { title: "Kṛt Pratyayas (कृत्प्रत्ययाः)", desc: "4-way Present/Past/Future/General + 4 SK Prakaraṇas, 20×8 Matrix, 35 Kṛt Pratyayas, 22 Upasargas & 85 flashcards." },
   avyaya: { title: "Avyayas (अव्ययानि)", desc: "" },
-  taddhita: { title: "Taddhita Pratyayas (तद्धितप्रत्ययाः)", desc: "24 Taddhita Pratyayas, Ādi-Vṛddhi reference, 30 derivation drills & 65 mastery flashcards." }
+  taddhita: { title: "Taddhita Pratyayas (तद्धितप्रत्ययाः)", desc: "All 12 Siddhānta Kaumudī Prakaraṇas (Apatya to Samāsānta), 36 Taddhita Pratyayas, 40 derivation drills & 85 flashcards." }
 };
 
 function navigateSection(slug, push = true) {

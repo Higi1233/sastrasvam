@@ -24,14 +24,14 @@
     },
     krt: {
       title: "Kṛt Pratyayas & 22 Upasargas (कृत्प्रत्ययाः उपसर्गाश्च)",
-      sub: "65 mastery flashcards, 20×7 Kṛdanta Root Matrix, all 22 Upasargas, 24 core Kṛt suffixes & active drills.",
-      tableLabel: "Kṛdanta Matrix & 22 Upasargas",
+      sub: "85 flashcards across Present/Past/Future/General + 4 Siddhānta Kaumudī Prakaraṇas, 20×8 Matrix (w/ Future), 35 Pratyayas & 22 Upasargas.",
+      tableLabel: "Taxonomy, Matrix & Upasargas",
       short: "Kṛt",
     },
     taddhita: {
       title: "Taddhita Pratyayas (तद्धितप्रत्ययाः · Secondary Derivatives)",
-      sub: "65 mastery flashcards, 24 core Taddhita suffixes, Ādi-Vṛddhi reference & 30-item derivation drill.",
-      tableLabel: "24 Taddhita Pratyayas",
+      sub: "85 flashcards across all 12 Siddhānta Kaumudī Prakaraṇas (Apatya, Samūha, Cāturarthika, Svārthika, Samāsānta), 36 Pratyayas & 40 drills.",
+      tableLabel: "12 Prakaraṇas & 36 Pratyayas",
       short: "Taddhita",
     },
   };
@@ -59,6 +59,7 @@
         score: 0,
         total: 0,
         streak: 0,
+        krtDrillIdx: 0,
         taddhitaIdx: 0,
       };
     }
@@ -373,10 +374,19 @@
     if (mod === "krt") {
       const subTabs = `
         <div class="ap-tabs" style="margin-bottom:0.85rem">
-          <button type="button" class="ap-tab-btn ${st.tableSub === "main" ? "active" : ""}" data-tsub="main">20×7 Kṛdanta Root Matrix</button>
-          <button type="button" class="ap-tab-btn ${st.tableSub === "upa" ? "active" : ""}" data-tsub="upa">22 Upasargas (प्रादयः)</button>
-          <button type="button" class="ap-tab-btn ${st.tableSub === "ref" ? "active" : ""}" data-tsub="ref">24 Core Kṛt Pratyayas</button>
+          <button type="button" class="ap-tab-btn ${st.tableSub === "main" ? "active" : ""}" data-tsub="main">4-Way &amp; SK Taxonomy</button>
+          <button type="button" class="ap-tab-btn ${st.tableSub === "matrix" ? "active" : ""}" data-tsub="matrix">20×8 Matrix (w/ Future)</button>
+          <button type="button" class="ap-tab-btn ${st.tableSub === "ref" ? "active" : ""}" data-tsub="ref">35 Kṛt Pratyayas</button>
+          <button type="button" class="ap-tab-btn ${st.tableSub === "upa" ? "active" : ""}" data-tsub="upa">22 Upasargas</button>
         </div>`;
+      if (st.tableSub === "main") {
+        return subTabs + `
+          <p style="font-size:0.82rem;color:var(--muted);margin:0 0 0.7rem"><strong>Complete Kṛdanta Architecture (Pāṇini 3.1.91–3.4.117):</strong> Organized both by the <strong>4 Temporal/Functional Types</strong> (Present, Past, Future, General) and the <strong>4 Siddhānta Kaumudī Prakaraṇas</strong> (Kṛtya, Pūrva-kṛdanta, Uṇādi, Uttara-kṛdanta).</p>
+          <div style="overflow-x:auto"><table class="vs-table">
+            <thead><tr><th>Axis</th><th>Class / Prakaraṇa</th><th>Key Suffixes</th><th>Aṣṭādhyāyī</th><th>Scope &amp; Examples</th></tr></thead>
+            <tbody>${(data.taxonomy || []).map((r) => `<tr><td><span class="avy-mini-badge">${esc(r[0])}</span></td><td class="sa"><strong>${esc(r[1])}</strong></td><td class="sa">${esc(r[2])}</td><td>${esc(r[3])}</td><td class="sa">${esc(r[4])}</td></tr>`).join("")}</tbody>
+          </table></div>`;
+      }
       if (st.tableSub === "upa") {
         return subTabs + `
           <p style="font-size:0.82rem;color:var(--muted);margin:0 0 0.7rem"><strong>उपसर्गेण धात्वर्थो बलादन्यत्र नीयते। प्रहाराहारसंहारविहारपरिहारवत्॥</strong></p>
@@ -388,23 +398,36 @@
       if (st.tableSub === "ref") {
         return subTabs + `
           <table class="vs-table">
-            <thead><tr><th>Kṛt Pratyaya</th><th>Function</th><th>Pāṇini Sūtra</th><th>Canonical Examples</th></tr></thead>
+            <thead><tr><th>Kṛt Pratyaya</th><th>Class &amp; Function</th><th>Pāṇini Sūtra</th><th>Canonical Examples</th></tr></thead>
             <tbody>${data.pratyayas.map((r) => `<tr><td class="sa"><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td class="sa">${esc(r[3])}</td></tr>`).join("")}</tbody>
           </table>`;
       }
       return subTabs + `
-        <p style="font-size:0.8rem;color:var(--muted);margin:0 0 0.65rem">Click any Kṛdanta derivative to hear its pronunciation.</p>
+        <p style="font-size:0.8rem;color:var(--muted);margin:0 0 0.65rem">Full 20×8 Kṛdanta Matrix covering Past (क्त/क्तवतु), Present (शतृ/शानच्), Future (स्य+शतृ/शानच् · लृटः सद् वा), Kṛtya, and Bhāva/Kartṛ forms. Click any cell to hear it.</p>
         <div style="overflow-x:auto"><table class="vs-table">
-          <thead><tr><th>Dhātu</th><th>क्त्वा / ल्यप्</th><th>तुमुन्</th><th>क्त / क्तवतु</th><th>शतृ / शानच्</th><th>कृत्याः</th><th>भाव / कर्तृ</th></tr></thead>
+          <thead><tr><th>Dhātu</th><th>क्त्वा / ल्यप्</th><th>तुमुन्</th><th>भूत (क्त/क्तवतु)</th><th>वर्तमान (शतृ/शानच्)</th><th>भविष्यत् (-स्यन्)</th><th>कृत्याः</th><th>सामान्य (भाव/कर्तृ)</th></tr></thead>
           <tbody>${data.matrix.map((row) => `<tr>${row.map((c, i) => i === 0 ? `<td class="sa"><strong>${esc(c)}</strong></td>` : `<td class="sa pk-form-cell" data-say="${esc(c)}">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody>
         </table></div>`;
     }
 
-    // taddhita
-    return `
-      <p style="font-size:0.82rem;color:var(--muted);margin:0 0 0.7rem"><strong>Ādi-Vṛddhi Rule (Pāṇini 7.2.117):</strong> Before ञित्/णित्/कित् Taddhita suffixes (अण्, इञ्, ढक्, ठक्, ष्यञ्), the first vowel undergoes vṛddhi: अ→आ, इ/ई/ए→ऐ, उ/ऊ/ओ→औ, ऋ→आर्.</p>
+    // taddhita: 2 sub-tabs (12 Siddhānta Kaumudī Prakaraṇas + 36 Core Pratyayas)
+    const tadSubTabs = `
+      <div class="ap-tabs" style="margin-bottom:0.85rem">
+        <button type="button" class="ap-tab-btn ${st.tableSub === "main" ? "active" : ""}" data-tsub="main">12 Siddhānta Kaumudī Prakaraṇas</button>
+        <button type="button" class="ap-tab-btn ${st.tableSub === "ref" ? "active" : ""}" data-tsub="ref">36 Core Taddhita Pratyayas</button>
+      </div>`;
+    if (st.tableSub === "main") {
+      return tadSubTabs + `
+        <p style="font-size:0.82rem;color:var(--muted);margin:0 0 0.7rem"><strong>Complete Taddhita Architecture (Pāṇini Adhyāyas 4.1.76–5.4.160):</strong> All 12 canonical Siddhānta Kaumudī divisions — from Apatya &amp; Gotra through Samūha, Cāturarthika, Svārthika, and Samāsānta compound-endings.</p>
+        <div style="overflow-x:auto"><table class="vs-table">
+          <thead><tr><th>#</th><th>Prakaraṇa</th><th>Key Suffixes</th><th>Aṣṭādhyāyī</th><th>Semantic Scope &amp; Examples</th></tr></thead>
+          <tbody>${(data.taxonomy || []).map((r) => `<tr><td><span class="avy-mini-badge">${esc(r[0])}</span></td><td class="sa"><strong>${esc(r[1])}</strong></td><td class="sa">${esc(r[2])}</td><td>${esc(r[3])}</td><td class="sa">${esc(r[4])}</td></tr>`).join("")}</tbody>
+        </table></div>`;
+    }
+    return tadSubTabs + `
+      <p style="font-size:0.82rem;color:var(--muted);margin:0 0 0.7rem"><strong>Ādi-Vṛddhi Rule (Pāṇini 7.2.117):</strong> Before ञित्/णित्/कित् Taddhita suffixes (अण्, इञ्, ढक्, ठक्, ष्यञ्, यञ्, फक्), the first vowel takes vṛddhi: अ→आ, इ/ई/ए→ऐ, उ/ऊ/ओ→औ, ऋ→आर्.</p>
       <table class="vs-table">
-        <thead><tr><th>Taddhita Pratyaya</th><th>Meaning &amp; Pāṇini Rule</th><th>Scriptural Examples</th></tr></thead>
+        <thead><tr><th>Taddhita Pratyaya</th><th>Prakaraṇa, Meaning &amp; Rule</th><th>Scriptural Examples</th></tr></thead>
         <tbody>${data.pratyayas.map((r) => `<tr><td class="sa"><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td><td class="sa">${esc(r[2])}</td></tr>`).join("")}</tbody>
       </table>`;
   }
@@ -414,12 +437,13 @@
     const st = getModState(mod);
     const data = grammarData[mod];
 
-    const modePills = (mod === "tin" || mod === "sup" || mod === "taddhita")
-      ? `<div class="ap-pills" style="margin-bottom:0.85rem">
-           <button type="button" class="ap-pill ${st.drillMode === "cards" ? "alert-warn" : ""}" data-dmode="cards">Card Mastery Drill (65 Cards)</button>
-           <button type="button" class="ap-pill ${st.drillMode === "paradigm" ? "alert-warn" : ""}" data-dmode="paradigm">${mod === "tin" ? "10-Lakāra Conjugation Drill" : mod === "sup" ? "20-Stem Vibhakti Drill" : "30-Item Derivation Drill"}</button>
-         </div>`
-      : "";
+    const cardCnt = data.cards?.length || 65;
+    const pDrillLbl = mod === "tin" ? "10-Lakāra Conjugation Drill" : mod === "sup" ? "20-Stem Vibhakti Drill" : mod === "krt" ? `Tense & Class Drill (${(data.drills || []).length} Items)` : `Derivation Drill (${(data.drills || []).length} Items)`;
+    const modePills = `
+      <div class="ap-pills" style="margin-bottom:0.85rem">
+        <button type="button" class="ap-pill ${st.drillMode === "cards" ? "alert-warn" : ""}" data-dmode="cards">Card Mastery Drill (${cardCnt} Cards)</button>
+        <button type="button" class="ap-pill ${st.drillMode === "paradigm" ? "alert-warn" : ""}" data-dmode="paradigm">${pDrillLbl}</button>
+      </div>`;
 
     let qObj;
     if (st.drillMode === "paradigm" && mod === "tin") {
@@ -454,6 +478,17 @@
         opts: opts.map((o) => ({ ok: o === ans, html: `<span class="sa" style="font-size:1.1rem">${esc(o)}</span>`, say: o })),
         exp: `${esc(stem.stem)} (${esc(stem.rows[rIdx][0])}, ${numLbl}) = <strong class="sa">${esc(ans)}</strong>`,
         sayAns: ans,
+      };
+    } else if (st.drillMode === "paradigm" && mod === "krt") {
+      const d = data.drills[st.krtDrillIdx % data.drills.length];
+      st.krtDrillIdx += 1;
+      qObj = {
+        badge: "Kṛdanta Tense & Prakaraṇa Classification",
+        main: esc(d.prompt),
+        sub: "Identify the exact Pāṇinian Kṛdanta tense/classification:",
+        opts: d.opts.slice().sort(() => Math.random() - 0.5).map((o) => ({ ok: o === d.ans, html: `<span class="sa">${esc(o)}</span>` })),
+        exp: esc(d.exp),
+        sayAns: d.prompt.split(" ")[0].trim(),
       };
     } else if (st.drillMode === "paradigm" && mod === "taddhita") {
       const d = data.drills[st.taddhitaIdx % data.drills.length];

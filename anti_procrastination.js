@@ -219,7 +219,7 @@
 
     const topPill = document.getElementById("mastery-summary");
     if (topPill) {
-      const defaults = { dhatu: 1142, avyaya: 358, tin: 65, sup: 65, krt: 65, taddhita: 65 };
+      const defaults = { dhatu: 1142, avyaya: 358, tin: 65, sup: 65, krt: 85, taddhita: 85 };
       const m = getMasteredCount(deck);
       const tot = datasets[deck]?.length || defaults[deck] || 65;
       topPill.classList.add("ap-mastery-pill");
@@ -427,7 +427,7 @@
       }
       return { count, total, pct, tierPrefix, nextMilestone, tierLabel: `${total} Avyayas` };
     } else {
-      const total = Math.max(datasets[deck]?.length || 0, 65);
+      const total = Math.max(datasets[deck]?.length || 0, (deck === "krt" || deck === "taddhita") ? 85 : 65);
       const tierPrefix = `${deck}_${total}`;
       const pct = Math.min(100, Math.floor((count / total) * 100));
       let nextMilestone = null;

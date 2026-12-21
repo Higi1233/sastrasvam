@@ -5249,148 +5249,214 @@
   "krt": {
     "pratyayas": [
       [
-        "क्त्वा (ktvā)",
-        "Indeclinable Absolutive ('having done')",
+        "शतृ (śatṛ)",
+        "Present · Active Participle (P · 'doing')",
+        "Pāṇini 3.2.124 (लटः शतृशानचौ)",
+        "गच्छन्, पश्यन्, शृण्वन्, कुर्वन्, स्मरन्, जानन्"
+      ],
+      [
+        "शानच् (śānac)",
+        "Present · Active (A) & Passive Participle",
+        "Pāṇini 3.2.124 & 7.2.82 (आने मुक्)",
+        "वर्धमानः, सेवमानः, शयानः, कुर्वाणः, क्रियमाणः"
+      ],
+      [
+        "चानश् (cānaś)",
+        "Present · Habitual/Ornamental Participle",
+        "Pāṇini 3.2.129 (ताच्छील्यवयोवचनशक्तिषु चानश्)",
+        "पतमानः, भुञ्जानः, मन्दसानः (habitual/graceful action)"
+      ],
+      [
+        "वर्तमान-क्त (Present Kta)",
+        "Present · State/Feeling Participle (ञीतः/मतिबुद्धिपूजा)",
+        "Pāṇini 3.2.187–188",
+        "राज्ञां मतः ('is esteemed'), पूजितः ('is honored'), धृष्टः ('is bold')"
+      ],
+      [
+        "क्त (kta · निष्ठा)",
+        "Past · Passive / Intransitive Participle",
+        "Pāṇini 1.1.26 & 3.2.102 (निष्ठा)",
+        "गतः, कृतः, दृष्टः, श्रुतः, उक्तः, लब्धः, मुक्तः, हितः"
+      ],
+      [
+        "क्तवतु (ktavatu · निष्ठा)",
+        "Past · Active Participle ('he did')",
+        "Pāṇini 1.1.26 & 3.2.102 (निष्ठा)",
+        "गतवान्, कृतवान्, प्रोक्तवान्, दृष्टवान्, श्रुतवान्"
+      ],
+      [
+        "क्वसु (kvasu · लिट् P)",
+        "Past · Perfect Active Participle (Vedic/Classical)",
+        "Pāṇini 3.2.107–109 (क्वसुश्च)",
+        "विद्वान् (विद्), जग्मिवान् (गम्), पेचिवान् (पच्), सेदिवान् (सद्), तस्थिवान् (ष्ठा)"
+      ],
+      [
+        "कानच् (kānac · लिट् A)",
+        "Past · Perfect Ātmanepada Participle",
+        "Pāṇini 3.2.106 (लिटः कानज्वा)",
+        "चक्राणः (कृ), तेपानः (तप्), सेदानः (सद्), जज्ञानः (जन्), ददानः (दा)"
+      ],
+      [
+        "क्त्वा (ktvā · अव्यय)",
+        "Past · Prior-Action Absolutive (unprefixed)",
         "Pāṇini 3.4.21 (समानकर्तृकयोः पूर्वकाले)",
         "गत्वा, कृत्वा, त्यक्त्वा, दृष्ट्वा, श्रुत्वा, भूत्वा, उक्त्वा, दत्त्वा"
       ],
       [
-        "ल्यप् (lyap)",
-        "Absolutive WITH Upasarga ('having done')",
+        "ल्यप् (lyap · अव्यय)",
+        "Past · Prior-Action Absolutive (with Upasarga)",
         "Pāṇini 7.1.37 (समासेऽनञ्पूर्वे क्त्वो ल्यप्)",
         "आगत्य, परित्यज्य, प्रदाय, विज्ञाय, प्रणिपत्य, संन्यस्य, प्राप्य"
       ],
       [
-        "तुमुन् (tumun)",
-        "Infinitive of Purpose ('in order to')",
+        "स्य + शतृ (-स्यन्)",
+        "Future · Active Participle (P · 'about to do')",
+        "Pāṇini 3.3.14 (लृटः सद् वा)",
+        "भविष्यन् (about to be), करिष्यन् (about to do), गमिष्यन्, दास्यन्, द्रक्ष्यन्"
+      ],
+      [
+        "स्य + शानच् (-स्यमानः)",
+        "Future · Middle/Passive Participle ('about to be done')",
+        "Pāṇini 3.3.14 (लृटः सद् वा)",
+        "भविष्यमाणः, करिष्यमाणः, लप्स्यमानः, दास्यमानः, मोक्ष्यमाणः"
+      ],
+      [
+        "तुमुन् (tumun · अव्यय)",
+        "Future · Infinitive of Purpose ('in order to')",
         "Pāṇini 3.3.10 (तुमुन्ण्वुलौ क्रियायां क्रियार्थायाम्)",
-        "गन्तुम्, कर्तुम्, द्रष्टुम्, श्रोतुम्, मोक्तुम्, सोढुम्, वक्तुम्, ज्ञातुम्"
+        "गन्तुम्, कर्तुम्, द्रष्टुम्, श्रोतुम्, मोक्तुम्, सोढुम्, वक्तुम्"
       ],
       [
-        "क्त (kta · निष्ठा)",
-        "Past Passive / Intransitive Participle",
-        "Pāṇini 1.1.26 & 3.2.102 (निष्ठा)",
-        "गतः, कृतः, दृष्टः, श्रुतः, उक्तः, लब्धः, मुक्तः, हितः, पृष्टः, इष्टः"
-      ],
-      [
-        "क्तवतु (ktavatu · निष्ठा)",
-        "Past Active Participle ('he did')",
-        "Pāṇini 1.1.26 & 3.2.102 (निष्ठा)",
-        "गतवान्, कृतवान्, प्रोक्तवान्, दृष्टवान्, श्रुतवान्, लब्धवान्"
-      ],
-      [
-        "शतृ (śatṛ)",
-        "Present Active Participle (Parasmaipada)",
-        "Pāṇini 3.2.124 (लटः शतृशानचावप्रथमासमानाधिकरणे)",
-        "गच्छन्, पश्यन्, शृण्वन्, कुर्वन्, स्मरन्, तिष्ठन्, जानन्, वदन्"
-      ],
-      [
-        "शानच् (śānac)",
-        "Present Active/Passive Participle (Ātmanepada)",
-        "Pāṇini 3.2.124 (आने मुक् · 7.2.82)",
-        "वर्धमानः, सेवमानः, वर्त्तमानः, शयानः, कुर्वाणः, क्रियमाणः, दृश्यमानः"
-      ],
-      [
-        "तव्यत् / तव्य (tavyat)",
-        "Gerundive ('ought to be done')",
+        "तव्यत् / तव्य (कृत्य)",
+        "Future · Gerundive of Duty ('ought to be done')",
         "Pāṇini 3.1.96 (तव्यत्तव्यानीयरः)",
         "कर्तव्यम्, द्रष्टव्यः, श्रोतव्यः, मन्तव्यः, वक्तव्यम्, स्मर्तव्यः"
       ],
       [
-        "अनीयर् (anīyar)",
-        "Gerundive ('worthy/fit to be done')",
+        "अनीयर् (कृत्य)",
+        "Future · Gerundive of Worthiness ('fit to be done')",
         "Pāṇini 3.1.96 (तव्यत्तव्यानीयरः)",
         "दर्शनीयः, पूजनीयः, स्मरणीयः, करणीयम्, वन्दनीयः, माननीयः"
       ],
       [
-        "यत् (yat)",
-        "Gerundive after vowel/labial roots (-य)",
-        "Pāṇini 3.1.97 (अचो यत् · आ→ए 6.4.65)",
-        "देयम् (दा), गेयम् (गै), पेयम् (पा), ज्ञेयम् (ज्ञा), ध्येयम् (ध्यै), लभ्यम्"
+        "यत् (कृत्य · vowel roots)",
+        "Future · Gerundive after vowels/labials (आ→ए)",
+        "Pāṇini 3.1.97 & 6.4.65 (अचो यत्)",
+        "देयम् (दा), गेयम् (गै), पेयम् (पा), ज्ञेयम् (ज्ञा), ध्येयम्, लभ्यम्"
       ],
       [
-        "ण्यत् (ṇyat)",
-        "Gerundive after ṛ/consonant roots (Vṛddhi)",
+        "ण्यत् (कृत्य · ṛ/cons.)",
+        "Future · Gerundive with Vṛddhi",
         "Pāṇini 3.1.124 (ऋहलोर्ण्यत्)",
-        "कार्यम् (कृ), हार्यम् (हृ), वाच्यम् (वच्), भोज्यम् (भुज्), त्याज्यम् (त्यज्)"
+        "कार्यम् (कृ), हार्यम् (हृ), वाच्यम् (वच्), भोज्यम् (भुज्), त्याज्यम्"
       ],
       [
-        "क्यप् (kyap)",
-        "Irregular zero-grade Gerundive",
+        "क्यप् (कृत्य · zero-grade)",
+        "Future · Irregular zero-grade Gerundive",
         "Pāṇini 3.1.106–109 (एतिस्तुशास्वृदृजुषः क्यप्)",
-        "इत्यः, स्तुत्यः, शिष्यः (शासु), वृत्यः, आदृत्यः, कृत्यम्, भृत्यः"
+        "शिष्यः (शासु), स्तुत्यः, इत्यः, कृत्यम्, भृत्यः, आदृत्यः"
+      ],
+      [
+        "केलिमर् (कृत्य · -एलिमः)",
+        "Future/Potential · 'Capable of / Easily X-ed'",
+        "Vārttika on Pāṇ. 3.1.96 (केलिमर उपसंख्यानम्)",
+        "पचेलिमाः माषाः ('beans easily cooked'), भिदेलिमाः काष्ठाः ('wood easily split')"
+      ],
+      [
+        "भविष्यत्-इनि (गम्यादयः)",
+        "Future · Certain/Imminent Future Agent (-ई)",
+        "Pāṇini 3.3.3 (भविष्यति गम्यादयः)",
+        "ग्रामं गमी ('one who will certainly go to the village'), आगामि ('coming/future')"
       ],
       [
         "तृच् / तृन् (tṛc / tṛn)",
-        "Agent Noun ('doer / -er')",
+        "General · Agent Noun (specific -tā́ vs habitual -tā)",
         "Pāṇini 3.1.133 (ण्वुल्तृचौ)",
-        "कर्ता, दाता, द्रष्टा, श्रोता, वक्ता, नेता, हन्ता, भोक्ता, स्रष्टा, वेत्ता"
+        "कर्ता, दाता, द्रष्टा, श्रोता, वक्ता, नेता, हन्ता, भोक्ता, स्रष्टा"
       ],
       [
         "ण्वुल् (ṇvul → अक)",
-        "Agent Noun with Vṛddhi ('-er')",
+        "General · Agent Noun with Vṛddhi ('-er')",
         "Pāṇini 3.1.133 & 7.1.1 (युवोरनाकौ)",
         "कारकः, नायकः, गायकः, पाठकः, सेवकः, रक्षकः, साधकः, बोधकः"
       ],
       [
-        "ल्युट् (lyuṭ → अन)",
-        "Neuter Action / Instrument Noun",
-        "Pāṇini 3.3.115 & 7.1.1 (ल्युट् च)",
-        "गमनम्, करणम्, दर्शनम्, श्रवणम्, स्मरणम्, भोजनम्, साधनम्, ज्ञानम्"
+        "णिनि (ṇini → इन् / ई)",
+        "General · Habitual/Characteristic Agent (Vṛddhi)",
+        "Pāṇini 3.1.134 & 3.2.78 (सुप्यजातौ णिनिस्ताच्छील्ये)",
+        "स्थायी, ब्रह्मचारी, सत्यवादी, धर्माचारी, हितकारी, अनुरागी"
       ],
       [
-        "क्तिन् (ktin → ति)",
-        "Feminine Abstract Action Noun",
+        "घञ् (ghañ → अ)",
+        "General · Masc. Action / Result Noun (Vṛddhi + कुत्व)",
+        "Pāṇini 3.3.18 & 7.3.52 (भावे)",
+        "भावः, त्यागः, योगः, भोगः, मोक्षः, रागः, क्रोधः, लोभः, पाकः, शोकः"
+      ],
+      [
+        "क्तिन् (ktin → तिः)",
+        "General · Fem. Abstract Action Noun (Zero-grade)",
         "Pāṇini 3.3.94 (स्त्रियां क्तिन्)",
         "गतिः, कृतिः, दृष्टिः, श्रुतिः, स्मृतिः, भक्तिः, मुक्तिः, सिद्धिः, शान्तिः"
       ],
       [
-        "घञ् (ghañ → अ)",
-        "Masculine Action / Result Noun (Vṛddhi + कुत्व)",
-        "Pāṇini 3.3.18 (भावे)",
-        "भावः, त्यागः, योगः, भोगः, मोक्षः, रागः, क्रोधः, लोभः, पाकः, शोकः"
+        "ल्युट् (lyuṭ → अनम्)",
+        "General · Neuter Action / Instrument / Locus Noun",
+        "Pāṇini 3.3.115–117 (ल्युट् च)",
+        "गमनम्, करणम्, दर्शनम्, श्रवणम्, स्मरणम्, भोजनम्, साधनम्, आसनम्"
       ],
       [
-        "अच् (ac → अ)",
-        "Agent / Action Noun (Guṇa, Paca-ādi)",
-        "Pāṇini 3.1.134 (नन्दिग्रहिपचादिभ्यो ल्युणिन्यचः)",
-        "पचः, जयः, क्षयः, भवः, चरः, हरः, करः, प्लवः, स्रवः, नयः"
+        "ष्ट्रन् / इत्र (Instrument)",
+        "General · Instrument Noun ('means by which X is done')",
+        "Pāṇini 3.2.182–184 (दाम्नीशसयुयुज... ष्ट्रन्)",
+        "नेत्रम् (णी), शस्त्रम् (शस्), शास्त्रम् (शास्), मन्त्रः (मन्), वस्त्रम्, पवित्रम् (पू)"
+      ],
+      [
+        "अच् / अप् (Paca-ādi)",
+        "General · Agent / Action Noun (Guṇa)",
+        "Pāṇini 3.1.134 & 3.3.57",
+        "जयः, क्षयः, भवः, चरः, हरः, करः, प्लवः, स्रवः, नयः, लयः"
       ],
       [
         "क्विप् (kvip → ∅)",
-        "Zero-suffix Agent / Root Noun",
+        "General · Zero-Suffix Root Noun (Upapada/Simple)",
         "Pāṇini 3.2.76 (क्विप् च)",
-        "चित्, विद् (तत्त्ववित्), भृत् (प्राणभृत्), जित् (इन्द्रियजित्), कृत् (कर्मकृत्)"
+        "चित्, तत्त्ववित्, धर्मवित्, प्राणभृत्, इन्द्रियजित्, कर्मकृत्"
+      ],
+      [
+        "उपपद अण् / ट / क / ड",
+        "General · Upapada Compound-Final Agent",
+        "Pāṇini 3.2.1, 3.2.3, 3.2.20, 3.2.48",
+        "कुम्भकारः (अण्), यशस्करः / दिनकरः (ट), सर्वज्ञः / जलदः (क), पङ्कजम् / खगः (ड)"
+      ],
+      [
+        "उपपद खच् / खश् (मुमागमः)",
+        "General · Upapada with Nasal Augment (-म्-)",
+        "Pāṇini 3.2.28 & 3.2.38 (प्रियवशे वदः खच्)",
+        "प्रियंवदः ('sweet-spoken'), वशंवदः ('obedient'), असूर्यम्पश्या, विधुन्तुदः"
+      ],
+      [
+        "खल् (khal · सु/दुर्/ईषत्)",
+        "General · Easy / Hard to do Adjective",
+        "Pāṇini 3.3.126 (ईषद्दुःसुषु... खल्)",
+        "सुलभः, दुर्लभः, सुकरः, दुष्करः, सुगमः, दुर्गमः, दुस्तरः"
       ],
       [
         "णमुल् (ṇamul → अम्)",
-        "Repeated / Manner Gerund ('repeatedly doing')",
+        "General · Indeclinable Repeated/Manner Gerund",
         "Pāṇini 3.4.22 (आभीक्ष्ण्ये णमुल् च)",
         "स्मारं स्मारम्, पायं पायम्, दर्शं दर्शम्, श्रावं श्रावम्"
       ],
       [
-        "खल् (khal → अ)",
-        "Easy / Hard to do (with सु-/दुर्-/ईषत्)",
-        "Pāṇini 3.3.126 (ईषद्दुःसुषु कृच्छ्राकृच्छ्रार्थेषु खल्)",
-        "सुलभः, दुर्लभः, सुकरः, दुष्करः, सुगमः, दुर्गमः, दुस्तरः"
+        "सन्+उ & इष्णुच्",
+        "General · Desiderative & Habitual Adjectives",
+        "Pāṇini 3.2.168 & 3.2.136",
+        "मुमुक्षुः, जिज्ञासुः, चिकीर्षुः · सहिष्णुः, जिष्णुः, वर्धिष्णुः"
       ],
       [
-        "क / ड (ka / ḍa → अ)",
-        "Compound-final Agent ('who does X')",
-        "Pāṇini 3.2.3 & 3.2.48 (आतोऽनुपसर्गे कः)",
-        "सर्वज्ञः, कृतज्ञः, धर्मज्ञः, अम्बुजः, पङ्कजः, अग्रजः, जलदः, प्रदः"
-      ],
-      [
-        "इष्णुच् / उकञ्",
-        "Habitual Tendency Adjective",
-        "Pāṇini 3.2.136 (अलङ्कृञ्... इष्णुच्)",
-        "सहिष्णुः (patient), वर्धिष्णुः, जिष्णुः (victorious), भवुकः, कामुकः"
-      ],
-      [
-        "उ (u — सन् + उ)",
-        "Desiderative Adjective ('wishing to do')",
-        "Pāṇini 3.2.168 (सनाशंसभिक्ष उः)",
-        "मुमुक्षुः (seeking mokṣa), जिज्ञासुः, चिकीर्षुः, बुभुक्षुः, पिपासुः, तितीर्षुः"
+        "उणादि (Uṇādi · उण्/रन्/तु)",
+        "General · Archaic/Irregular Primary Nouns (5 Pādas)",
+        "Pāṇini 3.3.1 (उणादयो बहुलम्)",
+        "वायुः (वा+उण्), इन्द्रः (इदि+रन्), मनुः (मन्+उ), कारुः (कृ+उण्), बन्धुः"
       ]
     ],
     "matrix": [
@@ -5400,6 +5466,7 @@
         "भवितुम्",
         "भूतः / भूतवान्",
         "भवन्",
+        "भविष्यन् / भविष्यमाणः",
         "भवितव्यम्",
         "भावः / भवनम् / भूतिः"
       ],
@@ -5409,6 +5476,7 @@
         "गन्तुम्",
         "गतः / गतवान्",
         "गच्छन्",
+        "गमिष्यन्",
         "गन्तव्यम् / गम्यम्",
         "गतिः / गमनम् / गन्ता"
       ],
@@ -5418,6 +5486,7 @@
         "कर्तुम्",
         "कृतः / कृतवान्",
         "कुर्वन् / कुर्वाणः",
+        "करिष्यन् / करिष्यमाणः",
         "कर्तव्यम् / कार्यम्",
         "कर्म / कृतिः / कर्ता"
       ],
@@ -5427,6 +5496,7 @@
         "द्रष्टुम्",
         "दृष्टः / दृष्टवान्",
         "पश्यन्",
+        "द्रक्ष्यन् / द्रक्ष्यमाणः",
         "द्रष्टव्यः / दर्शनीयः",
         "दृष्टिः / दर्शनम् / द्रष्टा"
       ],
@@ -5436,6 +5506,7 @@
         "श्रोतुम्",
         "श्रुतः / श्रुतवान्",
         "शृण्वन्",
+        "श्रोष्यन्",
         "श्रोतव्यः / श्रव्यम्",
         "श्रुतिः / श्रवणम् / श्रोता"
       ],
@@ -5445,6 +5516,7 @@
         "वक्तुम्",
         "उक्तः / उक्तवान्",
         "ब्रुवन्",
+        "वक्ष्यन् / वक्ष्यमाणः",
         "वक्तव्यम् / वाच्यम्",
         "उक्तिः / वचनम् / वक्ता"
       ],
@@ -5454,6 +5526,7 @@
         "त्यक्तुम्",
         "त्यक्तः / त्यक्तवान्",
         "त्यजन्",
+        "त्यक्ष्यन्",
         "त्याज्यम् / त्यक्तव्यम्",
         "त्यागः / त्यागी"
       ],
@@ -5463,6 +5536,7 @@
         "मोक्तुम्",
         "मुक्तः / मुक्तवान्",
         "मुञ्चन् / मुञ्चमानः",
+        "मोक्ष्यन् / मोक्ष्यमाणः",
         "मोक्तव्यम् / मोच्यम्",
         "मुक्तिः / मोक्षः / मोचनम्"
       ],
@@ -5472,6 +5546,7 @@
         "दातुम्",
         "दत्तः / दत्तवान्",
         "ददत् / ददानः",
+        "दास्यन् / दास्यमानः",
         "दातव्यम् / देयम्",
         "दानम् / दाता"
       ],
@@ -5481,6 +5556,7 @@
         "ज्ञातुम्",
         "ज्ञातः / ज्ञातवान्",
         "जानन्",
+        "ज्ञास्यन्",
         "ज्ञातव्यम् / ज्ञेयम्",
         "ज्ञानम् / प्रज्ञा / ज्ञाता"
       ],
@@ -5490,6 +5566,7 @@
         "धातुम्",
         "हितः / विहितः",
         "दधत् / दधानः",
+        "धास्यन् / धास्यमानः",
         "धातव्यम् / धेयम्",
         "विधिः / निधिः / धाता"
       ],
@@ -5499,6 +5576,7 @@
         "स्थातुम्",
         "स्थितः / स्थितवान्",
         "तिष्ठन्",
+        "स्थास्यन्",
         "स्थातव्यम् / स्थेयम्",
         "स्थितिः / स्थानम् / स्थाता"
       ],
@@ -5508,6 +5586,7 @@
         "पातुम्",
         "पीतः / पीतवान्",
         "पिबन्",
+        "पास्यन्",
         "पातव्यम् / पेयम्",
         "पानम् / पाता"
       ],
@@ -5517,6 +5596,7 @@
         "लब्धुम्",
         "लब्धः / लब्धवान्",
         "लभमानः",
+        "लप्स्यमानः",
         "लब्धव्यम् / लभ्यम्",
         "लाभः / उपलब्धिः"
       ],
@@ -5526,6 +5606,7 @@
         "प्रष्टुम्",
         "पृष्टः / पृष्टवान्",
         "पृच्छन्",
+        "प्रक्ष्यन्",
         "प्रष्टव्यम्",
         "प्रश्नः / प्रष्टा"
       ],
@@ -5535,6 +5616,7 @@
         "यष्टुम्",
         "इष्टः / इष्टवान्",
         "यजन् / यजमानः",
+        "यक्ष्यन् / यक्ष्यमाणः",
         "यष्टव्यम् / याज्यम्",
         "यज्ञः / इष्टिः / याजकः"
       ],
@@ -5544,6 +5626,7 @@
         "भोक्तुम्",
         "भुक्तः / भुक्तवान्",
         "भुञ्जन् / भुञ्जानः",
+        "भोक्ष्यन् / भोक्ष्यमाणः",
         "भोक्तव्यम् / भोज्यम्",
         "भोगः / भोजनम् / भोक्ता"
       ],
@@ -5553,6 +5636,7 @@
         "हन्तुम्",
         "हतः / हतवान्",
         "घ्नन्",
+        "हनिष्यन्",
         "हन्तव्यम् / वध्यम्",
         "हत्या / वधः / हन्ता"
       ],
@@ -5562,6 +5646,7 @@
         "हर्तुम्",
         "हृतः / हृतवान्",
         "हरन् / हरमाणः",
+        "हरिष्यन् / हरिष्यमाणः",
         "हर्तव्यम् / हार्यम्",
         "हारः / हरणम् / हर्ता"
       ],
@@ -5571,6 +5656,7 @@
         "स्मर्तुम्",
         "स्मृतः / स्मृतवान्",
         "स्मरन्",
+        "स्मरिष्यन्",
         "स्मर्तव्यः / स्मरणीयः",
         "स्मृतिः / स्मरणम्"
       ]
@@ -5692,8 +5778,8 @@
         "id": "krt_001",
         "head": "क्त्वा (Ktvā · -त्वा)",
         "iast": "ktvā · 'having done'",
-        "category": "Absolutives & Infinitive",
-        "category_sa": "क्त्वा-ल्यप्-तुमुन्",
+        "category": "Past Kṛdantas (भूत)",
+        "category_sa": "भूतकृदन्ताः · अव्यय",
         "artha_sa": "समानकर्तृकयोः पूर्वकाले",
         "artha_en": "Indeclinable gerund joining an earlier action to a later one by the same agent (unprefixed roots): गत्वा, कृत्वा, त्यक्त्वा, भूत्वा",
         "panini_note": "Pāṇini 3.4.21 — समानकर्तृकयोः पूर्वकाले",
@@ -5709,8 +5795,8 @@
         "id": "krt_002",
         "head": "ल्यप् (Lyap · -य / -त्य)",
         "iast": "lyap · 'having done (prefixed)'",
-        "category": "Absolutives & Infinitive",
-        "category_sa": "क्त्वा-ल्यप्-तुमुन्",
+        "category": "Past Kṛdantas (भूत)",
+        "category_sa": "भूतकृदन्ताः · अव्यय",
         "artha_sa": "समासेऽनञ्पूर्वे क्त्वो ल्यप्",
         "artha_en": "Replaces क्त्वा whenever a root has an upasarga/prefix (adds -त्य after short vowels: आगत्य, प्रणिपत्य, विज्ञाय, परित्यज्य)",
         "panini_note": "Pāṇini 7.1.37 & 6.1.71 (ह्रस्वस्य पिति कृति तुक्)",
@@ -5726,8 +5812,8 @@
         "id": "krt_003",
         "head": "तुमुन् (Tumun · -तुम्)",
         "iast": "tumun · 'in order to'",
-        "category": "Absolutives & Infinitive",
-        "category_sa": "क्त्वा-ल्यप्-तुमुन्",
+        "category": "Future Kṛdantas (भविष्यत्)",
+        "category_sa": "भविष्यत्कृदन्ताः · तुमुन्",
         "artha_sa": "तुमुन्ण्वुलौ क्रियायां क्रियार्थायाम्",
         "artha_en": "Indeclinable infinitive of purpose with guṇa of root vowel: गन्तुम्, कर्तुम्, द्रष्टुम्, श्रोतुम्, सोढुम्",
         "panini_note": "Pāṇini 3.3.10 — तुमुन्ण्वुलौ...",
@@ -5743,8 +5829,8 @@
         "id": "krt_004",
         "head": "क्त (Kta · निष्ठा · -त/-न)",
         "iast": "kta · Past Passive Participle",
-        "category": "Participles (कृदन्त)",
-        "category_sa": "निष्ठा-शतृ-शानच्",
+        "category": "Past Kṛdantas (भूत)",
+        "category_sa": "भूतकृदन्ताः · निष्ठा",
         "artha_sa": "क्तक्तवतू निष्ठा / निष्ठा",
         "artha_en": "Past passive participle (transitive: कृतः 'done', दृष्टः 'seen') or past active (intransitive/motion: गतः 'gone', स्थितः 'stood')",
         "panini_note": "Pāṇini 1.1.26 & 3.2.102",
@@ -5760,8 +5846,8 @@
         "id": "krt_005",
         "head": "क्तवतु (Ktavatu · -तवान्)",
         "iast": "ktavatu · Past Active Participle",
-        "category": "Participles (कृदन्त)",
-        "category_sa": "निष्ठा-शतृ-शानच्",
+        "category": "Past Kṛdantas (भूत)",
+        "category_sa": "भूतकृदन्ताः · निष्ठा",
         "artha_sa": "क्तक्तवतू निष्ठा (कर्तरि)",
         "artha_en": "Past active participle declining like भगवत् (गतवान्/गतवती/गतवत् — 'he/she/it went'); everyday epic/prose past tense",
         "panini_note": "Pāṇini 1.1.26 & 3.2.102",
@@ -5777,8 +5863,8 @@
         "id": "krt_006",
         "head": "शतृ (Śatṛ · -अन्/-अत्)",
         "iast": "śatṛ · Present Participle (P)",
-        "category": "Participles (कृदन्त)",
-        "category_sa": "निष्ठा-शतृ-शानच्",
+        "category": "Present Kṛdantas (वर्तमान)",
+        "category_sa": "वर्तमानकृदन्ताः",
         "artha_sa": "लटः शतृशानचौ (परस्मैपदे)",
         "artha_en": "Present active participle of Parasmaipada roots ('while doing X'): गच्छन्, पश्यन्, कुर्वन्, शृण्वन्, स्मरन्",
         "panini_note": "Pāṇini 3.2.124 — लटः शतृशानचौ",
@@ -5794,8 +5880,8 @@
         "id": "krt_007",
         "head": "शानच् (Śānac · -मानः/-आनः)",
         "iast": "śānac · Present Participle (A)",
-        "category": "Participles (कृदन्त)",
-        "category_sa": "निष्ठा-शतृ-शानच्",
+        "category": "Present Kṛdantas (वर्तमान)",
+        "category_sa": "वर्तमानकृदन्ताः",
         "artha_sa": "लटः शतृशानचौ (आत्मनेपदे / कर्मणि)",
         "artha_en": "Present participle of Ātmanepada & passive stems: -मानः after thematic -अ (वर्धमानः, क्रियमाणः) and -आनः after athematic (कुर्वाणः, शयानः)",
         "panini_note": "Pāṇini 3.2.124 & 7.2.82 (आने मुक्)",
@@ -5811,8 +5897,8 @@
         "id": "krt_008",
         "head": "तव्यत् (Tavyat · -तव्यः)",
         "iast": "tavyat · 'ought to be done'",
-        "category": "Gerundives (कृत्याः)",
-        "category_sa": "कृत्यप्रत्ययाः",
+        "category": "Future Kṛdantas (भविष्यत्)",
+        "category_sa": "कृत्यप्रक्रिया",
         "artha_sa": "तव्यत्तव्यानीयरः",
         "artha_en": "Gerundive expressing duty/obligation ('should be done'): कर्तव्यम्, द्रष्टव्यः, श्रोतव्यः, मन्तव्यः, स्मर्तव्यः",
         "panini_note": "Pāṇini 3.1.96 — तव्यत्तव्यानीयरः",
@@ -5828,8 +5914,8 @@
         "id": "krt_009",
         "head": "अनीयर् (Anīyar · -अनीयः)",
         "iast": "anīyar · 'worthy to be done'",
-        "category": "Gerundives (कृत्याः)",
-        "category_sa": "कृत्यप्रत्ययाः",
+        "category": "Future Kṛdantas (भविष्यत्)",
+        "category_sa": "कृत्यप्रक्रिया",
         "artha_sa": "तव्यत्तव्यानीयरः (भावकर्मणोः)",
         "artha_en": "Gerundive with guṇa ('fit/deserving to be X-ed'): पूजनीयः, दर्शनीयः, स्मरणीयः, वन्दनीयः, करणीयम्",
         "panini_note": "Pāṇini 3.1.96",
@@ -5845,8 +5931,8 @@
         "id": "krt_010",
         "head": "यत् (Yat · -यः/-यम्)",
         "iast": "yat · Vowel-Root Gerundive",
-        "category": "Gerundives (कृत्याः)",
-        "category_sa": "कृत्यप्रत्ययाः",
+        "category": "Future Kṛdantas (भविष्यत्)",
+        "category_sa": "कृत्यप्रक्रिया",
         "artha_sa": "अचो यत् (ईद्यति ६.४.६५)",
         "artha_en": "Gerundive after vowel-final roots; final आ becomes ए (दा→देयम्, पा→पेयम्, गै→गेयम्, ज्ञा→ज्ञेयम्, ध्यै→ध्येयम्)",
         "panini_note": "Pāṇini 3.1.97 & 6.4.65 — अचो यत् / ईद्यति",
@@ -5862,8 +5948,8 @@
         "id": "krt_011",
         "head": "ण्यत् (Ṇyat · -यः w/ Vṛddhi)",
         "iast": "ṇyat · Consonant/ṛ-Root Gerundive",
-        "category": "Gerundives (कृत्याः)",
-        "category_sa": "कृत्यप्रत्ययाः",
+        "category": "Future Kṛdantas (भविष्यत्)",
+        "category_sa": "कृत्यप्रक्रिया",
         "artha_sa": "ऋहलोर्ण्यत् (चजोः कु घिण्ण्यतोः)",
         "artha_en": "Gerundive after ṛ- or consonant-final roots with vṛddhi: कार्यम् (कृ), हार्यम् (हृ), वाच्यम् (वच्), त्याज्यम् (त्यज्), भोज्यम् (भुज्)",
         "panini_note": "Pāṇini 3.1.124 — ऋहलोर्ण्यत्",
@@ -5879,8 +5965,8 @@
         "id": "krt_012",
         "head": "क्यप् (Kyap · Zero-Grade -यः)",
         "iast": "kyap · Irregular Gerundive",
-        "category": "Gerundives (कृत्याः)",
-        "category_sa": "कृत्यप्रत्ययाः",
+        "category": "Future Kṛdantas (भविष्यत्)",
+        "category_sa": "कृत्यप्रक्रिया",
         "artha_sa": "एतिस्तुशास्वृदृजुषः क्यप्",
         "artha_en": "Special zero-grade gerundive (no guṇa/vṛddhi, adds तुक् after short vowel): शिष्यः (शासु 'to be instructed'), स्तुत्यः, कृत्यम्, भृत्यः",
         "panini_note": "Pāṇini 3.1.109 — एतिस्तुशास्वृदृजुषः क्यप्",
@@ -5896,8 +5982,8 @@
         "id": "krt_013",
         "head": "तृच् / तृन् (Tṛc/Tṛn · -ता)",
         "iast": "tṛc / tṛn · Agent '-er'",
-        "category": "Agent & Action Nouns",
-        "category_sa": "कर्तृभावप्रत्ययाः",
+        "category": "General Kṛdantas (सामान्य)",
+        "category_sa": "सामान्य · कर्तृभाव",
         "artha_sa": "ण्वुल्तृचौ (तृच् = specific; तृन् = habitual)",
         "artha_en": "Primary agent noun ('doer'): कर्ता, दाता, द्रष्टा, श्रोता, वक्ता, नेता, भोक्ता, स्रष्टा, वेत्ता (fem. -त्री: दात्री, नेत्री)",
         "panini_note": "Pāṇini 3.1.133 — ण्वुल्तृचौ",
@@ -5913,8 +5999,8 @@
         "id": "krt_014",
         "head": "ण्वुल् (Ṇvul → -अकः)",
         "iast": "ṇvul · Agent Noun (-akaḥ)",
-        "category": "Agent & Action Nouns",
-        "category_sa": "कर्तृभावप्रत्ययाः",
+        "category": "General Kṛdantas (सामान्य)",
+        "category_sa": "सामान्य · कर्तृभाव",
         "artha_sa": "ण्वुल्तृचौ + युवोरनाकौ (७.१.१)",
         "artha_en": "Replaces वु with अक causing vṛddhi: कारकः, नायकः, गायकः, साधकः, सेवकः, रक्षकः, पाठकः (fem. नायिका, साधिका)",
         "panini_note": "Pāṇini 3.1.133 & 7.1.1",
@@ -5930,8 +6016,8 @@
         "id": "krt_015",
         "head": "ल्युट् (Lyuṭ → -अनम्)",
         "iast": "lyuṭ · Neuter Action Noun",
-        "category": "Agent & Action Nouns",
-        "category_sa": "कर्तृभावप्रत्ययाः",
+        "category": "General Kṛdantas (सामान्य)",
+        "category_sa": "सामान्य · कर्तृभाव",
         "artha_sa": "ल्युट् च + युवोरनाकौ (७.१.१)",
         "artha_en": "Replaces यु with अन forming neuter action/means nouns with guṇa: गमनम्, दर्शनम्, श्रवणम्, स्मरणम्, भोजनम्, साधनम्",
         "panini_note": "Pāṇini 3.3.115 & 7.1.1",
@@ -5947,8 +6033,8 @@
         "id": "krt_016",
         "head": "क्तिन् (Ktin → -तिः)",
         "iast": "ktin · Fem. Abstract Noun",
-        "category": "Agent & Action Nouns",
-        "category_sa": "कर्तृभावप्रत्ययाः",
+        "category": "General Kṛdantas (सामान्य)",
+        "category_sa": "सामान्य · कर्तृभाव",
         "artha_sa": "स्त्रियां क्तिन् (किद् = no guṇa)",
         "artha_en": "Forms feminine abstract nouns with zero-grade root (same stem as क्त!): गतिः, कृतिः, दृष्टिः, श्रुतिः, स्मृतिः, भक्तिः, मुक्तिः, सिद्धिः",
         "panini_note": "Pāṇini 3.3.94 — स्त्रियां क्तिन्",
@@ -5964,8 +6050,8 @@
         "id": "krt_017",
         "head": "घञ् (Ghañ → -अः w/ Vṛddhi)",
         "iast": "ghañ · Masc. Action Noun",
-        "category": "Agent & Action Nouns",
-        "category_sa": "कर्तृभावप्रत्ययाः",
+        "category": "General Kṛdantas (सामान्य)",
+        "category_sa": "सामान्य · कर्तृभाव",
         "artha_sa": "भावे (घञ्) + चजोः कु घिण्ण्यतोः",
         "artha_en": "Masculine action/result nouns with vṛddhi AND palatal→velar shift (च्→क्, ज्→ग्): पच्→पाकः, त्यज्→त्यागः, युज्→योगः, भुज्→भोगः, रञ्ज्→रागः",
         "panini_note": "Pāṇini 3.3.18 & 7.3.52",
@@ -5981,8 +6067,8 @@
         "id": "krt_018",
         "head": "अच् (Ac → -अः w/ Guṇa)",
         "iast": "ac · Paca-ādi Agent/Action",
-        "category": "Agent & Action Nouns",
-        "category_sa": "कर्तृभावप्रत्ययाः",
+        "category": "General Kṛdantas (सामान्य)",
+        "category_sa": "सामान्य · कर्तृभाव",
         "artha_sa": "नन्दिग्रहिपचादिभ्यो ल्युणिन्यचः",
         "artha_en": "Forms simple masculine nouns/adjectives with guṇa (not vṛddhi): जि→जयः, क्षि→क्षयः, भू→भवः, नी→नयः, हृ→हरः",
         "panini_note": "Pāṇini 3.1.134",
@@ -5998,8 +6084,8 @@
         "id": "krt_019",
         "head": "क्विप् (Kvip → Zero Suffix)",
         "iast": "kvip · Zero-Suffix Root Noun",
-        "category": "Agent & Action Nouns",
-        "category_sa": "कर्तृभावप्रत्ययाः",
+        "category": "Upapada & Uṇādi (उपपदोणादि)",
+        "category_sa": "उपपदकृदन्ताः",
         "artha_sa": "क्विप् च (सर्वापहारी लोपः)",
         "artha_en": "Suffix vanishes completely leaving the bare root (adding -त् after short vowels: कृ→कृत्, भृ→भृत्, जि→जित्): तत्त्ववित्, धर्मवित्, कर्मकृत्",
         "panini_note": "Pāṇini 3.2.76 & 6.1.71",
@@ -6015,8 +6101,8 @@
         "id": "krt_020",
         "head": "णमुल् (Ṇamul → -अम्)",
         "iast": "ṇamul · Repeated Action",
-        "category": "Absolutives & Infinitive",
-        "category_sa": "क्त्वा-ल्यप्-तुमुन्",
+        "category": "General Kṛdantas (सामान्य)",
+        "category_sa": "अव्ययकृदन्ताः",
         "artha_sa": "आभीक्ष्ण्ये णमुल् च",
         "artha_en": "Doubled gerund expressing repeated action ('remembering again and again'): स्मारं स्मारम्, पायं पायम्, दर्शं दर्शम्",
         "panini_note": "Pāṇini 3.4.22 — आभीक्ष्ण्ये णमुल् च",
@@ -6032,8 +6118,8 @@
         "id": "krt_021",
         "head": "खल् (Khal · सु-/दुर्- + root)",
         "iast": "khal · 'Easy / Hard to do'",
-        "category": "Special Kṛt Suffixes",
-        "category_sa": "विशिष्टकृत्प्रत्ययाः",
+        "category": "General Kṛdantas (सामान्य)",
+        "category_sa": "सामान्य · विशिष्ट",
         "artha_sa": "ईषद्दुःसुषु कृच्छ्राकृच्छ्रार्थेषु खल्",
         "artha_en": "With सु- ('easy'), दुर्- ('hard'), or ईषत्- ('slightly'): सुलभः, दुर्लभः, सुकरः, दुष्करः, दुस्तरः, सुगमः, दुर्गमः",
         "panini_note": "Pāṇini 3.3.126",
@@ -6049,8 +6135,8 @@
         "id": "krt_022",
         "head": "क / ड (Upapada -ज्ञः/-जः/-दः)",
         "iast": "ka / ḍa · Compound-Final Agent",
-        "category": "Special Kṛt Suffixes",
-        "category_sa": "विशिष्टकृत्प्रत्ययाः",
+        "category": "Upapada & Uṇādi (उपपदोणादि)",
+        "category_sa": "उपपदकृदन्ताः",
         "artha_sa": "आतोऽनुपसर्गे कः / जनसनखनां सञ्झलोः",
         "artha_en": "Drops final आ/अन् in upapada compounds: सर्वज्ञः ('all-knowing'), कृतज्ञः ('grateful'), पङ्कजम् ('lotus'), जलदः ('cloud'), सुखदः",
         "panini_note": "Pāṇini 3.2.3 & 3.2.97",
@@ -6066,8 +6152,8 @@
         "id": "krt_023",
         "head": "सन् + उ (Desiderative -उः)",
         "iast": "san + u · 'Desirous of doing'",
-        "category": "Special Kṛt Suffixes",
-        "category_sa": "विशिष्टकृत्प्रत्ययाः",
+        "category": "General Kṛdantas (सामान्य)",
+        "category_sa": "सामान्य · विशिष्ट",
         "artha_sa": "सनाशंसभिक्ष उः",
         "artha_en": "Attaches -उ to desiderative stems forming iconic spiritual adjectives: मुमुक्षुः ('seeking liberation'), जिज्ञासुः, चिकीर्षुः, बुभुक्षुः, पिपासुः",
         "panini_note": "Pāṇini 3.2.168 — सनाशंसभिक्ष उः",
@@ -6083,8 +6169,8 @@
         "id": "krt_024",
         "head": "इष्णुच् (Iṣṇuc · -इष्णुः)",
         "iast": "iṣṇuc · Habitual Quality",
-        "category": "Special Kṛt Suffixes",
-        "category_sa": "विशिष्टकृत्प्रत्ययाः",
+        "category": "General Kṛdantas (सामान्य)",
+        "category_sa": "सामान्य · विशिष्ट",
         "artha_sa": "अलङ्कृञ्निराकृञ्... इष्णुच्",
         "artha_en": "Denotes a settled natural disposition: सहिष्णुः ('enduring/patient'), जिष्णुः ('ever-victorious'), वर्धिष्णुः ('ever-growing'), चरिष्णुः",
         "panini_note": "Pāṇini 3.2.136–139",
@@ -6792,130 +6878,788 @@
             "translation": "From Me come memory, wisdom, and reasoned removal of doubt (apohanam — apa+ūh)."
           }
         ]
+      },
+      {
+        "id": "krt_066",
+        "head": "चानश् (Cānaś · -आनः/-मानः)",
+        "iast": "cānaś · Habitual Present Participle",
+        "category": "Present Kṛdantas (वर्तमान)",
+        "category_sa": "वर्तमानकृदन्ताः",
+        "artha_sa": "ताच्छील्यवयोवचनशक्तिषु चानश्",
+        "artha_en": "Present participle expressing habitual grace, age, or capacity (e.g., पतमानः, मन्दसानः, निघ्नानः); declines like शानच्",
+        "panini_note": "Pāṇini 3.2.129 — ताच्छील्यवयोवचनशक्तिषु चानश्",
+        "examples": [
+          {
+            "quote_html": "कवचं धारयन् / पुष्पाणि <u>पतमान</u>ानि वने।",
+            "source": "Śāstra · Siddhānta Kaumudī 3.2.129",
+            "translation": "Blossoms falling gracefully (patamānāni — cānaś) in the woodland."
+          }
+        ]
+      },
+      {
+        "id": "krt_067",
+        "head": "वर्तमान-क्त (Present-Sense Kta)",
+        "iast": "vartamāna-kta · 3.2.187–188",
+        "category": "Present Kṛdantas (वर्तमान)",
+        "category_sa": "वर्तमानकृदन्ताः",
+        "artha_sa": "ञीतः क्तः / मतिबुद्धिपूजार्थेभ्यश्च",
+        "artha_en": "Past-form क्त expresses PRESENT tense after ञित् roots (धृष्टः 'is bold') and verbs of thinking/knowing/honoring (राज्ञां मतः/पूजितः/इष्टः 'is esteemed now', governing Genitive!)",
+        "panini_note": "Pāṇini 3.2.187–188 & 2.3.67",
+        "examples": [
+          {
+            "quote_html": "स मे युक्ततमो <u>मतः</u> / सर्वलोकस्य <u>पूजितः</u>।",
+            "source": "Itihāsa · Śrīmad Bhagavad Gītā 6.47",
+            "translation": "He is regarded right now (mataḥ — present-sense kta by 3.2.188) by Me as most united!"
+          }
+        ]
+      },
+      {
+        "id": "krt_068",
+        "head": "क्वसु (Kvasu · लिट् P Participle)",
+        "iast": "kvasu · Perfect Active Participle",
+        "category": "Past Kṛdantas (भूत)",
+        "category_sa": "भूतकृदन्ताः · लिट्",
+        "artha_sa": "क्वसुश्च / भाषायां सदवसश्रुवः",
+        "artha_en": "Remote-past active participle built on the Liṭ stem (declining like विद्वस्): विद्वान् ('one who has realized'), सेदिवान् (सद्), ऊषिवान् (वस्), शुश्रुवान् (श्रु), जग्मिवान् (गम्)",
+        "panini_note": "Pāṇini 3.2.107–108 — क्वसुश्च / भाषायां सदवसश्रुवः",
+        "examples": [
+          {
+            "quote_html": "आनन्दं ब्रह्मणो <u>विद्वान्</u> न बिभेति कुतश्चन।",
+            "source": "Śruti · Taittirīya Upaniṣad 2.4.1",
+            "translation": "The realized knower (vidvān — kvasu of vid) of Brahman's bliss fears nothing."
+          }
+        ]
+      },
+      {
+        "id": "krt_069",
+        "head": "कानच् (Kānac · लिट् A Participle)",
+        "iast": "kānac · Perfect Middle Participle",
+        "category": "Past Kṛdantas (भूत)",
+        "category_sa": "भूतकृदन्ताः · लिट्",
+        "artha_sa": "लिटः कानज्वा (३.२.१०६)",
+        "artha_en": "Remote-past Ātmanepada participle built on the reduplicated Liṭ stem: चक्राणः (having done), तेपानः (having practiced tapas), जज्ञानः (having been born), ददानः",
+        "panini_note": "Pāṇini 3.2.106 — लिटः कानज्वा",
+        "examples": [
+          {
+            "quote_html": "अग्निं दूतं वृणीमहे... <u>जज्ञानः</u> सप्तमातृभिः।",
+            "source": "Śruti · Ṛgveda & Kāvya Tradition",
+            "translation": "Having been born/manifested (jajñānaḥ — kānac of jan) in the sacred rite."
+          }
+        ]
+      },
+      {
+        "id": "krt_070",
+        "head": "ताच्छील्य-घिनुण् / निष्ठान्त-विशेषः",
+        "iast": "seva / kta-past vs present",
+        "category": "Past Kṛdantas (भूत)",
+        "category_sa": "भूतकृदन्ताः · निष्ठा",
+        "artha_sa": "आदिकर्मणि क्तः कर्तरि च (३.४.७१)",
+        "artha_en": "With motion/intransitive roots and verbs of beginning (प्रकृतः 'has begun'), क्त expresses active past ('has gone/arrived': प्रकृतः कटं देवदत्तः)",
+        "panini_note": "Pāṇini 3.4.71–72 — गत्यर्थाकर्मकश्लिषशीङ्स्थासवसजनरुहजीर्यतिभ्यश्च",
+        "examples": [
+          {
+            "quote_html": "संसिद्धिं परमां <u>गताः</u> / स्वधर्मं <u>प्रकृतः</u>।",
+            "source": "Itihāsa · Śrīmad Bhagavad Gītā 8.15",
+            "translation": "Great souls who have attained (gatāḥ — active kta of motion root gam by 3.4.72) supreme perfection."
+          }
+        ]
+      },
+      {
+        "id": "krt_071",
+        "head": "भविष्यत् शतृ (स्य + शतृ · -स्यन्)",
+        "iast": "future śatṛ · 'about to do'",
+        "category": "Future Kṛdantas (भविष्यत्)",
+        "category_sa": "भविष्यत्कृदन्ताः",
+        "artha_sa": "लृटः सद् वा (३.३.१४)",
+        "artha_en": "Future active participle formed by attaching शतृ (-अन्/-अन्ती/-अत्) to the Lṛṭ future stem: भविष्यन् ('about to be'), करिष्यन् ('about to do'), गमिष्यन्, दास्यन्, द्रक्ष्यन्",
+        "panini_note": "Pāṇini 3.3.14 — लृटः सद् वा",
+        "examples": [
+          {
+            "quote_html": "युद्धं <u>करिष्यन्</u> पार्थः / फलं <u>दास्यन्</u> वृक्षः।",
+            "source": "Śāstra · Siddhānta Kaumudī 3.3.14",
+            "translation": "Arjuna, about to fight (kariṣyan — future śatṛ of kṛ); a tree about to bear fruit (dāsyan)."
+          }
+        ]
+      },
+      {
+        "id": "krt_072",
+        "head": "भविष्यत् शानच् (स्य + शानच् · -स्यमानः)",
+        "iast": "future śānac · 'about to be done'",
+        "category": "Future Kṛdantas (भविष्यत्)",
+        "category_sa": "भविष्यत्कृदन्ताः",
+        "artha_sa": "लृटः सद् वा (३.३.१४)",
+        "artha_en": "Future Ātmanepada/Passive participle formed from the Lṛṭ stem + शानच्: भविष्यमाणः ('about to happen'), करिष्यमाणः ('about to be done'), लप्स्यमानः ('about to obtain')",
+        "panini_note": "Pāṇini 3.3.14 — लृटः सद् वा",
+        "examples": [
+          {
+            "quote_html": "<u>करिष्यमाण</u>ं कर्म / <u>भविष्यमाण</u>ः कल्याणकालः।",
+            "source": "Śāstra · Mahābhārata & Siddhānta Kaumudī",
+            "translation": "An action about to be performed (kariṣyamāṇam — future śānac) and auspicious time about to come."
+          }
+        ]
+      },
+      {
+        "id": "krt_073",
+        "head": "भविष्यति गम्यादयः (Future इनि · गमी)",
+        "iast": "bhaviṣyati gamyādayaḥ · '-ī (will surely)'",
+        "category": "Future Kṛdantas (भविष्यत्)",
+        "category_sa": "भविष्यत्कृदन्ताः",
+        "artha_sa": "भविष्यति गम्यादयः (३.३.३)",
+        "artha_en": "Certain/imminent future agentive adjectives in -इन्: गमी ('one who will certainly go'), आगामि ('upcoming/future', as in आगामी कालः), प्रस्थायी, प्रतिबोधी",
+        "panini_note": "Pāṇini 3.3.3 — भविष्यति गम्यादयः",
+        "examples": [
+          {
+            "quote_html": "ग्रामं <u>गमी</u> / <u>आगामि</u>कर्मफलम्।",
+            "source": "Śāstra · Siddhānta Kaumudī 3.3.3 & Vedānta",
+            "translation": "Karma fruit yet to come in the future (āgāmi-karma — future ini by 3.3.3)!"
+          }
+        ]
+      },
+      {
+        "id": "krt_074",
+        "head": "केलिमर् (Kelimar · -एलिमः · 7th Kṛtya)",
+        "iast": "kelimar · 'easily / naturally X-ed'",
+        "category": "Future Kṛdantas (भविष्यत्)",
+        "category_sa": "कृत्यप्रक्रिया",
+        "artha_sa": "केलिमर उपसंख्यानम् (वार्त्तिकम् ३.१.९६)",
+        "artha_en": "The 7th Kṛtya gerundive (Vārttika): expresses effortless capability/ripening — पचेलिमाः माषाः ('beans that cook quickly'), भिदेलिमाः काष्ठाः ('wood that splits cleanly')",
+        "panini_note": "Vārttika on Pāṇini 3.1.96",
+        "examples": [
+          {
+            "quote_html": "<u>पचेलिमा</u> माषाः / <u>भिदेलिमा</u> काष्ठाः।",
+            "source": "Śāstra · Mahābhāṣya & Siddhānta Kaumudī",
+            "translation": "Beans that cook easily (pacelimāḥ — kelimar of pac); wood that splits readily (bhidelimāḥ)."
+          }
+        ]
+      },
+      {
+        "id": "krt_075",
+        "head": "क्रियार्थ-ण्वुल् (Future-Purpose -अकः)",
+        "iast": "kriyārtha ṇvul · 'going in order to X'",
+        "category": "Future Kṛdantas (भविष्यत्)",
+        "category_sa": "भविष्यत्कृदन्ताः",
+        "artha_sa": "तुमुन्ण्वुलौ क्रियायां क्रियार्थायाम् (३.३.१०)",
+        "artha_en": "Alongside तुमुन् ('to see'), ण्वुल् (-अकः) expresses future purpose with a verb of motion: कृष्णं दर्शको व्रजति (= कृष्णं द्रष्टुं व्रजति 'goes in order to see Kṛṣṇa')!",
+        "panini_note": "Pāṇini 3.3.10 — तुमुन्ण्वुलौ क्रियायां क्रियार्थायाम्",
+        "examples": [
+          {
+            "quote_html": "कृष्णं <u>दर्शको</u> व्रजति (= द्रष्टुं व्रजति)।",
+            "source": "Śāstra · Siddhānta Kaumudī 3.3.10",
+            "translation": "He journeys in order to behold (darśakaḥ — future-purpose ṇvul) Lord Kṛṣṇa."
+          }
+        ]
+      },
+      {
+        "id": "krt_076",
+        "head": "णिनि (Ṇini · -ई / -इन् · Habitual)",
+        "iast": "ṇini · Characteristic Agent (Vṛddhi)",
+        "category": "General Kṛdantas (सामान्य)",
+        "category_sa": "सामान्य · कर्तृभाव",
+        "artha_sa": "सुप्यजातौ णिनिस्ताच्छील्ये (३.२.७८)",
+        "artha_en": "Triggers vṛddhi + -इन् for a habitual/defining character trait: सत्यवादी ('habitually truthful'), ब्रह्मचारी, धर्माचारी, हितकारी, स्थायी ('enduring')",
+        "panini_note": "Pāṇini 3.2.78 — सुपि अजातौ णिनिस्ताच्छील्ये",
+        "examples": [
+          {
+            "quote_html": "<u>सत्यवादी</u> जितेन्द्रियः / <u>ब्रह्मचारी</u> दृढव्रतः।",
+            "source": "Itihāsa · Rāmāyaṇa & Gītā Tradition",
+            "translation": "Habitually truthful (satyavādī — ṇini of vad) and steadfast in brahmacarya (brahmacārī)."
+          }
+        ]
+      },
+      {
+        "id": "krt_077",
+        "head": "ष्ट्रन् (Ṣṭran → -त्रम् · Instrument)",
+        "iast": "ṣṭran · Instrument Noun (-tram)",
+        "category": "General Kṛdantas (सामान्य)",
+        "category_sa": "सामान्य · करणम्",
+        "artha_sa": "दाम्नीशसयुयुजस्तुतुदसिसिचमिहपतदशनहः करणे",
+        "artha_en": "Forms foundational Sanskrit instrument nouns ('that by which an action is done'): नेत्रम् (eye — 'by which one is led'), शस्त्रम् (weapon), शास्त्रम् (scripture), मन्त्रः, वस्त्रम्",
+        "panini_note": "Pāṇini 3.2.182–184 & Uṇādi",
+        "examples": [
+          {
+            "quote_html": "तस्माच्<u>छास्त्रं</u> प्रमाणं ते / पद्म<u>नेत्रः</u>।",
+            "source": "Itihāsa · Śrīmad Bhagavad Gītā 16.24",
+            "translation": "Scripture (śāstram — śās+ṣṭran, 'instrument of instruction') is your authority."
+          }
+        ]
+      },
+      {
+        "id": "krt_078",
+        "head": "इत्र (Itra · -इत्रम् · Instrument)",
+        "iast": "itra · Instrument Noun (-itram)",
+        "category": "General Kṛdantas (सामान्य)",
+        "category_sa": "सामान्य · करणम्",
+        "artha_sa": "अर्तिलूधूसूखनसहचर इत्रः (३.२.१८४)",
+        "artha_en": "Forms instrument/means nouns in -इत्रम्: पवित्रम् (पू 'that which purifies'), चरित्रम् (चर् 'conduct/biography'), खनित्रम् (खन् 'spade'), लवित्रम् (लू 'sickle')",
+        "panini_note": "Pāṇini 3.2.184 — अर्तिलूधूसूखनसहचर इत्रः",
+        "examples": [
+          {
+            "quote_html": "न हि ज्ञानेन सदृशं <u>पवित्र</u>मिह विद्यते।",
+            "source": "Itihāsa · Śrīmad Bhagavad Gītā 4.38",
+            "translation": "Nothing in this world is as purifying (pavitram — itra of pūñ) as wisdom."
+          }
+        ]
+      },
+      {
+        "id": "krt_079",
+        "head": "उपपद अण् (कुम्भकारः / धर्मचारः)",
+        "iast": "upapada aṇ · 'maker/doer of X'",
+        "category": "Upapada & Uṇādi (उपपदोणादि)",
+        "category_sa": "उपपदकृदन्ताः",
+        "artha_sa": "कर्मण्यण् (३.२.१)",
+        "artha_en": "Opening sūtra of Upapada-kṛdantas! Object noun + root + अण् (with vṛddhi): कुम्भं करोतीति कुम्भकारः ('potter'), वेदमधीते→वेदपाठः, शास्त्रकारः, भाष्यकारः",
+        "panini_note": "Pāṇini 3.2.1 — कर्मण्यण्",
+        "examples": [
+          {
+            "quote_html": "<u>भाष्यकारः</u> पतञ्जलिः / <u>सूत्रकारः</u> पाणिनिः।",
+            "source": "Śāstra · Vyākaraṇa Tradition",
+            "translation": "Pāṇini the Sūtra-composer (sūtrakāraḥ — karmaṇyaṇ) and Patañjali the Bhāṣya-author (bhāṣyakāraḥ)."
+          }
+        ]
+      },
+      {
+        "id": "krt_080",
+        "head": "उपपद ट (दिनकरः / यशस्करः / प्रभाकरः)",
+        "iast": "upapada ṭa · 'maker of light/fame'",
+        "category": "Upapada & Uṇādi (उपपदोणादि)",
+        "category_sa": "उपपदकृदन्ताः",
+        "artha_sa": "कृञो हेतुताच्छील्यानुलोम्येषु (३.२.२०)",
+        "artha_en": "Object + कृ + ट (no vṛddhi, fem. -करी): दिनकरः / भास्करः / प्रभाकरः ('Sun, maker of day/light'), यशस्करः ('fame-bringing'), भयंकरः, शुभङ्करः",
+        "panini_note": "Pāṇini 3.2.20–21",
+        "examples": [
+          {
+            "quote_html": "<u>भास्करो</u> रक्तमण्डलः / <u>भयङ्करः</u>।",
+            "source": "Itihāsa · Mahābhārata",
+            "translation": "The radiant Sun, maker of light (bhāskaraḥ — ṭa of kṛ)."
+          }
+        ]
+      },
+      {
+        "id": "krt_081",
+        "head": "उपपद खच् (प्रियंवदः / वशंवदः)",
+        "iast": "upapada khac · Nasal Augment (-म्-)",
+        "category": "Upapada & Uṇādi (उपपदोणादि)",
+        "category_sa": "उपपदकृदन्ताः",
+        "artha_sa": "प्रियवशे वदः खच् (३.२.३८) + अरुर्द्विषदजन्तस्य मुम्",
+        "artha_en": "With खित् suffix खच्, the first word receives nasal augment मुम् (-म्-): प्रियंवदः ('sweet-spoken'), वशंवदः ('obedient'), विश्वम्भरः ('Sustainer of the universe')",
+        "panini_note": "Pāṇini 3.2.38 & 6.3.67",
+        "examples": [
+          {
+            "quote_html": "<u>प्रियंवदः</u> सत्यवादी / <u>विश्वम्भरो</u> हरिः।",
+            "source": "Itihāsa · Rāmāyaṇa & Purāṇa",
+            "translation": "Sweet-spoken (priyaṁvadaḥ — khac with mum) and Sustainer of the cosmos (viśvambharaḥ)."
+          }
+        ]
+      },
+      {
+        "id": "krt_082",
+        "head": "उपपद खश् (असूर्यम्पश्या / विधुन्तुदः)",
+        "iast": "upapada khaś · Thematic -अ w/ मुम्",
+        "category": "Upapada & Uṇādi (उपपदोणादि)",
+        "category_sa": "उपपदकृदन्ताः",
+        "artha_sa": "असूर्यललाटयोर्दृशितपोः / एजेः खश् (३.२.२८–३६)",
+        "artha_en": "Like खच्, inserts मुम् (-म्-) + gaṇa vikaraṇa: असूर्यम्पश्या ('who sees not the sun'), विधुन्तुदः ('Rāhu, tormentor of the Moon'), जनमेजयः ('who makes people tremble')",
+        "panini_note": "Pāṇini 3.2.28–36 & 6.3.67",
+        "examples": [
+          {
+            "quote_html": "राजा <u>जनमेजयः</u> / <u>विधुन्तुदः</u>।",
+            "source": "Itihāsa · Mahābhārata Ādiparva",
+            "translation": "King Janamejaya (jana + ej + khaś with mum, 'causing foes to tremble')."
+          }
+        ]
+      },
+      {
+        "id": "krt_083",
+        "head": "उणादिः — उण् (वायुः / कारुः / पायुः)",
+        "iast": "uṇādi uṇ · 'वायुः, कारुः'",
+        "category": "Upapada & Uṇādi (उपपदोणादि)",
+        "category_sa": "उणादिप्रकरणम्",
+        "artha_sa": "उणादयो बहुलम् (३.३.१) — कृवापाजिमिस्वदिसाध्यशूभ्य उण्",
+        "artha_en": "The opening Uṇādi sūtra (Uṇādi 1.1)! Adds उण् with vṛddhi/yuk: वा→वायुः ('wind'), कृ→कारुः ('artisan'), पा→पायुः, स्वाद्→स्वादुः ('sweet'), अश्→आशुः ('swift')",
+        "panini_note": "Pāṇini 3.3.1 & Uṇādi Sūtra 1.1",
+        "examples": [
+          {
+            "quote_html": "<u>वायु</u>र्गन्धानिवाशयात् / <u>आशु</u> बुद्धिः पर्यवतिष्ठते।",
+            "source": "Itihāsa · Gītā 15.8 & 2.65",
+            "translation": "Wind (vāyuḥ — vā+uṇ) carrying scents; swift (āśu — aś+uṇ)."
+          }
+        ]
+      },
+      {
+        "id": "krt_084",
+        "head": "उणादिः — रन् / उ (इन्द्रः / मनुः / बन्धुः)",
+        "iast": "uṇādi ran/u · 'इन्द्रः, मनुः'",
+        "category": "Upapada & Uṇādi (उपपदोणादि)",
+        "category_sa": "उणादिप्रकरणम्",
+        "artha_sa": "इदि परमैश्वर्ये + रन् → इन्द्रः (उणादि २.२८)",
+        "artha_en": "Classic Uṇādi nouns whose roots are veiled without Vyākaraṇa: इदि+रन्→इन्द्रः ('Supreme Sovereign'), मन्+उ→मनुः ('Thinker / Progenitor of humankind'), बन्ध्+उ→बन्धुः ('kinsman')",
+        "panini_note": "Pāṇini 3.3.1 & Uṇādi Sūtra 2.28",
+        "examples": [
+          {
+            "quote_html": "<u>मनु</u>र्भव जनया दैव्यं जनम् / <u>इन्द्रियाणां</u> मनश्चास्मि।",
+            "source": "Śruti · Ṛgveda 10.53.6 & Gītā 10.22",
+            "translation": "Be a true thinker (Manu — man+u); among the senses (indriyāṇām — from idi+ran Indra)."
+          }
+        ]
+      },
+      {
+        "id": "krt_085",
+        "head": "अव्ययकृदन्ताः (4 Indeclinable Kṛts)",
+        "iast": "avyaya-kṛdanta · 1.1.39–40",
+        "category": "General Kṛdantas (सामान्य)",
+        "category_sa": "अव्ययकृदन्ताः",
+        "artha_sa": "कृन्मेजन्तः / क्त्वातोसुन्कसुनः (१.१.३९–४०)",
+        "artha_en": "Pāṇini declares Kṛdantas ending in -म् (तुमुन्, णमुल्), -ए/-ओ/-ऐ/-औ, and क्त्वा/ल्यप् to be indeclinable Avyayas—never taking Vibhakti case endings!",
+        "panini_note": "Pāṇini 1.1.39–40",
+        "examples": [
+          {
+            "quote_html": "<u>ज्ञात्वा</u> <u>द्रष्टुं</u> च तत्त्वेन <u>प्रवेष्टुं</u> च परन्तप।",
+            "source": "Itihāsa · Śrīmad Bhagavad Gītā 11.54",
+            "translation": "All three forms—ज्ञात्वा (ktvā), द्रष्टुम् & प्रवेष्टुम् (tumun)—are indeclinable Avyaya-kṛdantas!"
+          }
+        ]
+      }
+    ],
+    "taxonomy": [
+      [
+        "Temporal · 1",
+        "वर्तमानकृदन्ताः (Present)",
+        "शतृ, शानच्, चानश्, वर्तमान-क्त (ञीतः / मतिबुद्धिपूजा)",
+        "Pāṇ. 3.2.124–133, 3.2.187–188",
+        "Action happening simultaneously with the main verb ('doing / being done') or present state: गच्छन्, वर्धमानः, क्रियमाणः, राज्ञां मतः"
+      ],
+      [
+        "Temporal · 2",
+        "भूतकृदन्ताः (Past)",
+        "क्त, क्तवतु (निष्ठा), क्वसु, कानच् (लिट्), क्त्वा, ल्यप्",
+        "Pāṇ. 1.1.26, 3.2.102–108, 3.4.21",
+        "Completed past action, remote perfect participles, & prior-action absolutives: गतः, कृतवान्, विद्वान्, चक्राणः, गत्वा, परित्यज्य"
+      ],
+      [
+        "Temporal · 3",
+        "भविष्यत्कृदन्ताः (Future)",
+        "स्य+शतृ (-स्यन्), स्य+शानच् (-स्यमानः), तुमुन्, कृत्याः (७), गम्यादयः (इनि)",
+        "Pāṇ. 3.1.95–132, 3.3.3, 3.3.10–14",
+        "Future active/passive participles ('about to do'), purpose infinitives, & future-obligation gerundives: करिष्यन्, भविष्यमाणः, द्रष्टुम्, कर्तव्यम्, गमी"
+      ],
+      [
+        "Temporal · 4",
+        "सामान्यकृदन्ताः (General / Timeless)",
+        "तृच्/तृन्, ण्वुल्, घञ्, क्तिन्, ल्युट्, अच्, क्विप्, णिनि, ष्ट्रन्, खल्, इष्णुच्, सन्+उ",
+        "Pāṇ. 3.1.133–3.4.117",
+        "Timeless agent, action, instrument, locus, habitual & desiderative nouns/adjectives: कर्ता, साधकः, योगः, भक्तिः, दर्शनम्, नेत्रम्, सुलभः, मुमुक्षुः"
+      ],
+      [
+        "SK Prakaraṇa 1",
+        "कृत्यप्रक्रिया (Kṛtya · 7 Gerundives)",
+        "तव्यत्, तव्य, अनीयर्, यत्, ण्यत्, क्यप्, केलिमर्",
+        "Pāṇ. 3.1.95–132",
+        "Passive/impersonal obligation, fitness & possibility ('ought to be done'): कर्तव्यम्, पूजनीयः, देयम्, कार्यम्, शिष्यः, पचेलिमाः"
+      ],
+      [
+        "SK Prakaraṇa 2",
+        "पूर्वकृदन्तम् (Pūrva-kṛdanta)",
+        "ण्वुल्, तृच्, अच्, णिनि, उपपदकृदन्ताः (अण्, क, ड, खच्, ट, क्विप्), भूत-वर्तमानकृदन्ताः",
+        "Pāṇ. 3.1.133–3.2.188",
+        "Primary agentives, Upapada root-compounds (कुम्भकारः, सर्वज्ञः, पङ्कजम्, प्रियंवदः), and Present/Past participles (शतृ, शानच्, क्त, क्वसु, कानच्)"
+      ],
+      [
+        "SK Prakaraṇa 3",
+        "उणादिप्रकरणम् (Uṇādi · 5 Pādas)",
+        "उण्, रन्, तु, नु, क्तु, वन्, नि (उणादयो बहुलम्)",
+        "Pāṇ. 3.3.1 (उणादयो बहुलम्)",
+        "Archaic/irregular primary nominal derivations from verbal roots: वायुः (वा+उण्), इन्द्रः (इदि+रन्), मनुः, कारुः, पायुः, बन्धुः, शङ्खः"
+      ],
+      [
+        "SK Prakaraṇa 4",
+        "उत्तरकृदन्तम् (Uttara-kṛdanta)",
+        "भविष्यत् (लृटः सद् वा), तुमुन्, भावकृदन्ताः (घञ्, क्तिन्, ल्युट्, अङ्), खल्, अव्ययकृदन्ताः (क्त्वा, ल्यप्, णमुल्)",
+        "Pāṇ. 3.3.2–3.4.117",
+        "Future participles, infinitives, abstract action nouns, सु/दुर्-खल् adjectives, and indeclinable absolutives (अव्ययकृदन्ताः)"
+      ]
+    ],
+    "drills": [
+      {
+        "prompt": "भविष्यन् / करिष्यन् (लृटः सद् वा · 3.3.14)",
+        "ans": "Future Active Participle (भविष्यत् · स्य+शतृ)",
+        "opts": [
+          "Present Active Participle (वर्तमान · शतृ)",
+          "Future Active Participle (भविष्यत् · स्य+शतृ)",
+          "Past Perfect Participle (भूत · क्वसु)",
+          "Gerundive (कृत्य · अनीयर्)"
+        ],
+        "exp": "Pāṇini 3.3.14 (लृटः सद् वा) attaches शतृ to the future stem: भविष्यन् ('about to be'), करिष्यन् ('about to do')."
+      },
+      {
+        "prompt": "करिष्यमाणः / लप्स्यमानः (लृटः सद् वा · 3.3.14)",
+        "ans": "Future Middle/Passive Participle (भविष्यत् · स्य+शानच्)",
+        "opts": [
+          "Present Participle (वर्तमान · शानच्)",
+          "Past Participle (भूत · कानच्)",
+          "Future Middle/Passive Participle (भविष्यत् · स्य+शानच्)",
+          "General Action Noun (सामान्य · ल्युट्)"
+        ],
+        "exp": "Future stem + शानच् yields Future Middle/Passive Participle: करिष्यमाणः ('about to be done')."
+      },
+      {
+        "prompt": "विद्वान् / जग्मिवान् / सेदिवान् (क्वसु · 3.2.107)",
+        "ans": "Past Perfect Active Participle (भूत · क्वसु)",
+        "opts": [
+          "Present Active Participle (वर्तमान · शतृ)",
+          "Past Perfect Active Participle (भूत · क्वसु)",
+          "Future Active Participle (भविष्यत् · स्य+शतृ)",
+          "General Agent Noun (सामान्य · तृच्)"
+        ],
+        "exp": "क्वसु (Pāṇ. 3.2.107) forms remote-past (Liṭ) active participles: विद्वान्, जग्मिवान्, सेदिवान्."
+      },
+      {
+        "prompt": "चक्राणः / तेपानः / जज्ञानः (कानच् · 3.2.106)",
+        "ans": "Past Perfect Middle Participle (भूत · कानच्)",
+        "opts": [
+          "Present Participle (वर्तमान · शानच्)",
+          "Past Perfect Middle Participle (भूत · कानच्)",
+          "Future Participle (भविष्यत् · स्य+शानच्)",
+          "Gerundive (कृत्य · तव्यत्)"
+        ],
+        "exp": "कानच् (Pāṇ. 3.2.106) forms remote-past (Liṭ) Ātmanepada participles on reduplicated stems."
+      },
+      {
+        "prompt": "गच्छन् / पश्यन् / कुर्वन् (शतृ · 3.2.124)",
+        "ans": "Present Active Participle (वर्तमान · शतृ)",
+        "opts": [
+          "Present Active Participle (वर्तमान · शतृ)",
+          "Past Active Participle (भूत · क्तवतु)",
+          "Future Participle (भविष्यत् · स्य+शतृ)",
+          "Upapada Compound (उपपद · क)"
+        ],
+        "exp": "शतृ (Pāṇ. 3.2.124) forms Present Active Participles for Parasmaipada roots."
+      },
+      {
+        "prompt": "क्रियमाणः / वर्धमानः / शयानः (शानच् · 3.2.124)",
+        "ans": "Present Middle/Passive Participle (वर्तमान · शानच्)",
+        "opts": [
+          "Past Passive Participle (भूत · क्त)",
+          "Present Middle/Passive Participle (वर्तमान · शानच्)",
+          "Future Participle (भविष्यत् · स्य+शानच्)",
+          "Uṇādi Noun (उणादि · उण्)"
+        ],
+        "exp": "शानच् forms Present Ātmanepada and Present Passive Participles."
+      },
+      {
+        "prompt": "राज्ञां मतः / पूजितः (मतिबुद्धिपूजार्थेभ्यश्च · 3.2.188)",
+        "ans": "Present-Sense Kta (वर्तमान-क्त)",
+        "opts": [
+          "Future Gerundive (कृत्य)",
+          "Present-Sense Kta (वर्तमान-क्त)",
+          "Past Absolutive (क्त्वा)",
+          "General Instrument (ष्ट्रन्)"
+        ],
+        "exp": "By Pāṇini 3.2.188, क्त after roots of thinking, knowing, and honoring expresses PRESENT tense ('is esteemed')."
+      },
+      {
+        "prompt": "पचेलिमाः माषाः / भिदेलिमाः काष्ठाः (केलिमर्)",
+        "ans": "7th Kṛtya Gerundive (कृत्यप्रक्रिया · केलिमर्)",
+        "opts": [
+          "Past Participle (भूत · क्त)",
+          "7th Kṛtya Gerundive (कृत्यप्रक्रिया · केलिमर्)",
+          "Uṇādi Noun (उणादि)",
+          "Upapada Compound (उपपद · खच्)"
+        ],
+        "exp": "केलिमर् (Vārttika on 3.1.96) is the 7th Kṛtya suffix ('easily cooked / easily split')."
+      },
+      {
+        "prompt": "ग्रामं गमी / आगामी कालः (3.3.3)",
+        "ans": "Future Agentive Adjective (भविष्यत् · गम्यादयः इनि)",
+        "opts": [
+          "Present Participle (वर्तमान)",
+          "Past Perfect Participle (भूत)",
+          "Future Agentive Adjective (भविष्यत् · गम्यादयः इनि)",
+          "Abstract Noun (भाव · क्तिन्)"
+        ],
+        "exp": "Pāṇini 3.3.3 (भविष्यति गम्यादयः) uses -इन् for imminent/certain future ('about to come / future')."
+      },
+      {
+        "prompt": "गत्वा / परित्यज्य / प्रदाय (3.4.21 & 7.1.37)",
+        "ans": "Past Prior-Action Absolutive (भूत · अव्ययकृदन्त)",
+        "opts": [
+          "Present Participle (वर्तमान)",
+          "Past Prior-Action Absolutive (भूत · अव्ययकृदन्त)",
+          "Future Infinitive (भविष्यत् · तुमुन्)",
+          "General Agent Noun (सामान्य · ण्वुल्)"
+        ],
+        "exp": "क्त्वा (unprefixed) and ल्यप् (prefixed) express a completed prior action and are indeclinable Avyayas."
+      },
+      {
+        "prompt": "द्रष्टुम् / गन्तुम् / मोक्तुम् (तुमुन् · 3.3.10)",
+        "ans": "Future-Purpose Infinitive (भविष्यत् · अव्ययकृदन्त)",
+        "opts": [
+          "Past Absolutive (भूत · क्त्वा)",
+          "Present Participle (वर्तमान · शतृ)",
+          "Future-Purpose Infinitive (भविष्यत् · अव्ययकृदन्त)",
+          "General Action Noun (ल्युट्)"
+        ],
+        "exp": "तुमुन् (Pāṇ. 3.3.10) denotes future purpose ('in order to see/go/free') and is an Avyaya."
+      },
+      {
+        "prompt": "वायुः (वा+उण्) / इन्द्रः (इदि+रन्) / मनुः",
+        "ans": "Uṇādi Primary Noun (उणादिप्रकरणम् · 3.3.1)",
+        "opts": [
+          "Kṛtya Gerundive (कृत्यप्रक्रिया)",
+          "Uṇādi Primary Noun (उणादिप्रकरणम् · 3.3.1)",
+          "Future Participle (भविष्यत्)",
+          "Upapada Compound (उपपद)"
+        ],
+        "exp": "Pāṇini 3.3.1 (उणादयो बहुलम्) covers the 5-Pāda Uṇādi class of irregular primary nouns."
+      },
+      {
+        "prompt": "कुम्भकारः / प्रियंवदः / सर्वज्ञः / पङ्कजम्",
+        "ans": "Upapada Kṛdanta (पूर्वकृदन्त · उपपदसमासः)",
+        "opts": [
+          "Upapada Kṛdanta (पूर्वकृदन्त · उपपदसमासः)",
+          "Future Participle (भविष्यत्)",
+          "Uṇādi Noun (उणादि)",
+          "Past Passive Participle (क्त)"
+        ],
+        "exp": "Upapada Kṛdantas (3.2.1–101) fuse a preceding word with a primary verbal derivative (अण्, खच्, क, ड)."
+      },
+      {
+        "prompt": "नेत्रम् / शस्त्रम् / शास्त्रम् / पवित्रम्",
+        "ans": "General Instrument Noun (सामान्य · ष्ट्रन् / इत्र)",
+        "opts": [
+          "Present Participle (वर्तमान)",
+          "Future Participle (भविष्यत्)",
+          "General Instrument Noun (सामान्य · ष्ट्रन् / इत्र)",
+          "Past Active Participle (क्तवतु)"
+        ],
+        "exp": "ष्ट्रन् and इत्र (3.2.182–184) derive timeless instrument nouns ('means by which X is done')."
+      },
+      {
+        "prompt": "सत्यवादी / ब्रह्मचारी / स्थायी (णिनि · 3.2.78)",
+        "ans": "General Habitual Agent (सामान्य · णिनि)",
+        "opts": [
+          "Future Participle (भविष्यत्)",
+          "General Habitual Agent (सामान्य · णिनि)",
+          "Past Passive Participle (क्त)",
+          "Uṇādi Noun (उणादि)"
+        ],
+        "exp": "णिनि (3.2.78 ताच्छील्ये) forms characteristic habitual agents with vṛddhi."
+      },
+      {
+        "prompt": "स्मारं स्मारम् / पायं पायम् (णमुल् · 3.4.22)",
+        "ans": "General Repeated-Action Avyaya (अव्ययकृदन्त · णमुल्)",
+        "opts": [
+          "Future Infinitive (तुमुन्)",
+          "General Repeated-Action Avyaya (अव्ययकृदन्त · णमुल्)",
+          "Past Perfect Participle (क्वसु)",
+          "Gerundive (कृत्य)"
+        ],
+        "exp": "णमुल् (3.4.22 आभीक्ष्ण्ये) creates indeclinable doubled gerunds for repeated action."
+      },
+      {
+        "prompt": "कृतवान् / प्रोक्तवान् / दृष्टवान् (क्तवतु · 1.1.26)",
+        "ans": "Past Active Participle (भूत · निष्ठा क्तवतु)",
+        "opts": [
+          "Present Active Participle (वर्तमान · शतृ)",
+          "Past Active Participle (भूत · निष्ठा क्तवतु)",
+          "Future Active Participle (भविष्यत् · स्य+शतृ)",
+          "General Agent (तृच्)"
+        ],
+        "exp": "क्त and क्तवतु together carry the technical name निष्ठा (1.1.26) for past participles."
+      },
+      {
+        "prompt": "कर्तव्यम् / देयम् / कार्यम् / शिष्यः",
+        "ans": "Future-Obligation Gerundive (कृत्यप्रक्रिया)",
+        "opts": [
+          "Past Participle (भूत · निष्ठा)",
+          "Present Participle (वर्तमान)",
+          "Future-Obligation Gerundive (कृत्यप्रक्रिया)",
+          "Uṇādi Noun (उणादि)"
+        ],
+        "exp": "The Kṛtya group (तव्यत्, अनीयर्, यत्, ण्यत्, क्यप्, केलिमर्) expresses obligation/worthiness/potential."
       }
     ]
   },
   "taddhita": {
     "pratyayas": [
       [
-        "अण् (aṇ · Ādi-vṛddhi)",
-        "Descendant, origin, deity, or 'pertaining to' (Pāṇini 4.1.83)",
-        "वसुदेव→वासुदेवः · पृथा→पार्थः · कुरु→कौरवः · पाण्डु→पाण्डवः · रघु→राघवः · विष्णु→वैष्णवः · शिव→शैवः"
+        "अण् (Apatya/Deity/Vikāra)",
+        "Apatya/Raktādi/Śaiṣika · Ādi-Vṛddhi (4.1.83)",
+        "वासुदेवः, पार्थः, पाण्डवः, राघवः, वैष्णवः, भागवतम्, गौरवम्, यौवनम्"
       ],
       [
-        "इञ् (iñ · Ādi-vṛddhi + इ)",
-        "Patronymic of a-ending stems ('son of X' · Pāṇini 4.1.95)",
-        "दशरथ→दाशरथिः (Rāma) · सुमित्रा→सौमित्रिः (Lakṣmaṇa) · द्रोण→द्रौणिः · जनक→जानकिः"
+        "इञ् (Patronymic -इः)",
+        "Apatyādhikāra · a-stem child (4.1.95)",
+        "दाशरथिः (दशरथ), सौमित्रिः (सुमित्रा), द्रौणिः (द्रोण)"
       ],
       [
-        "ढक् (ḍhak → एय + Ādi-vṛddhi)",
-        "Metronymic / descendant of fem. stems (Pāṇini 4.1.120)",
-        "कुन्ती→कौन्तेयः (Arjuna) · गङ्गा→गाङ्गेयः (Bhīṣma) · राधा→राधेयः (Karṇa) · विनता→वैनतेयः (Garuḍa)"
+        "ढक् (Metronymic -एयः)",
+        "Apatyādhikāra · fem.-stem child (4.1.120)",
+        "कौन्तेयः (कुन्ती), गाङ्गेयः (गङ्गा), वैनतेयः (विनता), राधेयः (राधा)"
       ],
       [
-        "ठक् (ṭhak → इक + Ādi-vṛddhi)",
-        "Pertaining to, practicing, or studying (Pāṇini 4.2.60 & 7.3.50)",
-        "धर्म→धार्मिकः · वेद→वैदिकः · कर्म→कार्मिकः · सत्त्व→सात्त्विकः · इतिहास→ऐतिहासिकः · अध्यात्म→आध्यात्मिकः"
+        "यञ् / फक् (Gotra · -यः / -आयनः)",
+        "Apatyādhikāra · Gotra lineage (4.1.99, 105)",
+        "गार्ग्यः (गर्ग), वात्स्यः (वत्स), कात्यायनः (कत्य), नारायणः / नाडायनः"
       ],
       [
-        "छ (cha → ईय)",
-        "Pertaining to / belonging to (Pāṇini 4.2.114 & 7.1.2)",
-        "भारत→भारतीयः · राष्ट्र→राष्ट्रीयः · भवत्→भवदीयः · मद्→मदीयः · त्वद्→त्वदीयः · शास्त्र→शास्त्रीयः"
+        "तस्य समूहः (तल् / अण् / य / वुञ्)",
+        "Raktādi · Collective Noun (4.2.37–51)",
+        "जनता (collection of people), ग्रामता, भैक्षम् (alms), ब्राह्मण्यम्, पाश्या"
       ],
       [
-        "त्व (tva · Neuter)",
-        "Abstract state '-ness / -hood' (Pāṇini 5.1.119 · always Neuter)",
-        "सम→समत्वम् · देव→देवत्वम् · गुरु→गुरुत्वम् · ब्रह्म→ब्रह्मत्वम् · सत्→सत्त्वम् · अमृत→अमृतत्वम्"
+        "तदधीते तद्वेद (अण् / वुन् / ठक्)",
+        "Raktādi · Scholar/Master of X (4.2.59)",
+        "वैयाकरणः (Vyākaraṇa), मीमांसकः, वेदान्ती, छान्दसः, ज्योतिषिकः"
       ],
       [
-        "तल् (tal → ता · Feminine)",
-        "Abstract state '-ness / -hood' (Pāṇini 5.1.119 · always Feminine)",
-        "देव→देवता · सम→समता · गुरु→गुरुता · शुद्ध→शुद्धता · स्थिर→स्थिरता · नम्र→नम्रता"
+        "चातुरर्थिक (4 Place Senses)",
+        "Cāturarthika · Place Origin/Builder/Near (4.2.67)",
+        "कौशाम्बी (built by Kuśāmba), वैदिशम् (near Vidiśā), औदुम्बरम्"
       ],
       [
-        "ष्यञ् (ṣyañ → य + Ādi-vṛddhi)",
-        "Abstract quality noun (Neuter · Pāṇini 5.1.124)",
-        "धीर→धैर्यम् · शूर→शौर्यम् · मधुर→माधुर्यम् · सुन्दर→सौन्दर्यम् · दक्ष→दाक्ष्यम् · शुचि→शौचम्"
+        "ठक् (→ -इकः w/ Ādi-Vṛddhi)",
+        "Śaiṣika/Prāgvahatīya · Pertaining/Practicing (7.3.50)",
+        "धार्मिकः, वैदिकः, सात्त्विकः, आध्यात्मिकः, ऐतिहासिकः, आक्षिकः"
       ],
       [
-        "इमनिच् (imanic → इमन्)",
-        "Abstract quality of Pṛthu-ādi adjectives (Masc. · Pāṇini 5.1.122)",
-        "महत्→महिमा · गुरु→गरिमा · लघु→लघिमा · अणु→अणिमा · पृथु→प्रथिमा · रक्त→रक्तिमा"
+        "ठन् (→ -इकः, no Vṛddhi)",
+        "Prāgvahatīya · Means/Crossing (4.4.7)",
+        "नाविकः ('boatman', नौ+ठन्), शाकटिकः, रथिकः"
       ],
       [
-        "मतुप् / वतुप् (matup → मान्/वान्)",
-        "Possession ('endowed with X' · Pāṇini 5.2.94 & 8.2.9)",
-        "श्री→श्रीमान् · बुद्धि→बुद्धिमान् · शक्ति→शक्तिमान् · भग→भगवान् · ज्ञान→ज्ञानवान् · धन→धनवान्"
+        "छ (→ -ईयः)",
+        "Śaiṣika/Prāgghitīya · Belonging/Author (4.2.114)",
+        "भारतीयः, राष्ट्रीयः, पाणिनीयम् (authored by Pāṇini), भवदीयः, मदीयः"
       ],
       [
-        "इनि (ini → इन् / ई)",
-        "Possession / practitioner after a-stems (Pāṇini 5.2.115)",
-        "योग→योगी · ज्ञान→ज्ञानी · त्याग→त्यागी · धर्म→धर्मी · प्राण→प्राणी · दुःख→दुःखी · सुख→सुखी"
+        "ख (→ -ईनः)",
+        "Prāgghitīya · Beneficial/Suitable for (5.1.5–9)",
+        "आत्मनीनम् ('good for oneself'), विश्वजनीनम् ('good for all humanity'), कुलीनः ('noble-born')"
       ],
       [
-        "विनि (vini → विन् / वी)",
-        "Possession after as-stems & Māyā-ādi (Pāṇini 5.2.121–122)",
-        "तपस्→तपस्वी · तेजस्→तेजस्वी · मनस्→मनस्वी · यशस्→यशस्वी · मेधा→मेधावी · माया→मायावी"
+        "यत् (Vikāra & Worthiness)",
+        "Vikāra / Prāgghitīya · Product/Deserving (4.3.160, 5.1.63)",
+        "गव्यम् ('cow-product/ghee'), दण्ड्यः ('deserving punishment'), अर्घ्यम् ('worthy of honor')"
       ],
       [
-        "मयट् (mayaṭ → मय)",
-        "Consisting of / abounding in (Pāṇini 4.3.143)",
-        "आनन्द→आनन्दमयः · गुण→गुणमयी · तेजस्→तेजोमयः · अमृत→अमृतमयः · स्वर्ण→स्वर्णमयः"
+        "मयट् (→ -मयः/-मयी)",
+        "Vikāra / Prācurya · Made of / Filled with (4.3.143)",
+        "आनन्दमयः, विज्ञानमयः, गुणमयी, तेजोमयः, मृण्मयम्, स्वर्णमयम्"
       ],
       [
-        "तरप् / तमप् (tarap / tamap)",
-        "Regular Comparative (-er) & Superlative (-est) (5.3.55–57)",
-        "प्रिय→प्रियतरः / प्रियतमः · गुह्य→गुह्यतरम् / गुह्यतमम् · युक्त→युक्ततमः · श्रेष्ठतमः"
+        "त्व (Neuter) & तल् (Fem.)",
+        "Bhāva · Abstract '-ness/-hood' (5.1.119)",
+        "समत्वम् / समता, देवत्वम् / देवता, अमृतत्वम्, तत्त्वम्, शुद्धता"
       ],
       [
-        "ईयसुन् / इष्ठन् (īyasun / iṣṭhan)",
-        "Irregular Comparative / Superlative (Pāṇini 5.3.55–64)",
-        "प्रशस्य→श्रेयान् / श्रेष्ठः · गुरु→गरीयान् / गरिष्ठः · लघु→लघीयान् / लघिष्ठः · प्रिय→प्रेयान् / प्रेष्ठः · बहु→भूयान् / भूयिष्ठः"
+        "ष्यञ् (→ -यम् w/ Ādi-Vṛddhi)",
+        "Bhāva · Abstract Quality Noun (5.1.124)",
+        "धैर्यम्, शौर्यम्, माधुर्यम्, सौन्दर्यम्, दाक्ष्यम्, शौचम्, ऐश्वर्यम्"
       ],
       [
-        "तसिल् (tasil → तः)",
-        "Adverbial Ablative Avyaya ('from X' · Pāṇini 5.3.7)",
-        "सर्व→सर्वतः · यद्→यतः · तद्→ततः · किम्→कुतः · तत्त्व→तत्त्वतः · धर्म→धर्मतः"
+        "इमनिच् (→ -इमा · Masc.)",
+        "Bhāva · Pṛthu-ādi Abstracts (5.1.122)",
+        "महिमा, गरिमा, लघिमा, अणिमा, प्रथिमा, रक्तिमा"
       ],
       [
-        "त्रल् (tral → त्र)",
-        "Adverbial Locative Avyaya ('in/at X' · Pāṇini 5.3.10)",
-        "सर्व→सर्वत्र · यद्→यत्र · तद्→तत्र · किम्→कुत्र · अन्य→अन्यत्र · एक→एकत्र"
+        "मतुप् / वतुप् (→ मान् / वान्)",
+        "Matvarthīya · Possessing X (5.2.94 & 8.2.9)",
+        "श्रीमान्, बुद्धिमान्, भगवान्, ज्ञानवान्, श्रद्धावान्, आयुष्मान्"
       ],
       [
-        "दा (dā) & थाल् (thāl → था)",
-        "Adverbial Time & Manner Avyayas (Pāṇini 5.3.15, 23)",
-        "सर्व→सर्वदा / सर्वथा · यद्→यदा / यथा · तद्→तदा / तथा · किम्→कदा · अन्य→अन्यथा"
+        "इनि (→ ई) & विनि (→ वी)",
+        "Matvarthīya · Practitioner / -as Possessive (5.2.115, 121)",
+        "योगी, ज्ञानी, त्यागी, प्राणी · तपस्वी, तेजस्वी, मनस्वी, मेधावी"
       ],
       [
-        "च्वि (cvi → ई/ऊ + कृ/भू/अस्)",
-        "'Becoming / making what it was not before' (Pāṇini 5.4.50)",
-        "शुक्ल→शुक्लीकरोति · पवित्र→पवित्रीकरोति · एक→एकीभवति · वश→वशीकरोति · शुद्ध→शुद्धीकरोति"
+        "आलुच् / इलच् / लच्",
+        "Matvarthīya · Tendency / Endowed with (5.2.96–99)",
+        "दयालुः (compassionate), कृपालुः, श्रद्धालुः · जटिलः, फेनिलः · वत्सलः, मांसलः"
       ],
       [
-        "साति (sāti → सात् + कृ/भू)",
-        "Complete transformation into X (Pāṇini 5.4.52)",
-        "भस्म→भस्मसात् कुरुते (reduces wholly to ashes · Gītā 4.37) · आत्म→आत्मसात् करोति (internalizes completely)"
+        "पूरण (डट् / तीय / मट्)",
+        "Matvarthīya · Ordinal Numbers (5.2.48–54)",
+        "प्रथमः, द्वितीयः, तृतीयः, चतुर्थः, पञ्चमः, षष्ठः, सप्तमः, दशमः"
       ],
       [
-        "वति (vati → वत्)",
-        "Simile Avyaya ('like X' · Pāṇini 5.1.115–116)",
-        "आदित्यवत् (like the sun) · लोकवत् (as in the world · BS 2.1.33) · उदासीनवत् (like an impartial witness)"
+        "तसिल् / त्रल् (→ -तः / -त्र)",
+        "Vibhakti Avyayas · Ablative/Locative Adverbs (5.3.7, 10)",
+        "सर्वतः, यतः, ततः, तत्त्वतः · सर्वत्र, यत्र, तत्र, अन्यत्र"
       ],
       [
-        "शत / धा (śas / dhā)",
-        "Distributive & Multiplicative Avyayas (Pāṇini 5.3.42, 5.4.43)",
-        "शतशः / सहस्रशः (by hundreds/thousands · Gītā 11.5) · बहुधा (in many ways) · एकधा · त्रिधा"
+        "दा / थाल् / एद्युस्",
+        "Vibhakti Avyayas · Time & Manner Adverbs (5.3.15–23)",
+        "यदा, तदा, सर्वदा · यथा, तथा, सर्वथा · अद्य, सद्यः, अन्येद्युः"
       ],
       [
-        "कन् (kan → कः)",
-        "Diminutive, affectionate, or similarity (Pāṇini 5.3.70–75)",
-        "बाल→बालकः · पुत्र→पुत्रकः · शश→शशकः · अश्व→अश्वकः"
+        "तरप् / तमप् (-तर / -तम)",
+        "Degrees · Regular Comparative & Superlative (5.3.55–57)",
+        "प्रियतरः/प्रियतमः, गुह्यतरम्/गुह्यतमम्, युक्ततमः, परतरम्"
       ],
       [
-        "यत् / अञ् (Fem. Patronymics)",
-        "Feminine Lineage / Royal Names (Pāṇini 4.1.16–73)",
-        "जनक→जानकी (Sītā) · द्रुपद→द्रौपदी · गर्ग→गार्गी · पर्वत→पार्वती · मैत्र→मैत्रेयी"
+        "ईयसुन् / इष्ठन् (-ईयान् / -इष्ठः)",
+        "Degrees · Irregular Comparative & Superlative (5.3.55–64)",
+        "श्रेयान्/श्रेष्ठः, प्रेयान्/प्रेष्ठः, गरीयान्/गरिष्ठः, अणीयान्, महीयान्, वरिष्ठः"
+      ],
+      [
+        "वति (→ -वत् · Simile)",
+        "Prāgghitīya · 'Just like X' Avyaya (5.1.115)",
+        "आदित्यवत्, लोकवत्, उदासीनवत्, आत्मवत्, पितृवत्"
+      ],
+      [
+        "शस् / धा (Distributive)",
+        "Svārthika · 'By Xs / In X ways' (5.3.42, 5.4.43)",
+        "शतशः, सहस्रशः, क्रमशः · एकधा, द्विधा, त्रिधा, बहुधा"
+      ],
+      [
+        "कन् (Svārthika · -कः)",
+        "Svārthika · Diminutive / Affection / Resemblance (5.3.70)",
+        "बालकः, पुत्रकः, शशकः, अश्वकः ('horse-like figure'), अज्ञातकः"
+      ],
+      [
+        "रूपप् (Svārthika · -रूपः)",
+        "Svārthika · Praise / Admiration (5.3.66 प्रशंसायाम्)",
+        "पण्डितरूपः ('an admirable scholar'), वैयाकरणरूपः ('a fine grammarian')"
+      ],
+      [
+        "कल्पप् / देश्य / देशीयर्",
+        "Svārthika · 'Almost / Nearly X' (5.3.67 ईषदसमाप्तौ)",
+        "पटुकल्पः ('almost expert'), विद्वद्देशीयः ('nearly a scholar'), मृतकल्पः ('half-dead')"
+      ],
+      [
+        "पाशप् (Svārthika · -पाशः)",
+        "Svārthika · Pejorative/Mediocre (5.3.47 कुत्सने)",
+        "याज्ञिकपाशः ('a poor/mediocre priest'), वैयाकरणपाशः ('a bumbling grammarian')"
+      ],
+      [
+        "च्वि (→ -ई- + कृ/भू/अस्)",
+        "Abhūtatadbhāva · Becoming new state (5.4.50)",
+        "एकीभवति, पवित्रीकरोति, वशीकरोति, शुद्धीकरोति, अङ्गीकरोति"
+      ],
+      [
+        "साति (→ -सात्) & डाच्",
+        "Abhūtatadbhāva · Total Conversion & Onomatopoeia (5.4.52, 57)",
+        "भस्मसात् कुरुते, आत्मसात् करोति · पटपटाकरोति ('crackles')"
+      ],
+      [
+        "समासान्त टच् (5.4.91)",
+        "Samāsānta · Compound-final -अ after राजन्/अहन्/सखि",
+        "महाराजः (not *महाराजा!), पूर्वाह्णः (अहन्), कृष्णसखः (सखि), पद्मनाभः"
+      ],
+      [
+        "समासान्त कप् (5.4.151–154)",
+        "Samāsānta · Bahuvrīhi-final -कः",
+        "व्यूढोरस्कः (broad-chested), बहुनदीकः (having many rivers), महायशस्कः, सभार्यकः"
+      ],
+      [
+        "समासान्त अप् (5.4.74)",
+        "Samāsānta · Water-compounds from अप् → -ईपः",
+        "द्वीपः (द्वि+अप् 'island: water on two sides'), अन्तरीपः ('promontory'), प्रतीपः"
+      ],
+      [
+        "समासान्त असिच् (5.4.122)",
+        "Samāsānta · -अस् extension in Bahuvrīhi",
+        "सुमेधाः (सु+मेधा+असिच् 'of bright intellect'), प्रचेताः (प्र+चित्त+असिच्)"
       ]
     ],
     "drills": [
@@ -7248,6 +7992,116 @@
           "योगत्वम्"
         ],
         "exp": "इनि (5.2.115) forms possessive -इन् stems (Nom. Sg. योगी): योगी युञ्जीत सततम्।"
+      },
+      {
+        "prompt": "गर्ग + यञ् (Gotra descendant of Garga · 4.1.105)",
+        "ans": "गार्ग्यः",
+        "opts": [
+          "गार्ग्यः",
+          "गर्गवान्",
+          "गार्गिकः",
+          "गर्गमयः"
+        ],
+        "exp": "गर्गादिभ्यो यञ् (4.1.105) yields Gotra lineage गार्ग्यः."
+      },
+      {
+        "prompt": "जन + तल् (Collection of people · 4.2.43)",
+        "ans": "जनता",
+        "opts": [
+          "जनत्वम्",
+          "जनता",
+          "जानिकः",
+          "जनमयः"
+        ],
+        "exp": "ग्रामजनबन्धुभ्यस्तल् (4.2.43) forms collective noun जनता ('the populace')."
+      },
+      {
+        "prompt": "नौ + ठन् ('One who crosses by boat' · 4.4.7)",
+        "ans": "नाविकः",
+        "opts": [
+          "नाविकः",
+          "नौवान्",
+          "नौमयः",
+          "नावीयः"
+        ],
+        "exp": "नौद्व्यचष्ठन् (4.4.7) derives नाविकः ('boatman / helmsman')."
+      },
+      {
+        "prompt": "विश्वजन + ख ('Beneficial to all humanity' · 5.1.9)",
+        "ans": "विश्वजनीनम्",
+        "opts": [
+          "विश्वजनवत्",
+          "विश्वजनीनम्",
+          "विश्वजनीयम्",
+          "विश्वजनसात्"
+        ],
+        "exp": "ख substitutes ईन (5.1.9): विश्वजनीनम् ('good for all humankind')."
+      },
+      {
+        "prompt": "गो + यत् ('Product of the cow / sacred dairy' · 4.3.160)",
+        "ans": "गव्यम्",
+        "opts": [
+          "गव्यम्",
+          "गोमयः",
+          "गौविकः",
+          "गोवत्"
+        ],
+        "exp": "गोपयसोर्यत् (4.3.160) forms विकार noun गव्यम् (as in पञ्चगव्यम्)."
+      },
+      {
+        "prompt": "दया + आलुच् ('Abundantly compassionate' · 5.2.97)",
+        "ans": "दयालुः",
+        "opts": [
+          "दयामयः",
+          "दयालुः",
+          "दायिकः",
+          "दयावत्"
+        ],
+        "exp": "आलुच् expresses tender inner abundance: दयालुः, कृपालुः, श्रद्धालुः."
+      },
+      {
+        "prompt": "पण्डित + रूपप् ('An admirable scholar' · 5.3.66)",
+        "ans": "पण्डितरूपः",
+        "opts": [
+          "पण्डितपाशः",
+          "पण्डितकल्पः",
+          "पण्डितरूपः",
+          "पाण्डित्यम्"
+        ],
+        "exp": "प्रशंसायां रूपप् (5.3.66) expresses warm praise: पण्डितरूपः."
+      },
+      {
+        "prompt": "मृत + कल्पप् ('Almost dead / nearly lifeless' · 5.3.67)",
+        "ans": "मृतकल्पः",
+        "opts": [
+          "मृतकल्पः",
+          "मृतरूपः",
+          "मृतपाशः",
+          "मृतवत्"
+        ],
+        "exp": "ईषदसमाप्तौ कल्पब्देश्यदेशीयरः (5.3.67): मृतकल्पः ('nearly dead')."
+      },
+      {
+        "prompt": "महत् + राजन् + समासान्त टच् (5.4.91)",
+        "ans": "महाराजः",
+        "opts": [
+          "महाराजा",
+          "महाराजः",
+          "महाराजकः",
+          "माहाराजिकः"
+        ],
+        "exp": "राजाहःसखिभ्यष्टच् (5.4.91) converts compound-final राजन् into a-stem महाराजः!"
+      },
+      {
+        "prompt": "द्वि + अप् + समासान्त अप् ('Island: water on 2 sides' · 5.4.74)",
+        "ans": "द्वीपः",
+        "opts": [
+          "द्व्यप्",
+          "द्वीपः",
+          "द्विपाशः",
+          "द्विधा"
+        ],
+        "exp": "द्वि + अप् + Samāsānta अप् + ईत् (6.3.97) yields द्वीपः ('island')."
       }
     ],
     "cards": [
@@ -7255,8 +8109,8 @@
         "id": "tad_001",
         "head": "अण् (Aṇ · Ādi-Vṛddhi)",
         "iast": "aṇ · Patronymic & Origin",
-        "category": "Apatya & Affiliation",
-        "category_sa": "अपत्यसम्बन्धाः",
+        "category": "Apatya & Gotra (अपत्याधिकार)",
+        "category_sa": "अपत्याधिकारः",
         "artha_sa": "तस्यापत्यम् / प्राग्दीव्यतोऽण्",
         "artha_en": "Most productive Taddhita suffix: triggers ādi-vṛddhi on the VERY FIRST syllable (अ→आ, इ/ई/ए→ऐ, उ/ऊ/ओ→औ, ऋ→आर्): वासुदेवः, पार्थः, वैष्णवः",
         "panini_note": "Pāṇini 4.1.83 & 7.2.117 — तद्धितेष्वचामादेः",
@@ -7272,8 +8126,8 @@
         "id": "tad_002",
         "head": "इञ् (Iñ · -इः w/ Ādi-Vṛddhi)",
         "iast": "iñ · 'Son of X' (a-stems)",
-        "category": "Apatya & Affiliation",
-        "category_sa": "अपत्यसम्बन्धाः",
+        "category": "Apatya & Gotra (अपत्याधिकार)",
+        "category_sa": "अपत्याधिकारः",
         "artha_sa": "अत इञ् (४.१.९५)",
         "artha_en": "Patronymic for a-ending names: triggers ādi-vṛddhi + replaces final अ with इ (दशरथ→दाशरथिः, सुमित्रा→सौमित्रिः, द्रोण→द्रौणिः)",
         "panini_note": "Pāṇini 4.1.95 — अत इञ्",
@@ -7289,8 +8143,8 @@
         "id": "tad_003",
         "head": "ढक् (Ḍhak → -एयः w/ Ādi-Vṛddhi)",
         "iast": "ḍhak · Metronymic (-eyaḥ)",
-        "category": "Apatya & Affiliation",
-        "category_sa": "अपत्यसम्बन्धाः",
+        "category": "Apatya & Gotra (अपत्याधिकार)",
+        "category_sa": "अपत्याधिकारः",
         "artha_sa": "स्त्रीभ्यो ढक् (४.१.१२०) + ढ→एय (७.१.२)",
         "artha_en": "Patronymic/metronymic from feminine names: कुन्ती→कौन्तेयः (Arjuna), गङ्गा→गाङ्गेयः (Bhīṣma), विनता→वैनतेयः (Garuḍa), राधा→राधेयः",
         "panini_note": "Pāṇini 4.1.120 & 7.1.2",
@@ -7306,8 +8160,8 @@
         "id": "tad_004",
         "head": "ठक् (Ṭhak → -इकः w/ Ādi-Vṛddhi)",
         "iast": "ṭhak · '-ic / pertaining to'",
-        "category": "Apatya & Affiliation",
-        "category_sa": "अपत्यसम्बन्धाः",
+        "category": "Śaiṣika & Trade (शैषिक-ठक्)",
+        "category_sa": "शैषिकप्रकरणम्",
         "artha_sa": "ठस्येकः (७.३.५०) + किति च (७.२.११८)",
         "artha_en": "Replaces ठ with इक + triggers ādi-vṛddhi: धर्म→धार्मिकः, वेद→वैदिकः, कर्म→कार्मिकः, सत्त्व→सात्त्विकः, इतिहास→ऐतिहासिकः, लोक→लौकिकः",
         "panini_note": "Pāṇini 7.3.50 & 7.2.118",
@@ -7323,8 +8177,8 @@
         "id": "tad_005",
         "head": "छ (Cha → -ईयः)",
         "iast": "cha · 'belonging to / -ian'",
-        "category": "Apatya & Affiliation",
-        "category_sa": "अपत्यसम्बन्धाः",
+        "category": "Śaiṣika & Trade (शैषिक-ठक्)",
+        "category_sa": "शैषिकप्रकरणम्",
         "artha_sa": "वृद्धाच्छः (४.२.११४) + छ→ईय (७.१.२)",
         "artha_en": "Replaces छ with ईय after vṛddha stems & pronouns (no extra vṛddhi): भारत→भारतीयः, राष्ट्र→राष्ट्रीयः, शास्त्र→शास्त्रीयः, भवत्→भवदीयः, मद्→मदीयः",
         "panini_note": "Pāṇini 4.2.114 & 7.1.2",
@@ -7629,8 +8483,8 @@
         "id": "tad_023",
         "head": "वति (Vati → -वत् · 'like X')",
         "iast": "vati · Simile Avyaya",
-        "category": "Taddhita Avyayas & Cvi",
-        "category_sa": "तद्धिताव्यय-च्वि-सात्",
+        "category": "Prāgghitīya & Worth (प्राग्घितीय)",
+        "category_sa": "प्राग्घितीयप्रकरणम्",
         "artha_sa": "तेन तुल्यं क्रिया चेद्वतिः / तत्र तस्यैव (५.१.११५–११६)",
         "artha_en": "Forms indeclinable simile adverbs ('just like X'): आदित्यवत् (like the sun), लोकवत् (as in the world), उदासीनवत् (like an impartial witness), आत्मवत्",
         "panini_note": "Pāṇini 5.1.115–116",
@@ -7646,8 +8500,8 @@
         "id": "tad_024",
         "head": "शस् / धा (Śas / Dhā)",
         "iast": "śas / dhā · 'by Xs / in X ways'",
-        "category": "Taddhita Avyayas & Cvi",
-        "category_sa": "तद्धिताव्यय-च्वि-सात्",
+        "category": "Svārthika & Degrees (स्वार्थिक)",
+        "category_sa": "स्वार्थिकप्रकरणम्",
         "artha_sa": "सङ्ख्याया विधार्थे धा / बहुवचनार्थे शस्",
         "artha_en": "धा forms 'in X ways/folds' (एकधा, द्विधा, त्रिधा, बहुधा); शस् forms distributive 'by the Xs' (शतशः, सहस्रशः, क्रमशः, सर्वशः)",
         "panini_note": "Pāṇini 5.3.42 & 5.4.43",
@@ -7714,8 +8568,8 @@
         "id": "tad_028",
         "head": "वैष्णवः / शैवः / शाक्तः (अण्)",
         "iast": "vaiṣṇavaḥ / śaivaḥ / śāktaḥ",
-        "category": "Canonical Derivatives",
-        "category_sa": "प्रसिद्धतद्धितान्तानि",
+        "category": "Raktādi & Samūha (रक्तादि-समूह)",
+        "category_sa": "रक्ताद्यर्थकम्",
         "artha_sa": "सास्य देवता (४.२.२४) — अण्",
         "artha_en": "'Whose worshipped Deity is X': विष्णु→वैष्णवः, शिव→शैवः, शक्ति→शाक्तः, सूर्य→सौरः, इन्द्र→ऐन्द्रः",
         "panini_note": "Pāṇini 4.2.24 — सास्य देवता",
@@ -8326,8 +9180,8 @@
         "id": "tad_064",
         "head": "वैयाकरणः / मीमांसकः / वेदान्ती",
         "iast": "vaiyākaraṇaḥ / mīmāṁsakaḥ / vedāntī",
-        "category": "Canonical Derivatives",
-        "category_sa": "प्रसिद्धतद्धितान्तानि",
+        "category": "Raktādi & Samūha (रक्तादि-समूह)",
+        "category_sa": "तदधीते तद्वेद",
         "artha_sa": "तदधीते तद्वेद (४.२.५९) — अण् / वुन् / इनि",
         "artha_en": "'One who studies and knows X': व्याकरण→वैयाकरणः (grammarian), मीमांसा→मीमांसकः, वेदान्त→वेदान्ती, साङ्ख्य→साङ्ख्यः",
         "panini_note": "Pāṇini 4.2.59 — तदधीते तद्वेद",
@@ -8355,7 +9209,433 @@
             "translation": "Draws the five senses with the mind as the sixth (ṣaṣṭha — ordinal Taddhita)."
           }
         ]
+      },
+      {
+        "id": "tad_066",
+        "head": "यञ् / फक् — गोत्रप्रत्ययाः (गार्ग्यः / कात्यायनः)",
+        "iast": "yañ / phak · Gotra Lineage",
+        "category": "Apatya & Gotra (अपत्याधिकार)",
+        "category_sa": "अपत्याधिकारः",
+        "artha_sa": "गर्गादिभ्यो यञ् (४.१.१०५) / नडादिभ्यः फक् (४.१.९९)",
+        "artha_en": "Pāṇini distinguishes immediate child (अनन्तरापत्य) from grandson+ lineage (गोत्र): गर्ग+यञ्→गार्ग्यः, वत्स→वात्स्यः; कत्य+फक्(आयन)→कात्यायनः, आश्वलायनः, बादरायणः!",
+        "panini_note": "Pāṇini 4.1.99, 4.1.105 & 4.1.162",
+        "examples": [
+          {
+            "quote_html": "<u>बादरायण</u>प्रणीतं ब्रह्मसूत्रम् / <u>कात्यायन</u>वार्त्तिकम्।",
+            "source": "Śāstra · Vedānta & Vyākaraṇa",
+            "translation": "Brahma Sūtra composed by Bādarāyaṇa (phak of Badara) and Vārttikas by Kātyāyana (phak of Katya)!"
+          }
+        ]
+      },
+      {
+        "id": "tad_067",
+        "head": "तस्य समूहः — समूहाः (जनता / भैक्षम् / ब्राह्मण्यम्)",
+        "iast": "samūhārtha · Collective Taddhitas",
+        "category": "Raktādi & Samūha (रक्तादि-समूह)",
+        "category_sa": "रक्ताद्यर्थकम् · समूहः",
+        "artha_sa": "तस्य समूहः (४.२.३७) / ग्रामजनबन्धुभ्यस्तल् (४.२.४३)",
+        "artha_en": "Collectives formed by Taddhita suffixes: जन+तल्→जनता ('populace'), ग्राम→ग्रामता, बन्धु→बन्धुता; भिक्षा+अण्→भैक्षम् ('collected alms'); केश→कैश्यम् ('mass of hair')",
+        "panini_note": "Pāṇini 4.2.37–43",
+        "examples": [
+          {
+            "quote_html": "<u>जनता</u> धर्मं पालयति / <u>भैक्ष</u>चर्यां चरन् मुनिः।",
+            "source": "Smṛti · Manu Smṛti & Classical Prose",
+            "translation": "The populace (janatā — collective tal by 4.2.43); sage living on collected alms (bhaikṣam — collective aṇ)."
+          }
+        ]
+      },
+      {
+        "id": "tad_068",
+        "head": "तेन रक्तं रागात् (काषायम् / माञ्जिष्ठम्)",
+        "iast": "tena raktam · 'Dyed with X'",
+        "category": "Raktādi & Samūha (रक्तादि-समूह)",
+        "category_sa": "रक्ताद्यर्थकम्",
+        "artha_sa": "तेन रक्तं रागात् (४.२.१) — अण्",
+        "artha_en": "Opening sūtra of Raktādi Prakaraṇa! 'Colored/dyed with X': कषाय+अण्→काषायम् ('ochre-dyed ascetic robe'), मञ्जिष्ठा→माञ्जिष्ठम् ('madder-red'), लाक्षा→लाक्षिकम्",
+        "panini_note": "Pāṇini 4.2.1 — तेन रक्तं रागात्",
+        "examples": [
+          {
+            "quote_html": "<u>काषाय</u>वस्त्रधारी संन्यासी।",
+            "source": "Śāstra · Saṁnyāsa Tradition",
+            "translation": "A renunciate clad in ochre-dyed robes (kāṣāya — aṇ by 4.2.1)."
+          }
+        ]
+      },
+      {
+        "id": "tad_069",
+        "head": "चातुरर्थिकम् (कौशाम्बी / वैदिशम् / औदुम्बरम्)",
+        "iast": "cāturarthika · 4 Place Senses",
+        "category": "Cāturarthika & Śaiṣika (चातुरर्थिक)",
+        "category_sa": "चातुरर्थिकप्रकरणम्",
+        "artha_sa": "तदस्मिन्नस्तीति देशे, तेन निर्वृत्तम्, तस्य निवासः, अदूरभवश्च",
+        "artha_en": "Names places by 4 criteria: (1) abounding in (औदुम्बरम् 'land of fig trees'), (2) built by (कौशाम्बी 'city built by Kuśāmba'), (3) abode of (पाञ्चालाः), (4) near to (वैदिशम् 'near Vidiśā')",
+        "panini_note": "Pāṇini 4.2.67–70",
+        "examples": [
+          {
+            "quote_html": "<u>पाञ्चालाः</u> / <u>कौशाम्बी</u> नगरी।",
+            "source": "Itihāsa · Mahābhārata & Kāśikā 4.2.68",
+            "translation": "City of Kauśāmbī (built by Kuśāmba — cāturarthika) and realm of the Pāñcālas."
+          }
+        ]
+      },
+      {
+        "id": "tad_070",
+        "head": "तेन प्रोक्तम् (पाणिनीयम् / पातञ्जलम्)",
+        "iast": "tena proktam · 'Expounded by X'",
+        "category": "Cāturarthika & Śaiṣika (चातुरर्थिक)",
+        "category_sa": "शैषिकप्रकरणम्",
+        "artha_sa": "तेन प्रोक्तम् (४.३.१०१) — छ / अण्",
+        "artha_en": "Denotes a scripture or school expounded by a Ṛṣi: पाणिनि+छ→पाणिनीयम् ('Pāṇini's grammar'), पतञ्जलि+अण्→पातञ्जलम् ('Patañjali's Yoga Sūtra'), वाल्मीकि→वाल्मीकीयम्",
+        "panini_note": "Pāṇini 4.3.101 — तेन प्रोक्तम्",
+        "examples": [
+          {
+            "quote_html": "<u>पाणिनीय</u>मष्टाध्यायीशास्त्रम् / <u>पातञ्जल</u>ं योगदर्शनम्।",
+            "source": "Śāstra · Classical Commentaries",
+            "translation": "The grammatical treatise expounded by Pāṇini (pāṇinīyam) and Yoga system by Patañjali (pātañjalam)."
+          }
+        ]
+      },
+      {
+        "id": "tad_071",
+        "head": "तस्य विकारः (गव्यम् / मृण्मयम् / सौवर्णम्)",
+        "iast": "tasya vikāraḥ · 'Product of X'",
+        "category": "Cāturarthika & Śaiṣika (चातुरर्थिक)",
+        "category_sa": "विकारप्रकरणम्",
+        "artha_sa": "तस्य विकारः (४.३.१३४) / गोपयसोर्यत् (४.३.१६०)",
+        "artha_en": "'Made from / product of X': गो+यत्→गव्यम् ('sacred dairy/ghee', as in पञ्चगव्यम्), पयस्→पयस्यम्, मृद्+मयट्→मृण्मयम् ('earthen'), सुवर्ण+अण्→सौवर्णम् ('golden')",
+        "panini_note": "Pāṇini 4.3.134–160",
+        "examples": [
+          {
+            "quote_html": "<u>सौवर्ण</u>पात्रम् / <u>मृण्मय</u>घटः / पञ्च<u>गव्यम्</u>।",
+            "source": "Smṛti & Āyurveda",
+            "translation": "Golden vessel (sauvarṇam — aṇ), earthen pot (mṛṇmayam — mayaṭ), dairy products (gavyam — yat)."
+          }
+        ]
+      },
+      {
+        "id": "tad_072",
+        "head": "नाविकः / आक्षिकः (प्राग्वहतीय ठन्/ठक्)",
+        "iast": "nāvikaḥ / ākṣikaḥ · Means/Trade",
+        "category": "Prāgghitīya & Worth (प्राग्घितीय)",
+        "category_sa": "प्राग्वहतीयप्रकरणम्",
+        "artha_sa": "नौद्व्यचष्ठन् (४.४.७) / तेन दीव्यति... (४.४.२)",
+        "artha_en": "'Crosses by boat' → नौ+ठन् = नाविकः ('boatman/helmsman'); 'plays with dice' → अक्ष+ठक् = आक्षिकः; 'carries by cart' → शाकटिकः",
+        "panini_note": "Pāṇini 4.4.2 & 4.4.7",
+        "examples": [
+          {
+            "quote_html": "संसारसागरस्य <u>नाविकः</u> श्रीहरिः।",
+            "source": "Kāvya & Stotra · Classical Usage",
+            "translation": "Lord Hari is the supreme Helmsman (nāvikaḥ — ṭhan by 4.4.7) across the ocean of saṁsāra."
+          }
+        ]
+      },
+      {
+        "id": "tad_073",
+        "head": "आत्मनीनम् / विश्वजनीनम् / कुलीनः (ख → ईन)",
+        "iast": "ātmanīnam / viśvajanīnam · 'Good for X'",
+        "category": "Prāgghitīya & Worth (प्राग्घितीय)",
+        "category_sa": "प्राग्घितीयप्रकरणम्",
+        "artha_sa": "तस्मै हितम् (५.१.५) — आत्मन्विश्वजनभोगोत्तरपदात्खः (५.१.९)",
+        "artha_en": "ख (→ईन) expresses 'wholly beneficial to': आत्मन्→आत्मनीनम् ('good for oneself'), विश्वजन→विश्वजनीनम् ('beneficial to all humanity'); कुल→कुलीनः ('noble-born')",
+        "panini_note": "Pāṇini 5.1.5–9 & 4.1.139",
+        "examples": [
+          {
+            "quote_html": "<u>विश्वजनीन</u>ो धर्मः / <u>कुलीन</u>ः साधुः।",
+            "source": "Śāstra · Mahābhāṣya & Smṛti",
+            "translation": "Universal Dharma beneficial to all humankind (viśvajanīnaḥ — kha by 5.1.9)."
+          }
+        ]
+      },
+      {
+        "id": "tad_074",
+        "head": "अर्घ्यम् / दण्ड्यः / वध्यः (तदर्हति · यत्)",
+        "iast": "arghyam / daṇḍyaḥ · 'Deserving X'",
+        "category": "Prāgghitīya & Worth (प्राग्घितीय)",
+        "category_sa": "प्राग्घितीयप्रकरणम्",
+        "artha_sa": "तदर्हति (५.१.६३) / दण्डादिभ्यो यः (५.१.६६)",
+        "artha_en": "'Worthy / deserving of X': अर्घ→अर्घ्यम् ('reverential water-offering worthy of an honored guest'), दण्ड→दण्ड्यः ('deserving penalty'), वध→वध्यः",
+        "panini_note": "Pāṇini 5.1.63–66",
+        "examples": [
+          {
+            "quote_html": "पाद्य<u>मर्घ्यं</u> च दापयेत् / अधर्मकारी <u>दण्ड्यः</u>।",
+            "source": "Smṛti · Manu Smṛti & Rāmāyaṇa",
+            "translation": "Offer welcoming water (arghyam — yat of argha) to the revered guest."
+          }
+        ]
+      },
+      {
+        "id": "tad_075",
+        "head": "दयालुः / कृपालुः / श्रद्धालुः (आलुच्)",
+        "iast": "dayāluḥ / kṛpāluḥ / śraddhāluḥ",
+        "category": "Possessives (मत्वर्थीय)",
+        "category_sa": "मत्वर्थीयप्रत्ययाः",
+        "artha_sa": "स्पृहिगृहिपतिदयिनिद्रातन्द्राश्रद्धाभ्य आलुच् (३.२.१५८ / ५.२.९७)",
+        "artha_en": "Forms tender adjectives of abundant inner disposition: दया→दयालुः (compassionate), कृपा→कृपालुः (gracious), श्रद्धा→श्रद्धालुः (full of faith), निद्रा→निद्रालुः (sleepy)",
+        "panini_note": "Pāṇini 3.2.158 & Vārttika on 5.2.97",
+        "examples": [
+          {
+            "quote_html": "<u>दयालु</u>र्भगवान् हरिः / <u>श्रद्धालु</u>र्लभते ज्ञानम्।",
+            "source": "Purāṇa · Bhakti Tradition",
+            "translation": "The deeply compassionate (dayāluḥ) Lord Hari; the faithful seeker (śraddhāluḥ)."
+          }
+        ]
+      },
+      {
+        "id": "tad_076",
+        "head": "जटिलः / फेनिलः / वत्सलः (इलच् / लच्)",
+        "iast": "jaṭilaḥ / phenilaḥ / vatsalaḥ",
+        "category": "Possessives (मत्वर्थीय)",
+        "category_sa": "मत्वर्थीयप्रत्ययाः",
+        "artha_sa": "सिध्मादिभ्यश्च (५.२.९७) / प्राणिस्थादातो लजन्यतरस्याम्",
+        "artha_en": "Possessives in -इल / -ल: जटा→जटिलः (wearing matted locks / intricate), फेन→फेनिलः (foamy), वत्स→वत्सलः (affectionately loving, e.g., भक्तवत्सलः!), शीत→शीतलः (cool)",
+        "panini_note": "Pāṇini 5.2.96–99",
+        "examples": [
+          {
+            "quote_html": "भक्त<u>वत्सलो</u> भगवान् / <u>शीतल</u>ं जलम्।",
+            "source": "Purāṇa & Stotra · Devotional Epithet",
+            "translation": "The Supreme Lord, affectionately loving toward devotees (bhakta-vatsalaḥ — lac of vatsa)!"
+          }
+        ]
+      },
+      {
+        "id": "tad_077",
+        "head": "पण्डितरूपः (स्वार्थिक रूपप् · Praise)",
+        "iast": "paṇḍitarūpaḥ · 'Admirable scholar'",
+        "category": "Svārthika & Degrees (स्वार्थिक)",
+        "category_sa": "स्वार्थिकप्रकरणम्",
+        "artha_sa": "प्रशंसायां रूपप् (५.३.६६)",
+        "artha_en": "Svārthika suffix रूपप् adds warm praise/admiration without changing the core noun: पण्डितरूपः ('a truly admirable scholar'), वैयाकरणरूपः ('a superb grammarian')",
+        "panini_note": "Pāṇini 5.3.66 — प्रशंसायां रूपप्",
+        "examples": [
+          {
+            "quote_html": "स खलु <u>पण्डितरूपः</u> (प्रशस्तः पण्डितः)।",
+            "source": "Śāstra · Siddhānta Kaumudī 5.3.66",
+            "translation": "He is indeed an admirable scholar (paṇḍitarūpaḥ — praise rūpap)."
+          }
+        ]
+      },
+      {
+        "id": "tad_078",
+        "head": "पटुकल्पः / विद्वद्देशीयः (कल्पप् / देशीयर्)",
+        "iast": "paṭukalpaḥ / vidvaddeśīyaḥ · 'Almost X'",
+        "category": "Svārthika & Degrees (स्वार्थिक)",
+        "category_sa": "स्वार्थिकप्रकरणम्",
+        "artha_sa": "ईषदसमाप्तौ कल्पब्देश्यदेशीयरः (५.३.६७)",
+        "artha_en": "Expresses 'slightly short of / nearly X': पटुकल्पः ('nearly expert'), विद्वद्देशीयः ('almost a master scholar'), मृतकल्पः ('almost dead / unconscious')",
+        "panini_note": "Pāṇini 5.3.67 — ईषदसमाप्तौ कल्पब्देश्यदेशीयरः",
+        "examples": [
+          {
+            "quote_html": "<u>मृतकल्पः</u> पतितो भूमौ / <u>विद्वद्देशीयः</u> छात्रः।",
+            "source": "Itihāsa · Epic & Siddhānta Kaumudī",
+            "translation": "Fallen almost lifeless (mṛtakalpaḥ — kalpap by 5.3.67) upon the ground."
+          }
+        ]
+      },
+      {
+        "id": "tad_079",
+        "head": "याज्ञिकपाशः (स्वार्थिक पाशप् · Contempt)",
+        "iast": "yājñikapāśaḥ · 'Mediocre / poor X'",
+        "category": "Svārthika & Degrees (स्वार्थिक)",
+        "category_sa": "स्वार्थिकप्रकरणम्",
+        "artha_sa": "कुत्सिते / याप्ये पाशप् (५.३.४७)",
+        "artha_en": "Pejorative Svārthika suffix indicating poor quality or pretentiousness: याज्ञिकपाशः ('a shoddy ritualist'), वैयाकरणपाशः ('a poor grammarian'), छात्रपाशः",
+        "panini_note": "Pāṇini 5.3.47 — याप्ये पाशप्",
+        "examples": [
+          {
+            "quote_html": "अज्ञानवान् <u>वैयाकरणपाशः</u>।",
+            "source": "Śāstra · Kāśikā Vṛtti 5.3.47",
+            "translation": "A bumbling, half-baked grammarian (vaiyākaraṇapāśaḥ — pāśap)."
+          }
+        ]
+      },
+      {
+        "id": "tad_080",
+        "head": "बालकः / पुत्रकः / अश्वकः (स्वार्थिक कन्)",
+        "iast": "bālakaḥ / putrakaḥ / aśvakaḥ",
+        "category": "Svārthika & Degrees (स्वार्थिक)",
+        "category_sa": "स्वार्थिकप्रकरणम्",
+        "artha_sa": "इवे प्रतिकृतौ / अनुकम्पायाम् / अज्ञाते कन् (५.३.७०–९६)",
+        "artha_en": "Multi-nuance Svārthika -कः: affection/diminutive (बालकः 'dear little child', पुत्रकः), pity, unknown identity, or likeness (अश्वकः 'a clay/painted horse')",
+        "panini_note": "Pāṇini 5.3.70–96",
+        "examples": [
+          {
+            "quote_html": "क्रीडति वने गोप<u>बालकैः</u> सह कृष्णः।",
+            "source": "Purāṇa · Śrīmad Bhāgavatam 10.12",
+            "translation": "Śrī Kṛṣṇa sports joyfully with the dear cowherd boys (bālakaiḥ — kan)."
+          }
+        ]
+      },
+      {
+        "id": "tad_081",
+        "head": "समासान्त टच् (महाराजः / पूर्वाह्णः / कृष्णसखः)",
+        "iast": "samāsānta ṭac · Compound-final -अ",
+        "category": "Samāsānta (समासान्त)",
+        "category_sa": "समासान्तप्रकरणम्",
+        "artha_sa": "राजाहःसखिभ्यष्टच् (५.४.९१)",
+        "artha_en": "At the end of Tatpuruṣa compounds, राजन्, अहन्, and सखि take Samāsānta टच् (-अ) turning them into regular a-stems: महाराजः (not *महाराजा!), पूर्वाह्णः, कृष्णसखः!",
+        "panini_note": "Pāṇini 5.4.91 — राजाहःसखिभ्यष्टच्",
+        "examples": [
+          {
+            "quote_html": "युधिष्ठिरो <u>महाराजः</u> / अर्जुनः <u>कृष्णसखः</u>।",
+            "source": "Itihāsa · Mahābhārata",
+            "translation": "Great King Yudhiṣṭhira (mahārājaḥ — rājan+ṭac) and Arjuna, friend of Kṛṣṇa (kṛṣṇasakhaḥ — sakhi+ṭac)!"
+          }
+        ]
+      },
+      {
+        "id": "tad_082",
+        "head": "समासान्त कप् (व्यूढोरस्कः / बहुनदीकः)",
+        "iast": "samāsānta kap · Bahuvrīhi-final -कः",
+        "category": "Samāsānta (समासान्त)",
+        "category_sa": "समासान्तप्रकरणम्",
+        "artha_sa": "उरःप्रभृतिभ्यः कप् / नद्यृतश्च (५.४.१५१–१५४)",
+        "artha_en": "Adds -कः at the end of Bahuvrīhi compounds ending in उरस्, नदी-stems, ऋ-stems, or optionally elsewhere: व्यूढोरस्कः ('broad-chested'), बहुनदीकः ('rich in rivers'), सपुत्रकः",
+        "panini_note": "Pāṇini 5.4.151–154",
+        "examples": [
+          {
+            "quote_html": "<u>व्यूढोरस्को</u> महाबाहुः / <u>बहुनदीको</u> देशः।",
+            "source": "Itihāsa · Vālmīki Rāmāyaṇa 1.1",
+            "translation": "Broad-chested (vyūḍhoraskaḥ — uras+kap by 5.4.151), mighty-armed Śrī Rāma!"
+          }
+        ]
+      },
+      {
+        "id": "tad_083",
+        "head": "समासान्त अप् (द्वीपः / अन्तरीपः / प्रतीपः)",
+        "iast": "samāsānta ap · Water Compounds (-īpaḥ)",
+        "category": "Samāsānta (समासान्त)",
+        "category_sa": "समासान्तप्रकरणम्",
+        "artha_sa": "ऋक्पूरब्धूःपथामानक्षे (५.४.७४) + द्व्यन्तरुपसर्गेभ्योऽप ईत् (६.३.९७)",
+        "artha_en": "When अप् ('water') ends a compound after द्वि/अन्तर्/प्रति, it takes Samāsānta अप् + ई-substitution: द्वि+अप्→द्वीपः ('island: water on two sides'), अन्तर्+अप्→अन्तरीपः, प्रति+अप्→प्रतीपः",
+        "panini_note": "Pāṇini 5.4.74 & 6.3.97",
+        "examples": [
+          {
+            "quote_html": "जम्बू<u>द्वीपे</u> भरतखण्डे।",
+            "source": "Purāṇa · Vedic Saṅkalpa Mantra",
+            "translation": "In the island-continent of Jambūdvīpa (dvīpa — dvi+ap+samāsānta ap)!"
+          }
+        ]
+      },
+      {
+        "id": "tad_084",
+        "head": "समासान्त असिच् (सुमेधाः / प्रचेताः)",
+        "iast": "samāsānta asic · Bahuvrīhi -अस्",
+        "category": "Samāsānta (समासान्त)",
+        "category_sa": "समासान्तप्रकरणम्",
+        "artha_sa": "नित्यमसिच् प्रजामेधयोः (५.४.१२२)",
+        "artha_en": "After प्रजा and मेधा in Bahuvrīhi compounds, Samāsānta असिच् converts them to -अस् stems: सुमेधाः ('of radiant intellect'), दुष्प्रजाः; similarly प्रचेताः (from चित्त/चेतस्)",
+        "panini_note": "Pāṇini 5.4.122 — नित्यमसिच् प्रजामेधयोः",
+        "examples": [
+          {
+            "quote_html": "धीरः <u>सुमेधाः</u> शास्त्रज्ञः।",
+            "source": "Itihāsa · Epic Sanskrit",
+            "translation": "Steadfast and of bright, discerning intellect (sumedhāḥ — medhā+asic by 5.4.122)."
+          }
+        ]
+      },
+      {
+        "id": "tad_085",
+        "head": "डाच् — ध्वन्यनुकरणम् (पटपटाकरोति)",
+        "iast": "ḍāc · Onomatopoeia (-ā + kṛ/bhū)",
+        "category": "Taddhita Avyayas & Cvi",
+        "category_sa": "स्वार्थिक · अव्यय",
+        "artha_sa": "अव्यक्तानुकरणाद् द्व्यजवरार्धादनितौ डाच् (५.४.५७)",
+        "artha_en": "Doubled imitative sound-word + डाच् (-आ) + कृ/भू/अस् expresses vivid sound/manner: पटपटाकरोति ('crackles/snaps'), झणझणाकरोति ('jingles'), खटखटाकरोति",
+        "panini_note": "Pāṇini 5.4.57 — अव्यक्तानुकरणाद्... डाच्",
+        "examples": [
+          {
+            "quote_html": "अग्निः <u>पटपटाकरोति</u> / नूपुरं <u>झणझणाकरोति</u>।",
+            "source": "Śāstra · Siddhānta Kaumudī 5.4.57",
+            "translation": "The fire crackles loudly (paṭapaṭākaroti — ḍāc by 5.4.57)."
+          }
+        ]
       }
+    ],
+    "taxonomy": [
+      [
+        "Prakaraṇa 1",
+        "अपत्याधिकारः (Apatya / Gotra / Yuvan)",
+        "अण्, इञ्, ढक्, फक्, यञ्, ण्य",
+        "Pāṇ. 4.1.92–178",
+        "Immediate child (अनन्तरापत्य), Grandchild+ lineage (गोत्र), & Living-elder descendant (युवन्): वासुदेवः, दाशरथिः, कौन्तेयः, गार्ग्यः, कात्यायनः"
+      ],
+      [
+        "Prakaraṇa 2",
+        "रक्ताद्यर्थकम् (Deity, Color, Collection, Study)",
+        "अण्, ठक्, तल्, य, वुञ्",
+        "Pāṇ. 4.2.1–66",
+        "Dyed in (काषायम्), Worshipped Deity (वैष्णवः, शैवः), Collection/Samūha (जनता, भैक्षम्, ब्राह्मण्यम्), & Studied/Mastered (वैयाकरणः, मीमांसकः)"
+      ],
+      [
+        "Prakaraṇa 3",
+        "चातुरर्थिकम् (Cāturarthika · 4 Place Senses)",
+        "अण्, ठक्, छ, मतुप्",
+        "Pāṇ. 4.2.67–91",
+        "Four geographical senses: (1) existing there, (2) built by (कौशाम्बी), (3) dwelling of (पाञ्चालाः), (4) near to (वैदिशम्)"
+      ],
+      [
+        "Prakaraṇa 4",
+        "शैषिकम् (Śaiṣika · General Relational)",
+        "अण्, छ, ठक्, ख, यत्",
+        "Pāṇ. 4.2.92–4.3.133",
+        "Residual relations — origin ('born in'), authorship (पाणिनीयम्, पातञ्जलम्), loyalty, & belonging (भारतीयः, भागवतम्, लौकिकः)"
+      ],
+      [
+        "Prakaraṇa 5",
+        "विकार-मयट् (Vikāra / Product & Material)",
+        "अण्, मयट्, यत्",
+        "Pāṇ. 4.3.134–168 & 5.4.21",
+        "'Modified/made from X' or 'abounding in X': मृण्मयम् (clay), स्वर्णमयम् (gold), गव्यम् (dairy/ghee from गो), आनन्दमयः, गुणमयी"
+      ],
+      [
+        "Prakaraṇa 6",
+        "प्राग्वहतीय-ठगधिकारः (Trade, Means & Crossing)",
+        "ठक्, ठन्, अण्",
+        "Pāṇ. 4.4.1–144",
+        "Profession, vehicle, game, or seasoning: नाविकः ('boatman', नौ+ठन् 4.4.7), आक्षिकः ('dice-player'), शाकटिकः, दाधिकम्"
+      ],
+      [
+        "Prakaraṇa 7",
+        "प्राग्घितीय-प्राक्क्रीतीय (Benefit, Price & Worth)",
+        "छ, ख, यत्, ठञ्, वति",
+        "Pāṇ. 5.1.1–118",
+        "Beneficial to (आत्मनीनम्, विश्वजनीनम्), deserving (दण्ड्यः, अर्घ्यम्), time/price (वार्षिकः, शत्यम्), & simile (आदित्यवत्, लोकवत्)"
+      ],
+      [
+        "Prakaraṇa 8",
+        "भाव-कर्म-प्रकरणम् (Abstract State & Quality)",
+        "त्व, तल्, ष्यञ्, इमनिच्, अण्",
+        "Pāṇ. 5.1.119–136",
+        "Abstract '-ness/-hood': समत्वम् (n.), समता (f.), धैर्यम् (n.), महिमा/अणिमा (m.), गौरवम्/यौवनम् (n.)"
+      ],
+      [
+        "Prakaraṇa 9",
+        "मत्वर्थीय-पूरण (Possessives & Ordinals)",
+        "मतुप्, इनि, विनि, आलुच्, इलच्, लच्, डट्/मट्",
+        "Pāṇ. 5.2.1–140",
+        "Possession ('endowed with'): भगवान्, श्रीमान्, योगी, तपस्वी, दयालुः, जटिलः, वत्सलः; & Ordinals: प्रथमः, द्वितीयः, पञ्चमः, षष्ठः"
+      ],
+      [
+        "Prakaraṇa 10",
+        "विभक्ति-तद्धिताः (Indeclinable Case Avyayas)",
+        "तसिल्, त्रल्, दा, थाल्, ह, धि, एद्युस्",
+        "Pāṇ. 5.3.1–26",
+        "Case/time/place/manner adverbs: सर्वतः, तत्त्वतः, सर्वत्र, यदा, यथा, इह, अद्य, सद्यः"
+      ],
+      [
+        "Prakaraṇa 11",
+        "तुलना-स्वार्थिक-च्वि (Degrees, Nuance & Transformation)",
+        "तरप्/तमप्, ईयसुन्/इष्ठन्, कन्, रूपप्, कल्पप्, पाशप्, च्वि, साति, डाच्",
+        "Pāṇ. 5.3.27–5.4.67",
+        "Comparatives (श्रेयान्/श्रेष्ठः), Svārthika praise/almost/diminutive (पण्डितरूपः, विद्वद्देशीयः, बालकः), & Cvi/Sāti (पवित्रीकरोति, भस्मसात्, पटपटाकरोति)"
+      ],
+      [
+        "Prakaraṇa 12",
+        "समासान्त-तद्धिताः (Samāsānta Compound-Endings)",
+        "टच्, अच्, कप्, अप्, असिच्, षच्",
+        "Pāṇ. 5.4.68–160",
+        "Mandatory/optional suffixes added at the END of Sanskrit compounds: महाराजः (राजन्+टच्), कृष्णसखः, व्यूढोरस्कः (कप्), द्वीपः (अप्), सुमेधाः (असिच्)"
+      ]
     ]
   }
 }

@@ -142,7 +142,7 @@
       <div class="pk-cmd-box" role="dialog" aria-modal="true" aria-label="Śāstrasvam Instant Lookup">
         <div class="pk-cmd-input-row">
           <span style="font-size:1.1rem">🔍</span>
-          <input type="search" id="pk-cmd-input" class="pk-cmd-input" placeholder="Search 1,760+ Dhātus, Avyayas, Tiṅ, Sup, Kṛt & Taddhita, Avyayas, Laṭ forms (e.g. भवति, gam, atha, nañ)..." />
+          <input type="search" id="pk-cmd-input" class="pk-cmd-input" placeholder="Search 1,800+ Dhātus, Avyayas, Tiṅ, Sup, Kṛt & Taddhita, Avyayas, Laṭ forms (e.g. भवति, gam, atha, nañ)..." />
           <span class="pk-cmd-kbd">Esc</span>
         </div>
         <div class="pk-cmd-results" id="pk-cmd-results"></div>
