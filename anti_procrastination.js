@@ -17,13 +17,16 @@
   const MILESTONE_Q_COUNT = 10;
   const MILESTONE_PCTS = [25, 50, 75, 100];
 
-  const datasets = { dhatu: [], avyaya: [] };
+  const ALL_DECKS = ["dhatu", "avyaya", "tin", "sup", "krt", "taddhita"];
+  const DECK_LABELS = { dhatu: "Dhātus", avyaya: "Avyayas", tin: "Tiṅ", sup: "Sup", krt: "Kṛt", taddhita: "Taddhita" };
+  const datasets = { dhatu: [], avyaya: [], tin: [], sup: [], krt: [], taddhita: [] };
   const maps = {
     dhatuById: new Map(),
     dhatuByKey: new Map(),
     avyayaById: new Map(),
     avyayaByIast: new Map(),
     avyayaByWord: new Map(),
+    grammarById: new Map(),
   };
 
   let activeDeck = "dhatu";
@@ -67,6 +70,9 @@
     try {
       const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
       if (raw && raw.decks && raw.decks.dhatu && raw.decks.avyaya) {
+        for (const dk of ALL_DECKS) {
+          if (!raw.decks[dk]) raw.decks[dk] = defaultDeckState();
+        }
         return raw;
       }
     } catch (_) {}
@@ -82,6 +88,10 @@
       decks: {
         dhatu: defaultDeckState(),
         avyaya: defaultDeckState(),
+        tin: defaultDeckState(),
+        sup: defaultDeckState(),
+        krt: defaultDeckState(),
+        taddhita: defaultDeckState(),
       },
     };
   }
@@ -133,7 +143,9 @@
   }
 
   function getDeckCard(deck, id) {
-    return deck === "dhatu" ? maps.dhatuById.get(id) : maps.avyayaById.get(id);
+    if (deck === "dhatu") return maps.dhatuById.get(id);
+    if (deck === "avyaya") return maps.avyayaById.get(id);
+    return maps.grammarById.get(id);
   }
 
   function cardDisplayHead(deck, card) {
@@ -199,7 +211,7 @@
 
   function syncMasteryDisplays() {
     const slug = window.location.pathname.replace(/^\/|\/$/g, "") || "dhatu";
-    const deck = slug === "avyaya" ? "avyaya" : "dhatu";
+    const deck = ALL_DECKS.includes(slug) ? slug : "dhatu";
     const dhMastered = getMasteredCount("dhatu");
     const dhTotal = datasets.dhatu.length || 1142;
     const avMastered = getMasteredCount("avyaya");
@@ -207,8 +219,9 @@
 
     const topPill = document.getElementById("mastery-summary");
     if (topPill) {
-      const m = deck === "avyaya" ? avMastered : dhMastered;
-      const tot = deck === "avyaya" ? avTotal : dhTotal;
+      const defaults = { dhatu: 1142, avyaya: 358, tin: 65, sup: 65, krt: 65, taddhita: 65 };
+      const m = getMasteredCount(deck);
+      const tot = datasets[deck]?.length || defaults[deck] || 65;
       topPill.classList.add("ap-mastery-pill");
       topPill.innerHTML = `<span class="ap-mastery-count">${m} / ${tot} Mastered</span><span class="ap-mastery-rule">1× Easy · 2× Good</span>`;
       topPill.title = "Mastery rule (all decks): 1× Easy or 2× Good (Hard/Again resets to 0/2) · Click to inspect";
@@ -401,7 +414,7 @@
         }
       }
       return { count, total, pct, tierPrefix, nextMilestone, tierLabel: total === 300 ? "300 Scriptural Core" : `${total} Full Core` };
-    } else {
+    } else if (deck === "avyaya") {
       const total = Math.max(datasets.avyaya.length, 358);
       const tierPrefix = "avy358";
       const pct = Math.min(100, Math.floor((count / total) * 100));
@@ -413,6 +426,18 @@
         }
       }
       return { count, total, pct, tierPrefix, nextMilestone, tierLabel: `${total} Avyayas` };
+    } else {
+      const total = Math.max(datasets[deck]?.length || 0, 65);
+      const tierPrefix = `${deck}_${total}`;
+      const pct = Math.min(100, Math.floor((count / total) * 100));
+      let nextMilestone = null;
+      for (const m of MILESTONE_PCTS) {
+        if (!ds.milestonesCleared.includes(`${tierPrefix}_${m}`)) {
+          nextMilestone = m;
+          break;
+        }
+      }
+      return { count, total, pct, tierPrefix, nextMilestone, tierLabel: `${total} ${DECK_LABELS[deck] || deck}` };
     }
   }
 
@@ -485,7 +510,7 @@
     if (gate) {
       renderHud();
       renderLockOverlays();
-      return;
+      return false;
     }
 
     const ds = state.decks[deck];
@@ -528,10 +553,12 @@
     renderInlineGradeBar("dhatu");
     renderInlineGradeBar("avyaya");
 
-    // Advance card if no gate just locked the deck
-    if (!getActiveGate(deck)) {
+    // Advance card if no gate just locked the deck (grammar decks advance themselves)
+    const locked = !!getActiveGate(deck);
+    if (!locked && (deck === "dhatu" || deck === "avyaya")) {
       advanceFlashcard(deck);
     }
+    return !locked;
   }
 
   function advanceFlashcard(deck) {
@@ -559,7 +586,7 @@
       const sameGroup =
         deck === "dhatu"
           ? c.gana === target.gana || (c.dhatu[0] === target.dhatu[0])
-          : c.category === target.category || (c.iast[0] === target.iast[0]);
+          : c.category === target.category || ((c.iast || "")[0] === (target.iast || "")[0]);
       if (sameGroup) sameBucket.push(c);
       else otherBucket.push(c);
     }
@@ -594,8 +621,11 @@
     if (deck === "dhatu") {
       formats = ["meaning", "reverse", "lat_form", "gana_pada"];
       if (hasQuote) formats.push("cloze");
-    } else {
+    } else if (deck === "avyaya") {
       formats = ["meaning", "reverse", "category"];
+      if (hasQuote) formats.push("cloze");
+    } else {
+      formats = ["meaning", "reverse"];
       if (hasQuote) formats.push("cloze");
     }
     const fmt = forcedFormat && formats.includes(forcedFormat) ? forcedFormat : formats[Math.floor(Math.random() * formats.length)];
@@ -690,6 +720,51 @@
         promptSub: `${escapeHtml(ex.source)}<br><em>${escapeHtml(ex.translation)}</em>`,
         options: opts,
         explanation: `Full verse: <span class="sa">${ex.quote_html}</span> — Root: <span class="sa">${escapeHtml(card.dhatu)}</span> (${card.gana}${card.pada}).`,
+      };
+    } else if (deck !== "avyaya") {
+      // Grammar deck formats (tin, sup, krt, taddhita)
+      const lbl = DECK_LABELS[deck] || deck;
+      if (fmt === "meaning") {
+        const dists = pickDistractors(deck, card, 3, (c) => c.artha_en);
+        const opts = shuffle([card, ...dists]).map((c) => {
+          const shortEn = c.artha_en.length > 95 ? c.artha_en.slice(0, 92) + "…" : c.artha_en;
+          return { id: c.id, isCorrect: c.id === card.id, label: `${c.artha_sa} — ${shortEn}`, html: `<span class="sa">${escapeHtml(c.artha_sa)}</span> — ${escapeHtml(shortEn)}` };
+        });
+        return {
+          cardId: card.id, format: "meaning", badge: `${lbl} → Rule & Meaning`,
+          promptMain: `<span class="sa">${escapeHtml(card.head)}</span>`,
+          promptSub: `${escapeHtml(card.iast)} · ${escapeHtml(card.category)}`,
+          options: opts,
+          explanation: `<span class="sa">${escapeHtml(card.head)}</span>: <span class="sa">${escapeHtml(card.artha_sa)}</span> — ${escapeHtml(card.artha_en)} (${escapeHtml(card.panini_note)})`,
+        };
+      }
+      if (fmt === "reverse") {
+        const dists = pickDistractors(deck, card, 3, (c) => c.head);
+        const opts = shuffle([card, ...dists]).map((c) => ({
+          id: c.id, isCorrect: c.id === card.id, label: `${c.head} (${c.iast})`,
+          html: `<span class="sa">${escapeHtml(c.head)}</span> <span style="opacity:.75">(${escapeHtml(c.iast)})</span>`,
+        }));
+        return {
+          cardId: card.id, format: "reverse", badge: `Rule → ${lbl} (Reverse Recall)`,
+          promptMain: `<span class="sa">${escapeHtml(card.artha_sa)}</span>`,
+          promptSub: escapeHtml(card.artha_en.slice(0, 130)),
+          options: opts,
+          explanation: `<span class="sa">${escapeHtml(card.head)}</span> (${escapeHtml(card.panini_note)})`,
+        };
+      }
+      const ex = findClozeExample(card) || card.examples[0];
+      const clozeHtml = buildClozeFromQuote(ex.quote_html);
+      const dists = pickDistractors(deck, card, 3, (c) => c.head);
+      const opts = shuffle([card, ...dists]).map((c) => ({
+        id: c.id, isCorrect: c.id === card.id, label: `${c.head} (${c.iast})`,
+        html: `<span class="sa">${escapeHtml(c.head)}</span> — ${escapeHtml(c.artha_en.slice(0, 55))}`,
+      }));
+      return {
+        cardId: card.id, format: "cloze", badge: `${lbl} Scriptural Cloze`,
+        promptMain: `<span class="sa" style="font-size:1.25rem">${clozeHtml}</span>`,
+        promptSub: `${escapeHtml(ex.source)}<br><em>${escapeHtml(ex.translation)}</em>`,
+        options: opts,
+        explanation: `Full verse: <span class="sa">${ex.quote_html}</span> — <span class="sa">${escapeHtml(card.head)}</span> (${escapeHtml(card.panini_note)})`,
       };
     } else {
       // Avyaya formats
@@ -813,7 +888,7 @@
     modalSession = {
       kind: "checkpoint",
       deck,
-      title: `Compulsory 10-Card Checkpoint Exam (${deck === "dhatu" ? "Dhātus" : "Avyayas"})`,
+      title: `Compulsory 10-Card Checkpoint Exam (${DECK_LABELS[deck] || deck})`,
       hearts: EXAM_HEARTS,
       maxHearts: EXAM_HEARTS,
       questions: shuffle(questions),
@@ -979,6 +1054,7 @@
     renderLockOverlays();
     renderInlineGradeBar("dhatu");
     renderInlineGradeBar("avyaya");
+    window.SastrasvamGrammarDecks?.renderActiveModule?.();
   }
 
   function heartsHtml(alive, max) {
@@ -1353,7 +1429,7 @@
   function renderInspector() {
     const s = modalSession;
     const ds = state.decks[s.deck];
-    const deckTitle = s.deck === "dhatu" ? "Dhātus" : "Avyayas";
+    const deckTitle = DECK_LABELS[s.deck] || s.deck;
     document.getElementById("ap-modal-title").textContent = `Error Log & Anti-Procrastination Forensics — ${deckTitle}`;
     const bodyEl = document.getElementById("ap-modal-body");
 
@@ -1454,7 +1530,7 @@
       for (const e of allErrs) {
         const c = getDeckCard(s.deck, e.id);
         if (!c) continue;
-        const bKey = s.deck === "dhatu" ? `Gaṇa ${c.gana}` : c.category_en;
+        const bKey = s.deck === "dhatu" ? `Gaṇa ${c.gana}` : (c.category_en || c.category || "General");
         bucketErr[bKey] = (bucketErr[bKey] || 0) + e.errorCount;
       }
       const sortedBuckets = Object.entries(bucketErr).sort((a, b) => b[1] - a[1]).slice(0, 6);
@@ -1574,11 +1650,9 @@
   /* -------------------- HUD & Lockout Rendering -------------------- */
   function detectCurrentRouteDeck() {
     const slug = window.location.pathname.replace(/^\/|\/$/g, "") || "dhatu";
-    if (slug === "dhatu" || slug === "avyaya") return slug;
+    if (ALL_DECKS.includes(slug)) return slug;
     const avySec = document.getElementById("section-avyaya");
     if (avySec && !avySec.classList.contains("hidden")) return "avyaya";
-    const ph = document.getElementById("section-placeholder");
-    if (ph && !ph.classList.contains("hidden")) return null;
     return "dhatu";
   }
 
@@ -1626,7 +1700,7 @@
         <div class="ap-hud-row">
           <div class="ap-hud-brand">
             <span>Anti-Procrastination</span>
-            <span class="ap-hud-deck-tag">${deck === "dhatu" ? "Dhātus" : "Avyayas"}</span>
+            <span class="ap-hud-deck-tag">${DECK_LABELS[deck] || deck}</span>
           </div>
           <div class="ap-checkpoint-wrap">
             <span class="ap-cp-label">Checkpoint: <strong>${Math.min(ds.checkpointCount, CHECKPOINT_TARGET)} / ${CHECKPOINT_TARGET}</strong></span>
@@ -1665,6 +1739,10 @@
     [
       { deck: "dhatu", hostId: "view-flashcard", overlayId: "ap-lock-dhatu" },
       { deck: "avyaya", hostId: "avy-view-flashcards", overlayId: "ap-lock-avyaya" },
+      { deck: "tin", hostId: "gd-fc-host-tin", overlayId: "ap-lock-tin" },
+      { deck: "sup", hostId: "gd-fc-host-sup", overlayId: "ap-lock-sup" },
+      { deck: "krt", hostId: "gd-fc-host-krt", overlayId: "ap-lock-krt" },
+      { deck: "taddhita", hostId: "gd-fc-host-taddhita", overlayId: "ap-lock-taddhita" },
     ].forEach(({ deck, hostId, overlayId }) => {
       const host = document.getElementById(hostId);
       if (!host) return;
@@ -1939,15 +2017,28 @@
     }, true);
   }
 
+  function registerGrammarDatasets(gData) {
+    if (!gData) return;
+    for (const mod of ["tin", "sup", "krt", "taddhita"]) {
+      const arr = Array.isArray(gData[mod]?.cards) ? gData[mod].cards : [];
+      datasets[mod] = arr;
+      for (const c of arr) maps.grammarById.set(c.id, c);
+    }
+    syncMasteryDisplays();
+    renderHud();
+  }
+
   async function init() {
     ensureModalShell();
     try {
-      const [dRes, aRes] = await Promise.all([
+      const [dRes, aRes, gRes] = await Promise.all([
         window.SastrasvamCache ? window.SastrasvamCache.getDhatus() : fetch("/data/dhatus.json").then((r) => (r.ok ? r.json() : [])),
         window.SastrasvamCache ? window.SastrasvamCache.getAvyayas() : fetch("/data/avyayas.json").then((r) => (r.ok ? r.json() : [])),
+        window.SastrasvamCache ? window.SastrasvamCache.getGrammar() : fetch("/data/grammar_modules.json").then((r) => (r.ok ? r.json() : null)),
       ]);
       datasets.dhatu = Array.isArray(dRes) ? dRes : [];
       datasets.avyaya = Array.isArray(aRes) ? aRes : [];
+      if (gRes) registerGrammarDatasets(gRes);
 
       for (const c of datasets.dhatu) {
         maps.dhatuById.set(c.id, c);
@@ -1984,6 +2075,9 @@
     getGoodStreak,
     getMasteredCount,
     syncMasteryDisplays,
+    gradeCard,
+    previewIntervalLabel,
+    registerGrammarDatasets,
     openErrorInspector,
     renderHud,
     renderLockOverlays,

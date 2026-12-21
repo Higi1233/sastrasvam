@@ -116,6 +116,20 @@
           raw: u
         });
       }
+      const modLabels = { tin: "Tiṅ", sup: "Sup", krt: "Kṛt", taddhita: "Taddhita" };
+      for (const [mk, mlbl] of Object.entries(modLabels)) {
+        for (const c of (grammarData[mk]?.cards || [])) {
+          cmdIndex.push({
+            kind: mlbl,
+            id: c.id,
+            title: c.head,
+            iast: c.iast || "",
+            sub: `${c.category} — ${c.artha_en}`,
+            blob: norm(`${mk} ${c.head} ${c.iast} ${c.category} ${c.artha_sa} ${c.artha_en} ${c.panini_note}`),
+            raw: c
+          });
+        }
+      }
     }
   }
 
@@ -128,7 +142,7 @@
       <div class="pk-cmd-box" role="dialog" aria-modal="true" aria-label="Śāstrasvam Instant Lookup">
         <div class="pk-cmd-input-row">
           <span style="font-size:1.1rem">🔍</span>
-          <input type="search" id="pk-cmd-input" class="pk-cmd-input" placeholder="Search 1,500 Dhātus, Avyayas, Laṭ forms (e.g. भवति, gam, atha, nañ)..." />
+          <input type="search" id="pk-cmd-input" class="pk-cmd-input" placeholder="Search 1,760+ Dhātus, Avyayas, Tiṅ, Sup, Kṛt & Taddhita, Avyayas, Laṭ forms (e.g. भवति, gam, atha, nañ)..." />
           <span class="pk-cmd-kbd">Esc</span>
         </div>
         <div class="pk-cmd-results" id="pk-cmd-results"></div>
@@ -193,8 +207,8 @@
 
     const r = hit.raw;
     const isDh = hit.kind === "Dhātu";
-    const head = isDh ? r.dhatu : r.avyaya;
-    const subMeta = isDh ? `${r.iast || ""} · ${r.gana}${r.pada} · ${r.it_status} · ${r.karma}` : `${r.iast} · ${r.category_en} (${r.category_sa})`;
+    const head = isDh ? r.dhatu : (r.avyaya || r.head);
+    const subMeta = isDh ? `${r.iast || ""} · ${r.gana}${r.pada} · ${r.it_status} · ${r.karma}` : `${r.iast || ""} · ${r.category_en || r.category || ""} (${r.category_sa || ""})`;
     const coreLine = isDh ? `${r.artha_sa} — ${r.artha_en} — ${r.lat_3sg}` : `${r.artha_sa} — ${r.artha_en}`;
     const quotesHtml = (r.examples || []).map((ex) => `
       <div class="example-item" style="margin-top:0.55rem">
@@ -272,6 +286,7 @@
 
   /* -------------------- 4. Full Interactive Grammar Modules (/tin, /sup, /krt, /taddhita) -------------------- */
   function renderGrammarPlaceholderIfActive() {
+    if (window.SastrasvamGrammarDecks && window.SastrasvamGrammarDecks.renderActiveModule()) return;
     const ph = document.getElementById("section-placeholder");
     if (!ph || ph.classList.contains("hidden")) return;
     const slug = window.location.pathname.replace(/^\/|\/$/g, "");

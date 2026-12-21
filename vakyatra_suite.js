@@ -1347,9 +1347,10 @@
 
       const tabs = `
         <div class="ap-tabs">
-          <button type="button" class="ap-tab-btn ${tab === "dhatu" ? "active" : ""}" data-mit="dhatu">10 Gaṇas Overview (${datasets.dhatu.length})</button>
-          <button type="button" class="ap-tab-btn ${tab === "avyaya" ? "active" : ""}" data-mit="avyaya">6 Avyaya Categories (${datasets.avyaya.length})</button>
-          <button type="button" class="ap-tab-btn ${tab === "cards" ? "active" : ""}" data-mit="cards">Card-Level Status Inspector</button>
+          <button type="button" class="ap-tab-btn ${tab === "dhatu" ? "active" : ""}" data-mit="dhatu">10 Gaṇas (${datasets.dhatu.length})</button>
+          <button type="button" class="ap-tab-btn ${tab === "avyaya" ? "active" : ""}" data-mit="avyaya">Avyayas (${datasets.avyaya.length})</button>
+          <button type="button" class="ap-tab-btn ${["grammar","tin","sup","krt","taddhita"].includes(tab) ? "active" : ""}" data-mit="grammar">Tiṅ / Sup / Kṛt / Taddhita (260)</button>
+          <button type="button" class="ap-tab-btn ${tab === "cards" ? "active" : ""}" data-mit="cards">Card-Level Inspector</button>
         </div>`;
 
       let html = "";
@@ -1386,6 +1387,30 @@
             <div class="vs-mi-card">
               <div class="vs-mi-title">${escapeHtml(lbl)}</div>
               <div class="vs-mi-sub">${mastered} / ${items.length} Mastered (${pct}%)${errs ? ` · <span style="color:#fca5a5">${errs} in Error Log</span>` : ""}</div>
+              <div class="vs-mi-bar"><div class="vs-mi-fill" style="width:${pct}%"></div></div>
+            </div>`;
+        }).join("");
+        html = `<div class="vs-mi-grid">${cards}</div>`;
+      } else if (["grammar", "tin", "sup", "krt", "taddhita"].includes(tab)) {
+        const gData = window.SastrasvamGrammarDecks?.getData?.() || {};
+        const mods = [
+          ["tin", "Tiṅ Pratyayas (तिङ्प्रत्ययाः)"],
+          ["sup", "Sup Pratyayas (सुप्प्रत्ययाः)"],
+          ["krt", "Kṛt & Upasargas (कृत्प्रत्ययाः)"],
+          ["taddhita", "Taddhita Pratyayas (तद्धितप्रत्ययाः)"],
+        ];
+        const cards = mods.map(([mk, mlbl]) => {
+          const items = gData[mk]?.cards || [];
+          const srsMap = apState?.decks?.[mk]?.srs || {};
+          const errMap = apState?.decks?.[mk]?.errorLog || {};
+          const mastered = items.filter((c) => window.SastrasvamAP?.isCardMastered ? window.SastrasvamAP.isCardMastered(srsMap[c.id]) : false).length;
+          const errs = items.filter((c) => errMap[c.id] && errMap[c.id].stage < 2).length;
+          const tot = items.length || 65;
+          const pct = Math.round((mastered / tot) * 100);
+          return `
+            <div class="vs-mi-card">
+              <div class="vs-mi-title">${escapeHtml(mlbl)}</div>
+              <div class="vs-mi-sub">${mastered} / ${tot} Mastered (${pct}%)${errs ? ` · <span style="color:#fca5a5">${errs} in Error Log</span>` : ""}</div>
               <div class="vs-mi-bar"><div class="vs-mi-fill" style="width:${pct}%"></div></div>
             </div>`;
         }).join("");

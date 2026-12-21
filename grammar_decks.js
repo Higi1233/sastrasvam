@@ -1,0 +1,823 @@
+/* =========================================================================
+ * Śāstrasvam — Complete Grammar Modules Engine (/tin, /sup, /krt, /taddhita)
+ * =========================================================================
+ * Full 4-tab mastery workbenches integrated with SM-2 Anti-Procrastination:
+ *   1. Flashcards (Flip + Audio + 1x Easy / 2x Good SM-2 Grading + Keys 1–4)
+ *   2. Interactive Tables / Matrix (All 10 Lakāras, 20 Sup Stems, 20×7 Kṛt Matrix
+ *      + 22 Upasargas, 24 Taddhita Pratyayas — click any cell for audio)
+ *   3. Multi-Format MCQ Drill (Flashcard Recall + Paradigm / Derivation Drills)
+ *   4. Browse All (Instant Devanāgarī/IAST/English Search -> Jump to Flashcard)
+ * ========================================================================= */
+(function () {
+  const MOD_META = {
+    tin: {
+      title: "Tiṅ Pratyayas (तिङ्प्रत्ययाः · Verbal Conjugation)",
+      sub: "65 mastery flashcards, all 10 Pāṇinian Lakāras across 18 verbs (10 Gaṇas + P/A/U), 18 Tiṅ endings & active drills.",
+      tableLabel: "10-Lakāra Tables & Pratyayas",
+      short: "Tiṅ",
+    },
+    sup: {
+      title: "Sup Pratyayas (सुप्प्रत्ययाः · Nominal Declension)",
+      sub: "65 mastery flashcards, 20 complete vowel/consonant/pronoun declension tables, 21 Sup endings & Kāraka/Upapada drills.",
+      tableLabel: "20 Declension Tables & Kārakas",
+      short: "Sup",
+    },
+    krt: {
+      title: "Kṛt Pratyayas & 22 Upasargas (कृत्प्रत्ययाः उपसर्गाश्च)",
+      sub: "65 mastery flashcards, 20×7 Kṛdanta Root Matrix, all 22 Upasargas, 24 core Kṛt suffixes & active drills.",
+      tableLabel: "Kṛdanta Matrix & 22 Upasargas",
+      short: "Kṛt",
+    },
+    taddhita: {
+      title: "Taddhita Pratyayas (तद्धितप्रत्ययाः · Secondary Derivatives)",
+      sub: "65 mastery flashcards, 24 core Taddhita suffixes, Ādi-Vṛddhi reference & 30-item derivation drill.",
+      tableLabel: "24 Taddhita Pratyayas",
+      short: "Taddhita",
+    },
+  };
+
+  let grammarData = null;
+  const uiState = {};
+
+  function getModState(mod) {
+    if (!uiState[mod]) {
+      uiState[mod] = {
+        tab: "flashcards",
+        cat: "all",
+        unmasteredOnly: false,
+        idx: 0,
+        flipped: false,
+        showEx: false,
+        search: "",
+        // Table sub-states
+        tableSub: "main",
+        verbIdx: 0,
+        lakara: "Laṭ",
+        stemIdx: 0,
+        // Drill stats
+        drillMode: "cards",
+        score: 0,
+        total: 0,
+        streak: 0,
+        taddhitaIdx: 0,
+      };
+    }
+    return uiState[mod];
+  }
+
+  function esc(s) {
+    return String(s || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function norm(s) {
+    return (s || "")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/ṁ|ṃ/g, "m")
+      .replace(/ḥ/g, "h")
+      .replace(/ṛ|ṝ/g, "r")
+      .replace(/ḷ/g, "l")
+      .replace(/ś|ṣ/g, "s")
+      .replace(/ṭ/g, "t")
+      .replace(/ḍ/g, "d")
+      .replace(/ṇ|ṅ|ñ/g, "n");
+  }
+
+  function speak(txt) {
+    if (window.SastrasvamSuite && typeof window.SastrasvamSuite.speakSanskrit === "function") {
+      window.SastrasvamSuite.speakSanskrit(txt);
+    }
+  }
+
+  function getFilteredCards(mod) {
+    const cards = grammarData?.[mod]?.cards || [];
+    const st = getModState(mod);
+    return cards.filter((c) => {
+      if (st.cat !== "all" && c.category !== st.cat) return false;
+      if (st.unmasteredOnly && window.SastrasvamAP?.isCardMastered) {
+        const rec = window.SastrasvamAP.getState()?.decks?.[mod]?.srs?.[c.id];
+        if (window.SastrasvamAP.isCardMastered(rec)) return false;
+      }
+      return true;
+    });
+  }
+
+  function getStatusInfo(mod, cardId) {
+    const ap = window.SastrasvamAP;
+    if (!ap || !ap.isCardMastered) return { text: "New", cls: "new", mastered: false, streak: 0, prev: null };
+    const prev = ap.getState()?.decks?.[mod]?.srs?.[cardId] || null;
+    const mastered = ap.isCardMastered(prev);
+    const streak = ap.getGoodStreak ? ap.getGoodStreak(prev) : 0;
+    if (mastered) return { text: "Mastered", cls: "mastered", mastered: true, streak, prev };
+    if (streak === 1) return { text: "Good 1/2", cls: "good1", mastered: false, streak: 1, prev };
+    if (prev) return { text: "Learning · 0/2", cls: "learning", mastered: false, streak: 0, prev };
+    return { text: "New", cls: "new", mastered: false, streak: 0, prev: null };
+  }
+
+  function renderGradeBarHtml(mod, card) {
+    const ap = window.SastrasvamAP;
+    const info = getStatusInfo(mod, card.id);
+    const prev = info.prev;
+    const ds = ap?.getState?.()?.decks?.[mod];
+    const err = ds?.errorLog?.[card.id];
+    const rec = ds?.recoveryQueue?.[card.id];
+
+    const badges = [];
+    if (!prev) badges.push(`<span class="ap-badge-mini">New Card</span>`);
+    else badges.push(`<span class="ap-badge-mini">SM-2: ${prev.interval}d · EF ${prev.ef.toFixed(2)}</span>`);
+    if (info.mastered) badges.push(`<span class="ap-badge-mini grad">✓ Mastered</span>`);
+    else if (info.streak === 1) badges.push(`<span class="ap-badge-mini err">Good 1/2</span>`);
+    else if (prev) badges.push(`<span class="ap-badge-mini">Mastery 0/2</span>`);
+    if (rec && rec.remaining > 0) badges.push(`<span class="ap-badge-mini leech">2× Rec (${2 - rec.remaining}/2)</span>`);
+    if (err && err.stage < 2) badges.push(`<span class="ap-badge-mini err">${err.stage === 0 ? "Day+1" : "Day+3"} Error Log</span>`);
+    if (err && err.stage === 2) badges.push(`<span class="ap-badge-mini grad">🎓 Graduated</span>`);
+
+    const pLbl = (g) => (ap && ap.previewIntervalLabel ? ap.previewIntervalLabel(prev, g) : (g === "again" ? "2× Rec" : g === "hard" ? "1d" : g === "good" ? "1d" : "4d"));
+    const goodHint = info.mastered ? "Mastered" : (info.streak >= 1 ? "2/2 ★ Master" : "1/2 Good");
+    const easyHint = info.mastered ? "Mastered" : "★ Master";
+
+    return `
+      <div class="ap-grade-wrap ap-grade-outside" id="gd-grade-${mod}" data-deck="${mod}" data-card-id="${esc(card.id)}">
+        <div class="ap-grade-status">
+          <span>Grade Active Recall <span style="opacity:.7">(Keys 1–4 · Mastery: 1× Easy or 2× Good)</span></span>
+          <span class="ap-status-badges">${badges.join("")}</span>
+        </div>
+        <div class="ap-grade-grid">
+          <button type="button" class="ap-grade-btn g-again" data-gd-g="again">
+            <span class="ap-g-title">1 · Again</span>
+            <span class="ap-g-sub">${pLbl("again")} · 0/2</span>
+          </button>
+          <button type="button" class="ap-grade-btn g-hard" data-gd-g="hard">
+            <span class="ap-g-title">2 · Hard</span>
+            <span class="ap-g-sub">${pLbl("hard")} · 0/2</span>
+          </button>
+          <button type="button" class="ap-grade-btn g-good" data-gd-g="good">
+            <span class="ap-g-title">3 · Good</span>
+            <span class="ap-g-sub">${pLbl("good")} · ${goodHint}</span>
+          </button>
+          <button type="button" class="ap-grade-btn g-easy" data-gd-g="easy">
+            <span class="ap-g-title">4 · Easy</span>
+            <span class="ap-g-sub">${pLbl("easy")} · ${easyHint}</span>
+          </button>
+        </div>
+      </div>`;
+  }
+
+  function gradeGrammarCard(mod, cardId, grade) {
+    const ap = window.SastrasvamAP;
+    if (ap && typeof ap.gradeCard === "function") {
+      const ok = ap.gradeCard(mod, cardId, grade);
+      if (window.SastrasvamToast) {
+        const rec = ap.getState()?.decks?.[mod]?.srs?.[cardId];
+        if (grade === "easy") window.SastrasvamToast("Graded EASY · Mastered! (+1/10 Checkpoint)", "ok");
+        else if (grade === "good") {
+          const isM = ap.isCardMastered && ap.isCardMastered(rec);
+          window.SastrasvamToast(isM ? "Graded GOOD · 2/2 Mastered! (+1/10 Checkpoint)" : "Graded GOOD · 1/2 toward Mastery (+1/10 Checkpoint)", "ok");
+        } else {
+          window.SastrasvamToast(`Graded ${grade.toUpperCase()} · Mastery reset to 0/2 · Queued for 2× Recovery`, "warn");
+        }
+      }
+      if (ok !== false) advanceCard(mod, 1);
+      else renderActiveModule();
+    } else {
+      advanceCard(mod, 1);
+    }
+  }
+
+  function advanceCard(mod, delta = 1) {
+    const list = getFilteredCards(mod);
+    const st = getModState(mod);
+    if (!list.length) { st.idx = 0; st.flipped = false; st.showEx = false; renderActiveModule(); return; }
+    st.idx = (st.idx + delta + list.length) % list.length;
+    st.flipped = false;
+    st.showEx = false;
+    renderActiveModule();
+  }
+
+  /* -------------------- Tab 1: Flashcards -------------------- */
+  function buildFlashcardsTab(mod) {
+    const st = getModState(mod);
+    const allCards = grammarData?.[mod]?.cards || [];
+    const cats = [...new Set(allCards.map((c) => c.category))];
+    const list = getFilteredCards(mod);
+    if (st.idx >= list.length) st.idx = 0;
+
+    const filterRow = `
+      <div class="gd-filter-row">
+        <select id="gd-cat-sel" class="avy-select" aria-label="Filter by topic">
+          <option value="all" ${st.cat === "all" ? "selected" : ""}>All Topics (${allCards.length} Cards)</option>
+          ${cats.map((ct) => `<option value="${esc(ct)}" ${st.cat === ct ? "selected" : ""}>${esc(ct)} (${allCards.filter((x) => x.category === ct).length})</option>`).join("")}
+        </select>
+        <label class="avy-check"><input type="checkbox" id="gd-unm-chk" ${st.unmasteredOnly ? "checked" : ""} /> Unmastered only</label>
+        <button type="button" class="vs-btn" id="gd-shuffle-btn">Shuffle</button>
+      </div>`;
+
+    if (!list.length) {
+      return `${filterRow}<div class="gd-empty">All cards in this filter are mastered! Uncheck "Unmastered only" or choose another topic.</div>`;
+    }
+
+    const card = list[st.idx];
+    const status = getStatusInfo(mod, card.id);
+    const ex = card.examples?.[0];
+
+    const frontHtml = `
+      <div class="gd-card-front">
+        <div class="gd-card-cat">${esc(card.category)} · <span class="sa">${esc(card.category_sa)}</span></div>
+        <div class="gd-card-head sa">${esc(card.head)}</div>
+        <div class="gd-card-iast">${esc(card.iast)}</div>
+        <button type="button" class="vs-speak-btn" id="gd-say-front">🔊 Listen</button>
+        <div class="flip-hint" style="margin-top:0.85rem">Click card or press Space to reveal</div>
+      </div>`;
+
+    const backHtml = `
+      <div class="gd-card-back">
+        <div class="gd-back-top">
+          <div>
+            <span class="gd-back-head sa">${esc(card.head)}</span>
+            <span class="gd-back-iast">${esc(card.iast)}</span>
+            <button type="button" class="vs-speak-btn" id="gd-say-back" style="margin:0 0 0 0.4rem">🔊</button>
+          </div>
+          <span class="gd-back-meta">${esc(card.category)}</span>
+        </div>
+        <div class="core-line"><span class="sa">${esc(card.artha_sa)}</span> — ${esc(card.artha_en)}</div>
+        ${card.panini_note ? `<div class="panini-note">${esc(card.panini_note)}</div>` : ""}
+        ${ex ? `
+          <div class="reveal-bar" style="margin-top:0.75rem">
+            <button type="button" class="reveal-btn ${st.showEx ? "open" : ""}" id="gd-toggle-ex">${st.showEx ? "Hide Scriptural Usage" : "Show Scriptural Usage"}</button>
+          </div>
+          <div class="section-block ${st.showEx ? "" : "hidden"}" id="gd-sec-ex">
+            <div class="section-label">Scriptural Usage</div>
+            <div class="example-item">
+              <div class="example-quote sa">${ex.quote_html}</div>
+              <div class="example-source">${esc(ex.source)}</div>
+              <div class="example-trans">${esc(ex.translation)}</div>
+            </div>
+          </div>` : ""}
+      </div>`;
+
+    return `
+      ${filterRow}
+      <div id="gd-fc-host-${mod}" class="gd-fc-host">
+        <div class="progress-row">
+          <span>${st.idx + 1} / ${list.length}</span>
+          <span class="status-badge ${status.cls}">${status.text}</span>
+        </div>
+        <div class="flashcard gd-flashcard" id="gd-card-${mod}" data-card-id="${esc(card.id)}" tabindex="0" role="button" aria-label="Flip ${mod} flashcard">
+          ${st.flipped ? backHtml : frontHtml}
+        </div>
+        ${st.flipped ? renderGradeBarHtml(mod, card) : ""}
+        <div class="action-bar" style="margin-top:0.75rem">
+          <button type="button" class="nav-btn" id="gd-prev-btn">← Prev</button>
+          <button type="button" class="nav-btn" id="gd-flip-btn">${st.flipped ? "Show Front" : "Reveal Answer (Space)"}</button>
+          <button type="button" class="nav-btn" id="gd-next-btn">Next →</button>
+        </div>
+      </div>`;
+  }
+
+  /* -------------------- Tab 2: Interactive Tables / Matrix -------------------- */
+  function buildTablesTab(mod) {
+    const st = getModState(mod);
+    const data = grammarData[mod];
+
+    if (mod === "tin") {
+      const subTabs = `
+        <div class="ap-tabs" style="margin-bottom:0.85rem">
+          <button type="button" class="ap-tab-btn ${st.tableSub === "main" ? "active" : ""}" data-tsub="main">10-Lakāra Conjugator (${data.verbs.length} Verbs)</button>
+          <button type="button" class="ap-tab-btn ${st.tableSub === "ref" ? "active" : ""}" data-tsub="ref">18 Tiṅ Pratyayas &amp; 10 Lakāras</button>
+        </div>`;
+      if (st.tableSub === "ref") {
+        return subTabs + `
+          <div style="font-size:0.84rem;font-weight:700;color:var(--accent);margin-bottom:0.45rem">PARASMAIPADA (परस्मैपदम् · 9 Tiṅ Endings)</div>
+          <table class="vs-table" style="margin-bottom:1rem">
+            <thead><tr><th>Puruṣa</th><th>एकवचनम्</th><th>द्विवचनम्</th><th>बहुवचनम्</th></tr></thead>
+            <tbody>${data.pratyayas.parasmaipada.map((r) => `<tr>${r.map((c) => `<td class="sa">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody>
+          </table>
+          <div style="font-size:0.84rem;font-weight:700;color:var(--accent);margin-bottom:0.45rem">ĀTMANEPADA (आत्मनेपदम् · 9 Tiṅ Endings)</div>
+          <table class="vs-table" style="margin-bottom:1.1rem">
+            <thead><tr><th>Puruṣa</th><th>एकवचनम्</th><th>द्विवचनम्</th><th>बहुवचनम्</th></tr></thead>
+            <tbody>${data.pratyayas.atmanepada.map((r) => `<tr>${r.map((c) => `<td class="sa">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody>
+          </table>
+          <div style="font-size:0.84rem;font-weight:700;color:var(--accent);margin-bottom:0.45rem">ALL 10 PĀṆINIAN LAKĀRAS (दश लकाराः)</div>
+          <table class="vs-table">
+            <thead><tr><th>Lakāra</th><th>Pāṇinian Semantics</th><th>Example (भू)</th><th>Gloss</th></tr></thead>
+            <tbody>${data.lakaras.map((r) => `<tr><td class="sa"><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td><td class="sa pk-form-cell" data-say="${esc(r[2])}">${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join("")}</tbody>
+          </table>`;
+      }
+      const v = data.verbs[st.verbIdx] || data.verbs[0];
+      const lakKeys = Object.keys(v.forms);
+      if (!v.forms[st.lakara]) st.lakara = lakKeys[0];
+      const f = v.forms[st.lakara];
+      const rows = [["प्रथमपुरुषः (3rd)", f[0], f[1], f[2]], ["मध्यमपुरुषः (2nd)", f[3], f[4], f[5]], ["उत्तमपुरुषः (1st)", f[6], f[7], f[8]]];
+      return subTabs + `
+        <div class="pk-selector-row">
+          <select id="gd-tin-verb" class="avy-select" style="flex:1;min-width:240px">
+            ${data.verbs.map((x, i) => `<option value="${i}" ${i === st.verbIdx ? "selected" : ""}>Gaṇa ${x.gana}${x.pada} · ${esc(x.dhatu)} (${esc(x.iast)}) — ${esc(x.meaning)}</option>`).join("")}
+          </select>
+        </div>
+        <div class="ap-pills" style="margin-bottom:0.85rem">
+          ${lakKeys.map((l) => `<button type="button" class="ap-pill ${l === st.lakara ? "alert-warn" : ""}" data-lk="${esc(l)}">${esc(l)}</button>`).join("")}
+        </div>
+        <p style="font-size:0.8rem;color:var(--muted);margin:0 0 0.65rem">Click any conjugated form to hear its Sanskrit pronunciation.</p>
+        <table class="vs-table">
+          <thead><tr><th>Puruṣa (पुरुषः)</th><th>एकवचनम् (Sg.)</th><th>द्विवचनम् (Du.)</th><th>बहुवचनम् (Pl.)</th></tr></thead>
+          <tbody>
+            ${rows.map(([p, s, d, pl]) => `<tr>
+              <td><strong>${p}</strong></td>
+              <td class="sa pk-form-cell" data-say="${esc(s)}" style="font-size:1.1rem">${esc(s)}</td>
+              <td class="sa pk-form-cell" data-say="${esc(d)}" style="font-size:1.1rem">${esc(d)}</td>
+              <td class="sa pk-form-cell" data-say="${esc(pl)}" style="font-size:1.1rem">${esc(pl)}</td>
+            </tr>`).join("")}
+          </tbody>
+        </table>`;
+    }
+
+    if (mod === "sup") {
+      const subTabs = `
+        <div class="ap-tabs" style="margin-bottom:0.85rem">
+          <button type="button" class="ap-tab-btn ${st.tableSub === "main" ? "active" : ""}" data-tsub="main">Declension Tables (${data.stems.length} Stems)</button>
+          <button type="button" class="ap-tab-btn ${st.tableSub === "ref" ? "active" : ""}" data-tsub="ref">21 Sup Pratyayas &amp; Kāraka / Upapada Guide</button>
+        </div>`;
+      if (st.tableSub === "ref") {
+        return subTabs + `
+          <table class="vs-table">
+            <thead><tr><th>Vibhakti</th><th>Sg.</th><th>Du.</th><th>Pl.</th><th>Kāraka &amp; Upapada Avyaya Triggers</th></tr></thead>
+            <tbody>${data.pratyayas.map((r) => `<tr><td class="sa"><strong>${esc(r[0])}</strong></td><td class="sa">${esc(r[1])}</td><td class="sa">${esc(r[2])}</td><td class="sa">${esc(r[3])}</td><td>${esc(r[4])}</td></tr>`).join("")}</tbody>
+          </table>`;
+      }
+      const stem = data.stems[st.stemIdx] || data.stems[0];
+      return subTabs + `
+        <div class="pk-selector-row">
+          <select id="gd-sup-stem" class="avy-select" style="flex:1;min-width:260px">
+            ${data.stems.map((x, i) => `<option value="${i}" ${i === st.stemIdx ? "selected" : ""}>${esc(x.label)}</option>`).join("")}
+          </select>
+        </div>
+        <p style="font-size:0.8rem;color:var(--muted);margin:0 0 0.65rem">Click any declined form to hear its Sanskrit pronunciation.</p>
+        <table class="vs-table">
+          <thead><tr><th>विभक्तिः (Case)</th><th>एकवचनम् (Sg.)</th><th>द्विवचनम् (Du.)</th><th>बहुवचनम् (Pl.)</th></tr></thead>
+          <tbody>
+            ${stem.rows.map(([v, sg, du, pl]) => `<tr>
+              <td class="sa"><strong>${esc(v)}</strong></td>
+              <td class="sa pk-form-cell" data-say="${esc(sg)}" style="font-size:1.08rem">${esc(sg)}</td>
+              <td class="sa pk-form-cell" data-say="${esc(du)}" style="font-size:1.08rem">${esc(du)}</td>
+              <td class="sa pk-form-cell" data-say="${esc(pl)}" style="font-size:1.08rem">${esc(pl)}</td>
+            </tr>`).join("")}
+          </tbody>
+        </table>`;
+    }
+
+    if (mod === "krt") {
+      const subTabs = `
+        <div class="ap-tabs" style="margin-bottom:0.85rem">
+          <button type="button" class="ap-tab-btn ${st.tableSub === "main" ? "active" : ""}" data-tsub="main">20×7 Kṛdanta Root Matrix</button>
+          <button type="button" class="ap-tab-btn ${st.tableSub === "upa" ? "active" : ""}" data-tsub="upa">22 Upasargas (प्रादयः)</button>
+          <button type="button" class="ap-tab-btn ${st.tableSub === "ref" ? "active" : ""}" data-tsub="ref">24 Core Kṛt Pratyayas</button>
+        </div>`;
+      if (st.tableSub === "upa") {
+        return subTabs + `
+          <p style="font-size:0.82rem;color:var(--muted);margin:0 0 0.7rem"><strong>उपसर्गेण धात्वर्थो बलादन्यत्र नीयते। प्रहाराहारसंहारविहारपरिहारवत्॥</strong></p>
+          <table class="vs-table">
+            <thead><tr><th>Upasarga</th><th>Core Semantic Force</th><th>Scriptural Dhātu Transformations</th></tr></thead>
+            <tbody>${data.upasargas.map((u) => `<tr><td class="sa pk-form-cell" data-say="${esc(u[0])}"><strong>${esc(u[0])}</strong></td><td>${esc(u[1])}</td><td class="sa">${esc(u[2])}</td></tr>`).join("")}</tbody>
+          </table>`;
+      }
+      if (st.tableSub === "ref") {
+        return subTabs + `
+          <table class="vs-table">
+            <thead><tr><th>Kṛt Pratyaya</th><th>Function</th><th>Pāṇini Sūtra</th><th>Canonical Examples</th></tr></thead>
+            <tbody>${data.pratyayas.map((r) => `<tr><td class="sa"><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td class="sa">${esc(r[3])}</td></tr>`).join("")}</tbody>
+          </table>`;
+      }
+      return subTabs + `
+        <p style="font-size:0.8rem;color:var(--muted);margin:0 0 0.65rem">Click any Kṛdanta derivative to hear its pronunciation.</p>
+        <div style="overflow-x:auto"><table class="vs-table">
+          <thead><tr><th>Dhātu</th><th>क्त्वा / ल्यप्</th><th>तुमुन्</th><th>क्त / क्तवतु</th><th>शतृ / शानच्</th><th>कृत्याः</th><th>भाव / कर्तृ</th></tr></thead>
+          <tbody>${data.matrix.map((row) => `<tr>${row.map((c, i) => i === 0 ? `<td class="sa"><strong>${esc(c)}</strong></td>` : `<td class="sa pk-form-cell" data-say="${esc(c)}">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody>
+        </table></div>`;
+    }
+
+    // taddhita
+    return `
+      <p style="font-size:0.82rem;color:var(--muted);margin:0 0 0.7rem"><strong>Ādi-Vṛddhi Rule (Pāṇini 7.2.117):</strong> Before ञित्/णित्/कित् Taddhita suffixes (अण्, इञ्, ढक्, ठक्, ष्यञ्), the first vowel undergoes vṛddhi: अ→आ, इ/ई/ए→ऐ, उ/ऊ/ओ→औ, ऋ→आर्.</p>
+      <table class="vs-table">
+        <thead><tr><th>Taddhita Pratyaya</th><th>Meaning &amp; Pāṇini Rule</th><th>Scriptural Examples</th></tr></thead>
+        <tbody>${data.pratyayas.map((r) => `<tr><td class="sa"><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td><td class="sa">${esc(r[2])}</td></tr>`).join("")}</tbody>
+      </table>`;
+  }
+
+  /* -------------------- Tab 3: Multi-Format MCQ Drill -------------------- */
+  function buildDrillTab(mod) {
+    const st = getModState(mod);
+    const data = grammarData[mod];
+
+    const modePills = (mod === "tin" || mod === "sup" || mod === "taddhita")
+      ? `<div class="ap-pills" style="margin-bottom:0.85rem">
+           <button type="button" class="ap-pill ${st.drillMode === "cards" ? "alert-warn" : ""}" data-dmode="cards">Card Mastery Drill (65 Cards)</button>
+           <button type="button" class="ap-pill ${st.drillMode === "paradigm" ? "alert-warn" : ""}" data-dmode="paradigm">${mod === "tin" ? "10-Lakāra Conjugation Drill" : mod === "sup" ? "20-Stem Vibhakti Drill" : "30-Item Derivation Drill"}</button>
+         </div>`
+      : "";
+
+    let qObj;
+    if (st.drillMode === "paradigm" && mod === "tin") {
+      const persons = ["3rd Sg.","3rd Du.","3rd Pl.","2nd Sg.","2nd Du.","2nd Pl.","1st Sg.","1st Du.","1st Pl."];
+      const v = data.verbs[Math.floor(Math.random() * data.verbs.length)];
+      const lakList = Object.keys(v.forms);
+      const lk = lakList[Math.floor(Math.random() * lakList.length)];
+      const slot = Math.floor(Math.random() * 9);
+      const ans = v.forms[lk][slot];
+      const pool = [...new Set(v.forms[lk].filter((x) => x !== ans))];
+      const opts = [ans, ...pool.sort(() => Math.random() - 0.5).slice(0, 3)].sort(() => Math.random() - 0.5);
+      qObj = {
+        badge: `Gaṇa ${v.gana}${v.pada} · ${lk} · ${persons[slot]}`,
+        main: `${esc(v.dhatu)} <span style="font-size:1rem;opacity:.75">(${esc(v.iast)})</span>`,
+        sub: `Select the <strong>${lk} · ${persons[slot]}</strong> form for "${esc(v.meaning)}":`,
+        opts: opts.map((o) => ({ ok: o === ans, html: `<span class="sa" style="font-size:1.1rem">${esc(o)}</span>`, say: o })),
+        exp: `${esc(v.dhatu)} (${lk}, ${persons[slot]}) = <strong class="sa">${esc(ans)}</strong>`,
+        sayAns: ans,
+      };
+    } else if (st.drillMode === "paradigm" && mod === "sup") {
+      const stem = data.stems[Math.floor(Math.random() * data.stems.length)];
+      const rIdx = Math.floor(Math.random() * 7);
+      const cIdx = 1 + Math.floor(Math.random() * 3);
+      const numLbl = ["", "एकवचनम् (Sg.)", "द्विवचनम् (Du.)", "बहुवचनम् (Pl.)"][cIdx];
+      const ans = stem.rows[rIdx][cIdx];
+      const pool = [...new Set(stem.rows.slice(0, 7).flatMap((r) => r.slice(1)).filter((x) => x !== ans && x !== "—"))];
+      const opts = [ans, ...pool.sort(() => Math.random() - 0.5).slice(0, 3)].sort(() => Math.random() - 0.5);
+      qObj = {
+        badge: `${stem.rows[rIdx][0]} · ${numLbl}`,
+        main: esc(stem.stem),
+        sub: esc(stem.label),
+        opts: opts.map((o) => ({ ok: o === ans, html: `<span class="sa" style="font-size:1.1rem">${esc(o)}</span>`, say: o })),
+        exp: `${esc(stem.stem)} (${esc(stem.rows[rIdx][0])}, ${numLbl}) = <strong class="sa">${esc(ans)}</strong>`,
+        sayAns: ans,
+      };
+    } else if (st.drillMode === "paradigm" && mod === "taddhita") {
+      const d = data.drills[st.taddhitaIdx % data.drills.length];
+      st.taddhitaIdx += 1;
+      qObj = {
+        badge: "Pāṇinian Taddhita Derivation",
+        main: esc(d.prompt),
+        sub: "Select the correctly derived Taddhita form:",
+        opts: d.opts.slice().sort(() => Math.random() - 0.5).map((o) => ({ ok: o === d.ans, html: `<span class="sa" style="font-size:1.1rem">${esc(o)}</span>`, say: o })),
+        exp: esc(d.exp),
+        sayAns: d.ans,
+      };
+    } else {
+      const cards = data.cards;
+      const target = cards[Math.floor(Math.random() * cards.length)];
+      const reverse = Math.random() < 0.45;
+      const dists = cards.filter((c) => c.id !== target.id && c.artha_en !== target.artha_en).sort(() => Math.random() - 0.5).slice(0, 3);
+      const choices = [target, ...dists].sort(() => Math.random() - 0.5);
+      if (reverse) {
+        qObj = {
+          badge: `${MOD_META[mod].short} Reverse Recall · ${target.category}`,
+          main: `<span style="font-size:1.2rem">${esc(target.artha_sa)}</span>`,
+          sub: esc(target.artha_en),
+          opts: choices.map((c) => ({ ok: c.id === target.id, html: `<span class="sa" style="font-weight:700">${esc(c.head)}</span> <span style="opacity:.75">(${esc(c.iast)})</span>` })),
+          exp: `<strong class="sa">${esc(target.head)}</strong> — ${esc(target.panini_note)}`,
+          sayAns: target.head,
+        };
+      } else {
+        qObj = {
+          badge: `${MOD_META[mod].short} Rule & Meaning · ${target.category}`,
+          main: esc(target.head),
+          sub: `${esc(target.iast)} · ${esc(target.panini_note)}`,
+          opts: choices.map((c) => ({ ok: c.id === target.id, html: `<span class="sa">${esc(c.artha_sa)}</span> — ${esc(c.artha_en.slice(0, 105))}` })),
+          exp: `<strong class="sa">${esc(target.head)}</strong>: ${esc(target.artha_en)} (${esc(target.panini_note)})`,
+          sayAns: target.head,
+        };
+      }
+    }
+
+    uiState[mod]._activeQ = qObj;
+    return `
+      ${modePills}
+      <div class="ap-exam-meta">
+        <span>${MOD_META[mod].short} Active Drill</span>
+        <span>Score: <strong>${st.score} / ${st.total}</strong> · Streak: <strong>${st.streak}</strong></span>
+      </div>
+      <div class="ap-q-box">
+        <div class="ap-q-badge">${esc(qObj.badge)}</div>
+        <div class="ap-q-main sa">${qObj.main}</div>
+        <div class="ap-q-sub">${qObj.sub}</div>
+      </div>
+      <div class="ap-opts" id="gd-drill-opts">
+        ${qObj.opts.map((o, i) => `<button type="button" class="ap-opt-btn" data-dopt="${i}">${o.html}</button>`).join("")}
+      </div>
+      <div class="ap-feedback hidden" id="gd-drill-fb"></div>
+      <div class="ap-modal-footer">
+        <button type="button" class="ap-cta-btn hidden" id="gd-drill-next">Next Question →</button>
+      </div>`;
+  }
+
+  /* -------------------- Tab 4: Browse All -------------------- */
+  function buildBrowseTab(mod) {
+    const st = getModState(mod);
+    const cards = grammarData?.[mod]?.cards || [];
+    const q = norm(st.search).trim();
+    const list = cards.filter((c) => {
+      if (!q) return true;
+      const blob = `${c.head} ${c.iast} ${c.category} ${c.artha_sa} ${c.artha_en} ${c.panini_note}`;
+      return norm(blob).includes(q) || blob.includes(st.search.trim());
+    });
+
+    return `
+      <div class="avy-browse-bar" style="margin-bottom:0.85rem">
+        <input type="search" id="gd-browse-search" class="avy-search" value="${esc(st.search)}" placeholder="Search ${MOD_META[mod].short} by Devanāgarī, IAST, Pāṇini sūtra, or English..." />
+        <span class="avy-browse-count">${list.length} / ${cards.length} Cards</span>
+      </div>
+      <div class="avy-browse-grid">
+        ${list.map((c) => {
+          const info = getStatusInfo(mod, c.id);
+          return `
+            <div class="avy-browse-item ${info.mastered ? "mastered" : ""}" data-jump-id="${esc(c.id)}">
+              <div class="avy-browse-head">
+                <span class="avy-browse-word sa">${esc(c.head)}</span>
+                <span class="status-badge ${info.cls}" style="font-size:0.68rem">${info.text}</span>
+              </div>
+              <div class="avy-browse-sa sa">${esc(c.artha_sa)}</div>
+              <div class="avy-browse-en">${esc(c.artha_en)}</div>
+              <div class="avy-badge-row">
+                <span class="avy-mini-badge">${esc(c.category)}</span>
+                <span class="avy-mini-badge">${esc(c.panini_note.slice(0, 34))}</span>
+              </div>
+            </div>`;
+        }).join("")}
+      </div>`;
+  }
+
+  /* -------------------- Master Renderer & Event Wiring -------------------- */
+  function renderModule(mod, host) {
+    if (!grammarData || !grammarData[mod]) {
+      host.innerHTML = `<div class="pk-gram-panel"><p style="color:var(--muted)">Loading ${mod} mastery engine...</p></div>`;
+      return;
+    }
+    const meta = MOD_META[mod];
+    const st = getModState(mod);
+    const totalCards = grammarData[mod].cards?.length || 0;
+    const masteredCnt = window.SastrasvamAP?.getMasteredCount ? window.SastrasvamAP.getMasteredCount(mod) : 0;
+
+    const tabsHtml = `
+      <div class="ap-tabs" style="margin-bottom:1rem">
+        <button type="button" class="ap-tab-btn ${st.tab === "flashcards" ? "active" : ""}" data-gtab="flashcards">Flashcards (${totalCards})</button>
+        <button type="button" class="ap-tab-btn ${st.tab === "tables" ? "active" : ""}" data-gtab="tables">${meta.tableLabel}</button>
+        <button type="button" class="ap-tab-btn ${st.tab === "drill" ? "active" : ""}" data-gtab="drill">MCQ Drill</button>
+        <button type="button" class="ap-tab-btn ${st.tab === "browse" ? "active" : ""}" data-gtab="browse">Browse All</button>
+      </div>`;
+
+    let bodyHtml = "";
+    if (st.tab === "flashcards") bodyHtml = buildFlashcardsTab(mod);
+    else if (st.tab === "tables") bodyHtml = buildTablesTab(mod);
+    else if (st.tab === "drill") bodyHtml = buildDrillTab(mod);
+    else bodyHtml = buildBrowseTab(mod);
+
+    host.innerHTML = `
+      <div class="pk-gram-panel gd-panel" data-gd-mod="${mod}">
+        <div class="pk-gram-head">
+          <div>
+            <h2 class="pk-gram-title">${meta.title}</h2>
+            <p class="pk-gram-sub">${meta.sub}</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap">
+            <div class="avy-mastery-pill ap-mastery-pill" id="gd-mod-pill" title="Mastery rule (all decks): 1× Easy or 2× Good (Hard/Again resets to 0/2)">
+              <span class="ap-mastery-count">${masteredCnt} / ${totalCards} Mastered</span>
+              <span class="ap-mastery-rule">1× Easy · 2× Good</span>
+            </div>
+            <button type="button" class="vs-btn" id="gd-back-dh">← Dhātus</button>
+          </div>
+        </div>
+        ${tabsHtml}
+        ${bodyHtml}
+      </div>`;
+
+    // Wire common header & tab events
+    host.querySelectorAll("[data-gtab]").forEach((b) => {
+      b.onclick = () => { st.tab = b.dataset.gtab; renderModule(mod, host); };
+    });
+    const backBtn = host.querySelector("#gd-back-dh");
+    if (backBtn) backBtn.onclick = () => document.querySelector('.nav-tab[data-section="dhatu"]')?.click();
+    const modPill = host.querySelector("#gd-mod-pill");
+    if (modPill) modPill.onclick = () => window.SastrasvamSuite?.openMasteryInspector?.(mod);
+
+    // Wire Flashcard events
+    if (st.tab === "flashcards") {
+      const catSel = host.querySelector("#gd-cat-sel");
+      if (catSel) catSel.onchange = (e) => { st.cat = e.target.value; st.idx = 0; st.flipped = false; st.showEx = false; renderModule(mod, host); };
+      const unmChk = host.querySelector("#gd-unm-chk");
+      if (unmChk) unmChk.onchange = (e) => { st.unmasteredOnly = e.target.checked; st.idx = 0; st.flipped = false; st.showEx = false; renderModule(mod, host); };
+      const shufBtn = host.querySelector("#gd-shuffle-btn");
+      if (shufBtn) shufBtn.onclick = () => {
+        const arr = grammarData[mod].cards;
+        for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; }
+        st.idx = 0; st.flipped = false; st.showEx = false;
+        renderModule(mod, host);
+      };
+
+      const fcEl = host.querySelector(`#gd-card-${mod}`);
+      const list = getFilteredCards(mod);
+      const curCard = list[st.idx];
+      if (fcEl && curCard) {
+        fcEl.onclick = () => {
+          if (window.getSelection && window.getSelection().toString().trim().length > 0) return;
+          st.flipped = !st.flipped;
+          renderModule(mod, host);
+        };
+        const sayF = host.querySelector("#gd-say-front");
+        if (sayF) sayF.onclick = (e) => { e.stopPropagation(); speak(curCard.head); };
+        const sayB = host.querySelector("#gd-say-back");
+        if (sayB) sayB.onclick = (e) => { e.stopPropagation(); speak(curCard.head); };
+        const togEx = host.querySelector("#gd-toggle-ex");
+        if (togEx) togEx.onclick = (e) => { e.stopPropagation(); st.showEx = !st.showEx; renderModule(mod, host); };
+
+        host.querySelectorAll("[data-gd-g]").forEach((btn) => {
+          btn.onclick = (e) => {
+            e.stopPropagation();
+            gradeGrammarCard(mod, curCard.id, btn.dataset.gdG);
+          };
+        });
+      }
+      const prevBtn = host.querySelector("#gd-prev-btn");
+      if (prevBtn) prevBtn.onclick = () => advanceCard(mod, -1);
+      const nextBtn = host.querySelector("#gd-next-btn");
+      if (nextBtn) nextBtn.onclick = () => advanceCard(mod, 1);
+      const flipBtn = host.querySelector("#gd-flip-btn");
+      if (flipBtn) flipBtn.onclick = () => { st.flipped = !st.flipped; renderModule(mod, host); };
+
+      // Trigger AP lock overlay on this flashcard host if a gate is active!
+      if (window.SastrasvamAP?.renderLockOverlays) window.SastrasvamAP.renderLockOverlays();
+    }
+
+    // Wire Tables events
+    if (st.tab === "tables") {
+      host.querySelectorAll("[data-tsub]").forEach((b) => { b.onclick = () => { st.tableSub = b.dataset.tsub; renderModule(mod, host); }; });
+      host.querySelectorAll("[data-lk]").forEach((b) => { b.onclick = () => { st.lakara = b.dataset.lk; renderModule(mod, host); }; });
+      const vSel = host.querySelector("#gd-tin-verb");
+      if (vSel) vSel.onchange = (e) => { st.verbIdx = Number(e.target.value); renderModule(mod, host); };
+      const sSel = host.querySelector("#gd-sup-stem");
+      if (sSel) sSel.onchange = (e) => { st.stemIdx = Number(e.target.value); renderModule(mod, host); };
+      host.querySelectorAll("[data-say]").forEach((c) => { c.onclick = () => speak(c.dataset.say); });
+    }
+
+    // Wire MCQ Drill events
+    if (st.tab === "drill") {
+      host.querySelectorAll("[data-dmode]").forEach((b) => { b.onclick = () => { st.drillMode = b.dataset.dmode; renderModule(mod, host); }; });
+      const qObj = st._activeQ;
+      let done = false;
+      host.querySelectorAll("[data-dopt]").forEach((b) => {
+        b.onclick = () => {
+          if (done || !qObj) return;
+          done = true;
+          st.total += 1;
+          const idx = Number(b.dataset.dopt);
+          const ok = qObj.opts[idx].ok;
+          host.querySelectorAll("[data-dopt]").forEach((x, i) => {
+            x.disabled = true;
+            if (qObj.opts[i].ok) x.classList.add("correct");
+          });
+          if (ok) { st.score += 1; st.streak += 1; b.classList.add("correct"); }
+          else { st.streak = 0; b.classList.add("wrong"); }
+          const fb = host.querySelector("#gd-drill-fb");
+          if (fb) {
+            fb.className = `ap-feedback ${ok ? "ok" : "bad"}`;
+            fb.innerHTML = `<strong>${ok ? "✓ Correct!" : "✗ Incorrect."}</strong> ${qObj.exp}`;
+            fb.classList.remove("hidden");
+          }
+          const nx = host.querySelector("#gd-drill-next");
+          if (nx) nx.classList.remove("hidden");
+          if (qObj.sayAns) speak(qObj.sayAns);
+        };
+      });
+      const nxBtn = host.querySelector("#gd-drill-next");
+      if (nxBtn) nxBtn.onclick = () => renderModule(mod, host);
+    }
+
+    // Wire Browse events
+    if (st.tab === "browse") {
+      const inp = host.querySelector("#gd-browse-search");
+      if (inp) {
+        inp.focus();
+        inp.setSelectionRange(inp.value.length, inp.value.length);
+        inp.oninput = (e) => { st.search = e.target.value; renderModule(mod, host); };
+      }
+      host.querySelectorAll("[data-jump-id]").forEach((cardEl) => {
+        cardEl.onclick = () => {
+          st.cat = "all";
+          st.unmasteredOnly = false;
+          const list = getFilteredCards(mod);
+          const pos = list.findIndex((x) => x.id === cardEl.dataset.jumpId);
+          st.idx = pos >= 0 ? pos : 0;
+          st.flipped = false;
+          st.showEx = false;
+          st.tab = "flashcards";
+          renderModule(mod, host);
+        };
+      });
+    }
+
+    // Keep top-right mastery pill & HUD synced
+    if (window.SastrasvamAP?.syncMasteryDisplays) window.SastrasvamAP.syncMasteryDisplays();
+    if (window.SastrasvamAP?.renderHud) window.SastrasvamAP.renderHud();
+  }
+
+  function activeGrammarSlug() {
+    const slug = window.location.pathname.replace(/^\/|\/$/g, "");
+    return MOD_META[slug] ? slug : null;
+  }
+
+  function renderActiveModule() {
+    const slug = activeGrammarSlug();
+    if (!slug) return false;
+    const ph = document.getElementById("section-placeholder");
+    if (!ph || ph.classList.contains("hidden")) return false;
+    const pTitle = document.getElementById("placeholder-title");
+    const pDesc = document.getElementById("placeholder-desc");
+    const pBack = document.getElementById("btn-back-dhatu");
+    if (pTitle) pTitle.style.display = "none";
+    if (pDesc) pDesc.style.display = "none";
+    if (pBack) pBack.style.display = "none";
+    ph.classList.add("pk-gram-host");
+    let mount = document.getElementById("pk-gram-mount");
+    if (!mount) {
+      mount = document.createElement("div");
+      mount.id = "pk-gram-mount";
+      ph.appendChild(mount);
+    }
+    renderModule(slug, mount);
+    return true;
+  }
+
+  function bindGlobalKeys() {
+    document.addEventListener("keydown", (e) => {
+      const mod = activeGrammarSlug();
+      if (!mod) return;
+      const st = getModState(mod);
+      if (st.tab !== "flashcards") return;
+      if (document.activeElement && ["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
+      const anyModal =
+        !document.getElementById("ap-modal-backdrop")?.classList.contains("hidden") ||
+        !document.getElementById("vs-backdrop")?.classList.contains("hidden") ||
+        !document.getElementById("pk-cmd-backdrop")?.classList.contains("hidden");
+      if (anyModal) return;
+
+      if (e.code === "Space") {
+        e.preventDefault();
+        st.flipped = !st.flipped;
+        renderActiveModule();
+      } else if (e.code === "ArrowRight") {
+        e.preventDefault();
+        advanceCard(mod, 1);
+      } else if (e.code === "ArrowLeft") {
+        e.preventDefault();
+        advanceCard(mod, -1);
+      } else if (st.flipped && ["1", "2", "3", "4"].includes(e.key)) {
+        const map = { "1": "again", "2": "hard", "3": "good", "4": "easy" };
+        const cardId = document.getElementById(`gd-card-${mod}`)?.dataset?.cardId;
+        if (cardId) {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          gradeGrammarCard(mod, cardId, map[e.key]);
+        }
+      } else if (e.key.toLowerCase() === "s" && !e.ctrlKey && !e.metaKey) {
+        const list = getFilteredCards(mod);
+        if (list[st.idx]) speak(list[st.idx].head);
+      }
+    }, true);
+  }
+
+  async function init() {
+    bindGlobalKeys();
+    try {
+      grammarData = window.SastrasvamCache
+        ? await window.SastrasvamCache.getGrammar()
+        : await fetch("/data/grammar_modules.json").then((r) => (r.ok ? r.json() : null));
+    } catch (_) {}
+
+    if (window.SastrasvamAP?.registerGrammarDatasets && grammarData) {
+      window.SastrasvamAP.registerGrammarDatasets(grammarData);
+    }
+
+    renderActiveModule();
+    setTimeout(renderActiveModule, 180);
+
+    document.querySelectorAll(".nav-tab").forEach((tab) => {
+      tab.addEventListener("click", () => setTimeout(renderActiveModule, 50));
+    });
+    window.addEventListener("popstate", () => setTimeout(renderActiveModule, 50));
+  }
+
+  window.SastrasvamGrammarDecks = {
+    renderActiveModule,
+    renderModule,
+    getData: () => grammarData,
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();

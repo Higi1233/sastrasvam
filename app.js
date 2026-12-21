@@ -355,11 +355,11 @@ function bindEvents() {
 /* Clean Path Routing (/dhatu, /tin, /sup, /krt, /taddhita) */
 const SECTION_INFO = {
   dhatu: { title: "Dhātus (धातवः)", desc: "" },
-  tin: { title: "Tiṅ Pratyayas (तिङ्प्रत्ययाः)", desc: "Lakāra conjugation drills across Laṭ, Liṭ, Luṭ, Lṛṭ, Loṭ, Laṅ, Vidhiliṅ, Āśīrliṅ, Luṅ, and Lṛṅ — coming soon." },
-  sup: { title: "Sup Pratyayas (सुप्प्रत्ययाः)", desc: "Vibhakti declension tables and nominal stem mastery — coming soon." },
-  krt: { title: "Kṛt Pratyayas (कृत्प्रत्ययाः)", desc: "Primary verbal derivatives (Ktvā, Lyap, Tumun, Śatṛ, Śānac, Kta, Ktavatu, Tavyat) — coming soon." },
+  tin: { title: "Tiṅ Pratyayas (तिङ्प्रत्ययाः)", desc: "All 10 Pāṇinian Lakāras, 18 Tiṅ Pratyayas, 10-Gaṇa paradigms, 65 flashcards & active conjugation drills." },
+  sup: { title: "Sup Pratyayas (सुप्प्रत्ययाः)", desc: "20 complete nominal & pronominal declension tables, 21 Sup Pratyayas, Kāraka/Upapada rules & 65 flashcards." },
+  krt: { title: "Kṛt Pratyayas (कृत्प्रत्ययाः)", desc: "20×7 Kṛdanta Root Matrix, all 22 Upasargas, 24 Kṛt Pratyayas & 65 mastery flashcards." },
   avyaya: { title: "Avyayas (अव्ययानि)", desc: "" },
-  taddhita: { title: "Taddhita Pratyayas (तद्धितप्रत्ययाः)", desc: "Secondary nominal derivatives (Matup, Tva, Tal, Aṇ, Ṭhak) — coming soon." }
+  taddhita: { title: "Taddhita Pratyayas (तद्धितप्रत्ययाः)", desc: "24 Taddhita Pratyayas, Ādi-Vṛddhi reference, 30 derivation drills & 65 mastery flashcards." }
 };
 
 function navigateSection(slug, push = true) {
