@@ -1,0 +1,1414 @@
+[
+  {
+    "id": "jg_1063",
+    "jg_num": 1063,
+    "dhatu": "सत्र",
+    "gana": 10,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"सत्रमासते ऋषयः नैमिषारण्ये\" (श्रीमद्भागवतम् १.१.४ — नैमिषारण्यसत्रम्) (माधवीयधातुवृत्तौ — \"सत्र सन्तानक्रियायां चुरादिः आत्मनेपदी कथादिः — सत्रयते; सत्रम् = दीर्घकालिकयज्ञः सदाव्रतं च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to the kathādi subgroup of Gaṇa 10A (`सत्रयते` — satrayate, 'performs an extended sacrificial session, sustains continuously'), this root names the sacred multi-year Vedic assembly `सत्रम्` (such as Śaunaka's thousand-year Naimiṣāraṇya Sattra where the Śrīmad Bhāgavatam was narrated, 1.1.4) and modern academic sessions."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सत्रम्",
+        "meaning": "prolonged Vedic sacrificial assembly (Bhāgavatam 1.1.4) / session / charitable feeding house"
+      },
+      {
+        "word": "सत्रशाला",
+        "meaning": "charitable alms-house / sacrificial hall"
+      },
+      {
+        "word": "सत्री (सत्रिन्)",
+        "meaning": "sage participating in a Vedic sattra"
+      }
+    ]
+  },
+  {
+    "id": "jg_1050",
+    "jg_num": 1050,
+    "dhatu": "सभाज",
+    "gana": 10,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अतिथिं सभाजयति गृहस्थः\" (वाल्मीकिरामायणे / महाभारते) (माधवीयधातुवृत्तौ — \"सभाज प्रीतिदर्शनयोः चुरादिः परस्मैपदी सेट् — सभाजयति; सभाजनम् = आदरपूर्वकं स्वागतम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10P (`सभाजयति` — sabhājayati, 'greets warmly, honors, congratulates, pays court to'), this refined verb yields सभाजनम् (warm respectful reception/homage) and is closely tied to सभा (council hall / learned assembly)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सभाजनम्",
+        "meaning": "respectful greeting / warm hospitality / congratulation"
+      },
+      {
+        "word": "सभा / सभासद्",
+        "meaning": "assembly / royal council / learned gathering · council member"
+      },
+      {
+        "word": "सभापतिः",
+        "meaning": "president / chairperson of an assembly"
+      }
+    ]
+  },
+  {
+    "id": "jg_0721",
+    "jg_num": 721,
+    "dhatu": "साध",
+    "gana": 5,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"परित्राणाय साधूनां विनाशाय च दुष्कृताम्।\" (श्रीमद्भगवद्गीता ४.८) (माधवीयधातुवृत्तौ — \"साध संसिद्धौ स्वादिः परस्मैपदी अनिट् — साध्नोति, साध्नुतः, साध्नुवन्ति; णिचि साधयति; साध्नोति परार्थमिति साधुः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 5P root meaning to accomplish, perfect, achieve, or practice spiritual discipline (`साध्नोति` — sādhnoti; causative `साधयति` 'accomplishes/proves'). Shines in Bhagavad Gītā 4.8 (`परित्राणाय साधूनाम्` — 'For the protection of the virtuous [sādhūnām]') and gives साधना (spiritual practice), साधकः (aspirant), साधनम् (means), and साध्यम् (goal)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "साधना / साधनम्",
+        "meaning": "dedicated spiritual discipline · instrument / means"
+      },
+      {
+        "word": "साधुः / साध्वी",
+        "meaning": "virtuous saint / holy person (Gītā 4.8) · virtuous woman"
+      },
+      {
+        "word": "साधकः",
+        "meaning": "spiritual aspirant / practitioner"
+      },
+      {
+        "word": "साध्यम् / असाध्यम्",
+        "meaning": "achievable goal / thesis to be proven in Nyāya vs incurable / impossible"
+      },
+      {
+        "word": "प्रसाधनम्",
+        "meaning": "adornment / toilet / furnishing"
+      }
+    ]
+  },
+  {
+    "id": "jg_0927",
+    "jg_num": 927,
+    "dhatu": "सान्त्व",
+    "gana": 10,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"सान्त्वयति शोकार्तं मित्रम्\" (वाल्मीकिरामायणे / महाभारते) (माधवीयधातुवृत्तौ — \"सान्त्व सामप्रयोगे चुरादिः परस्मैपदी सेट् — सान्त्वयति; सान्त्वना = आश्वासनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10P (`सान्त्वयति` — sāntvayati, 'consoles, comforts tenderly, pacifies with gentle words'), this compassionate root yields सान्त्वना (consolation/comfort) and सान्त्वनम् (conciliatory soothing speech)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सान्त्वना / सान्त्वनम्",
+        "meaning": "consolation / comforting reassurance / gentle conciliation"
+      },
+      {
+        "word": "सान्त्वितः",
+        "meaning": "consoled / comforted / pacified"
+      }
+    ]
+  },
+  {
+    "id": "jg_1043",
+    "jg_num": 1043,
+    "dhatu": "साम",
+    "gana": 10,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"वेदानां सामवेदोऽस्मि\" (श्रीमद्भगवद्गीता १०.२२) तथा च गीतायाम् १०.३५ — \"बृहत्साम तथा साम्नाम्\" (माधवीयधातुवृत्तौ — \"साम सान्त्वप्रयोगे चुरादिः — सामयति; साम = मधुरगानं सान्त्वनोपायश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10P (`सामयति` — sāmayati, 'conciliates, harmonizes, appeases gently'), this root is associated with साम / सामन् (sacred melodic Vedic chant — Bhagavad Gītā 10.22 `वेदानां सामवेदोऽस्मि`, 'Among the Vedas I am the Sāmaveda!') and the first diplomatic strategy of statecraft (`साम-दान-भेद-दण्ड`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "साम / सामवेदः",
+        "meaning": "sacred melodic chant / the Sāmaveda (Gītā 10.22) / gentle conciliation"
+      },
+      {
+        "word": "बृहत्साम",
+        "meaning": "the grand Bṛhat-sāma hymn (Gītā 10.35)"
+      },
+      {
+        "word": "सामनम्",
+        "meaning": "appeasing / harmonizing"
+      }
+    ]
+  },
+  {
+    "id": "jg_0233",
+    "jg_num": 233,
+    "dhatu": "सृ",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"संसारः / सरस्वती\" (पाणिनीयसूत्रे 'पाघ्राध्मा... सर्ति...' ७.३.७८ शिति धावादेशो गतौ; भ्वादिः अनिट् — सरति; जुहोत्यादौ सिसर्ति; सरति प्रवहति इति सरित्, संसरति अस्मिन् इति संसारः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ root in Gaṇa 1P (`सरति` — 'flows, glides, moves swiftly'; replaces with `धाव` for swift running by Pāṇini 7.3.78) and Gaṇa 3P (`सिसर्ति`). Generates an extraordinary family: संसारः ('the ever-flowing cycle of worldly existence'), सरित् (river), सरः (lake), सरस्वती (Goddess of flowing wisdom & sacred river), प्रसारः (expansion), and अवसरः (opportunity)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "संसारः",
+        "meaning": "the flowing cycle of birth and death (सम् + सृ)"
+      },
+      {
+        "word": "सरस्वती",
+        "meaning": "Goddess of Learning & Music / sacred Vedic river ('abounding in flowing waters')"
+      },
+      {
+        "word": "सरित् / सरः / सरोवरः",
+        "meaning": "flowing river · lake / lotus pond"
+      },
+      {
+        "word": "प्रसारः / अनुसरणम्",
+        "meaning": "spreading / broadcasting · following faithfully"
+      },
+      {
+        "word": "अवसरः / सारः",
+        "meaning": "timely opportunity · essence / core marrow"
+      }
+    ]
+  },
+  {
+    "id": "jg_0769",
+    "jg_num": 769,
+    "dhatu": "सृज",
+    "gana": 6,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"यदा यदा हि धर्मस्य ग्लानिर्भवति भारत। अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥\" (श्रीमद्भगवद्गीता ४.७) (पाणिनीयसूत्रे 'सृजिदृशोर्झल्यमकिति' ६.१.५८ — लृटि स्रक्ष्यति, तुमुन् स्रष्टुम्; क्तप्रत्यये सृष्टः; तुदादिः अनिट् — सृजति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 6P root (`सृजति` — sṛjati, 'creates, manifests, emits, releases'; future `स्रक्ष्यति` & infinitive `स्रष्टुम्` by Pāṇini 6.1.58; kta `सृष्टः`). Immortalized in Bhagavad Gītā 4.7 ('Whenever Dharma declines, I manifest [sṛjāmi] Myself!') and yields सृष्टिः (cosmic creation), सर्गः (canto/creation), विसर्गः (Sanskrit visarga `ः` / offering), and उत्सर्गः (dedication/general rule)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सृष्टिः / सृजनम्",
+        "meaning": "cosmic creation / creative manifestation"
+      },
+      {
+        "word": "सर्गः / विसर्गः",
+        "meaning": "creation / canto of an epic (e.g. Rāmāyaṇa) · Sanskrit visarga (`ः`) / relinquishing"
+      },
+      {
+        "word": "स्रष्टा (स्रष्टृ)",
+        "meaning": "the Creator (Pāṇini 6.1.58)"
+      },
+      {
+        "word": "उत्सर्गः / संसर्गः",
+        "meaning": "offering / general grammatical rule (paired with अपवाद) · close association"
+      },
+      {
+        "word": "सृष्टः / उत्सृष्टः",
+        "meaning": "created / released / cast forth"
+      }
+    ]
+  },
+  {
+    "id": "jg_0240",
+    "jg_num": 240,
+    "dhatu": "सृपॢ",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"सर्पति भुजगः / उपसर्पति गुरुम्\" (पाणिनीयसूत्रे 'अनुदात्तस्य चर्दुपधस्यान्यतरस्याम्' ६.१.५९ — लृटि स्रप्स्यति / सर्प्स्यति; भ्वादिः अनिट् — सर्पति; सर्पति गच्छतीति सर्पः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1P root meaning to glide, creep, crawl, or move gently (`सर्पति` — sarpati; future `स्रप्स्यति / सर्प्स्यति` by Pāṇini 6.1.59). Yields सर्पः (serpent — Bhagavad Gītā 10.28 `सर्पाणामस्मि वासुकिः`), सर्पिः (clarified ghee — 'flowing smoothly'), and उपसर्पणम् (approaching respectfully)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सर्पः",
+        "meaning": "serpent / snake ('the glider' — Gītā 10.28)"
+      },
+      {
+        "word": "सर्पिः (सर्पिस्)",
+        "meaning": "clarified butter / sacred Vedic ghee"
+      },
+      {
+        "word": "विसर्पणम् / परिसर्पणम्",
+        "meaning": "spreading gradually / creeping around"
+      }
+    ]
+  },
+  {
+    "id": "jg_0353",
+    "jg_num": 353,
+    "dhatu": "षेवृ",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"मां च योऽव्यभिचारेण भक्तियोगेन सेवते।\" (श्रीमद्भगवद्गीता १४.२६) तथा च गीतायाम् ४.३४ — \"प्रणिपातेन परिप्रश्नेन सेवया।\" (पाणिनीयसूत्रे 'धात्वादेः षः सः' ६.१.६४ + 'उपसर्गात्सुनोति... सेव...' ८.३.६५ — निषेवते, परिषेवते; भ्वादिः आत्मनेपदी सेट् — सेवते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A seṭ Gaṇa 1A षोपदेश root meaning to serve lovingly, honor, cultivate, or resort to (`सेवते` — sevate; flips to `ष` after नि/परि by Pāṇini 8.3.65 → `निषेवते`, `निषेवणम्`). Shines in Bhagavad Gītā 4.34 (`सेवया` — learning Truth through humble service to the Guru) and Gītā 14.26 (`भक्तियोगेन सेवते` — transcending the three guṇas through unwavering devotional service!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सेवा / सेवनम्",
+        "meaning": "selfless service / loving devotion / partaking (Gītā 4.34)"
+      },
+      {
+        "word": "सेवकः",
+        "meaning": "humble servant / devotee"
+      },
+      {
+        "word": "सेव्यः / सेवनीयः",
+        "meaning": "worthy of service and adoration"
+      },
+      {
+        "word": "निषेवणम् / आसेवनम्",
+        "meaning": "habitual practice / resorting to (षत्व 8.3.65)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0607",
+    "jg_num": 607,
+    "dhatu": "षो",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन।\" (श्रीमद्भगवद्गीता २.४१) (पाणिनीयसूत्रे 'ओतः श्यनि' ७.३.७१ — ओकारलोपे स्यति; 'दो दद् घोः' / क्तप्रत्यये सितः; दिवादिः परस्मैपदी अनिट् — 'षो अन्तकर्मणि')",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the four classic ओ-ending Gaṇa 4P roots (dropping final ओ before śyan by Pāṇini 7.3.71 → `स्यति`, 'brings to an end, completes, determines'; kta `सितः`). Prefixed with वि + अव it produces the towering Gītā term व्यवसायः (one-pointed firm resolve — Gītā 2.41 `व्यवसायात्मिका बुद्धिः`, 9.30 `सम्यग्व्यवसितो हि सः`) alongside अवसानम् (conclusion/termination)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "व्यवसायः / व्यवसितः",
+        "meaning": "firm resolute determination (Gītā 2.41, 9.30) / enterprise or profession"
+      },
+      {
+        "word": "अवसानम्",
+        "meaning": "end / culmination / pause at the end of an utterance (Pāṇini 1.4.110)"
+      },
+      {
+        "word": "अध्यवसायः",
+        "meaning": "persevering ascertainment / decisive willpower"
+      }
+    ]
+  },
+  {
+    "id": "jg_0241",
+    "jg_num": 241,
+    "dhatu": "स्कन्दिर्",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"सेनानीनामहं स्कन्दः सरसामस्मि सागरः॥\" (श्रीमद्भगवद्गीता १०.२४) (माधवीयधातुवृत्तौ — \"स्कन्दिर् गतिशोषणयोः भ्वादिः परस्मैपदी अनिट् — स्कन्दति; क्तप्रत्यये स्कन्नः; स्कन्दति अरीन् इति स्कन्दः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1P root meaning to leap, spring forth, ascend, spill, or vanquish (`स्कन्दति` — skandati; kta `स्कन्नः`). Yields स्कन्दः (Lord Kārttikeya / Murugan — hailed in Bhagavad Gītā 10.24: 'Among commanders, I am Skanda!') and स्कन्धः (shoulder / mighty branch / Canto of the Śrīmad Bhāgavatam)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्कन्दः",
+        "meaning": "Lord Kārttikeya / Subrahmaṇya — celestial commander (Gītā 10.24)"
+      },
+      {
+        "word": "स्कन्धः",
+        "meaning": "shoulder / tree trunk / major Canto (e.g. Daśama-skandha of Bhāgavatam)"
+      },
+      {
+        "word": "स्कन्नः / अवस्कन्दः",
+        "meaning": "spilled / leaped · sudden assault or attack"
+      }
+    ]
+  },
+  {
+    "id": "jg_0137",
+    "jg_num": 137,
+    "dhatu": "स्खल",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अस्खलितगतिः\" (काव्येषु / महाभारते) (माधवीयधातुवृत्तौ — \"स्खल सञ्चलने भ्वादिः परस्मैपदी सेट् — स्खलति; स्खलनं पादभ्रंशः दोषो वा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to stumble, trip, falter, or err in speech/conduct (`स्खलति` — skhalati, Gaṇa 1P seṭ), this root gives स्खलनम् (slipping/stumbling/lapse), स्खलितः (faltered), and अस्खलितः (unwavering, fluent, sure-footed)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्खलनम् / प्रस्खलनम्",
+        "meaning": "stumbling / slipping / moral or verbal lapse"
+      },
+      {
+        "word": "अस्खलितः",
+        "meaning": "unfaltering / fluent / steady and sure"
+      },
+      {
+        "word": "स्खलितम्",
+        "meaning": "error / slip / stumbling step"
+      }
+    ]
+  },
+  {
+    "id": "jg_0108",
+    "jg_num": 108,
+    "dhatu": "स्तन",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"स्तनयति मेघो नभसि\" (माधवीयधातुवृत्तौ — \"स्तन शब्दे भ्वादौ स्तनति, चुरादौ स्तनयति; स्तनयित्नुः = गर्जन् मेघः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Ṛgveda · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to thunder, rumble deeply, or resound (`स्तनति` 1P / `स्तनयति` 10P, cognate with English 'thunder'!), yielding स्तनयित्नुः (thundering rain-cloud in Vedic & classical poetry) and स्तनितम् (roll of thunder)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्तनयित्नुः",
+        "meaning": "thunder / thundering monsoon cloud"
+      },
+      {
+        "word": "स्तनितम्",
+        "meaning": "deep rumbling of thunder / roaring"
+      }
+    ]
+  },
+  {
+    "id": "jg_0569",
+    "jg_num": 569,
+    "dhatu": "ष्टुञ्",
+    "gana": 2,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"स्तुवन्ति स्तुतिभिः पुष्कलाभिः॥\" (श्रीमद्भगवद्गीता ११.२१) तथा च गीतायाम् १२.१९ — \"तुल्यनिन्दास्तुतिर्मौनी\" (पाणिनीयसूत्रे 'तुस्तुशम्यमः सार्वधातुके' ७.३.८९ — ईडागमे स्तवीति / स्तौति, स्तुते; अदादिः अनिट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 2U षोपदेश root (`स्तौति / स्तवीति` P, `स्तुते` A by Pāṇini 7.3.89, 'praises, glorifies, chants sacred hymns'). Shines in Bhagavad Gītā 11.21 (sages praising the Cosmic Form with radiant hymns `स्तुवन्ति स्तुतिभिः`) and yields स्तोत्रम् (devotional hymn), स्तुतिः (praise), स्तवः, and प्रस्तावना (dramatic prologue)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्तुतिः / स्तोत्रम्",
+        "meaning": "hymn of praise / devotional stotra (Gītā 11.21, 12.19)"
+      },
+      {
+        "word": "स्तवः / स्तवनम्",
+        "meaning": "eulogy / chanting hymns (e.g. Viṣṇu-sahasranāma-stotra)"
+      },
+      {
+        "word": "प्रस्तावः / प्रस्तावना",
+        "meaning": "proposal / introduction / prologue of a Sanskrit play"
+      },
+      {
+        "word": "प्रस्तुतः / स्तुत्यः",
+        "meaning": "presented / topic at hand · praiseworthy"
+      }
+    ]
+  },
+  {
+    "id": "jg_0711",
+    "jg_num": 711,
+    "dhatu": "स्तृञ्",
+    "gana": 5,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"कुशान्स्तृणोति यज्ञे\" (माधवीयधातुवृत्तौ — \"स्तृञ् आच्छादने स्वादिः उभयपदी अनिट् — स्तृणोति, स्तृणुते; क्तप्रत्यये स्तृतः, विस्तृतः; विस्तारः = प्रपञ्चनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 5U root (`स्तृणोति / स्तृणुते` — 'spreads out, strews kuśa grass, covers, expands'; kta `स्तृतः`, `विस्तृतः`). Yields विस्तारः (elaborate expanse — Bhagavad Gītā 10.18 `विस्तरेण जनार्दन` 'tell me in detail!', 11.2), विस्तृतः (vast/extensive), स्तरः (layer/level), and प्रस्तरः (stone slab/couch)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "विस्तारः / विस्तरः",
+        "meaning": "expansion / detailed exposition (Gītā 10.18, 10.40)"
+      },
+      {
+        "word": "विस्तृतः",
+        "meaning": "vast / extensive / widespread"
+      },
+      {
+        "word": "स्तरः",
+        "meaning": "layer / stratum / level"
+      },
+      {
+        "word": "प्रस्तरः",
+        "meaning": "stone / slab / spread-out bed of leaves"
+      }
+    ]
+  },
+  {
+    "id": "jg_0858",
+    "jg_num": 858,
+    "dhatu": "स्तॄञ्",
+    "gana": 9,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"विस्तीर्णं गगनम् / आस्तरणम्\" (पाणिनीयसूत्रे 'प्वादीनां ह्रस्वः' ७.३.८० — स्तृणाति, स्तृणीते; क्तप्रत्यये स्तीर्णः, विस्तीर्णः; क्र्यादिः उभयपदी सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The long-ॠ Gaṇa 9U (Kryādi) partner of स्तृञ्, shortened by Pāṇini 7.3.80 (`स्तृणाति / स्तृणीते`, 'spreads wide, scatters, covers over') with kta `स्तीर्णः` (via `ऋत इद्धातोः` 7.1.100). Gives विस्तीर्णः (wide/expansive), आस्तरणम् (carpet/bed-spread), and संस्तरः (couch of grass/flowers)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "विस्तीर्णः / स्तीर्णः",
+        "meaning": "wide / expansive / strewn across"
+      },
+      {
+        "word": "आस्तरणम्",
+        "meaning": "carpet / mat / spread-out cloth or seat"
+      },
+      {
+        "word": "संस्तरः",
+        "meaning": "bed / couch of kuśa grass or petals"
+      }
+    ]
+  },
+  {
+    "id": "jg_1054",
+    "jg_num": 1054,
+    "dhatu": "स्तेन",
+    "gana": 10,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः॥\" (श्रीमद्भगवद्गीता ३.१२) तथा च योगसूत्रे २.३० — \"अहिंसासत्यास्तेयब्रह्मचर्यापरिग्रहा यमाः।\"",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Yoga Sūtra · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10P (`स्तेनयति` — stenayati, 'steals, takes what is not given'), this root gives Bhagavad Gītā 3.12's famous ecological & spiritual ethic ('One who enjoys nature's gifts without giving back in yajña is indeed a thief [stena eva saḥ]!') and Patañjali's 3rd Yama: अस्तेयम् (non-stealing / integrity)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अस्तेयम्",
+        "meaning": "non-stealing / honesty (3rd Yama in Yoga Sūtra 2.30)"
+      },
+      {
+        "word": "स्तेनः",
+        "meaning": "thief / stealer (Gītā 3.12)"
+      },
+      {
+        "word": "स्तेयम्",
+        "meaning": "theft / misappropriation"
+      }
+    ]
+  },
+  {
+    "id": "jg_0213",
+    "jg_num": 213,
+    "dhatu": "स्त्यै",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"स्त्यायति सङ्घाते शब्दे च\" (पाणिनीयसूत्रे 'स्त्यायः प्रपूर्वस्य' ६.१.२३ — प्रपूर्वः प्रस्तीतः / प्रस्तीमः; अन्यत्र स्त्यानः; भ्वादिः अनिट् — स्त्यायति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Yoga Sūtra · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1P root meaning to condense, stiffen into a mass, or grow sluggish (`स्त्यायति` — styāyati; kta `स्त्यानः`). Yields स्त्यानम् (mental sloth/dullness — listed by Patañjali in Yoga Sūtra 1.30 as one of the nine antarāyas or obstacles to Yoga!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्त्यानम्",
+        "meaning": "mental sluggishness / apathy / obstacle to Yoga (Yoga Sūtra 1.30)"
+      },
+      {
+        "word": "संस्त्यानः",
+        "meaning": "condensed / congealed / crowded together"
+      }
+    ]
+  },
+  {
+    "id": "jg_0524",
+    "jg_num": 524,
+    "dhatu": "ष्णा",
+    "gana": 2,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"गङ्गायां स्नाति मुनिः\" (माधवीयधातुवृत्तौ — \"स्ना शौचे अदादिः परस्मैपदी अनिट् — स्नाति, स्नातः, स्नान्ति; क्तप्रत्यये स्नातः; स्नातको ब्रह्मचारी\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Manu Smṛti · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 2P root meaning to bathe, perform ritual ablution, or purify oneself (`स्नाति` — snāti; kta `स्नातः`). Yields स्नानम् (sacred bath — e.g. Māgha-snānam, Kumbha-snānam) and स्नातकः (a Vedic graduate who has taken the ceremonial bath of Samāvartana upon completing Gurukula study!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्नानम्",
+        "meaning": "bathing / sacred river ablution"
+      },
+      {
+        "word": "स्नातकः",
+        "meaning": "Vedic graduate (having completed Gurukula & Samāvartana bath)"
+      },
+      {
+        "word": "स्नातः / सुस्नातः",
+        "meaning": "bathed / purified"
+      }
+    ]
+  },
+  {
+    "id": "jg_0257",
+    "jg_num": 257,
+    "dhatu": "स्पदि",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"स्पन्दते प्राणः\" (कश्मीरशैवदर्शने — स्पन्दकारिका) (माधवीयधातुवृत्तौ — \"स्पदि किञ्चिच्चलने भ्वादिः आत्मनेपदी सेट्; इदित्त्वान्नुमागमः — स्पन्दते; स्पन्दः = जीवनस्फुरणम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Spandakārikā · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), spad[i] forms `स्पन्दते` (spandate — throbs gently, vibrates, pulses with living energy). Gives स्पन्दः / स्पन्दनम् (heartbeat / dynamic creative pulse of Consciousness — the cornerstone of Kashmir Śaivism's Spandakārikā) and निःस्पन्दः (motionless)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्पन्दः / स्पन्दनम्",
+        "meaning": "vibration / pulse / heartbeat / dynamic throb of Consciousness"
+      },
+      {
+        "word": "निःस्पन्दः",
+        "meaning": "utterly still / motionless / tranquil"
+      },
+      {
+        "word": "परिस्पन्दः",
+        "meaning": "vibratory movement / cosmic pulsation"
+      }
+    ]
+  },
+  {
+    "id": "jg_0251",
+    "jg_num": 251,
+    "dhatu": "स्पर्ध",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"स्पर्धते वीरेण वीरः\" (महाभारते / नीतिशास्त्रे) (माधवीयधातुवृत्तौ — \"स्पर्ध सङ्घर्षे भ्वादिः आत्मनेपदी सेट् — स्पर्धते; स्पर्धा = परस्परातिशयितुमिच्छा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to compete, rival, emulate eagerly, or vie with (`स्पर्धते` — spardhate, Gaṇa 1A seṭ), this vigorous root yields स्पर्धा (competition/emulation), प्रतिस्पर्धा (rivalry/contest), and प्रतिस्पर्धी (competitor/rival)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्पर्धा / प्रतिस्पर्धा",
+        "meaning": "competition / rivalry / emulation"
+      },
+      {
+        "word": "स्पर्धी / प्रतिस्पर्धी",
+        "meaning": "competitor / challenger / rival"
+      },
+      {
+        "word": "निःस्पर्धः",
+        "meaning": "free from jealousy or rivalry"
+      }
+    ]
+  },
+  {
+    "id": "jg_0774",
+    "jg_num": 774,
+    "dhatu": "स्पृश",
+    "gana": 6,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः।\" (श्रीमद्भगवद्गीता २.१४) तथा च गीतायाम् ५.२७ — \"स्पर्शान्कृत्वा बहिर्बाह्यान्\" (पाणिनीयसूत्रे 'अनुदात्तस्य चर्दुपधस्यान्यतरस्याम्' ६.१.५९ — लृटि स्प्रक्ष्यति/स्पर्क्ष्यति; तुदादिः अनिट् — स्पृशति; क्तप्रत्यये स्पृष्टः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 6P root meaning to touch, come into sensory contact with, or attain (`स्पृशति` — spṛśati; kta `स्पृष्टः`; future `स्प्रक्ष्यति/स्पर्क्ष्यति`). Central to Bhagavad Gītā 2.14 (`मात्रास्पर्शाः` — contact of senses with objects), 11.24 (`नभःस्पृशम्` — 'touching the sky'), and Sanskrit phonetics (`स्पर्शवर्णाः` — the 25 stop consonants from क् to म्)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्पर्शः / संस्पर्शः",
+        "meaning": "touch / sensory contact (Gītā 2.14, 5.22) · the 25 stop consonants (क्–म्)"
+      },
+      {
+        "word": "स्पृष्टः / अस्पृष्टः",
+        "meaning": "touched / contacted vs untouched / pristine"
+      },
+      {
+        "word": "नभःस्पृक् / मर्मस्पर्शी",
+        "meaning": "touching the sky (Gītā 11.24) · deeply heart-touching"
+      },
+      {
+        "word": "उपस्पर्शनम्",
+        "meaning": "ritual sipping/touching of water for purification"
+      }
+    ]
+  },
+  {
+    "id": "jg_1036",
+    "jg_num": 1036,
+    "dhatu": "स्पृह",
+    "gana": 10,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"न मां कर्माणि लिम्पन्ति न मे कर्मफले स्पृहा।\" (श्रीमद्भगवद्गीता ४.१४) तथा च गीतायाम् २.७१ — \"पुमांश्चरति निःस्पृहः॥\" (पाणिनीयसूत्रे 'स्पृहेरीप्सितः' १.४.३६ — ईप्सितस्य चतुर्थीविभक्तिः: \"पुष्पेभ्यः स्पृहयति\"; चुरादिः कथादिः — स्पृहयति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "The textbook model for Pāṇini 1.4.36 (`स्पृहेरीप्सितः` — putting the desired object in the Dative: `पुष्पेभ्यः स्पृहयति` 'longs for flowers'!). Belonging to Gaṇa 10P kathādi (`स्पृहयति`), it shines in Bhagavad Gītā 4.14 ('I have no craving [na spṛhā] for the fruits of action') and 2.71 praising the sage who walks `निःस्पृहः` (free from all longing)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्पृहा",
+        "meaning": "longing / eager desire / craving (Gītā 4.14)"
+      },
+      {
+        "word": "निःस्पृहः",
+        "meaning": "free from all selfish desire (Gītā 2.71, 6.18)"
+      },
+      {
+        "word": "स्पृहणीयः",
+        "meaning": "enviable / admirable / worthy of aspiration"
+      }
+    ]
+  },
+  {
+    "id": "jg_0796",
+    "jg_num": 796,
+    "dhatu": "स्फुट",
+    "gana": 6,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"स्फुटति कमलम् / स्फोटवादः\" (भर्तृहरेर्वाक्यपदीयम् — शब्दब्रह्मस्फोटः) (माधवीयधातुवृत्तौ — \"स्फुट विकसने तुदादिः कुटादिः सेट् — स्फुटति; भ्वादौ स्फोटति, चुरादौ स्फोटयति; स्फुटति अर्थोऽस्मादिति स्फोटः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vākyapadīya (Bhartṛhari) · Mādhavīya Dhātuvṛtti",
+        "translation": "A kuṭādi Gaṇa 6P seṭ root meaning to burst open, blossom, crack, or flash into clear meaning (`स्फुटति` — sphuṭati). Gives one of the most profound concepts in Indian philosophy of language: स्फोटः (Sphoṭa — the unitary burst of meaning flashing in consciousness, expounded by Bhartṛhari in Vākyapadīya!), plus स्फुटः (crystal-clear) and विस्फोटः (explosion)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्फोटः / स्फोटवादः",
+        "meaning": "unitary flash of linguistic meaning (Bhartṛhari's Vākyapadīya) / bursting open"
+      },
+      {
+        "word": "स्फुटः / प्रस्फुटितः",
+        "meaning": "distinct / clear / manifest · freshly blossomed"
+      },
+      {
+        "word": "विस्फोटः",
+        "meaning": "explosion / burst / boil in Āyurveda"
+      },
+      {
+        "word": "स्फटिकः",
+        "meaning": "pure transparent quartz crystal (semantic kin)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0348",
+    "jg_num": 348,
+    "dhatu": "स्फायी",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"स्फायते वर्धते समृद्ध्या\" (पाणिनीयसूत्रे 'स्फायः स्फी निष्ठायाम्' ६.१.२२ — क्तप्रत्यये स्फीतः; भ्वादिः आत्मनेपदी सेट् — स्फायते; णिचि स्फावयति ७.३.४१)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to swell, expand, flourish, or grow abundant (`स्फायते` — sphāyate, Gaṇa 1A seṭ; irregular kta `स्फीतः` by Pāṇini 6.1.22 and causative `स्फावयति` by 7.3.41). Yields स्फीतः (prosperous, abundant, flourishing — e.g. `स्फीतं राज्यम्`) and स्फीतिः (expansion / economic inflation in modern Sanskrit)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्फीतः",
+        "meaning": "prosperous / abundant / swelling / flourishing (Pāṇini 6.1.22)"
+      },
+      {
+        "word": "स्फीतिः / मुद्रास्फीतिः",
+        "meaning": "expansion / abundance · monetary inflation (modern Sanskrit)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0801",
+    "jg_num": 801,
+    "dhatu": "स्फुर",
+    "gana": 6,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"हृदि स्फुरति ज्ञानदीपः\" (वेदान्त-काव्यपरम्परायाम्) (माधवीयधातुवृत्तौ — \"स्फुर स्फुल सञ्चलने तुदादिः कुटादिः सेट् — स्फुरति; णिचि स्फारयति/स्फोरयति; स्फूर्तिः = चैतन्यप्रकाशनमुत्साहश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vedānta & Kāvya Tradition · Mādhavīya Dhātuvṛtti",
+        "translation": "A kuṭādi Gaṇa 6P seṭ root meaning to flash, sparkle, throb with vitality, or dawn spontaneously in the mind (`स्फुरति` — sphurati). Gives स्फूर्तिः (lively inspiration, freshness, vigor), स्फुरणम् (intuitive flash of truth or creative insight), and विस्फुरितः (gleaming/sparkling)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्फूर्तिः",
+        "meaning": "vibrant energy / inspiration / quickness / radiant manifestation"
+      },
+      {
+        "word": "स्फुरणम् / प्रस्फुरणम्",
+        "meaning": "intuitive flashing of insight / throbbing / sparkling"
+      },
+      {
+        "word": "विस्फुरितः",
+        "meaning": "flashing / trembling with light / gleaming"
+      }
+    ]
+  },
+  {
+    "id": "jg_0231",
+    "jg_num": 231,
+    "dhatu": "स्मृ",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम्।\" (श्रीमद्भगवद्गीता ८.५) तथा च गीतायाम् ८.१४ — \"अनन्यचेताः सततं यो मां स्मरति नित्यशः।\" (माधवीयधातुवृत्तौ — \"स्मृ चिन्तायां भ्वादिः परस्मैपदी अनिट् — स्मरति; क्तप्रत्यये स्मृतः; स्मर्यते इति स्मृतिः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1P root meaning to remember, recollect lovingly, meditate upon, or record traditional law (`स्मरति` — smarati; kta `स्मृतः`). Anchors Bhagavad Gītā 8.5 & 8.14 ('To one who constantly remembers [smarati] Me with undivided mind, I am easily attained!') and defines the entire स्मृतिः corpus (Bhagavad Gītā, Itihāsas, Purāṇas, Dharmaśāstras — 'that which is remembered from Veda')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्मृतिः",
+        "meaning": "memory / spiritual recollection (Gītā 18.73) · Smṛti scriptures (Manu, Gītā, Purāṇas)"
+      },
+      {
+        "word": "स्मरणम् / अनुस्मरणम्",
+        "meaning": "loving remembrance of the Divine (3rd limb of Navadhā Bhakti; Gītā 8.7)"
+      },
+      {
+        "word": "विस्मरणम् / विस्मृतिः",
+        "meaning": "forgetfulness / oblivion"
+      },
+      {
+        "word": "स्मारकम् / संस्मरणम्",
+        "meaning": "memorial / monument · memoir / reminiscence"
+      },
+      {
+        "word": "स्मरः",
+        "meaning": "Kāmadeva ('memory/longing')"
+      }
+    ]
+  },
+  {
+    "id": "jg_0413",
+    "jg_num": 413,
+    "dhatu": "स्यन्दू",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"ततः श्वेतैर्हयैर्युक्ते महति स्यन्दने स्थितौ।\" (श्रीमद्भगवद्गीता १.१४) (माधवीयधातुवृत्तौ — \"स्यन्दू प्रस्रवणे भ्वादिः आत्मनेपदी; ऊदित्त्वाद् वेट् — स्यन्दिता/स्यन्ता; क्तप्रत्यये स्यन्नः; स्यन्दते वेगं गच्छतीति स्यन्दनः रथः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Marked with long ū (ūdit → Veṭ), `स्यन्दू` (`स्यन्दते` — syandate, 'streams swiftly, oozes, glides, races smoothly') yields स्यन्दनः (a swift chariot — Bhagavad Gītā 1.14 `महति स्यन्दने स्थितौ`, describing Kṛṣṇa and Arjuna standing in their grand white-horsed chariot!), निष्यन्दः (trickling nectar), and अभिष्यन्दः (excessive secretion in Āyurveda)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्यन्दनः",
+        "meaning": "swift chariot (Gītā 1.14: महति स्यन्दने स्थितौ) / flowing"
+      },
+      {
+        "word": "निष्यन्दः / स्यन्दः",
+        "meaning": "oozing nectar / streaming flow"
+      },
+      {
+        "word": "स्यन्नः",
+        "meaning": "streamed / trickled / flowed"
+      }
+    ]
+  },
+  {
+    "id": "jg_0334",
+    "jg_num": 334,
+    "dhatu": "स्रंसु",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"गाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्यते।\" (श्रीमद्भगवद्गीता १.३०) (पाणिनीयसूत्रे 'अनिदितां हल उपधायाः क्ङिति' ६.४.२४ — क्तप्रत्यये स्रस्तः; भ्वादिः आत्मनेपदी सेट् — स्रंसते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A seṭ Gaṇa 1A root meaning to slip down, drop from one's grasp, or fall loose (`स्रंसते` — sraṁsate; drops its nasal in kta by Pāṇini 6.4.24 → `स्रस्तः`). Immortalized in Arjuna's dramatic collapse in Bhagavad Gītā 1.30: 'My Gāṇḍīva bow slips (sraṁsate) from my hand and my skin burns all over!'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्रस्तः / विस्रस्तः",
+        "meaning": "slipped down / loosened / drooping (Pāṇini 6.4.24)"
+      },
+      {
+        "word": "स्रंसनम् / विस्रंसनम्",
+        "meaning": "slipping / dropping / gentle laxative action in Āyurveda"
+      }
+    ]
+  },
+  {
+    "id": "jg_0236",
+    "jg_num": 236,
+    "dhatu": "स्रु",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"स्रोतसामस्मि जाह्नवी॥\" (श्रीमद्भगवद्गीता १०.३१) (पाणिनीयसूत्रे 'णिश्रिद्रुस्रुभ्यः कर्तरि चङ्' ३.१.४८ — लुङि असुस्रुवत्; भ्वादिः परस्मैपदी अनिट् — स्रवति; स्रवतीति स्रोतः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1P root meaning to flow, stream, gush, or trickle (`स्रवति` — sravati; special reduplicated aorist `असुस्रुवत्` by Pāṇini 3.1.48). Yields स्रोतस् (flowing river/current/bodily channel in Āyurveda — Bhagavad Gītā 10.31: 'Among flowing rivers [srotasām], I am the Gaṅgā!'), स्रावः (flow/secretion), and प्रस्रवणम् (mountain spring)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्रोतः (स्रोतस्)",
+        "meaning": "flowing river / stream / source / Āyurvedic body-channel (Gītā 10.31)"
+      },
+      {
+        "word": "स्रावः / स्रवणम्",
+        "meaning": "flowing / oozing / secretion"
+      },
+      {
+        "word": "प्रस्रवणम्",
+        "meaning": "mountain waterfall / gushing spring"
+      },
+      {
+        "word": "परिस्रुतः",
+        "meaning": "overflowing / streaming"
+      }
+    ]
+  },
+  {
+    "id": "jg_0261",
+    "jg_num": 261,
+    "dhatu": "ष्वद",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"अमृतरसमास्वादयति\" (माधवीयधातुवृत्तौ — \"ष्वद आस्वादने भ्वादिः आत्मनेपदी सेट् — स्वदते; चुरादौ स्वादयति; स्वादः = रसः, स्वादुः = मधुरः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to taste sweet/delicious (`स्वदते` 1A) or to savor and relish deeply (`स्वादयति / आस्वादयति` 10P), this savory root yields स्वादः (taste/flavor), आस्वादनम् (relishing food or aesthetic/devotional rasa), and स्वादुः / सुस्वादुः (sweet/delicious)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्वादः / आस्वादनम्",
+        "meaning": "flavor / taste · relishing food or poetic/devotional rasa"
+      },
+      {
+        "word": "स्वादुः / सुस्वादुः",
+        "meaning": "delicious / sweet / palatable"
+      },
+      {
+        "word": "आस्वादितः",
+        "meaning": "tasted / savored / relished"
+      }
+    ]
+  },
+  {
+    "id": "jg_0441",
+    "jg_num": 441,
+    "dhatu": "स्वन",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"स्वनति मेघो वीणा वा\" (माधवीयधातुवृत्तौ — \"स्वन शब्दे भ्वादिः घटादिः परस्मैपदी सेट् — स्वनति; णिचि स्वनयति; स्वनः = ध्वनिः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "A ghaṭādi Gaṇa 1P seṭ root (short causative `स्वनयति`, 'sounds, hums, resonates, sings'), yielding स्वनः (sound/tone) and निःस्वनः (deep resonance/roar — cognate with Latin sonus and English 'sound'!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्वनः / निःस्वनः",
+        "meaning": "sound / musical tone / deep resonance"
+      },
+      {
+        "word": "प्रस्वनः",
+        "meaning": "loud roaring or ringing sound"
+      }
+    ]
+  },
+  {
+    "id": "jg_0230",
+    "jg_num": 230,
+    "dhatu": "स्वृ",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"मन्त्रो हीनः स्वरतो वर्णतो वा\" (पाणिनीयशिक्षा ५२) (पाणिनीयसूत्रे 'स्वरतिसूतिसूयतिधूञूदितो वा' ७.२.४४ वेट्; भ्वादिः परस्मैपदी — स्वरति; स्वरः = अच्, उदात्तादिः, सप्तस्वराश्च)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇinīya Śikṣā · Pāṇini Aṣṭādhyāyī",
+        "translation": "The lead root of Pāṇini 7.2.44 (Veṭ: `स्वरति` — svarati, 'sounds, chants in Vedic pitch, praises'), giving the foundational Sanskrit word स्वरः (vowel `अच्`, the three Vedic pitch accents उदात्त/अनुदात्त/स्वरित, and the seven musical notes `सा-रे-ग-म-प-ध-नि` of Indian classical music!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्वरः",
+        "meaning": "vowel / musical note (sapta-svara) / Vedic pitch-accent (Pāṇinīya Śikṣā)"
+      },
+      {
+        "word": "स्वरितः",
+        "meaning": "circumflex Vedic accent combining udātta and anudātta (Pāṇini 1.2.31)"
+      },
+      {
+        "word": "सुस्वरः / निःस्वरः",
+        "meaning": "melodious / sweet-voiced vs silent / voiceless"
+      }
+    ]
+  },
+  {
+    "id": "jg_0619",
+    "jg_num": 619,
+    "dhatu": "ञिष्विदा",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"स्विद्यति गात्रम्\" (चरकसंहितायां सूत्रस्थाने १४ — \"स्वेदाध्यायः\") (पाणिनीयसूत्रे 'ञीतः क्तः' ३.२.१८७ — वर्तमाने स्विन्नः; दिवादिः अनिट् स्विद्यति; भ्वादौ स्वेदते सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Caraka Saṁhitā · Pāṇini Aṣṭādhyāyī",
+        "translation": "Marked with initial ञि (ñit → present-tense kta `स्विन्नः` 'perspiring right now', Pāṇini 3.2.187), this root conjugates in Gaṇa 4P (`स्विद्यति`) and Gaṇa 1A (`स्वेदते`, 'sweats, perspires, steams' — cognate with English 'sweat'). Central to Āyurveda as स्वेदनम् (herbal steam sudation therapy before Pañcakarma) and स्वेदजः (one of the 4 classical life-origins)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्वेदः",
+        "meaning": "perspiration / sweat (one of the 8 Sāttvika-bhāvas in Nāṭyaśāstra)"
+      },
+      {
+        "word": "स्वेदनम्",
+        "meaning": "herbal steam / sudation therapy in Āyurveda (Caraka Saṁhitā)"
+      },
+      {
+        "word": "स्विन्नः",
+        "meaning": "perspiring / steamed (present-tense kta via ञि-marker)"
+      },
+      {
+        "word": "स्वेदजः",
+        "meaning": "born of warmth and moisture (one of 4 biological classes)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0509",
+    "jg_num": 509,
+    "dhatu": "हन",
+    "gana": 2,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"य एनं वेत्ति हन्तारं यश्चैनं मन्यते हतम्। उभौ तौ न विजानीतो नायं हन्ति न हन्यते॥\" (श्रीमद्भगवद्गीता २.१९) (पाणिनीयसूत्रे 'हो हन्तेर्ञ्णिन्नेषु' ७.३.५४ — 3rd Pl. घ्नन्ति, णिचि घातयति; क्तप्रत्यये हतः; अदादिः अनिट् — हन्ति, हतः, घ्नन्ति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the most dramatic Gaṇa 2P aniṭ roots (`हन्ति`, dual `हतः`, pl. `घ्नन्ति` by Pāṇini 7.3.54, causative `घातयति`, kta `हतः`, 'strikes, slays, destroys, overcomes'). Immortalized in Bhagavad Gītā 2.19 & Kaṭha Upaniṣad 1.2.19: 'Neither does the Self slay (na hanti) nor is It ever slain (na hanyate)!'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "हन्ता / हत्या",
+        "meaning": "slayer (Gītā 2.19) · slaying / killing"
+      },
+      {
+        "word": "घातः / आघातः / प्रतिघातः",
+        "meaning": "blow / stroke (Pāṇini 7.3.54) · impact / trauma · counter-blow"
+      },
+      {
+        "word": "हतः / निहतः / संहतिः",
+        "meaning": "slain / struck · compactness / solid union (सम् + हन्)"
+      },
+      {
+        "word": "विघ्नः / कृतघ्नः",
+        "meaning": "obstacle (वि + हन्) · ungrateful person ('destroyer of kindness')"
+      },
+      {
+        "word": "व्याघातः",
+        "meaning": "logical contradiction / obstruction"
+      }
+    ]
+  },
+  {
+    "id": "jg_0576",
+    "jg_num": 576,
+    "dhatu": "ओहाक्",
+    "gana": 3,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते।\" (श्रीमद्भगवद्गीता २.५०) तथा च गीतायाम् २.५५ — \"प्रजहाति यदा कामान्सर्वान्पार्थ मनोगतान्।\" (पाणिनीयसूत्रे 'जहातेश्च' ६.४.११६ — जहाति, जहितः/जहीतः, जहति; क्तप्रत्यये हीनः ८.२.४५; क्त्वा हित्वा ७.४.४३)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 3P root marked with ओ (`जहाति`, 3rd pl. `जहति`, kta `हीनः`, ktvā `हित्वा`, lyap `विहाय` — 'abandons, forsakes, transcends'). Shines across Bhagavad Gītā Chapter 2: 2.22 (`विहाय` 'casting off'), 2.50 ('Endowed with Buddhi-yoga, one leaves behind [jahāti] both merit and demerit'), and 2.55 (`प्रजहाति यदा कामान्`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "हानिः",
+        "meaning": "loss / abandonment / harm"
+      },
+      {
+        "word": "हीनः / विहीनः",
+        "meaning": "devoid of / inferior / abandoned (Pāṇini 8.2.45)"
+      },
+      {
+        "word": "विहाय / हित्वा",
+        "meaning": "having cast aside / abandoning (Gītā 2.22, 2.71)"
+      },
+      {
+        "word": "प्रहाणम् / हेयः",
+        "meaning": "complete renunciation · fit to be rejected (Yoga Sūtra 2.16: हेयं दुःखमनागतम्)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0587",
+    "jg_num": 587,
+    "dhatu": "ओहाङ्",
+    "gana": 3,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"जिहीते गच्छति उत्पतति वा\" (माधवीयधातुवृत्तौ — \"ओहाङ् गतौ जुहोत्यादिः आत्मनेपदी अनिट् — जिहीते, जिहाते, जिहते; क्तप्रत्यये हानः; ओहाक्-धातोस्तु परस्मैपदी जहाति 'त्यागे'\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Carefully distinguished by Pāṇini from 3P `ओहाक्` (`जहाति` 'abandons'), this Gaṇa 3A aniṭ root `जिहीते` (jihīte; kta `हानः`) means to go, move swiftly, depart, or spring aloft (`उज्जिहीते` — 'rises upward')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "जिहानः",
+        "meaning": "moving swiftly / rising / departing (śānac participle)"
+      },
+      {
+        "word": "उज्जिहीते",
+        "meaning": "springs upward / arises"
+      }
+    ]
+  },
+  {
+    "id": "jg_0716",
+    "jg_num": 716,
+    "dhatu": "हि",
+    "gana": 5,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"प्रहिणोति दूतं राजा\" (पाणिनीयसूत्रे 'हेश्च' ७.३.५६ — लिटि जिघाय; 'उपसर्गादसमासेऽपि...' ८.४.१५ प्रहिणोति; स्वादिः परस्मैपदी अनिट् — हिनोति; हिनोति प्रेरयतीति हेतुः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Nyāya Sūtra · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 5P root (`हिनोति` — hinoti, 'impels, dispatches, sends forth, promotes'; with प्र → `प्रहिणोति` by Pāṇini 8.4.15; Liṭ `जिघाय` by 7.3.56). Yields the foundational logical & philosophical term हेतुः (cause, reason, inferential middle term in Nyāya — Bhagavad Gītā 2.47 `मा कर्मफलहेतुर्भूः`) and हेतिः (missile/flame)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "हेतुः",
+        "meaning": "cause / motive / logical reason in Nyāya (Gītā 2.47, 13.20)"
+      },
+      {
+        "word": "हेत्वाभासः",
+        "meaning": "logical fallacy ('semblance of a valid reason' in Nyāya)"
+      },
+      {
+        "word": "प्रहितः",
+        "meaning": "dispatched / sent forth (as a messenger or arrow)"
+      },
+      {
+        "word": "हेतिः",
+        "meaning": "weapon / missile / ray of fire"
+      }
+    ]
+  },
+  {
+    "id": "jg_0830",
+    "jg_num": 830,
+    "dhatu": "हिसि",
+    "gana": 7,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अहिंसा परमो धर्मः।\" (महाभारतम् अनुशासनपर्व ११६.३८) तथा च श्रीमद्भगवद्गीतायाम् १६.२ — \"अहिंसा सत्यमक्रोधः\" (माधवीयधातुवृत्तौ — \"हिसि हिंसायां रुधादिः हिनस्ति, चुरादिः हिंसयति सेट्; न हिनस्तीति अहिंसा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Śrīmad Bhagavad Gītā · Yoga Sūtra",
+        "translation": "Conjugated in Gaṇa 7P (`हिनस्ति` — hinasti) and Gaṇa 10P (`हिंसयति` — hiṁsayati, 'harms, hurts, kills'), this root defines the highest ethical pillar of Indian civilization in its negated form: अहिंसा (non-violence in thought, word, and deed — Mahābhārata `अहिंसा परमो धर्मः`, Yoga Sūtra 2.30, and Gītā 10.5, 13.7, 16.2)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अहिंसा",
+        "meaning": "non-violence / universal harmlessness (1st Yama, Mahābhārata, Gītā 16.2)"
+      },
+      {
+        "word": "हिंसा",
+        "meaning": "violence / injury / harm (Gītā 18.25)"
+      },
+      {
+        "word": "हिंस्रः / हिंसकः",
+        "meaning": "fierce / predatory / harmful"
+      },
+      {
+        "word": "अहिंसकः",
+        "meaning": "gentle / non-violent"
+      }
+    ]
+  },
+  {
+    "id": "jg_0571",
+    "jg_num": 571,
+    "dhatu": "हु",
+    "gana": 3,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"श्रोत्रादीनीन्द्रियाण्यन्ये संयमाग्निषु जुह्वति।\" (श्रीमद्भगवद्गीता ४.२६) (पाणिनीयसूत्रे 'जुहोत्यादिभ्यः श्लुः' २.४.७५ — जुहोत्यादिगणस्यादिधातुः अनिट् — जुहोति, जुहुतः, जुह्वति; लिटि जुहाव / जुहवाञ्चकार ३.१.३९)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī · Ṛgveda",
+        "translation": "The eponymous lead root of Gaṇa 3 (Juhotyādi-gaṇa, Pāṇini 2.4.75: `जुहोति`, 3rd pl. `जुह्वति`, 'offers sacred oblations into the fire'). Opens the very first verse of the Ṛgveda (`अग्निमीळे पुरोहितं... होतारम्`) and Bhagavad Gītā 4.26–30 (`जुह्वति` — offering the senses into the fire of self-restraint!). Yields होमः, आहुतिः, हविः, and हुताशनः (Agni)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "होमः / हवनम्",
+        "meaning": "sacred fire-oblation ritual"
+      },
+      {
+        "word": "आहुतिः",
+        "meaning": "sacred offering poured into the sacrificial fire"
+      },
+      {
+        "word": "होता (होतृ)",
+        "meaning": "chief Ṛgvedic priest invoking the Devas (Ṛgveda 1.1.1)"
+      },
+      {
+        "word": "हविः / हव्यम्",
+        "meaning": "sacrificial oblation of ghee or grain (Gītā 4.24)"
+      },
+      {
+        "word": "हुताशनः / हुतभुक्",
+        "meaning": "Fire / Agni ('eater of oblations')"
+      },
+      {
+        "word": "जुहोत्यादिः",
+        "meaning": "the 3rd Pāṇinian verb class (Juhotyādi-gaṇa)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0485",
+    "jg_num": 485,
+    "dhatu": "हृञ्",
+    "gana": 1,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः॥\" (श्रीमद्भगवद्गीता २.६०) तथा च श्रीमद्भागवते — \"हरति पापानि इति हरिः\" (माधवीयधातुवृत्तौ — \"हृञ् हरणे भ्वादिः उभयपदी अनिट् — हरति, हरते; क्तप्रत्यये हृतः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the richest prefix-combining verbs in all of Sanskrit (Gaṇa 1U aniṭ: `हरति / हरते`, 'takes away, carries, captivates, removes'). Yields the beloved Name हरिः (Lord Viṣṇu/Kṛṣṇa — 'He who takes away all sins and sorrows and steals the devotee's heart'), आहारः (food), विहारः (joyful stroll), व्यवहारः (conduct/commerce), संहारः (dissolution), उदाहरणम् (example), and प्रत्याहारः (5th limb of Yoga)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "हरिः / मनोहरः",
+        "meaning": "Lord Hari ('Remover of sorrow & Stealer of hearts') · enchanting"
+      },
+      {
+        "word": "आहारः / विहारः",
+        "meaning": "food / nourishment (Gītā 17.7) · joyful roaming / monastery"
+      },
+      {
+        "word": "व्यवहारः",
+        "meaning": "everyday conduct / worldly transaction / legal practice"
+      },
+      {
+        "word": "संहारः / प्रहारः",
+        "meaning": "cosmic dissolution / withdrawal · sharp blow or strike"
+      },
+      {
+        "word": "उदाहरणम् / प्रत्याहारः",
+        "meaning": "example / illustration · withdrawal of the senses (5th limb of Yoga)"
+      },
+      {
+        "word": "उपहारः / परिहारः",
+        "meaning": "gift / offering · remedy / refutation / removal of an objection"
+      }
+    ]
+  },
+  {
+    "id": "jg_0652",
+    "jg_num": 652,
+    "dhatu": "हृष",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"तच्च संस्मृत्य संस्मृत्य रूपमत्यद्भुतं हरेः। विस्मयो मे महान्राजन्हृष्यामि च पुनः पुनः॥\" (श्रीमद्भगवद्गीता १८.७७) (माधवीयधातुवृत्तौ — \"हृष तुष्टौ दिवादिः परस्मैपदी सेट् — हृष्यति; भ्वादौ अलीके हर्षति; क्तप्रत्यये हृष्टः / हृषितः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to thrill with joy, rejoice deeply, or have one's hairs stand on end in ecstasy (`हृष्यति` — hṛṣyati, Gaṇa 4P seṭ; kta `हृष्टः` / `हृषितः`). Closes the Bhagavad Gītā in Sañjaya's ecstatic recollection (18.76–77: 'Remembering again and again that wondrous Form of Hari, I rejoice [hṛṣyāmi] again and again!')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "हर्षः / प्रहर्षः",
+        "meaning": "deep joy / delight / elation (Gītā 1.12, 12.15)"
+      },
+      {
+        "word": "रोमहर्षः",
+        "meaning": "thrill / horripilation (Gītā 1.29, 11.14: हृष्टरोमा)"
+      },
+      {
+        "word": "हृष्टः / प्रहृष्टः / हृषितः",
+        "meaning": "thrilled / overjoyed / delighted (Gītā 11.45)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0363",
+    "jg_num": 363,
+    "dhatu": "हेषृ",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"हेषते वाजी रणे\" (महाभारते युद्धपर्वसु) (माधवीयधातुवृत्तौ — \"हेषृ ह्रेषृ अव्यक्ते शब्दे भ्वादिः आत्मनेपदी सेट् — हेषते, ह्रेषते; हेषा = अश्वध्वनिः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Paired with ह्रेषृ in Bhvādi (`हेषते / ह्रेषते` — heṣate / hreṣate, Gaṇa 1A seṭ), this vivid root denotes the spirited neighing or whinnying of noble war-horses (`हेषा` / `हेषितम्`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "हेषा / ह्रेषा",
+        "meaning": "spirited neighing of a horse"
+      },
+      {
+        "word": "हेषितम्",
+        "meaning": "neighing / whinnying"
+      }
+    ]
+  },
+  {
+    "id": "jg_0563",
+    "jg_num": 563,
+    "dhatu": "ह्नुङ्",
+    "gana": 2,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"न अपह्नुते सत्यम्\" (पाणिनीयसूत्रे 'श्लाघह्नुङ्स्थाशपां ज्ञीप्स्यमानः' १.४.३४ — चतुर्थी; अदादिः आत्मनेपदी अनिट् — ह्नुते, ह्नुवाते, ह्नुवते; अपह्नुतिः = गोपनमलङ्कारश्च)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Alaṅkāraśāstra · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 2A root cited in Pāṇini 1.4.34 (`ह्नुते` / `अपह्नुते` — 'conceals, hides, denies', putting the person from whom something is hidden in the Dative). Yields अपह्नुतिः (concealment / the celebrated poetic figure of speech Apahnuti-alaṅkāra, where the real thing is playfully denied to affirm a metaphor!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अपह्नुतिः",
+        "meaning": "concealment / denial / Apahnuti figure of speech in Alaṅkāraśāstra"
+      },
+      {
+        "word": "निह्नुतः / अपह्नुतः",
+        "meaning": "concealed / denied / hidden"
+      }
+    ]
+  },
+  {
+    "id": "jg_0573",
+    "jg_num": 573,
+    "dhatu": "ह्री",
+    "gana": 3,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अहिंसा सत्यमक्रोधस्त्यागः शान्तिरपैशुनम्। दया भूतेष्वलोलुप्त्वं मार्दवं ह्रीरचापलम्॥\" (श्रीमद्भगवद्गीता १६.२) (माधवीयधातुवृत्तौ — \"ह्री लज्जायां जुहोत्यादिः परस्मैपदी अनिट् — जिह्रेति, जिह्रीतः, जिह्रियति; क्तप्रत्यये ह्रीणः / ह्रीतः ८.२.५६\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 3P root (`जिह्रेति` — jihreti, 'feels noble modesty, conscience, or bashfulness'; kta `ह्रीणः` or `ह्रीतः` by Pāṇini 8.2.56). Celebrated in Bhagavad Gītā 16.2 listing ह्रीः (moral conscience and humble modesty that recoils from wrongdoing) among the supreme divine qualities (daivī sampat)!"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ह्रीः",
+        "meaning": "noble modesty / moral conscience restraining one from adharma (Gītā 16.2)"
+      },
+      {
+        "word": "ह्रीमान्",
+        "meaning": "modest / conscientious / dignified"
+      },
+      {
+        "word": "ह्रीणः / ह्रीतः",
+        "meaning": "bashful / abashed (Pāṇini 8.2.56)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0267",
+    "jg_num": 267,
+    "dhatu": "ह्लादी",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"प्रह्लादश्चास्मि दैत्यानाम्\" (श्रीमद्भगवद्गीता १०.३०) (माधवीयधातुवृत्तौ — \"ह्लादी अव्यक्ते शब्दे सुखे च भ्वादिः आत्मनेपदी सेट् — ह्लादते; क्तप्रत्यये ह्लन्नः / ह्लादितः; आह्लादः = परमसुखम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to feel cool, refreshing spiritual delight or resound joyfully (`ह्लादते` — hlādate, Gaṇa 1A seṭ; causative `आह्लादयति` 'gladdens deeply'). Yields आह्लादः (exquisite joy), प्रह्लादः (the immortal child-bhakta Prahlāda — hailed by Lord Kṛṣṇa in Bhagavad Gītā 10.30!), and ह्लादिनी शक्तिः (the Lord's eternal Bliss-potency in Vaiṣṇava Vedānta)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "आह्लादः / प्रह्लादः",
+        "meaning": "exquisite refreshing joy · immortal devotee Prahlāda (Gītā 10.30)"
+      },
+      {
+        "word": "ह्लादिनी (ह्लादिनी शक्तिः)",
+        "meaning": "the Supreme Lord's internal potency of pure spiritual Bliss (Viṣṇu Purāṇa 1.12.69)"
+      },
+      {
+        "word": "आह्लादितः / प्रह्लादितः",
+        "meaning": "deeply gladdened / thrilled with cool bliss"
+      }
+    ]
+  },
+  {
+    "id": "jg_0229",
+    "jg_num": 229,
+    "dhatu": "ह्वृ",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"ह्वरति कौटिल्ये\" (माधवीयधातुवृत्तौ — \"ह्वृ कौटिल्ये भ्वादिः परस्मैपदी अनिट् — ह्वरति; लुङि अह्वार्षीत्; विह्वलः = व्याकुलः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1P root meaning to bend, deviate, go astray, or falter (`ह्वरति` — hvarati; Vedic `अह्वरत्` — 'may we never stumble from the straight path of Ṛta'), related in classical usage to विह्वलः (overwhelmed/agitated with emotion)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ह्वरणम् / ह्वरितः",
+        "meaning": "deviating / bending / faltering"
+      },
+      {
+        "word": "विह्वलः",
+        "meaning": "overwhelmed with emotion or distress (semantic kin)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0502",
+    "jg_num": 502,
+    "dhatu": "ह्वेञ्",
+    "gana": 1,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"आह्वयति देवान् यज्ञे\" (पाणिनीयसूत्रे 'स्पर्द्धायामाङः' १.३.३१ — स्पर्धायां आङ्पूर्वे आत्मनेपदम् आह्वयते; 'वचिस्वपियजादीनां किति' ६.१.१५ सम्प्रसारणे हूतः, आहूतः; भ्वादिः उभयपदी अनिट् — ह्वयति, ह्वयते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "The grand closing verb of the Sanskrit alphabet (Gaṇa 1U aniṭ: `ह्वयति / ह्वयते` — 'calls, invokes, summons, challenges'; switches to Ātmanepada `आह्वयते` when challenging a rival by Pāṇini 1.3.31; kta `हूतः` via samprasāraṇa 6.1.15). Gives आह्वानम् (sacred invocation/call/challenge), आह्वयः (name/appellation), and समाह्वानम् (summons)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "आह्वानम् / आवाहनम्",
+        "meaning": "sacred invocation of a deity / call / heroic challenge"
+      },
+      {
+        "word": "आहूतः / अनाहूतः",
+        "meaning": "invited / summoned vs uninvited"
+      },
+      {
+        "word": "आह्वयः / समाह्वयः",
+        "meaning": "name / appellation (e.g. पार्थसमाह्वयः) · challenge to combat"
+      },
+      {
+        "word": "हूतिः",
+        "meaning": "calling / Vedic invocation"
+      }
+    ]
+  }
+]
