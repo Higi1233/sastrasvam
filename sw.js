@@ -1,5 +1,5 @@
 /* Śāstrasvam Offline Service Worker (Network-first for code, SWR for datasets) */
-const CACHE_NAME = "sastrasvam-v26";
+const CACHE_NAME = "sastrasvam-v27";
 const CORE_ASSETS = [
   "/",
   "/dhatu",
