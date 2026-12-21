@@ -7,7 +7,7 @@
  * - Exclusive Milestone Gates at 25% / 50% / 75% / 100% (Śāstra Comprehension Exam;
  *   skips standard checkpoint on milestone cycles to prevent double-testing)
  * - Full SM-2 Spaced Repetition Scheduler (Again / Hard / Good / Easy)
- * - Works seamlessly on both /dhatu (1,138 Dhātus) and /avyaya (358 Avyayas)
+ * - Works seamlessly on both /dhatu (1,142 Dhātus) and /avyaya (358 Avyayas)
  * ========================================================================= */
 (function () {
   const STORAGE_KEY = "sastrasvam_ap_v1";
@@ -389,8 +389,8 @@
 
     const count = masteredIds.length;
     if (deck === "dhatu") {
-      // Phase 1: Scriptural & Epic Mastery Tier (300); Phase 2: Full Pāṇinian Core (1,138)
-      const total = count < 300 ? 300 : Math.max(datasets.dhatu.length, 1138);
+      // Phase 1: Scriptural & Epic Mastery Tier (300); Phase 2: Full Pāṇinian Core (1,142)
+      const total = count < 300 ? 300 : Math.max(datasets.dhatu.length, 1142);
       const tierPrefix = total === 300 ? "tier300" : "full";
       const pct = Math.min(100, Math.floor((count / total) * 100));
       let nextMilestone = null;
@@ -543,7 +543,7 @@
     const nextBtn =
       document.getElementById("btn-next") ||
       document.getElementById("next-btn") ||
-      Array.from(document.querySelectorAll("#view-flashcards button")).find((b) => /next/i.test(b.textContent || ""));
+      Array.from(document.querySelectorAll("#view-flashcard button")).find((b) => /next/i.test(b.textContent || ""));
     if (nextBtn) nextBtn.click();
   }
 
@@ -577,6 +577,11 @@
     return chosen;
   }
 
+  function findClozeExample(card) {
+    if (!card || !Array.isArray(card.examples)) return null;
+    return card.examples.find((ex) => ex && typeof ex.quote_html === "string" && ex.quote_html.includes("<u>")) || null;
+  }
+
   function buildClozeFromQuote(quoteHtml) {
     if (!quoteHtml || !quoteHtml.includes("<u>")) return null;
     const cloze = quoteHtml.replace(/<u>.*?<\/u>/g, '<span style="color:#e0a952;font-weight:700">[ ____ ]</span>');
@@ -584,7 +589,7 @@
   }
 
   function buildQuestion(deck, card, forcedFormat = null) {
-    const hasQuote = card.examples && card.examples.length > 0 && card.examples[0].quote_html.includes("<u>");
+    const hasQuote = !!findClozeExample(card);
     let formats;
     if (deck === "dhatu") {
       formats = ["meaning", "reverse", "lat_form", "gana_pada"];
@@ -668,7 +673,7 @@
         };
       }
       // cloze
-      const ex = card.examples[0];
+      const ex = findClozeExample(card) || card.examples[0];
       const clozeHtml = buildClozeFromQuote(ex.quote_html);
       const dists = pickDistractors("dhatu", card, 3, (c) => c.dhatu);
       const opts = shuffle([card, ...dists]).map((c) => ({
@@ -756,7 +761,7 @@
         };
       }
       // cloze
-      const ex = card.examples[0];
+      const ex = findClozeExample(card) || card.examples[0];
       const clozeHtml = buildClozeFromQuote(ex.quote_html);
       const dists = pickDistractors("avyaya", card, 3, (c) => c.iast);
       const opts = shuffle([card, ...dists]).map((c) => ({
@@ -827,8 +832,8 @@
     if (!ms) return;
 
     const studied = Object.keys(ds.srs).map((id) => getDeckCard(deck, id)).filter(Boolean);
-    const quotedStudied = studied.filter((c) => c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>"));
-    const quotedAll = datasets[deck].filter((c) => c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>"));
+    const quotedStudied = studied.filter((c) => !!findClozeExample(c));
+    const quotedAll = datasets[deck].filter((c) => !!findClozeExample(c));
 
     const pool = shuffle(quotedStudied).concat(shuffle(studied.filter((c) => !quotedStudied.includes(c)))).concat(shuffle(quotedAll));
     const uniqueCards = [];
@@ -842,7 +847,7 @@
     }
 
     const questions = uniqueCards.map((c, i) => {
-      const hasQ = c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>");
+      const hasQ = !!findClozeExample(c);
       return buildQuestion(deck, c, hasQ ? "cloze" : (i % 2 === 0 ? "reverse" : "meaning"));
     });
 
@@ -1658,7 +1663,7 @@
 
   function renderLockOverlays() {
     [
-      { deck: "dhatu", hostId: "view-flashcards", overlayId: "ap-lock-dhatu" },
+      { deck: "dhatu", hostId: "view-flashcard", overlayId: "ap-lock-dhatu" },
       { deck: "avyaya", hostId: "avy-view-flashcards", overlayId: "ap-lock-avyaya" },
     ].forEach(({ deck, hostId, overlayId }) => {
       const host = document.getElementById(hostId);
@@ -1694,6 +1699,8 @@
 
   /* -------------------- Inline SM-2 Grading Injection -------------------- */
   function identifyDisplayedDhatu() {
+    const exactId = document.getElementById("flashcard")?.dataset?.cardId;
+    if (exactId && maps.dhatuById.has(exactId)) return maps.dhatuById.get(exactId);
     const dhatuTxt = (document.getElementById("back-dhatu")?.textContent || "").trim();
     const metaTxt = (document.getElementById("back-meta")?.textContent || "").trim();
     if (!dhatuTxt) return null;
@@ -1706,6 +1713,8 @@
   }
 
   function identifyDisplayedAvyaya() {
+    const exactId = document.getElementById("avy-card")?.dataset?.cardId;
+    if (exactId && maps.avyayaById.has(exactId)) return maps.avyayaById.get(exactId);
     const iastTxt = (document.getElementById("avy-back-iast")?.textContent || "").trim();
     if (iastTxt && maps.avyayaByIast.has(iastTxt)) return maps.avyayaByIast.get(iastTxt);
     const wordTxt = (document.getElementById("avy-back-word")?.textContent || "").trim();

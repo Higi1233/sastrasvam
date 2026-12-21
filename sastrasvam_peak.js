@@ -128,7 +128,7 @@
       <div class="pk-cmd-box" role="dialog" aria-modal="true" aria-label="Śāstrasvam Instant Lookup">
         <div class="pk-cmd-input-row">
           <span style="font-size:1.1rem">🔍</span>
-          <input type="search" id="pk-cmd-input" class="pk-cmd-input" placeholder="Search 1,496+ Dhātus, Avyayas, Laṭ forms (e.g. भवति, gam, atha, nañ)..." />
+          <input type="search" id="pk-cmd-input" class="pk-cmd-input" placeholder="Search 1,500 Dhātus, Avyayas, Laṭ forms (e.g. भवति, gam, atha, nañ)..." />
           <span class="pk-cmd-kbd">Esc</span>
         </div>
         <div class="pk-cmd-results" id="pk-cmd-results"></div>
@@ -282,6 +282,8 @@
     const pDesc = document.getElementById("placeholder-desc");
     if (pTitle) pTitle.style.display = "none";
     if (pDesc) pDesc.style.display = "none";
+    const pBack = document.getElementById("btn-back-dhatu");
+    if (pBack) pBack.style.display = "none";
 
     let mount = document.getElementById("pk-gram-mount");
     if (!mount) {
@@ -670,7 +672,7 @@
       rows = allDhatus.filter((d) => d.examples && d.examples.length).map((d) => [
         `${d.dhatu} (${d.iast || ""})`,
         `${d.gana}${d.pada} · ${d.it_status} · ${d.lat_3sg} — ${d.artha_sa} — ${d.artha_en}`,
-        (d.examples[0]?.quote_html || "").replace(/<\/?u>/g, "") + " (" + (d.examples[0]?.source || "") + ")"
+        ((d.examples.find((ex) => ex && ex.quote_html && ex.quote_html.includes("<u>")) || d.examples[0])?.quote_html || "").replace(/<\/?u>/g, "") + " (" + ((d.examples.find((ex) => ex && ex.quote_html && ex.quote_html.includes("<u>")) || d.examples[0])?.source || "") + ")"
       ]);
     } else if (mode === "avyaya") {
       rows = allAvyayas.map((a) => [
@@ -757,7 +759,7 @@
     }, true);
 
     [
-      { elId: "view-flashcards", prevSel: "#btn-prev, #prev-btn", nextSel: "#btn-next, #next-btn" },
+      { elId: "view-flashcard", prevSel: "#btn-prev, #prev-btn", nextSel: "#btn-next, #next-btn" },
       { elId: "avy-card", prevSel: "#avy-btn-prev", nextSel: "#avy-btn-next" }
     ].forEach(({ elId, prevSel, nextSel }) => {
       const host = document.getElementById(elId);
@@ -851,6 +853,7 @@
     });
     window.addEventListener("popstate", () => {
       setTimeout(() => {
+        injectDhatuOrderControls();
         renderGrammarPlaceholderIfActive();
         syncHeaderMasteryPill();
       }, 45);
@@ -917,7 +920,7 @@
         ${curAk !== "all" ? `<button type="button" class="vs-btn" id="pk-dh-ak-clear">✕ Clear ${esc(curAk)}</button>` : ""}
       </div>
       <div class="pk-order-hint">
-        ${curOrder === "alpha_sa" ? "Sorted अ → ह by core root (ignoring leading [ṭu]/[ḍu]/[ñi]/[o])" : curOrder === "gana" ? "Canonical Bhvādi → Curādi sequence (#1–#1138)" : curOrder === "quoted_alpha" ? "300+ Scriptural roots first in अ → ह order" : curOrder === "alpha_az" ? "Sorted A → Z by core IAST" : "Reverse Varṇamālā order (ह → अ)"}
+        ${curOrder === "alpha_sa" ? "Sorted अ → ह by core root (ignoring leading [ṭu]/[ḍu]/[ñi]/[o])" : curOrder === "gana" ? "Canonical Bhvādi → Curādi sequence (#1–#1142)" : curOrder === "quoted_alpha" ? "300+ Scriptural roots first in अ → ह order" : curOrder === "alpha_az" ? "Sorted A → Z by core IAST" : "Reverse Varṇamālā order (ह → अ)"}
       </div>`;
 
     document.getElementById("pk-dh-order-sel").onchange = (e) => {

@@ -15,6 +15,7 @@
   let mcqAnswered = false;
 
   const $ = (id) => document.getElementById(id);
+  const escHtml = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
   function loadMastered() {
     try {
@@ -123,6 +124,7 @@
     const counter = $("avy-counter");
 
     if (!filtered.length) {
+      $("avy-card").dataset.cardId = "";
       counter.textContent = "0 matching Avyayas";
       front.classList.remove("hidden");
       back.classList.add("hidden");
@@ -135,6 +137,7 @@
     if (currentIdx >= filtered.length) currentIdx = 0;
     if (currentIdx < 0) currentIdx = filtered.length - 1;
     const item = filtered[currentIdx];
+    $("avy-card").dataset.cardId = item.id;
 
     counter.textContent = `Card ${currentIdx + 1} of ${filtered.length} (#${item.num})`;
 
@@ -170,8 +173,8 @@
           (ex) => `
           <div class="example-item">
             <div class="example-quote sa">${ex.quote_html}</div>
-            <div class="example-source">${ex.source}</div>
-            <div class="example-translation">${ex.translation}</div>
+            <div class="example-source">${escHtml(ex.source)}</div>
+            <div class="example-translation">${escHtml(ex.translation)}</div>
           </div>`
         )
         .join("");
@@ -191,6 +194,7 @@
 
   function flipCard() {
     if (!filtered.length) return;
+    if (window.getSelection && window.getSelection().toString().trim().length > 0) return;
     isFlipped = !isFlipped;
     $("avy-card-front").classList.toggle("hidden", isFlipped);
     $("avy-card-back").classList.toggle("hidden", !isFlipped);
@@ -391,6 +395,8 @@
       const sec = $("section-avyaya");
       if (!sec || sec.classList.contains("hidden")) return;
       if (document.activeElement && ["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
+      const anyModal = !$("ap-modal-backdrop")?.classList.contains("hidden") || !$("vs-backdrop")?.classList.contains("hidden") || !$("pk-cmd-backdrop")?.classList.contains("hidden");
+      if (anyModal) return;
       if (currentMode !== "flashcards") return;
       if (e.code === "Space") {
         e.preventDefault();

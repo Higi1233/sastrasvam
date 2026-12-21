@@ -841,7 +841,11 @@
     return preIt + devToIast(s) + sufIt;
   }
 
-  function lookupDhatuIast(devTxt, metaTxt = "") {
+  function lookupDhatuIast(devTxt, metaTxt = "", exactId = "") {
+    if (exactId && datasets.dhatu.length) {
+      const byId = datasets.dhatu.find((c) => c.id === exactId);
+      if (byId) return byId.iast || formatDhatuIast(byId.dhatu, byId.subgroup);
+    }
     const clean = (devTxt || "").trim();
     if (!clean) return "";
     const m = (metaTxt || "").match(/(\d+)\s*([PAU])/i);
@@ -1001,7 +1005,7 @@
       };
     }
     // cloze
-    const ex = item.examples[0];
+    const ex = (item.examples || []).find((e) => e && e.quote_html && e.quote_html.includes("<u>")) || item.examples[0];
     const cloze = ex.quote_html.replace(/<u>.*?<\/u>/g, '<span style="color:#e0a952;font-weight:700">[ ____ ]</span>');
     const isDh = !!item.dhatu;
     const dists = shuffle(pool.filter((x) => x.id !== item.id)).slice(0, 3);
@@ -1022,8 +1026,8 @@
       datasets.avyaya = await window.SastrasvamCache.getAvyayas();
     }
     if (!datasets.dhatu.length) return;
-    const dhQuoted = datasets.dhatu.filter((c) => c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>"));
-    const avyQuoted = datasets.avyaya.filter((c) => c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>"));
+    const dhQuoted = datasets.dhatu.filter((c) => Array.isArray(c.examples) && c.examples.some((e) => e && e.quote_html && e.quote_html.includes("<u>")));
+    const avyQuoted = datasets.avyaya.filter((c) => Array.isArray(c.examples) && c.examples.some((e) => e && e.quote_html && e.quote_html.includes("<u>")));
     const g1 = datasets.dhatu.filter((c) => c.gana === 1 && c.examples && c.examples.length);
     const otherG = datasets.dhatu.filter((c) => c.gana > 1 && c.examples && c.examples.length);
 
@@ -1055,8 +1059,8 @@
       datasets.avyaya = await window.SastrasvamCache.getAvyayas();
     }
     if (!datasets.dhatu.length) return;
-    const dhQuoted = shuffle(datasets.dhatu.filter((c) => c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>")));
-    const avyQuoted = shuffle(datasets.avyaya.filter((c) => c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>")));
+    const dhQuoted = shuffle(datasets.dhatu.filter((c) => Array.isArray(c.examples) && c.examples.some((e) => e && e.quote_html && e.quote_html.includes("<u>"))));
+    const avyQuoted = shuffle(datasets.avyaya.filter((c) => Array.isArray(c.examples) && c.examples.some((e) => e && e.quote_html && e.quote_html.includes("<u>"))));
 
     const qs = [];
     // 15 Dhātu Meaning + Laṭ + Gaṇa across all 10 Gaṇas
@@ -1529,7 +1533,7 @@
          </select>
        </div>
        <div class="vs-setting-row">
-         <div><div class="vs-setting-label">Offline PWA Cache</div><div class="vs-setting-desc">Datasets (1,138 Dhātus + 358 Avyayas) cached locally for offline study.</div></div>
+         <div><div class="vs-setting-label">Offline PWA Cache</div><div class="vs-setting-desc">Datasets (1,142 Dhātus + 358 Avyayas) cached locally for offline study.</div></div>
          <span class="ap-pill alert-ok">${swStatus}</span>
        </div>
        <div style="margin-top:1rem">
@@ -1625,7 +1629,8 @@
         sub.className = "vs-iast-sub";
         dhFrontWord.insertAdjacentElement("afterend", sub);
       }
-      const nextIast = lookupDhatuIast(devTxt, dhMetaTxt);
+      const curCardId = document.getElementById("flashcard")?.dataset?.cardId || "";
+      const nextIast = lookupDhatuIast(devTxt, dhMetaTxt, curCardId);
       if (sub.textContent !== nextIast) sub.textContent = nextIast;
 
       let spk = document.getElementById("vs-dh-front-speak");
@@ -1658,7 +1663,8 @@
         bIast.className = "vs-back-iast-inline";
         grp.appendChild(bIast);
       }
-      const nextBackIast = lookupDhatuIast(dhBackWord.textContent, dhMetaTxt);
+      const curBackId = document.getElementById("flashcard")?.dataset?.cardId || "";
+      const nextBackIast = lookupDhatuIast(dhBackWord.textContent, dhMetaTxt, curBackId);
       if (bIast.textContent !== nextBackIast) bIast.textContent = nextBackIast;
 
       let spkB = document.getElementById("vs-dh-back-speak");

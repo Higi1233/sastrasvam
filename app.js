@@ -5,7 +5,10 @@ let filteredDhatus = [];
 let currentIndex = 0;
 let isFlipped = false;
 let currentMode = "flashcard";
-let mastery = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+let mastery = (() => { try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); } catch (_) { return {}; } })();
+function escHtml(s) {
+  return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
 let currentMcqItem = null;
 
 const el = (id) => document.getElementById(id);
@@ -92,6 +95,7 @@ function renderFlashcard() {
   const badge = el("card-status-badge");
 
   if (!filteredDhatus.length) {
+    el("flashcard").dataset.cardId = "";
     el("card-counter").textContent = "0 / 0";
     badge.textContent = "—";
     badge.className = "status-badge";
@@ -126,13 +130,14 @@ function renderFlashcard() {
     badge.className = `status-badge ${state}`;
   }
 
+  el("flashcard").dataset.cardId = d.id;
   el("front-dhatu").textContent = d.dhatu;
   el("front-meta").textContent = formatMeta(d);
   el("front-meta").classList.toggle("hidden", !el("toggle-meta").checked);
 
   el("back-dhatu").textContent = d.dhatu;
   el("back-meta").textContent = formatMeta(d);
-  el("back-core").innerHTML = `<span class="sa">${d.artha_sa}</span> — ${d.artha_en} — <span class="sa">${d.lat_3sg}</span>`;
+  el("back-core").innerHTML = `<span class="sa">${escHtml(d.artha_sa)}</span> — ${escHtml(d.artha_en)} — <span class="sa">${escHtml(d.lat_3sg)}</span>`;
   const pNote = el("back-panini-note");
   if (pNote) {
     pNote.textContent = d.panini_note || "";
@@ -146,14 +151,14 @@ function renderFlashcard() {
       (ex) => `
       <div class="example-item">
         <div class="example-quote">${ex.quote_html}</div>
-        <div class="example-source">${ex.source}</div>
-        <div class="example-trans">${ex.translation}</div>
+        <div class="example-source">${escHtml(ex.source)}</div>
+        <div class="example-trans">${escHtml(ex.translation)}</div>
       </div>`
     )
     .join("");
 
   el("back-words").innerHTML = (d.derived_words || [])
-    .map((w) => `<div class="word-pill"><strong>${w.word}</strong> <span>(${w.meaning})</span></div>`)
+    .map((w) => `<div class="word-pill"><strong>${escHtml(w.word)}</strong> <span>(${escHtml(w.meaning)})</span></div>`)
     .join("");
 
   el("card-front").classList.toggle("hidden", isFlipped);
@@ -276,11 +281,11 @@ function renderBrowse() {
       (d) => `
       <div class="browse-row">
         <div class="browse-left">
-          <span class="browse-dhatu">${d.dhatu}</span>
-          <span class="browse-lat">${d.lat_3sg}</span>
-          <span>— ${d.artha_en}</span>
+          <span class="browse-dhatu">${escHtml(d.dhatu)}</span>
+          <span class="browse-lat">${escHtml(d.lat_3sg)}</span>
+          <span>— ${escHtml(d.artha_en)}</span>
         </div>
-        <div class="browse-right">${formatMeta(d)}</div>
+        <div class="browse-right">${escHtml(formatMeta(d))}</div>
       </div>`
     )
     .join("");
@@ -331,6 +336,10 @@ function bindEvents() {
 
   document.addEventListener("keydown", (e) => {
     const tag = e.target.tagName;
+    const fcView = el("view-flashcard");
+    if (!fcView || fcView.classList.contains("hidden")) return;
+    const anyModal = !el("ap-modal-backdrop")?.classList.contains("hidden") || !el("vs-backdrop")?.classList.contains("hidden") || !el("pk-cmd-backdrop")?.classList.contains("hidden");
+    if (anyModal) return;
     if (currentMode !== "flashcard" || tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
     if (e.code === "Space") { e.preventDefault(); flipCard(); }
     if (e.code === "ArrowRight") nextCard();
