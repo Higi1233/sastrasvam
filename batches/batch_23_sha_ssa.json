@@ -1,0 +1,1446 @@
+[
+  {
+    "id": "jg_0719",
+    "jg_num": 719,
+    "dhatu": "शकॢ",
+    "gana": 5,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अथ चित्तं समाधातुं न शक्नोषि मयि स्थिरम्।\" (श्रीमद्भगवद्गीता १२.९) (माधवीयधातुवृत्तौ — \"शकॢ शक्तौ स्वादिः परस्मैपदी अनिट् — शक्नोति, शक्नुतः, शक्नुवन्ति; क्तप्रत्यये शक्तः, लृटि शक्ष्यति; दिवादौ मर्षणे शक्यति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "The universal aniṭ Gaṇa 5P verb of capability and power (`शक्नोति` — śaknoti, 'is able, has strength to'; future `शक्ष्यति`, kta `शक्तः`). Spoken gently by Lord Kṛṣṇa in Bhagavad Gītā 12.9 ('If you are unable [na śaknoṣi] to fix your mind steadily on Me, seek Me through Abhyāsa-yoga'), giving शक्तिः (divine energy / Goddess Śakti), शक्यम् (possible), and शक्रः (Lord Indra)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शक्तिः / पराशक्तिः",
+        "meaning": "power / divine energy / Goddess Śakti / potency of words"
+      },
+      {
+        "word": "शक्तः / अशक्तः / सशक्तः",
+        "meaning": "capable / strong vs unable vs empowered"
+      },
+      {
+        "word": "शक्यम् / अशक्यम्",
+        "meaning": "possible / feasible vs impossible (Gītā 11.48)"
+      },
+      {
+        "word": "शक्रः",
+        "meaning": "Lord Indra ('the Mighty One')"
+      }
+    ]
+  },
+  {
+    "id": "jg_0281",
+    "jg_num": 281,
+    "dhatu": "शकि",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"न शङ्केत धर्ममार्गे\" (माधवीयधातुवृत्तौ — \"शकि शङ्कायां भ्वादिः आत्मनेपदी सेट्; इदित्त्वान्नुमागमः — शङ्कते; शङ्का = सन्देहः भयञ्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), śak[i] forms `शङ्कते` (śaṅkate — doubts, suspects, hesitates, apprehends). Yields शङ्का (doubt/apprehension), आशङ्का (foreboding/fear), निःशङ्कः (fearless/free from doubt), and शङ्कितः (suspicious/hesitant)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शङ्का / आशङ्का",
+        "meaning": "doubt / suspicion / anxious apprehension"
+      },
+      {
+        "word": "निःशङ्कः / निःशङ्कम्",
+        "meaning": "free from doubt / fearless / unhesitatingly"
+      },
+      {
+        "word": "शङ्कितः / सशङ्कः",
+        "meaning": "apprehensive / doubtful / hesitant"
+      }
+    ]
+  },
+  {
+    "id": "jg_0460",
+    "jg_num": 460,
+    "dhatu": "शदॢ",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"शीयते पर्णं वृक्षात्\" (पाणिनीयसूत्रे 'शदेः शितः' १.३.६० + 'पाघ्राध्मा... शदसदां... शीयसीदाः' ७.३.७८ — शिति आत्मनेपदे शीयादेशः शीयते; लृटि शत्स्यति; क्तप्रत्यये शन्नः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "A classic Pāṇinian showcase root: by 1.3.60 & 7.3.78, शदॢ substitutes `शीय` in the present system with Ātmanepada (`शीयते` — 'falls off, decays, withers'), while reverting to Parasmaipada `शत्स्यति` in Future and `शातयति` ('cuts/strikes down') in Causative. Gives शातनम् (cutting off, e.g. `शत्रुशातनः`) and शदः (falling leaf/fruit)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शातनम् / अरिशातनः",
+        "meaning": "cutting down / shattering · vanquisher of foes"
+      },
+      {
+        "word": "शन्नः",
+        "meaning": "fallen off / withered (kta of शदॢ)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0495",
+    "jg_num": 495,
+    "dhatu": "शप",
+    "gana": 1,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"सत्येन शपे\" (वाल्मीकिरामायणे महाभारते च) (माधवीयधातुवृत्तौ — \"शप आक्रोशे भ्वादिः उभयपदी अनिट् — शपति, शपते; दिवादावपि शप्यति/शप्यते; शापः = अभिशापः, शपथः = प्रतिज्ञा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ root conjugated in Gaṇa 1U (`शपति/शपते`) and Gaṇa 4U (`शप्यति/शप्यते`) meaning both 'to pronounce a solemn curse' and 'to swear a sacred oath' (in Ātmanepada: `सत्येन शपे` — 'I swear by Truth!'). Yields शापः / अभिशापः (curse), शपथः (solemn oath), and शप्तः (cursed)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शापः / अभिशापः",
+        "meaning": "solemn curse pronounced by a sage (e.g. Durvāsā's curse)"
+      },
+      {
+        "word": "शपथः",
+        "meaning": "sacred oath / solemn vow"
+      },
+      {
+        "word": "शप्तः / अभिशप्तः",
+        "meaning": "cursed / under a curse"
+      }
+    ]
+  },
+  {
+    "id": "jg_0632",
+    "jg_num": 632,
+    "dhatu": "शमु",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"लब्ध्वा शान्तिं परां न चिरेणाधिगच्छति।\" (श्रीमद्भगवद्गीता ४.३९) तथा च गीतायाम् ६.३ — \"योगारूढस्य तस्यैव शमः कारणमुच्यते॥\" (पाणिनीयसूत्रे 'शमामष्टानां दीर्घः श्यनि' ७.३.७४ — शमादिगणस्यादिधातुः शाम्यति; क्तप्रत्यये शान्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "The eponymous lead root of the 8-root Śamādi subgroup (lengthening its vowel before śyan by Pāṇini 7.3.74 → `शाम्यति`, 'grows calm, subsides, attains peace'; kta `शान्तः`). Anchors the supreme goal of Vedānta: शान्तिः (inner peace — `ॐ शान्तिः शान्तिः शान्तिः`), शमः (tranquility of mind, Gītā 6.3, 18.42), and प्रशान्तः (serene)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शमः",
+        "meaning": "inner tranquility / mastery of the mind (1st of Ṣaṭ-sampatti, Gītā 6.3, 18.42)"
+      },
+      {
+        "word": "शान्तिः / प्रशान्तिः",
+        "meaning": "supreme peace / serenity (Gītā 2.70, 4.39)"
+      },
+      {
+        "word": "शान्तः / प्रशान्तः",
+        "meaning": "calm / peaceful / pacified (kta of शमु)"
+      },
+      {
+        "word": "शमनम् / उपशमः",
+        "meaning": "pacifying / soothing / complete cessation (Māṇḍūkya 7: प्रपञ्चोपशमम्)"
+      },
+      {
+        "word": "शमादिः",
+        "meaning": "the 8-root Divādi subgroup headed by शमु (Pāṇini 7.3.74)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0195",
+    "jg_num": 195,
+    "dhatu": "शश",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"न तद्भासयते सूर्यो न शशाङ्को न पावकः।\" (श्रीमद्भगवद्गीता १५.६) तथा च गीतायाम् १०.२१ — \"नक्षत्राणामहं शशी॥\" (माधवीयधातुवृत्तौ — \"शश प्लुतगतौ भ्वादिः परस्मैपदी सेट् — शशति; शशः = शशकः, शशाङ्कः = चन्द्रः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to leap, bound, or hop (`शशति` — śaśati, Gaṇa 1P seṭ; Liṭ `शशास/शेशतुः` blocked by 6.4.126), this root gives शशः / शशकः (the leaping hare/rabbit) and the poetic Sanskrit names of the Moon: शशाङ्कः ('hare-marked', Gītā 15.6) and शशी (Gītā 10.21)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शशः / शशकः",
+        "meaning": "hare / rabbit ('the hopper')"
+      },
+      {
+        "word": "शशाङ्कः / शशी (शशिन्)",
+        "meaning": "the Moon ('bearing the hare-mark' — Gītā 10.21, 15.6)"
+      },
+      {
+        "word": "शशधरः",
+        "meaning": "the Moon / Lord Śiva (शशधरशेखरः)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0198",
+    "jg_num": 198,
+    "dhatu": "शंसु",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अनाश्रितः कर्मफलं कार्यं कर्म करोति यः\" / \"प्रशस्तम्\" (श्रीमद्भगवद्गीता १७.२६ — \"प्रशस्ते कर्मणि तथा सच्छब्दः पार्थ युज्यते॥\") (पाणिनीयसूत्रे 'अनिदितां हल उपधायाः क्ङिति' ६.४.२४ — क्तप्रत्यये शस्तः, प्रशस्तः; भ्वादिः परस्मैपदी सेट् — शंसति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "Meaning to praise, extol, recite hymns, or declare (`शंसति` — śaṁsati, Gaṇa 1P seṭ; drops nasal in kta by Pāṇini 6.4.24 → `शस्तः / प्रशस्तः`). Appears in Bhagavad Gītā 17.26 (`प्रशस्ते कर्मणि` — 'auspicious, praiseworthy deeds'), giving प्रशंसा (praise), प्रशस्तिः (royal eulogy/inscription), and नृशंसः (cruel/menacing)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्रशंसा / प्रशस्तिः",
+        "meaning": "praise / commendation · poetic eulogy or royal inscription"
+      },
+      {
+        "word": "प्रशस्तः / शस्तः",
+        "meaning": "praiseworthy / auspicious / approved (Gītā 17.26)"
+      },
+      {
+        "word": "शंसनम्",
+        "meaning": "praising / reciting / declaring"
+      },
+      {
+        "word": "नृशंसः",
+        "meaning": "cruel / wicked (literally 'threatening/injuring men' — नि + शंसु)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0546",
+    "jg_num": 546,
+    "dhatu": "शासु",
+    "gana": 2,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ।\" (श्रीमद्भगवद्गीता १६.२४) तथा च गीतायाम् २.७ — \"शिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम्॥\" (पाणिनीयसूत्रे 'शास इदङ्हलोः' ६.४.३४ — शिष्टः, शिष्यः; 'शासः हौ' ६.४.३५ — शाधि; अदादिः अनिट् — शास्ति, शिष्टः, शासति; आङ्पूर्वः आशास्ते = आशिषं वदति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the supreme civilizational roots of India (Gaṇa 2P aniṭ: `शास्ति`, Loṭ 2sg `शाधि` by 6.4.35, 'teaches, instructs, governs'; with आङ् `आशास्ते` = 'blesses/wishes well'). Immortalized in Arjuna's surrender in Bhagavad Gītā 2.7 ('I am Your disciple [śiṣyaḥ]; instruct [śādhi] me!') and gives शास्त्रम् (Śāstra — literally 'that which instructs and protects'), शासनम्, अनुशासनम्, and आशीर्वादः!"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शास्त्रम्",
+        "meaning": "sacred scripture / authoritative scientific treatise (Gītā 16.24)"
+      },
+      {
+        "word": "शिष्यः",
+        "meaning": "disciple / student ('worthy to be instructed' — Gītā 2.7, Pāṇini 6.4.34)"
+      },
+      {
+        "word": "शासनम् / अनुशासनम्",
+        "meaning": "governance / command / spiritual discipline (Yoga Sūtra 1.1: अथ योगानुशासनम्)"
+      },
+      {
+        "word": "शिष्टः / शिष्टाचारः",
+        "meaning": "cultured / disciplined / etiquette of the wise"
+      },
+      {
+        "word": "आशीः / आशीर्वादः",
+        "meaning": "sacred blessing / benediction (आङ् + शासु)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0357",
+    "jg_num": 357,
+    "dhatu": "शिक्ष",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"अथ शिक्षां व्याख्यास्यामः।\" (तैत्तिरीयोपनिषत् १.२.१ — शिक्षावल्ली) (माधवीयधातुवृत्तौ — \"शिक्ष विद्योपादाने भ्वादिः आत्मनेपदी सेट् — शिक्षते; शिक्षतेऽनया इति शिक्षा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Taittirīya Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to learn, study diligently, or train oneself (`शिक्षते` — śikṣate, Gaṇa 1A seṭ; causative `शिक्षयति` 'teaches'). Opens the Śikṣāvallī of the Taittirīya Upaniṣad (1.2.1) and names the very first Vedāṅga: शिक्षा (the Vedic science of phonetics and pronunciation), alongside शिक्षकः (teacher)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शिक्षा",
+        "meaning": "education / training / Vedic science of phonetics (1st Vedāṅga, Taittirīya 1.2.1)"
+      },
+      {
+        "word": "शिक्षकः / शिक्षिका",
+        "meaning": "teacher / instructor"
+      },
+      {
+        "word": "शिक्षितः / प्रशिक्षणम्",
+        "meaning": "educated / trained · intensive coaching/training"
+      }
+    ]
+  },
+  {
+    "id": "jg_0825",
+    "jg_num": 825,
+    "dhatu": "शिषॢ",
+    "gana": 7,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अनन्तश्चास्मि नागानाम्\" / \"अवशिष्यते\" (बृहदारण्यकोपनिषदि — \"पूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते॥\") (माधवीयधातुवृत्तौ — \"शिषॢ विशेषणे रुधादिः परस्मैपदी अनिट् — शिनष्टि, शिंष्टः, शिंषन्ति; क्तप्रत्यये शिष्टः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Bṛhadāraṇyaka Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 7P (Rudhādi) root inserting śnam (`शिनष्टि` — śinaṣṭi, 'distinguishes, specifies, leaves as a remainder'; kta `शिष्टः`). Shines in the Īśāvāsya/Bṛhadāraṇyaka Śānti-mantra (`पूर्णमेवावशिष्यते` — 'Infinite Fullness alone remains [avaśiṣyate]!') and gives विशेषः (distinction/attribute), शेषः (remainder / Ādiśeṣa), and विशिष्टः (distinguished — e.g. Viśiṣṭādvaita)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "विशेषः / विशेषणम्",
+        "meaning": "special distinction / specific attribute · adjective in Vyākaraṇa"
+      },
+      {
+        "word": "शेषः / अवशेषः",
+        "meaning": "remainder / Lord Ādiśeṣa ('who remains after cosmic dissolution')"
+      },
+      {
+        "word": "विशिष्टः / वैशिष्ट्यम्",
+        "meaning": "distinguished / qualified (Viśiṣṭādvaita) · uniqueness"
+      },
+      {
+        "word": "अवशिष्टः / निःशेषः",
+        "meaning": "remaining · complete / leaving nothing behind"
+      }
+    ]
+  },
+  {
+    "id": "jg_0561",
+    "jg_num": 561,
+    "dhatu": "शीङ्",
+    "gana": 2,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"अधिशीङ्स्थासां कर्म।\" (पाणिनीयसूत्रम् १.४.४६ — \"वैकुण्ठमधिशेते हरिः\") (पाणिनीयसूत्रे 'शीङः सार्वधातुके गुणः' ७.४.२१ + 'शीङो रुट्' ७.१.६ — शेते, शयाते, शेरते; अदादिः आत्मनेपदी सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "A celebrated Gaṇa 2A root (`शेते`, 3rd pl. `शेरते` with `रुट्` augment by Pāṇini 7.1.6, 'lies down, reclines, sleeps'; with अधि governs Accusative by 1.4.46: `वैकुण्ठमधिशेते हरिः`). Yields शयनम् (reclining/sleeping — e.g. `अनन्तशयनः` Lord Padmanābha), शय्या (bed), आशयः (inner intention/reservoir), and पुरुषः (`पुरि शेते` — 'who abides in the body-city')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शयनम् / अनन्तशयनः",
+        "meaning": "sleeping / reclining · Lord Viṣṇu reclining on Ananta-Śeṣa"
+      },
+      {
+        "word": "शय्या",
+        "meaning": "bed / couch (e.g. शरशय्या of Bhīṣma)"
+      },
+      {
+        "word": "आशयः / जलाशयः",
+        "meaning": "inner intention / reservoir of impressions (Yoga Sūtra 1.24: कर्माशयः) · lake"
+      },
+      {
+        "word": "संशयः",
+        "meaning": "doubt / hesitation (Gītā 4.40: संशयात्मा विनश्यति)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0129",
+    "jg_num": 129,
+    "dhatu": "शील",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"शीलमेकं महाधनम्\" (नीतिशास्त्रे / महाभारते) (माधवीयधातुवृत्तौ — \"शील समाधौ भ्वादिः शीलति; उपधारणे चुरादिः शीलयति; अनुशीलनम् = सतताभ्यासः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mahābhārata · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to meditate steadily (`शीलति` 1P) or cultivate repeatedly through disciplined habit (`शीलयति` 10P), this noble root gives शीलम् (virtuous character/conduct — celebrated across epics and Buddhist/Hindu ethics), सुशीलः (good-natured), and अनुशीलनम् (dedicated continuous study/practice, e.g. `भक्तिरसामृतसिन्धु` `आनुकूल्येन कृष्णानुशीलनम्`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शीलम् / सुशीलः",
+        "meaning": "noble character / moral conduct / innate disposition · virtuous"
+      },
+      {
+        "word": "अनुशीलनम्",
+        "meaning": "constant dedicated cultivation / scholarly study"
+      },
+      {
+        "word": "शीलितः / परिशीलनम्",
+        "meaning": "cultivated / practiced · thorough study & examination"
+      }
+    ]
+  },
+  {
+    "id": "jg_0035",
+    "jg_num": 35,
+    "dhatu": "शुच",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे।\" (श्रीमद्भगवद्गीता २.११) तथा च गीतायाम् १८.६६ — \"मा शुचः॥\" (माधवीयधातुवृत्तौ — \"शुच शोके भ्वादिः परस्मैपदी सेट् — शोचति; शुची पूतीभावे दिवादौ शुच्यति — शुचिः, शौचम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Carrying two interconnected meanings — 'to burn with grief/sorrow' (`शोचति` 1P) and 'to gleam with radiant purity' (`शुच्यति` 4P) — this root frames the ENTIRE Bhagavad Gītā from Lord Kṛṣṇa's opening words (2.11 `अशोच्यानन्वशोचस्त्वम्` — 'You grieve for those who should not be grieved for') to His final assurance in 18.66 (`मा शुचः` — 'Do not grieve!'). Also yields शुचिः (pure) and शौचम् (cleanliness)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शोकः / अशोच्यः",
+        "meaning": "grief / sorrow · not to be mourned (Gītā 2.11)"
+      },
+      {
+        "word": "मा शुचः",
+        "meaning": "Do not grieve! (Luṅ prohibitive — Lord Kṛṣṇa's final solace, Gītā 18.66)"
+      },
+      {
+        "word": "शुचिः / शुचिता",
+        "meaning": "spotlessly pure / radiant purity (Gītā 12.16)"
+      },
+      {
+        "word": "शौचम्",
+        "meaning": "inner and outer cleanliness (1st Niyama in Yoga Sūtra 2.32, Gītā 16.3)"
+      },
+      {
+        "word": "शुक्लः / शुक्रः",
+        "meaning": "bright white / pure · bright planet Venus / Sage Śukrācārya"
+      }
+    ]
+  },
+  {
+    "id": "jg_0621",
+    "jg_num": 621,
+    "dhatu": "शुध",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"तत्प्रसादात्परां शान्तिम्\" / \"सत्त्वसंशुद्धिः\" (श्रीमद्भगवद्गीता १६.१) तथा च गीतायाम् १८.५१ — \"बुद्ध्या विशुद्धया युक्तः\" (माधवीयधातुवृत्तौ — \"शुध शौचे दिवादिः परस्मैपदी अनिट् — शुध्यति; क्तप्रत्यये शुद्धः; णिचि शोधयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 4P root meaning to become pure, spotless, or clear (`शुध्यति` — śudhyati; kta `शुद्धः`; causative `शोधयति` 'purifies, refines, researches'). Gives शुद्धिः (purification — Gītā 16.1 `सत्त्वसंशुद्धिः`), शुद्धः / विशुद्धः (pure), शोधनम् (Āyurvedic detoxification / cleansing), and संशोधनम् (research/revision)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शुद्धिः / संशुद्धिः",
+        "meaning": "purification / purity of heart (Gītā 16.1)"
+      },
+      {
+        "word": "शुद्धः / विशुद्धः",
+        "meaning": "pure / unblemished / refined (Gītā 18.51)"
+      },
+      {
+        "word": "शोधनम् / संशोधनम्",
+        "meaning": "purifying / Āyurvedic detox · scholarly research / amendment"
+      },
+      {
+        "word": "शुद्धसत्त्वम्",
+        "meaning": "pure unadulterated sattva / spiritual clarity"
+      }
+    ]
+  },
+  {
+    "id": "jg_0397",
+    "jg_num": 397,
+    "dhatu": "शुभ",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"न कर्मणा न प्रजया धनेन...\" / \"शुभाशुभफलैः\" (श्रीमद्भगवद्गीता ९.२८) (माधवीयधातुवृत्तौ — \"शुभ दीप्तौ भ्वादिः आत्मनेपदी सेट् — शोभते; तुदादौ शुम्भति; शुभम् = मङ्गलम्, शोभा = कान्तिः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to shine brightly, look splendid, or be auspicious (`शोभते` 1A / `शुम्भति` 6P), this auspicious root gives शुभम् (auspiciousness/blessing — e.g. `शुभमस्तु`, Gītā 9.28 `शुभाशुभफलैः`), शोभा (splendor/beauty), शोभनः (handsome/admirable), and सुशोभितः (gracefully adorned)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शुभम् / शुभः",
+        "meaning": "auspicious / blessed / good (Gītā 9.28, 12.17)"
+      },
+      {
+        "word": "शोभा",
+        "meaning": "splendor / beauty / radiant grace"
+      },
+      {
+        "word": "शोभनः / सुशोभितः",
+        "meaning": "splendid / excellent · beautifully adorned"
+      },
+      {
+        "word": "अशुभम्",
+        "meaning": "inauspicious / unfortunate (Gītā 4.16, 9.1)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0616",
+    "jg_num": 616,
+    "dhatu": "शुष",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"न चैनं क्लेदयन्त्यापो न शोषयति मारुतः॥\" (श्रीमद्भगवद्गीता २.२३) तथा च गीतायाम् १.२९ — \"मुखं च परिशुष्यति।\" (पाणिनीयसूत्रे 'शुषः कः' ८.२.५१ — क्तप्रत्यये शुष्कः; दिवादिः अनिट् — शुष्यति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 4P root meaning to dry up, parch, or wither (`शुष्यति` — śuṣyati; irregular kta `शुष्कः` by Pāṇini 8.2.51 `शुषः कः`). Appears in both Arjuna's lament (Gītā 1.29 `मुखं च परिशुष्यति` — 'my mouth is parching dry') and Kṛṣṇa's declaration of the Self's indestructibility (Gītā 2.23 `न शोषयति मारुतः` — 'nor can the wind dry it up!')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शुष्कः",
+        "meaning": "dry / parched / arid (irregular kta by Pāṇini 8.2.51)"
+      },
+      {
+        "word": "शोषः / शोषणम्",
+        "meaning": "drying up / wasting away / exploitation"
+      },
+      {
+        "word": "अशोष्यः",
+        "meaning": "incapable of being dried up (attribute of the Ātman, Gītā 2.24)"
+      }
+    ]
+  },
+  {
+    "id": "jg_1059",
+    "jg_num": 1059,
+    "dhatu": "शूर",
+    "gana": 10,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"शौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाप्यपलायनम्।\" (श्रीमद्भगवद्गीता १८.४३) (माधवीयधातुवृत्तौ — \"शूर विक्रान्तौ चुरादिः आत्मनेपदी सेट् — शूरयते; शूरः = वीरः, शौर्यम् = पराक्रमः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10A (`शूरयते` — śūrayate, 'displays heroism, acts fearlessly'), this valiant root yields शूरः (hero/champion, Gītā 1.9 `बहवः शूराः`) and शौर्यम् (valor/courage — placed first among the kṣatriya virtues in Bhagavad Gītā 18.43)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शूरः / शूरवीरः",
+        "meaning": "valiant hero / brave warrior (Gītā 1.9)"
+      },
+      {
+        "word": "शौर्यम्",
+        "meaning": "heroism / fearless valor (Gītā 18.43)"
+      },
+      {
+        "word": "शूरसेनः",
+        "meaning": "ancient Mathurā kingdom / King Śūrasena (grandfather of Kṛṣṇa)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0130",
+    "jg_num": 130,
+    "dhatu": "शूल",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"शूलति रुजायां सङ्घाते च\" (माधवीयधातुवृत्तौ — \"शूल रुजायां भ्वादिः परस्मैपदी सेट् — शूलति; शूलम् = त्रिशूलं तीव्रवेदना च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Āyurveda · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to inflict sharp piercing pain (`शूलति` — śūlati, Gaṇa 1P seṭ), this root yields शूलम् (sharp spear/pike, or colicky stabbing pain in Āyurveda), त्रिशूलम् (Lord Śiva's sacred trident), and शूलपाणिः (Lord Śiva wielding the trident)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शूलम् / त्रिशूलम्",
+        "meaning": "lance / sharp colicky pain (Āyurveda) · Lord Śiva's trident"
+      },
+      {
+        "word": "शूलपाणिः / शूली",
+        "meaning": "Lord Śiva ('holding the trident')"
+      }
+    ]
+  },
+  {
+    "id": "jg_0863",
+    "jg_num": 863,
+    "dhatu": "शॄ",
+    "gana": 9,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"शीर्यते इति शरीरम्\" (वेदान्त-निरुक्तिः) (पाणिनीयसूत्रे 'प्वादीनां ह्रस्वः' ७.३.८० — शृणाति; 'शॄवन्द्योश्च' ७.२.२८ + 'ऋत इद्धातोः' ७.१.१०० — शीर्णः, विशीर्णः; क्र्यादिः परस्मैपदी सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Vedānta Tradition · Mādhavīya Dhātuvṛtti",
+        "translation": "Shortened in Gaṇa 9P by Pāṇini 7.3.80 (`शृणाति` — śṛṇāti, 'shatters, crushes, tears apart'; passive `शीर्यते` 'decays/wears away'; kta `शीर्णः`). Classic Vedānta derives शरीरम् (the physical body — `शीर्यते इति शरीरम्`, 'that which gradually wears away') and शरः (arrow) from this root!"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शरीरम्",
+        "meaning": "physical body ('that which decays over time' — Gītā 2.22, 13.1)"
+      },
+      {
+        "word": "शीर्णः / विशीर्णः",
+        "meaning": "shattered / decayed / withered (e.g. जीर्णशीर्णः)"
+      },
+      {
+        "word": "शरः",
+        "meaning": "arrow / reed (Gītā 1.20)"
+      },
+      {
+        "word": "शरणम् / शरणागतिः",
+        "meaning": "refuge / shelter / complete surrender (Gītā 18.66)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0605",
+    "jg_num": 605,
+    "dhatu": "शो",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"श्यति तनूकरोति\" (पाणिनीयसूत्रे 'ओतः श्यनि' ७.३.७१ — ओकारलोपे श्यति; 'शाच्छोरन्यतरस्याम्' ७.४.४१ — क्तप्रत्यये शितः / शातः; दिवादिः परस्मैपदी अनिट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the four classic ओ-ending Gaṇa 4P roots (alongside सो, दो, छो) that drop final ओ before śyan by Pāṇini 7.3.71 (`श्यति` — śyati, 'sharpens, whets, makes keen/fine'). By 7.4.41 its kta-participle has two forms: `शितः` or `शातः` ('razor-sharp', giving `निशितः` — Kaṭha Upaniṣad 1.3.14 `क्षुरस्य धारा निशिता`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "निशितः / शितः / शातः",
+        "meaning": "whetted / razor-sharp (Kaṭha 1.3.14: क्षुरस्य धारा निशिता)"
+      },
+      {
+        "word": "निशानम् / शाणः",
+        "meaning": "sharpening / whetstone / touchstone"
+      }
+    ]
+  },
+  {
+    "id": "jg_0005",
+    "jg_num": 5,
+    "dhatu": "श्च्युतिर्",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"श्च्योतति मधु / आश्च्योतनम्\" (माधवीयधातुवृत्तौ — \"श्च्युतिर् क्षरणे भ्वादिः परस्मैपदी सेट्; इरित्वाद् लुङि अङ् वा — अश्च्युतत् / अश्च्योतीत्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Paired with च्युतिर् in Bhvādi (`श्च्योतति` — ścyotati, 'drips, oozes, trickles, distills'), this इर्-marked root yields श्च्योतनम् (dripping/oozing) and आश्च्योतनम् (instilling medicinal eye-drops in Āyurveda)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "श्च्योतनम्",
+        "meaning": "oozing / dripping / trickling"
+      },
+      {
+        "word": "श्च्युतः",
+        "meaning": "dripped / distilled"
+      }
+    ]
+  },
+  {
+    "id": "jg_1034",
+    "jg_num": 1034,
+    "dhatu": "श्रथ",
+    "gana": 10,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"विश्रथयति बन्धम्\" (माधवीयधातुवृत्तौ — \"श्रथ शैथिल्ये क्र्यादिः श्रथ्नाति; मोक्षणे/प्रस्रंसने चुरादिः श्रथयति; शिथिलः = श्लथः अलसश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to loosen, untie, slacken, or relax (`श्रथ्नाति` 9P / `श्रथयति` 10P), this root yields श्लथः / शिथिलः (loose, slack, relaxed, languid — famous in Yoga Sūtra 2.47 `प्रयत्नशैथिल्य` 'relaxation of tension in āsana') and शैथिल्यम् (looseness/relaxation)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शिथिलः / श्लथः",
+        "meaning": "loose / slack / relaxed"
+      },
+      {
+        "word": "शैथिल्यम्",
+        "meaning": "relaxation of effort / looseness (Yoga Sūtra 2.47: प्रयत्नशैथिल्य)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0635",
+    "jg_num": 635,
+    "dhatu": "श्रमु",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अशान्तस्य कुतः सुखम्\" / \"आश्रमः\" (पाणिनीयसूत्रे 'शमामष्टानां दीर्घः श्यनि' ७.३.७४ — श्राम्यति; क्तप्रत्यये श्रान्तः; दिवादिः परस्मैपदी सेट् — 'श्रमु तपसि खेदे च')",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the eight Śamādi roots (Gaṇa 4P lengthening by Pāṇini 7.3.74 → `श्राम्यति`, 'toils earnestly, performs austerity, grows weary'; kta `श्रान्तः`). Gives श्रमः (dedicated labor), परिश्रमः (hard work), विश्रामः (rest), श्रमणः (ascetic), and आश्रमः (hermitage / the four life-stages where one practices spiritual discipline!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "श्रमः / परिश्रमः",
+        "meaning": "effort / diligent toil / hard work"
+      },
+      {
+        "word": "आश्रमः",
+        "meaning": "hermitage / one of the 4 life-stages (Brahmacarya, Gārhasthya, Vānaprastha, Sannyāsa)"
+      },
+      {
+        "word": "विश्रामः / विश्रान्तिः",
+        "meaning": "rest / repose / deep relaxation"
+      },
+      {
+        "word": "श्रान्तः / अश्रान्तः",
+        "meaning": "weary / fatigued vs tireless / unflagging"
+      },
+      {
+        "word": "श्रमणः",
+        "meaning": "striving ascetic / wandering monk"
+      }
+    ]
+  },
+  {
+    "id": "jg_0493",
+    "jg_num": 493,
+    "dhatu": "श्रिञ्",
+    "gana": 1,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"मां हि पार्थ व्यपाश्रित्य येऽपि स्युः पापयोनयः।\" (श्रीमद्भगवद्गीता ९.३२) तथा च गीतायाम् १८.७८ — \"तत्र श्रीर्विजयो भूतिः\" (माधवीयधातुवृत्तौ — \"श्रिञ् सेवायां भ्वादिः उभयपदी सेट् — श्रयति, श्रयते; लुङि 'णिश्रिद्रुस्रुभ्यः कर्तरि चङ्' ३.१.४८ — अशिश्रियत्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A seṭ Gaṇa 1U root (`श्रयति/श्रयते` — 'resorts to, takes shelter in, serves, depends upon'; takes special reduplicated aorist `अशिश्रियत्` by Pāṇini 3.1.48). Shines in Bhagavad Gītā 9.32 (`मां व्यपाश्रित्य` — 'taking refuge in Me') and yields the supreme auspicious syllable श्रीः (Goddess Lakṣmī / divine majesty — 'whom all beings resort to' `श्रीयते सर्वैः`), आश्रयः (refuge), and श्रेयः (highest spiritual good)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "श्रीः (श्री)",
+        "meaning": "Goddess Mahālakṣmī / sacred grace, beauty & splendor (Gītā 18.78)"
+      },
+      {
+        "word": "आश्रयः / समाश्रयः",
+        "meaning": "shelter / refuge / support (Gītā 4.10, 9.32)"
+      },
+      {
+        "word": "आश्रितः / अनाश्रितः",
+        "meaning": "sheltered in / dependent upon vs unattached (Gītā 6.1)"
+      },
+      {
+        "word": "श्रेयः / श्रेष्ठः",
+        "meaning": "the supreme spiritual good (Kaṭha 1.2.1) · the very best (Gītā 3.21)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0235",
+    "jg_num": 235,
+    "dhatu": "श्रु",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"शृणु मे परमं वचः।\" (श्रीमद्भगवद्गीता १०.१, १८.६४) तथा च बृहदारण्यकोपनिषदि २.४.५ — \"श्रोतव्यो मन्तव्यो निदिध्यासितव्यः।\" (पाणिनीयसूत्रे 'श्रुवः शृ च' ३.१.७४ — भ्वादौ पठितोऽपि श्नुप्रत्ययेन शृणोति; लृटि श्रोष्यति; क्तप्रत्यये श्रुतः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Bṛhadāraṇyaka Upaniṣad · Pāṇini Aṣṭādhyāyī",
+        "translation": "Listed in Gaṇa 1 (Bhvādi) yet taking `शृ` + `श्नु` by Pāṇini 3.1.74 (`शृणोति` — śṛṇoti, 'hears, listens attentively, learns through oral tradition'; future `श्रोष्यति`, kta `श्रुतः`). Crowns the entire Vedic revelation as श्रुतिः ('That which was directly heard by the Ṛṣis'), श्रवणम् (1st limb of Bhakti & Vedānta), and Bhagavad Gītā 10.1 & 18.64 (`शृणु मे परमं वचः`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "श्रुतिः",
+        "meaning": "the revealed Vedas ('directly heard') · microtonal musical pitch"
+      },
+      {
+        "word": "श्रवणम्",
+        "meaning": "attentive listening to scripture (1st limb of Navadhā Bhakti & Vedānta)"
+      },
+      {
+        "word": "श्रोता / श्रोत्रम्",
+        "meaning": "listener / audience (tṛc) · the sense of hearing / ear"
+      },
+      {
+        "word": "विश्रुतः / सुश्रुतः",
+        "meaning": "widely renowned · Ācārya Suśruta (father of surgery)"
+      },
+      {
+        "word": "शुश्रूषा",
+        "meaning": "eager desire to hear & reverent service to a Guru (desiderative of श्रु)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0217",
+    "jg_num": 217,
+    "dhatu": "श्रै",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"श्रायति पचति / श्रपयति चरुम्\" (पाणिनीयसूत्रे 'मितां ह्रस्वः' ६.४.९२ — णिचि श्रपयति; भ्वादिः परस्मैपदी अनिट् — श्रायति; क्तप्रत्यये श्राणः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1P root (`श्रायति` — 'boils, cooks, sweats'; causative `श्रपयति` 'cooks ceremonial rice/oblation'; kta `श्राणः`), preserved in Vedic ritual cookery and Āyurvedic decoction preparation (`कषायश्रपणम्`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "श्रपणम् / श्रपितः",
+        "meaning": "boiling / cooking a Vedic oblation or Āyurvedic decoction"
+      },
+      {
+        "word": "श्राणः / श्राणा",
+        "meaning": "cooked / boiled rice-gruel"
+      }
+    ]
+  },
+  {
+    "id": "jg_0618",
+    "jg_num": 618,
+    "dhatu": "श्लिष",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"आश्लिष्यति प्रेम्णा / श्लेषालङ्कारः\" (माधवीयधातुवृत्तौ — \"श्लिष आलिङ्गने दिवादिः परस्मैपदी अनिट् — श्लिष्यति; क्तप्रत्यये श्लिष्टः; श्लेषः = द्व्यर्थकवचनमालिङ्गनं च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Alaṅkāraśāstra · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 4P root meaning to embrace tightly, cling, coalesce, or adhere (`श्लिष्यति` — śliṣyati; kta `श्लिष्टः`). Gives श्लेषः (embrace / poetic double-entendre pun in Alaṅkāraśāstra), आश्लेषः (warm embrace / Āśleṣā nakṣatra), संश्लेषणम् (synthesis), and विश्लेषणम् (analysis — literally 'un-clasping into parts')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "श्लेषः / आश्लेषः",
+        "meaning": "embrace / poetic pun (Śleṣa-alaṅkāra) · Āśleṣā nakṣatra"
+      },
+      {
+        "word": "विश्लेषणम् / संश्लेषणम्",
+        "meaning": "analysis (separating parts) vs synthesis (joining together)"
+      },
+      {
+        "word": "श्लिष्टः / संश्लिष्टः",
+        "meaning": "closely united / coalesced / possessing double meaning"
+      }
+    ]
+  },
+  {
+    "id": "jg_0290",
+    "jg_num": 290,
+    "dhatu": "श्लाघृ",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"न श्लाघेत स्वात्मना साधुः\" (पाणिनीयसूत्रे 'श्लाघह्नुङ्स्थाशपां ज्ञीप्स्यमानः' १.४.३४ — यं बोधयितुमिच्छति तस्य चतुर्थीविभक्तिः; भ्वादिः आत्मनेपदी सेट् — श्लाघते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The lead root of Pāṇini 1.4.34 (`श्लाघह्नुङ्स्थाशपां ज्ञीप्स्यमानः` — putting the person whom one wishes to impress/inform in the Dative!), `श्लाघते` (ślāghate, Gaṇa 1A seṭ) means to praise, flatter, commend, or boast. Yields श्लाघा (praise), श्लाघनीयः (praiseworthy), and आत्मश्लाघा (self-boasting)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "श्लाघा / आत्मश्लाघा",
+        "meaning": "praise / commendation · self-praise / boasting"
+      },
+      {
+        "word": "श्लाघनीयः / श्लाघ्यः",
+        "meaning": "praiseworthy / admirable / commendable"
+      }
+    ]
+  },
+  {
+    "id": "jg_0540",
+    "jg_num": 540,
+    "dhatu": "श्वस",
+    "gana": 2,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"अभयं... विश्वासः / आश्वासयति\" (पाणिनीयसूत्रे 'रुदादिभ्यः सार्वधातुके' ७.२.७६ — इडागमे श्वसिति, श्वसितः, श्वसन्ति; अदादिः परस्मैपदी सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the five Rudādi Gaṇa 2P roots taking an iṭ-augment by Pāṇini 7.2.76 (`श्वसिति` — śvasiti, 'breathes, inhales, sighs, takes comfort'). Gives श्वासः (breath), उच्छ्वासः (exhalation / chapter in prose kāvya like Harṣacarita), विश्वासः ('breathing freely without fear' → deep trust/faith!), and आश्वासनम् (comforting reassurance)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "श्वासः / निःश्वासः",
+        "meaning": "breath / inhalation · deep sigh or exhalation"
+      },
+      {
+        "word": "विश्वासः / अविश्वासः",
+        "meaning": "trust / confidence / faith ('breathing easy') vs distrust"
+      },
+      {
+        "word": "आश्वासनम् / आश्वस्तः",
+        "meaning": "reassurance / consolation · comforted / assured"
+      },
+      {
+        "word": "उच्छ्वासः",
+        "meaning": "exhaling / sigh / chapter heading in Sanskrit prose romance"
+      }
+    ]
+  },
+  {
+    "id": "jg_0505",
+    "jg_num": 505,
+    "dhatu": "टुओश्वि",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"श्वयति वर्धते\" (पाणिनीयसूत्रे 'विभाषा श्वेः' ६.१.३० — लिटि शुषाव / शिश्विय; 'ओदितश्च' ८.२.४५ + सम्प्रसारणे क्तप्रत्यये शूनः; 'ट्वितोऽथुच्' — श्वयथुः; भ्वादिः परस्मैपदी सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Āyurveda · Mādhavīya Dhātuvṛtti",
+        "translation": "A grammatical gem carrying BOTH `टु` ([ṭu] → `श्वयथुः` 'swelling') AND `ओ` ([o] → kta `शूनः` via samprasāraṇa by 6.1.15 & 8.2.45), `टुओश्वि` (`श्वयति` — śvayati, 'swells, grows, expands') yields श्वयथुः (swelling/edema in Āyurveda) and — strikingly — शून्यम् ('hollow/swollen empty space → zero' in Indian mathematics and philosophy!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "श्वयथुः",
+        "meaning": "swelling / inflammation / edema in Āyurveda ([ṭu] → -अथु)"
+      },
+      {
+        "word": "शूनः",
+        "meaning": "swollen / puffed up ([o] + samprasāraṇa)"
+      },
+      {
+        "word": "शून्यम् / शून्यता",
+        "meaning": "zero / empty void (hollowness from swelling — Indian mathematics & philosophy)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0246",
+    "jg_num": 246,
+    "dhatu": "षञ्ज",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते।\" (श्रीमद्भगवद्गीता २.६२) तथा च गीतायाम् ३.१९ — \"असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः॥\" (पाणिनीयसूत्रे 'धात्वादेः षः सः' ६.१.६४ + 'दंशसञ्जस्वञ्जां शपि' ६.४.२५ — सजति; उपसर्गात् ८.३.६५ — विषजति, अनुषङ्गः; क्तप्रत्यये सक्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1P षोपदेश root: initial `ष` turns to `स` (6.1.64) and its nasal drops before śap (6.4.25 → `सजति`, 'clings, adheres, attaches'; kta `सक्तः`), reverting to `ष` after इ/उ (8.3.65 → `विषजति`, `अनुषङ्गः`). Drives the Bhagavad Gītā's diagnosis of attachment: सङ्गः (2.62), आसक्तिः, असक्तः (3.19), and असङ्गशस्त्रम् (15.3)!"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सङ्गः / सत्सङ्गः",
+        "meaning": "attachment / association (Gītā 2.62) · company of the wise & holy"
+      },
+      {
+        "word": "आसक्तिः / अनासक्तिः",
+        "meaning": "deep clinging attachment vs spiritual non-attachment"
+      },
+      {
+        "word": "सक्तः / असक्तः",
+        "meaning": "attached vs detached / free (Gītā 3.19, 3.25)"
+      },
+      {
+        "word": "प्रसङ्गः / अनुषङ्गः",
+        "meaning": "context / occasion / discourse · close logical corollary (षत्व 8.3.65)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0459",
+    "jg_num": 459,
+    "dhatu": "षदॢ",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"सीदन्ति मम गात्राणि मुखं च परिशुष्यति।\" (श्रीमद्भगवद्गीता १.२९) तथा च गीतायाम् २.६४ — \"प्रसादमधिगच्छति॥\" (पाणिनीयसूत्रे 'पाघ्राध्मा... शदसदां... सीदः' ७.३.७८ — सीदति; षोपदेशाद् ८.३.६६ विषीदति, विषादः, उपनिषत्; क्तप्रत्यये सन्नः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Upaniṣads · Pāṇini Aṣṭādhyāyī",
+        "translation": "By Pāṇini 7.3.78, षदॢ substitutes `सीद` in the present system (`सीदति` — 'sits, sinks, despairs, settles into calm'; after वि/नि flips back to `ष` → `विषीदति`, `निषीदति`, `उपनिषत्`!). Frames Arjuna's collapse (Gītā 1.29 `सीदन्ति मम गात्राणि`, Chapter 1 `अर्जुनविषादयोगः`), Kṛṣṇa's grace (`प्रसादः`, 2.64), and the very name उपनिषत् ('sitting closely at the Guru's feet to shatter ignorance')!"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "उपनिषत् (उपनिषद्)",
+        "meaning": "sacred Upaniṣad ('sitting reverently near the Guru' — उप + नि + षद्)"
+      },
+      {
+        "word": "प्रसादः / प्रासादः",
+        "meaning": "divine grace / sanctified food / serenity (Gītā 2.64) · palace/temple"
+      },
+      {
+        "word": "विषादः / अवसादः",
+        "meaning": "dejection / despondency (Gītā Ch. 1: अर्जुनविषादयोगः) · depression"
+      },
+      {
+        "word": "सदनम् / संसद्",
+        "meaning": "abode / mansion · assembly / parliament"
+      },
+      {
+        "word": "सन्नः / प्रसन्नः / विषण्णः",
+        "meaning": "sunk · deeply serene & cheerful · dejected"
+      }
+    ]
+  },
+  {
+    "id": "jg_0840",
+    "jg_num": 840,
+    "dhatu": "षणु",
+    "gana": 8,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"सनोति ददाति लभते वा\" (पाणिनीयसूत्रे 'जनसनखनां सञ्झलोः' ६.४.४२ — क्तप्रत्यये सातः; तनादिः उभयपदी सेट् — सनोति, सनुते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Ṛgveda · Mādhavīya Dhātuvṛtti",
+        "translation": "A Vedic Gaṇa 8U (Tanādi) षोपदेश root (`सनोति / सनुते` — 'gives, bestows, wins, gains'; kta `सातः` by Pāṇini 6.4.42), common in Ṛgvedic prayers for winning wealth, light, and immortality (`सनिः` = gift/boon)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सनिः / सानसिः",
+        "meaning": "Vedic gift / reward / winning treasure"
+      },
+      {
+        "word": "सातः / सातम्",
+        "meaning": "bestowed / won / delight (Pāṇini 6.4.42)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0457",
+    "jg_num": 457,
+    "dhatu": "षह",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"शक्नोतीहैव यः सोढुं प्राक्शरीरविमोक्षणात्।\" (श्रीमद्भगवद्गीता ५.२३) तथा च गीतायाम् १८.२६ — \"धृत्युत्साहसमन्वितः\" (पाणिनीयसूत्रे 'सहो ढः' + 'ढ्रलोपे...' ६.३.१११ — तुमुन् सोढुम्, क्तप्रत्यये सोढः; भ्वादिः आत्मनेपदी सेट् — सहते; विषहते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A seṭ Gaṇa 1A षोपदेश root meaning to endure, bear patiently, withstand, or overcome (`सहते` — sahate; infinitive `सोढुम्`, kta `सोढः`; after वि → `विषहते`). Anchors Bhagavad Gītā 5.23 ('One who is able to withstand [soḍhum] the surge of desire and anger here and now is a happy yogī') and gives उत्साहः (spiritual enthusiasm, Gītā 18.26) and सहिष्णुता (forbearance)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सहनम् / सहिष्णुता",
+        "meaning": "endurance / patience / tolerance"
+      },
+      {
+        "word": "उत्साहः",
+        "meaning": "enthusiasm / vibrant energy / willpower (Gītā 18.26)"
+      },
+      {
+        "word": "सोढुम् / सोढः / असह्यः",
+        "meaning": "to endure (Gītā 5.23) · endured · unbearable"
+      },
+      {
+        "word": "साहसम्",
+        "meaning": "daring courage / bold enterprise (also rashness)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0742",
+    "jg_num": 742,
+    "dhatu": "षिच",
+    "gana": 6,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"अभिषिञ्चति राजानं देवमपि\" (वाल्मीकिरामायणे पट्टाभिषेके / रुद्राभिषेके) (पाणिनीयसूत्रे 'शे मुचादीनाम्' ७.१.५९ — सिञ्चति, सिञ्चते; 'उपसर्गात्सुनोति... सिच...' ८.३.६५ — अभिषिञ्चति, अभिषेकः; तुदादिः अनिट्; क्तप्रत्यये सिक्तः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Pāṇini Aṣṭādhyāyī",
+        "translation": "A mucādi Gaṇa 6U aniṭ षोपदेश root inserting a nasal before śa (`सिञ्चति/सिञ्चते`, 'sprinkles, waters, pours, anoints'; kta `सिक्तः`). After अभि/नि it reverts to `ष` by Pāṇini 8.3.65, giving the sacred ceremonial word अभिषेकः (royal coronation & temple deity-bathing ritual, e.g. `रुद्राभिषेकः`, `श्रीरामपट्टाभिषेकः`)!"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अभिषेकः",
+        "meaning": "sacred bathing of a deity / royal coronation (षत्व by Pāṇini 8.3.65)"
+      },
+      {
+        "word": "सेकः / सेचनम् / सिञ्चनम्",
+        "meaning": "sprinkling / irrigation / pouring sacred water"
+      },
+      {
+        "word": "सिक्तः / अभिषिक्तः",
+        "meaning": "sprinkled / consecrated / crowned"
+      }
+    ]
+  },
+  {
+    "id": "jg_0008",
+    "jg_num": 8,
+    "dhatu": "षिधु",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"प्रतिषेधति अधर्मम्\" (पाणिनीयसूत्रे 'उपसर्गात्सुनोति... सेध...' ८.३.६५ — निषेधति, प्रतिषेधति, निषिद्धः; भ्वादिः परस्मैपदी सेट् — सेधति; 'षिधु गत्याम् / शासने माङ्गल्ये च')",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mīmāṁsā Sūtra · Mādhavīya Dhātuvṛtti",
+        "translation": "Distinct from Gaṇa 4P `षिधु` (`सिध्यति` 'succeeds'), this Gaṇa 1P षोपदेश root `सेधति` (sedhati) means to ward off, forbid, restrain, or govern; after नि/प्रति it flips to `ष` by Pāṇini 8.3.65, giving the core Mīmāṁsā & Vyākaraṇa terms निषेधः (prohibition), प्रतिषेधः (negation/blocking of a rule), and निषिद्धः (forbidden)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "निषेधः / प्रतिषेधः",
+        "meaning": "prohibition / scriptural injunction against harm / rule-blocking in Pāṇini"
+      },
+      {
+        "word": "निषिद्धः",
+        "meaning": "prohibited / forbidden (षत्व by 8.3.65)"
+      },
+      {
+        "word": "सेधनम् / अपसेधः",
+        "meaning": "warding off / driving away"
+      }
+    ]
+  },
+  {
+    "id": "jg_0622",
+    "jg_num": 622,
+    "dhatu": "षिधु",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥\" (श्रीमद्भगवद्गीता २.४८) तथा च गीतायाम् १८.४५ — \"स्वे स्वे कर्मण्यभिरतः संसिद्धिं लभते नरः।\" (माधवीयधातुवृत्तौ — \"षिधु संराद्धौ दिवादिः परस्मैपदी अनिट् — सिध्यति; क्तप्रत्यये सिद्धः, क्तिन्प्रत्यये सिद्धिः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 4P root meaning to succeed, be accomplished, reach spiritual perfection, or be logically proven (`सिध्यति` — sidhyati; kta `सिद्धः`, ktin `सिद्धिः`). Anchors Bhagavad Gītā 2.48 (`सिद्ध्यसिद्ध्योः समो भूत्वा`), Gītā 18.45 (`संसिद्धिम्`), and gives सिद्धान्तः (established philosophical doctrine) and प्रसिद्धः (famous)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सिद्धिः / संसिद्धिः",
+        "meaning": "spiritual perfection / yogic attainment / success (Gītā 2.48, 18.45)"
+      },
+      {
+        "word": "सिद्धः / सिद्धपुरुषः",
+        "meaning": "perfected yogī / proven / realized master (Gītā 10.26: सिद्धानां कपिलो मुनिः)"
+      },
+      {
+        "word": "सिद्धान्तः",
+        "meaning": "established philosophical conclusion / treatise (e.g. Siddhānta-kaumudī)"
+      },
+      {
+        "word": "प्रसिद्धः",
+        "meaning": "widely renowned / well-established"
+      }
+    ]
+  },
+  {
+    "id": "jg_0707",
+    "jg_num": 707,
+    "dhatu": "षिञ्",
+    "gana": 5,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"सेतुं बबन्ध सागरे रामः\" (वाल्मीकिरामायणे युद्धकाण्डे) (माधवीयधातुवृत्तौ — \"षिञ् बन्धने स्वादिः सिनोति/सिनुते, क्र्यादिः सिनाति/सिनीते अनिट्; सिनोति बध्नातीति सेतुः; क्तप्रत्यये सितः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ षोपदेश root in Gaṇa 5U (`सिनोति/सिनुते`) and Gaṇa 9U (`सिनाति/सिनीते`, 'binds, ties, bridges together'; kta `सितः`), famously yielding सेतुः (bridge/causeway/moral boundary — e.g. Rāma-setu, and Chāndogya Upaniṣad 8.4.1 calling the Ātman `सेतुर्विधृतिः` 'the Bridge upholding the worlds!')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सेतुः / सेतुबन्धः",
+        "meaning": "bridge / embankment / moral boundary (Rāma-setu; Chāndogya 8.4.1)"
+      },
+      {
+        "word": "सितः / असितः",
+        "meaning": "bound / white or bright vs dark / black (also Sage Asita, Gītā 10.13)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0589",
+    "jg_num": 589,
+    "dhatu": "षिवु",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"सीव्यति वस्त्रं सूच्या\" (पाणिनीयसूत्रे 'हलि च' ८.२.७७ इति दीर्घे सीव्यति; 'छ्वोः शूडनुनासिके च' ६.४.१९ क्तप्रत्यये स्यूतः; दिवादिः परस्मैपदी सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Lengthening इ to ई before य् by Pāṇini 8.2.77 (`सीव्यति` — sīvyati, 'sews, stitches together'; kta `स्यूतः` by 6.4.19 — ancestor of Hindi 'sīnā'), this root yields सीवनम् (sewing/stitching/surgical suturing in Suśruta Saṁhitā) and स्यूतः (stitched/woven pouch)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सीवनम्",
+        "meaning": "sewing / stitching / surgical suturing (Suśruta Saṁhitā)"
+      },
+      {
+        "word": "स्यूतः",
+        "meaning": "stitched / sewn / woven sack (Pāṇini 6.4.19)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0706",
+    "jg_num": 706,
+    "dhatu": "षुञ्",
+    "gana": 5,
+    "pada": "U",
+    "examples": [
+      {
+        "quote_html": "\"सुनोति सोममध्वर्युः\" (ऋग्वेदे / यजुर्वेदे) (पाणिनीयसूत्रे 'स्वादिभ्यः श्नुः' ३.१.७३ — स्वादिगणस्यादिधातुः सुनोति/सुनुते; 'उपसर्गात्सुनोति...' ८.३.६५ — अभिषुणोति, अभिषवः; अनिट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Ṛgveda · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The eponymous lead root of Gaṇa 5 (Svādi-gaṇa, Ubhayapada aniṭ: `सुनोति / सुनुते`, 'presses out sacred Soma juice, distills, bathes ritually'; reverts to `ष` after अभि by 8.3.65 → `अभिषुणोति`). Directly yields सोमः (sacred Vedic Soma & the nectarous Moon — Gītā 15.13 `सोमो भूत्वा रसात्मकः`) and सवनम् (threefold Vedic Soma-pressing)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सोमः",
+        "meaning": "sacred Vedic Soma nectar / the Moon (Gītā 15.13) / Monday (सोमवारः)"
+      },
+      {
+        "word": "सवनम् / अभिषवः",
+        "meaning": "ritual Soma-pressing (morning, noon, evening) · extracting juice (षत्व 8.3.65)"
+      },
+      {
+        "word": "स्वादिः",
+        "meaning": "the 5th Pāṇinian verb class (Svādi-gaṇa)"
+      },
+      {
+        "word": "सुरा",
+        "meaning": "fermented nectar / wine (contrasted with देव/सुर)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0560",
+    "jg_num": 560,
+    "dhatu": "षूङ्",
+    "gana": 2,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"सूते पुत्रं जननी\" (माधवीयधातुवृत्तौ — \"षूङ् प्राणिप्रसवे अदादिः आत्मनेपदी सेट् — सूते, सुवाते, सुवते; प्रसूतिः = जन्म, सूनुः = पुत्रः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "A seṭ Gaṇa 2A (Adādi) root meaning to give birth, bring forth, or produce (`सूते` — sūte; kta `सूतः`), yielding प्रसूतिः (birth/childbirth — Āyurvedic obstetrics Prasūti-tantra), प्रसूनम् (blossom/flower), सूनुः (son), and सूतः (charioteer / Purāṇic narrator Sūta Gosvāmī)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्रसूतिः / प्रसवः",
+        "meaning": "birth / bringing forth / Āyurvedic obstetrics"
+      },
+      {
+        "word": "प्रसूनम्",
+        "meaning": "flower / fresh blossom ('newly brought forth')"
+      },
+      {
+        "word": "सूनुः",
+        "meaning": "son (e.g. पाण्डुसूनुः, अञ्जनीसूनुः Hanumān)"
+      },
+      {
+        "word": "सूता / सूतिका",
+        "meaning": "mother who has newly given birth"
+      }
+    ]
+  },
+  {
+    "id": "jg_0664",
+    "jg_num": 664,
+    "dhatu": "षूङ्",
+    "gana": 4,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"मयाध्यक्षेण प्रकृतिः सूयते सचराचरम्।\" (श्रीमद्भगवद्गीता ९.१०) (पाणिनीयसूत्रे 'स्वरतिसूतिसूयतिधूञूदितो वा' ७.२.४४ वेट्; दिवादिः आत्मनेपदी — सूयते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "The Veṭ Gaṇa 4A (Divādi) entry of षूङ् (`सूयते` — sūyate, 'gives birth to, brings forth the cosmos'), immortalized in Bhagavad Gītā 9.10: 'Under My supervision, Prakṛti brings forth (sūyate) the entire universe of moving and unmoving beings!'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सूयमानः",
+        "meaning": "bringing forth / generating (śānac participle)"
+      },
+      {
+        "word": "प्रसूतः",
+        "meaning": "born / produced / sprung forth"
+      }
+    ]
+  },
+  {
+    "id": "jg_0265",
+    "jg_num": 265,
+    "dhatu": "षूद",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"पूजार्हावरिसूदन।\" (श्रीमद्भगवद्गीता २.४) तथा च गीतायाम् १.३५ — \"मधुसूदन\" (माधवीयधातुवृत्तौ — \"षूद क्षरणे भ्वादिः आत्मनेपदी सेट् — सूदते; चुरादौ सूदयति = हिनस्ति; मधुं दैत्यं सूदितवानिति मधुसूदनः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to pour out, season/cook, or vanquish/slay (`सूदते` 1A / `सूदयति` 10P, seṭ), this root creates two of Arjuna's favorite addresses to Lord Kṛṣṇa in the Bhagavad Gītā: मधुसूदनः ('Slayer of the demon Madhu', Gītā 1.35, 2.1) and अरिसूदनः ('Vanquisher of foes', Gītā 2.4), plus सूदः (royal chef/cook)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "मधुसूदनः",
+        "meaning": "Lord Kṛṣṇa / Viṣṇu ('Vanquisher of the demon Madhu' — Gītā 1.35, 2.1)"
+      },
+      {
+        "word": "अरिसूदनः",
+        "meaning": "destroyer of enemies (Gītā 2.4)"
+      },
+      {
+        "word": "सूदः / सूदशास्त्रम्",
+        "meaning": "master cook / classical culinary science"
+      }
+    ]
+  },
+  {
+    "id": "jg_0145",
+    "jg_num": 145,
+    "dhatu": "ष्ठिवु",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"ष्ठीवति निरसने\" (पाणिनीयसूत्रे 'ष्ठिवुक्लमुचमां शिति' ७.३.७५ — दीर्घे ष्ठीवति, दिवादौ ष्ठीव्यति; 'छ्वोः शूडनुनासिके च' ६.४.१९ क्तप्रत्यये ष्ठ्यूतः, निष्ठ्यूतः; भ्वादिः परस्मैपदी सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Lengthening इ to ई before śit suffixes by Pāṇini 7.3.75 (`ष्ठीवति` 1P / `ष्ठीव्यति` 4P, 'spits, ejects'; kta `ष्ठ्यूतः / निष्ठ्यूतः` by 6.4.19), this root is a rare Pāṇinian case that retains initial `ष्ठ` even in classical forms (as noted in Kāśikā on 6.1.64)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "ष्ठीवनम् / निष्ठीवनम्",
+        "meaning": "spitting / expectoration"
+      },
+      {
+        "word": "निष्ठ्यूतः",
+        "meaning": "spit out / ejected (Pāṇini 6.4.19)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0226",
+    "jg_num": 226,
+    "dhatu": "ष्ठा",
+    "gana": 1,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति।\" (श्रीमद्भगवद्गीता १८.६१) तथा च गीतायाम् २.५४ — \"स्थितप्रज्ञस्य का भाषा\" (पाणिनीयसूत्रे 'पाघ्राध्मास्था...' ७.३.७८ शिति तिष्ठादेशः — तिष्ठति; 'समवप्रविभ्यः स्थः' १.३.२२ आत्मनेपदे प्रतिष्ठते, अवतिष्ठते; षोपदेशात् ८.३.६५ अनुतिष्ठति, अनुष्ठानम्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the grandest architectural roots of Sanskrit (`तिष्ठति` by Pāṇini 7.3.78; Ātmanepada after सम्/अव/प्र/वि by 1.3.22 → `प्रतिष्ठते`, `अवतिष्ठते`; flips back to `ष्ठ` after इ/उ by 8.3.65 → `अधिष्ठानम्`, `अनुष्ठानम्`, `प्रतिष्ठा`!). Anchors Bhagavad Gītā 2.54 (`स्थितप्रज्ञः`) and 18.61 ('The Supreme Lord abides [tiṣṭhati] in the heart of all beings!')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्थितिः / स्थितप्रज्ञः",
+        "meaning": "state / stability / cosmic preservation · sage of steady wisdom (Gītā 2.54)"
+      },
+      {
+        "word": "स्थानम् / संस्थानम्",
+        "meaning": "place / sacred abode / institution"
+      },
+      {
+        "word": "प्रतिष्ठा / अधिष्ठानम्",
+        "meaning": "firm foundation / temple consecration (प्राणप्रतिष्ठा) · substratum (Gītā 18.14)"
+      },
+      {
+        "word": "अनुष्ठानम् / प्रस्थानम्",
+        "meaning": "dedicated spiritual practice (षत्व 8.3.65) · setting forth (प्रस्थानत्रयी)"
+      },
+      {
+        "word": "आस्था / व्यवस्था",
+        "meaning": "deep faith / commitment · orderly arrangement / system"
+      },
+      {
+        "word": "अवस्था",
+        "meaning": "condition / state of consciousness (जाग्रत्, स्वप्न, सुषुप्ति)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0629",
+    "jg_num": 629,
+    "dhatu": "ष्णिह",
+    "gana": 4,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"पितरि स्निह्यति पुत्रः\" (पाणिनीयसूत्रे 'रधादिभ्यश्च' ७.२.४५ वेट् — स्नेहिता/स्नेग्धा/स्नेढा; 'वा द्रुहमुहष्णुहष्णिहाम्' ८.२.३३ — क्तप्रत्यये स्निग्धः; दिवादिः परस्मैपदी — स्निह्यति; सप्तम्यन्तं विषये)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A Radhādi Gaṇa 4P Veṭ षोपदेश root meaning to love affectionately, feel tender attachment, or be smooth/unctuous (`स्निह्यति` — snihyati, governing Locative of the beloved; kta `स्निग्धः` by Pāṇini 8.2.33). Yields स्नेहः (warm affection AND nourishing oil/ghee in Āyurveda!) and स्निग्धः (affectionate / smooth & wholesome — Gītā 17.8 on sāttvic food)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्नेहः / सस्नेहम्",
+        "meaning": "warm affection / love / nourishing oil (Āyurveda) · affectionately"
+      },
+      {
+        "word": "स्निग्धः",
+        "meaning": "affectionate / smooth / nourishing & wholesome (Gītā 17.8)"
+      },
+      {
+        "word": "निस्नेहः / निःस्नेहः",
+        "meaning": "dry / devoid of affection (Gītā 2.57: अनभिस्नेहः)"
+      }
+    ]
+  },
+  {
+    "id": "jg_0377",
+    "jg_num": 377,
+    "dhatu": "ष्मिङ्",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"ततः स विस्मयाविष्टो हृष्टरोमा धनञ्जयः।\" (श्रीमद्भगवद्गीता ११.१४) (माधवीयधातुवृत्तौ — \"ष्मिङ् ईषद्धसने भ्वादिः आत्मनेपदी अनिट् — स्मयते; विपूर्वः विस्मयते = आश्चर्यं गच्छति; क्तप्रत्यये स्मितः, विस्मितः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1A षोपदेश root meaning to smile gently (`स्मयते` — smayate) or marvel in awe (`विस्मयते` — vismayate). Immortalized in Bhagavad Gītā 11.14 when Arjuna beholds the Cosmic Form (`विस्मयाविष्टः` — 'filled with boundless wonder') and gives स्मितम् / मन्दस्मितम् (serene smile) and विस्मयः (the foundational bhāva of Adbhuta-rasa in Nāṭyaśāstra)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्मितम् / मन्दस्मितम्",
+        "meaning": "gentle serene smile"
+      },
+      {
+        "word": "विस्मयः",
+        "meaning": "awe / wonder / astonishment (Gītā 11.14, 18.77; Adbhuta-rasa)"
+      },
+      {
+        "word": "विस्मितः",
+        "meaning": "amazed / filled with wonder"
+      },
+      {
+        "word": "सुस्मितः / स्मेरः",
+        "meaning": "sweetly smiling / blooming"
+      }
+    ]
+  },
+  {
+    "id": "jg_0297",
+    "jg_num": 297,
+    "dhatu": "ष्वञ्ज",
+    "gana": 1,
+    "pada": "A",
+    "examples": [
+      {
+        "quote_html": "\"परिष्वजते सखायम्\" (वाल्मीकिरामायणे भरतमिलापे) (पाणिनीयसूत्रे 'दंशसञ्जस्वञ्जां शपि' ६.४.२५ नलोपे स्वजते; 'उपसर्गात्सुनोति... स्वञ्जाम्' ८.३.६५ — परिष्वजते, परिष्वङ्गः; भ्वादिः आत्मनेपदी अनिट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1A षोपदेश root dropping its nasal before śap (Pāṇini 6.4.25 → `स्वजते`, 'embraces warmly, clasps to the heart') and reverting to `ष` after परि (8.3.65 → `परिष्वजते`, `परिष्वङ्गः`). Immortalized in the tearful reunion embrace of Śrī Rāma and Bharata in the Vālmīki Rāmāyaṇa."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "परिष्वङ्गः",
+        "meaning": "warm heartfelt embrace (षत्व by Pāṇini 8.3.65)"
+      },
+      {
+        "word": "परिष्वक्तः / स्वक्तः",
+        "meaning": "embraced / clasped affectionately"
+      }
+    ]
+  },
+  {
+    "id": "jg_0539",
+    "jg_num": 539,
+    "dhatu": "ञिष्वप",
+    "gana": 2,
+    "pada": "P",
+    "examples": [
+      {
+        "quote_html": "\"यत्र सुप्तो न कञ्चन कामं कामयते न कञ्चन स्वप्नं पश्यति तत्सुषुप्तम्।\" (माण्डूक्योपनिषत् ५) (पाणिनीयसूत्रे 'रुदादिभ्यः सार्वधातुके' ७.२.७६ — स्वपिति, स्वपितः, स्वपन्ति; 'वचिस्वपियजादीनां किति' ६.१.१५ सम्प्रसारणे सुप्तः, सुषुप्तिः; अदादिः अनिट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Māṇḍūkya Upaniṣad · Pāṇini Aṣṭādhyāyī",
+        "translation": "One of the five Rudādi Gaṇa 2P roots taking iṭ by Pāṇini 7.2.76 (`स्वपिति` — svapiti, 'sleeps, slumbers') and undergoing samprasāraṇa by 6.1.15 (`सुप्तः`, `सुषुप्तिः` with `षत्व`!). Defines two of the three empirical states of consciousness in Māṇḍūkya Upaniṣad 4–5: स्वप्नः (dreaming) and सुषुप्तिः (dreamless deep sleep)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्वप्नः",
+        "meaning": "dream / dreaming state of consciousness (Māṇḍūkya 4)"
+      },
+      {
+        "word": "सुषुप्तिः / सुषुप्तम्",
+        "meaning": "deep dreamless sleep (Māṇḍūkya 5 — षत्व from ञिष्वप)"
+      },
+      {
+        "word": "सुप्तः / प्रसुप्तः",
+        "meaning": "asleep / dormant (Gītā 6.16: नातिस्वप्नशीलस्य)"
+      },
+      {
+        "word": "स्वापः / स्वापनम्",
+        "meaning": "sleep / lulling to sleep (e.g. प्रस्वापनास्त्रम्)"
+      }
+    ]
+  }
+]
