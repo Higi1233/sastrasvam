@@ -1294,8 +1294,23 @@
     "artha_en": "to go, move, creep",
     "lat_3sg": "रिङ्गति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"रिङ्गति बालको भूमौ\" (श्रीमद्भागवते दशमस्कन्धे बाललीलासु — जानुभ्यां रिङ्गमाणः) (माधवीयधातुवृत्तौ — \"रिगि / रिखि गतौ भ्वादिः; इदित्त्वान्नुमागमः — रिङ्गति / रिङ्खति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), rig[i] forms `रिङ्गति` (riṅgati — 'creeps, crawls on hands and knees', paired with `रिखि → रिङ्खति`), lovingly immortalized in descriptions of infant Śrī Kṛṣṇa and Śrī Rāma crawling across the courtyard (`रिङ्गणम्` — ancestor of Hindi 'reṅgnā')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रिङ्गणम् / रिङ्खणम्",
+        "meaning": "crawling on hands and knees (beloved motif of Kṛṣṇa-bālalīlā)"
+      },
+      {
+        "word": "रिङ्गत्",
+        "meaning": "crawling / creeping softly"
+      }
+    ],
     "iast": "rig[i]",
     "alpha_rank": 784,
     "alpha_aksara": "र"
@@ -1397,8 +1412,23 @@
     "artha_en": "to smell",
     "lat_3sg": "शिङ्घति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पुष्पं शिङ्घति / उपशिङ्घति\" (माधवीयधातुवृत्तौ — \"शिघि आघ्राणे भ्वादिः परस्मैपदी सेट्; इदित्त्वान्नुमागमः — शिङ्घति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), śigh[i] forms `शिङ्घति` (śiṅghati — 'smells, sniffs, inhales a fragrance'), the direct Sanskrit ancestor of Hindi 'sūṅghnā' (to smell)!"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शिङ्घनम्",
+        "meaning": "smelling / sniffing a scent"
+      },
+      {
+        "word": "शिङ्घितः",
+        "meaning": "smelled / sniffed"
+      }
+    ],
     "iast": "śigh[i]",
     "alpha_rank": 953,
     "alpha_aksara": "श"
@@ -1531,8 +1561,23 @@
     "artha_en": "to pluck out, take away",
     "lat_3sg": "लुञ्चति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"लुञ्चति अपनयति\" (माधवीयधातुवृत्तौ — \"लुञ्च अपनयने भ्वादिः परस्मैपदी सेट् — लुञ्चति; लुञ्चनम् = उत्पाटनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to pluck out, peel, pare, or pull away (`लुञ्चति` — luñcati, Gaṇa 1P seṭ), yielding लुञ्चनम् (plucking/peeling — e.g. `केशलुञ्चनम्`, ascetic plucking of hair in Jain monasticism) and लुञ्चितः (plucked/peeled)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "लुञ्चनम्",
+        "meaning": "plucking out / peeling / pulling off"
+      },
+      {
+        "word": "लुञ्चितः",
+        "meaning": "plucked / peeled"
+      }
+    ],
     "iast": "luñc[a]",
     "alpha_rank": 836,
     "alpha_aksara": "ल"
@@ -2886,8 +2931,23 @@
     "artha_en": "to roll, stir",
     "lat_3sg": "लोटति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"लोटति / लुट्यति विलोडने\" (माधवीयधातुवृत्तौ — \"लुट विलोडने भ्वादौ लोटति, दिवादौ लुट्यति, चुरादौ भासायां लोटयति सेट्; लोटनम् = लुण्ठनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Conjugated across Gaṇas 1P (`लोटति`), 4P (`लुट्यति`), and 10P (`लोटयति`, 'rolls about, wallows, stirs up, shines'), close twin of `लुठ` and ancestor of Hindi 'loṭnā' (to roll over)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "लोटनम्",
+        "meaning": "rolling about / tossing / wallowing"
+      },
+      {
+        "word": "लुटितः",
+        "meaning": "rolled / stirred up"
+      }
+    ],
     "iast": "luṭ[a]",
     "alpha_rank": 837,
     "alpha_aksara": "ल"
@@ -3271,8 +3331,27 @@
     "artha_en": "to oppress, treat violently",
     "lat_3sg": "हठति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"हठयोगप्रदीपिका\" (स्वात्मारामः १.१ — \"केवलं राजयोगाय हठविद्योपदिश्यते\") (माधवीयधातुवृत्तौ — \"हठ प्लुतिशठत्वयोः बलात्कारे च भ्वादिः परस्मैपदी सेट् — हठति; हठः = दृढनिग्रहः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Haṭhayogapradīpikā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to act with resolute force, persist steadfastly, or leap (`हठति` — haṭhati, Gaṇa 1P seṭ), this root names हठयोगः (Haṭha Yoga — the forceful, disciplined mastery of prāṇa and body preparing the ladder to Rāja Yoga, Haṭhayogapradīpikā 1.1; also esoteric `ह` sun + `ठ` moon) and हठात् (suddenly/forcibly)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "हठयोगः",
+        "meaning": "Haṭha Yoga — disciplined mastery of body and prāṇa (Haṭhayogapradīpikā)"
+      },
+      {
+        "word": "हठः / हठी",
+        "meaning": "resolute persistence / obstinate insistence · determined or stubborn"
+      },
+      {
+        "word": "हठात्",
+        "meaning": "forcibly / suddenly / unexpectedly (Avyaya)"
+      }
+    ],
     "iast": "haṭh[a]",
     "alpha_rank": 1117,
     "alpha_aksara": "ह"
@@ -7608,8 +7687,23 @@
     "artha_en": "to hasten, go",
     "lat_3sg": "रंहति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"रंहति शीघ्रं गच्छति\" (माधवीयधातुवृत्तौ — \"रहि गतौ भ्वादिः परस्मैपदी सेट्; इदित्त्वान्नुमागमः — रंहति; रंहः = महावेगः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), rah[i] forms `रंहति` (raṁhati — 'speeds rapidly, rushes forth', distinct from `रह त्यागे`!), yielding रंहः / रंहस् (swiftness, surging speed of wind, arrows, or Garuḍa in the epics)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रंहः (रंहस्)",
+        "meaning": "impetuous velocity / surging swiftness"
+      },
+      {
+        "word": "रंहणम्",
+        "meaning": "rushing / speeding forth"
+      }
+    ],
     "iast": "rah[i]",
     "alpha_rank": 778,
     "alpha_aksara": "र"
@@ -10718,8 +10812,27 @@
     "artha_en": "to be crooked",
     "lat_3sg": "वङ्कते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ।\" (श्रीगणेशप्रार्थना) तथा च कुन्तकस्य वक्रोक्तिजीविते १.७ — \"वक्रोक्तिः काव्यजीवितम्\" (माधवीयधातुवृत्तौ — \"वकि कौटिल्ये भ्वादिः वङ्कते; वक्रः = कुटिलः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vakroktijīvita (Kuntaka) · Stotra Tradition",
+        "translation": "Associated with `वकि कौटिल्ये` (`वङ्कते` / `वक्रते` — 'curves, bends, moves obliquely'), this expressive root yields वक्रः (curved/oblique/retrograde planet in Jyotiṣa), वक्रतुण्डः (Lord Gaṇeśa of the curved trunk!), and वक्रोक्तिः (artful oblique poetic turn — hailed by Ācārya Kuntaka as the very life of poetry)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वक्रः / वक्रता",
+        "meaning": "curved / crooked / retrograde planetary motion (Jyotiṣa)"
+      },
+      {
+        "word": "वक्रतुण्डः",
+        "meaning": "Lord Gaṇeśa ('of the auspicious curved trunk')"
+      },
+      {
+        "word": "वक्रोक्तिः",
+        "meaning": "artful oblique expression (Kuntaka's Vakroktijīvita)"
+      }
+    ],
     "iast": "vak[i]",
     "alpha_rank": 851,
     "alpha_aksara": "व"
@@ -11205,8 +11318,23 @@
     "artha_en": "to be able",
     "lat_3sg": "लाघते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"लाघते समर्थो भवति\" (माधवीयधातुवृत्तौ — \"लाघृ सामर्थ्ये भ्वादिः आत्मनेपदी सेट् — लाघते; लाघवम् = अल्पाक्षरत्वं सामर्थ्यं च, यथालाघवम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇinian Vyākaraṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "Paired with `द्राघृ` in Bhvādi (`लाघते` — lāghate, 'is capable, agile, equal to a task'), closely aligned with Pāṇinian Vyākaraṇa's highest design ideal: लाघवम् (extreme parsimony and elegance — `अर्धमात्रालाघवेन पुत्रोत्सवं मन्यन्ते वैयाकरणाः`, 'grammarians rejoice over saving half a mora as at the birth of a son!')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "लाघवम्",
+        "meaning": "parsimony / brevity / agile dexterity (core ideal of Pāṇinian Vyākaraṇa)"
+      },
+      {
+        "word": "लाघनम्",
+        "meaning": "being capable / matching in ability"
+      }
+    ],
     "iast": "lāgh[ṛ]",
     "alpha_rank": 825,
     "alpha_aksara": "ल"
@@ -11650,8 +11778,23 @@
     "artha_en": "to go, wander; to disrespect",
     "lat_3sg": "हिण्डते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"हिण्डते भ्रमति वने\" (माधवीयधातुवृत्तौ — \"हिडि गत्यनादरयोः भ्वादिः आत्मनेपदी सेट्; इदित्त्वान्नुमागमः — हिण्डते; हिण्डोला = दोला रागविशेषश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Classical Music & Kāvya · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), hiḍ[i] forms `हिण्डते` (hiṇḍate — 'roams freely, wanders about, disregards'), yielding हिण्डनम् (wandering) and हिण्डोलः / हिण्डोला (ornate swing & the celebrated Indian classical Rāga Hiṇḍola!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "हिण्डोलः / हिण्डोला",
+        "meaning": "festive swing · celebrated classical Indian Rāga Hiṇḍola"
+      },
+      {
+        "word": "हिण्डनम्",
+        "meaning": "roaming freely / wandering about"
+      }
+    ],
     "iast": "hiḍ[i]",
     "alpha_rank": 1127,
     "alpha_aksara": "ह"
@@ -11851,8 +11994,23 @@
     "artha_en": "to disrespect, disregard",
     "lat_3sg": "हेडते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"हेलया तरति सागरम्\" (काव्येषु / स्तोत्रेषु) (माधवीयधातुवृत्तौ — \"हेडृ अनादरे भ्वादिः आत्मनेपदी सेट् — हेडते; पाठान्तरे होडृ / हेलृ; हेला = अनायासः लीला च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Classical Kāvya & Stotra Tradition · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to treat lightly, sport effortlessly, or disregard (`हेडते` — heḍate, Gaṇa 1A seṭ, also `हेलते`), giving the radiant classical word हेला (effortless grace, playful ease — famously in `हेलया` 'effortlessly, as if in mere play' and `अवहेलना` 'disregard/contempt')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "हेला / हेलया",
+        "meaning": "effortless grace / playful ease · effortlessly / with utter ease"
+      },
+      {
+        "word": "अवहेलना / अवहेलनम्",
+        "meaning": "disregard / slighting / contempt"
+      }
+    ],
     "iast": "heḍ[ṛ]",
     "alpha_rank": 1133,
     "alpha_aksara": "ह"
@@ -12089,8 +12247,35 @@
     "artha_en": "to dangle, hang, fall",
     "lat_3sg": "लम्बते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"अवलम्बते धर्मम् / लम्बोदरः\" (माधवीयधातुवृत्तौ — \"लबि अवस्रंसने भ्वादिः आत्मनेपदी सेट्; इदित्त्वान्नुमागमः — लम्बते; अवलम्बते = आश्रयति, विलम्बते = कालक्षेपं करोति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Classical Śāstra & Stotra Tradition · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), lab[i] forms `लम्बते` (lambate — 'hangs down, depends upon, tarries'). Generates vital everyday and spiritual vocabulary: अवलम्बनम् (support/refuge), विलम्बः (delay), निरालम्बः (self-supporting Absolute), and लम्बोदरः (Lord Gaṇeśa, containing the universe in His belly!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अवलम्बनम् / आलम्बनम्",
+        "meaning": "support / leaning upon / meditative focal support (Yoga Sūtra)"
+      },
+      {
+        "word": "विलम्बः / अविलम्बम्",
+        "meaning": "delay / tardiness vs promptly / without delay"
+      },
+      {
+        "word": "लम्बोदरः",
+        "meaning": "Lord Gaṇeśa ('the benevolent large-bellied Lord holding all worlds')"
+      },
+      {
+        "word": "निरालम्बः / स्वावलम्बनम्",
+        "meaning": "independent / self-existent Brahman · self-reliance"
+      },
+      {
+        "word": "लम्बः / लम्बितः",
+        "meaning": "long / perpendicular in geometry · hanging / pending"
+      }
+    ],
     "iast": "lab[i]",
     "alpha_rank": 817,
     "alpha_aksara": "ल"
@@ -12848,8 +13033,23 @@
     "artha_en": "to go, move",
     "lat_3sg": "रयते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"रयते वेगेन गच्छति\" (माधवीयधातुवृत्तौ — \"रय गतौ भ्वादिः आत्मनेपदी सेट् — रयते; रयः = प्रवाहवेगः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Classical Kāvya · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to rush swiftly, stream rapidly, or race forward (`रयते` — rayate, Gaṇa 1A seṭ), yielding रयः (impetuous speed, swift current of a river or chariot — cherished in classical Mahākāvya)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "रयः",
+        "meaning": "swift current / impetuous velocity / rushing speed"
+      },
+      {
+        "word": "रयणम्",
+        "meaning": "rushing swiftly"
+      }
+    ],
     "iast": "ray[a]",
     "alpha_rank": 773,
     "alpha_aksara": "र"
@@ -14574,8 +14774,31 @@
     "artha_en": "to go; to congeal",
     "lat_3sg": "श्यायते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"शीतोष्णसुखदुःखदाः\" (श्रीमद्भगवद्गीता २.१४) (पाणिनीयसूत्रे 'द्रवमूर्तिस्पर्शयोः श्यः' ६.१.२४ — स्पर्शे क्तप्रत्यये शीतः, मूर्तौ शीनः; भ्वादिः आत्मनेपदी अनिट् — श्यायते)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "An aniṭ Gaṇa 1A root meaning to freeze, congeal, grow cool, or move (`श्यायते` — śyāyate). By Pāṇini 6.1.24, its kta-participle takes two classic forms: `शीतः` ('cold/cool to the touch' — Bhagavad Gītā 2.14 `शीतोष्णसुखदुःखदाः`) and `शीनः` ('congealed/frozen', e.g. `शीनं घृतम्`), yielding शीतलः (soothingly cool) and शैत्यम्."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शीतः / शीतलः",
+        "meaning": "cold / soothingly cool (Gītā 2.14, 6.7; Pāṇini 6.1.24)"
+      },
+      {
+        "word": "शैत्यम् / शिशिरः",
+        "meaning": "coolness / winter chill · late-winter season (Śiśira)"
+      },
+      {
+        "word": "शीनः",
+        "meaning": "congealed / frozen solid (Pāṇini 6.1.24)"
+      },
+      {
+        "word": "शीतांशुः",
+        "meaning": "the cool-rayed Moon"
+      }
+    ],
     "iast": "śyai[ṅ]",
     "alpha_rank": 982,
     "alpha_aksara": "श"
@@ -15284,8 +15507,27 @@
     "artha_en": "to be white",
     "lat_3sg": "श्वेतते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"ततः श्वेतैर्हयैर्युक्ते महति स्यन्दने स्थितौ।\" (श्रीमद्भगवद्गीता १.१४) (माधवीयधातुवृत्तौ — \"श्विता वर्णे भ्वादिः आत्मनेपदी अनिट् — श्वेतते; 'पुषादिद्युताद्यृदितः' लुङि अश्वितत्; श्वेतः = शुक्लवर्णः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Śvetāśvatara Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "A dyutādi Gaṇa 1A aniṭ root (`श्वेतते` — śvetate, 'is dazzling white, gleams brightly'; aṅ aorist `अश्वितत्`), yielding श्वेतः (pure radiant white — Bhagavad Gītā 1.14 `श्वेतैर्हयैः` Arjuna's white steeds), श्वेताश्वतरोपनिषत् (Śvetāśvatara Upaniṣad), and श्वेतद्वीपः (the transcendental White Island of Lord Nārāyaṇa)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "श्वेतः / श्वेताम्बरः",
+        "meaning": "pure radiant white (Gītā 1.14) · clad in white"
+      },
+      {
+        "word": "श्वेताश्वतरोपनिषत्",
+        "meaning": "major Upaniṣad bridging Sāṅkhya, Yoga, and Devotional Vedānta"
+      },
+      {
+        "word": "श्वेतद्वीपः / श्वेतकमलम्",
+        "meaning": "transcendental White Island of Viṣṇu · white lotus (seat of Sarasvatī)"
+      }
+    ],
     "iast": "śvit[ā]",
     "alpha_rank": 1003,
     "alpha_aksara": "श"
@@ -16812,8 +17054,27 @@
     "artha_en": "to plow",
     "lat_3sg": "हलति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"हलति कृषति भूमिम्\" (श्रीमद्भागवते — \"हलधरः / हलायुधः बलरामः\") (माधवीयधातुवृत्तौ — \"हल विलेखने भ्वादिः परस्मैपदी सेट् — हलति; हलम् = लाङ्गलम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to plough or furrow the fertile earth (`हलति` — halati, Gaṇa 1P seṭ), this agricultural root yields हलम् (plough), हलायुधः / हलधरः (Lord Balarāma, wielding the sacred plough!), and हली (farmer/ploughman)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "हलम् / हलः",
+        "meaning": "plough / furrow"
+      },
+      {
+        "word": "हलधरः / हलायुधः",
+        "meaning": "Lord Balarāma ('Bearer of the Plough')"
+      },
+      {
+        "word": "हली (हलिन्)",
+        "meaning": "ploughman / cultivator / Lord Balarāma"
+      }
+    ],
     "iast": "hal[a]",
     "alpha_rank": 1121,
     "alpha_aksara": "ह"
@@ -18064,8 +18325,27 @@
     "artha_en": "to obstruct; to touch, perceive",
     "lat_3sg": "स्पशति / स्पशते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"स्पष्टं वदति / स्पशः\" (अर्थशास्त्रे ऋग्वेदे च — \"वरुणस्य स्पशः\") (माधवीयधातुवृत्तौ — \"ष्पश बाधनस्पर्शनयोः भ्वादिः उभयपदी अनिट् — स्पशति, स्पशते; स्पष्टः = व्यक्तः सुबोधः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Ṛgveda · Arthaśāstra · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 1U षोपदेश root (`स्पशति / स्पशते` — 'beholds keenly, spies, checks, grasps', cognate with Latin specere and English 'inspect'!). Yields the indispensable word स्पष्टः (crystal-clear, evident, unmistakable) and स्पशः (all-seeing Vedic watchman of Varuṇa / royal intelligence agent in Kauṭilya's Arthaśāstra)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्पष्टः / सुस्पष्टः / स्पष्टीकरणम्",
+        "meaning": "crystal-clear / evident / lucid · clarification"
+      },
+      {
+        "word": "अस्पष्टः",
+        "meaning": "vague / indistinct / obscure"
+      },
+      {
+        "word": "स्पशः",
+        "meaning": "watchman / celestial observer of Varuṇa (Ṛgveda) / royal spy (Arthaśāstra)"
+      }
+    ],
     "iast": "spaś[a]",
     "alpha_rank": 1091,
     "alpha_aksara": "स"
@@ -18638,8 +18918,23 @@
     "artha_en": "to sharpen",
     "lat_3sg": "शीशांसति / शीशांसते",
     "panini_note": "Takes सन् (Pāṇini 3.1.6)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"शीशांसति शस्त्रम्\" (पाणिनीयसूत्रे 'मान्बधदान्शान्भ्यो दीर्घश्चाभ्यासस्य' ३.१.६ — तेजने नित्यं सन् दीर्घश्चाभ्यासस्य — शीशांसति, शीशांसते; भ्वादिः उभयपदी सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the four elite roots of Pāṇini 3.1.6 (alongside `मान/मीमांसते`, `बध/बीभत्सते`, and `दान/दीदांसते`) that obligatorily take desiderative san with a lengthened reduplicate: `शीशांसति` ('sharpens, whets, hones a blade or intellect'), yielding शाणः (whetstone / touchstone)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शीशांसति",
+        "meaning": "whets / sharpens finely (obligatory desiderative, Pāṇini 3.1.6)"
+      },
+      {
+        "word": "शाणः / शाणोपलः",
+        "meaning": "whetstone / goldsmith's touchstone"
+      }
+    ],
     "iast": "śān[a]",
     "alpha_rank": 950,
     "alpha_aksara": "श"
@@ -19997,8 +20292,23 @@
     "artha_en": "to drip, trickle, flow",
     "lat_3sg": "स्नौति",
     "panini_note": "Pāṇinian ṣopadeśa: ष्णु; vṛddhi in strong P (7.3.89)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पुत्रस्नेहेन प्रस्नुतपयोधरा\" (श्रीमद्भागवतम् १०.१३ — वात्सल्यलीला) (माधवीयधातुवृत्तौ — \"स्नु प्रस्रवणे अदादिः परस्मैपदी अनिट् — स्नौति, स्नुतः, स्नुवन्ति; प्रस्नवः = स्नेहात् क्षीरस्रावः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhāgavatam · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 2P root meaning to drip, trickle, or overflow tenderly (`स्नौति` — snauti; `प्रस्नुते`), celebrated across the Śrīmad Bhāgavatam and Rāmāyaṇa for maternal vātsalya-love (`प्रस्नवः` — milk overflowing spontaneously from a mother's heart upon seeing her child!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्रस्नवः / स्नवः",
+        "meaning": "tender overflowing (especially of maternal milk out of love)"
+      },
+      {
+        "word": "प्रस्नुतः",
+        "meaning": "overflowing / streaming tenderly (Bhāgavatam 10.13)"
+      }
+    ],
     "iast": "ṣṇu",
     "alpha_rank": 1046,
     "alpha_aksara": "ष"
@@ -24262,8 +24572,23 @@
     "artha_en": "to become wet",
     "lat_3sg": "स्तिम्यति",
     "panini_note": "Pāṇinian ṣopadeśa: ष्टिम",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"स्तिमितनयनः\" (काव्येषु / नाटकेषु) (माधवीयधातुवृत्तौ — \"ष्टिम ष्टीम आर्द्रीभावे दिवादिः परस्मैपदी सेट् — स्तिम्यति; स्तिमितः = निश्चलः आर्द्रश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Classical Kāvya · Mādhavīya Dhātuvṛtti",
+        "translation": "A षोपदेश Gaṇa 4P seṭ root meaning to become moist, still, calm, or entranced (`स्तिम्यति` — stimyati, paired with `तिम`!). Beloved in Kālidāsa and Bhavabhūti through स्तिमितः (still, motionless, hushed with wonder, or dewy-eyed)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्तिमितः",
+        "meaning": "still / calm / hushed / fixed in wonder / moist"
+      },
+      {
+        "word": "स्तैमित्यम्",
+        "meaning": "stillness / calm / stiffness or heaviness (Āyurveda)"
+      }
+    ],
     "iast": "ṣṭim[a]",
     "alpha_rank": 1031,
     "alpha_aksara": "ष"
@@ -24302,8 +24627,23 @@
     "artha_en": "to be ashamed",
     "lat_3sg": "व्रीड्यति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"व्रीड्यति लज्जते\" (माधवीयधातुवृत्तौ — \"व्रीड चोदने/लज्जायां दिवादिः परस्मैपदी सेट् — व्रीड्यति; व्रीडा = लज्जा ह्रीश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "A Gaṇa 4P seṭ root meaning to feel bashful, modest, or ashamed (`व्रीड्यति` — vrīḍyati), yielding व्रीडा (modesty, shyness, listed as a key vyabhicāri-bhāva in Bharata's Nāṭyaśāstra) and व्रीडितः (abashed/shy)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "व्रीडा",
+        "meaning": "modesty / bashfulness / shyness (Nāṭyaśāstra bhāva)"
+      },
+      {
+        "word": "व्रीडितः / निर्व्रीडः",
+        "meaning": "abashed / shy vs shameless"
+      }
+    ],
     "iast": "vrīḍ[a]",
     "alpha_rank": 932,
     "alpha_aksara": "व"
@@ -25563,8 +25903,23 @@
     "artha_en": "to vomit",
     "lat_3sg": "स्नुह्यति",
     "panini_note": "Pāṇinian ṣopadeśa: ष्णुह; radhādi veṭ (7.2.45; JG table: seṭ)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"स्नुह्यति उद्गिरणे\" (पाणिनीयसूत्रे 'रधादिभ्यश्च' ७.२.४५ वेट् + 'वा द्रुहमुहष्णुहष्णिहाम्' ८.२.३३ — क्तप्रत्यये स्नुग्धः / स्नूढः; दिवादिः परस्मैपदी — स्नुह्यति)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "One of the four famous roots cited together in Pāṇini 8.2.33 (`वा द्रुहमुहष्णुहष्णिहाम्`, giving dual kta forms `स्नुग्धः / स्नूढः`) and a Radhādi Veṭ root (7.2.45): `स्नुह्यति` (snuhyati — 'emits, disgorges, secretes sap'), naming the medicinal Āyurvedic latex plant स्नुही (Euphorbia neriifolia)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्नुग्धः / स्नूढः",
+        "meaning": "disgorged / emitted (dual kta by Pāṇini 8.2.33)"
+      },
+      {
+        "word": "स्नुही",
+        "meaning": "medicinal milky-sap shrub in Āyurveda (Caraka Saṁhitā)"
+      }
+    ],
     "iast": "ṣṇuh[a]",
     "alpha_rank": 1047,
     "alpha_aksara": "ष"
@@ -28080,8 +28435,23 @@
     "artha_en": "to cry, howl, chirp (of animals/birds)",
     "lat_3sg": "वाश्यते",
     "panini_note": "Pāṇinian DP: शब्दे (Jīva Gosvāmī: तिरश्चां ध्वनौ); JG table: sak",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"वाश्यते खगः प्रभाते\" (वाल्मीकिरामायणे / महाभारते) (माधवीयधातुवृत्तौ — \"वाशृ शब्दे दिवादिः आत्मनेपदी सेट् — वाश्यते; वाशितम् = पक्षिणां मधुरः शब्दः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "A Gaṇa 4A seṭ root meaning to cry, sing, low, or call out (of birds and animals: `वाश्यते` — vāśyate), yielding वाशितम् (the distinctive cry or song of birds) and वाशिता (female elephant / woman)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वाशितम्",
+        "meaning": "song or cry of birds and woodland creatures"
+      },
+      {
+        "word": "वाशिता",
+        "meaning": "female elephant / beloved woman"
+      }
+    ],
     "iast": "vāś[ṛ]",
     "alpha_rank": 879,
     "alpha_aksara": "व"
@@ -32318,8 +32688,23 @@
     "artha_en": "to deceive, cheat",
     "lat_3sg": "विचति",
     "panini_note": "Samprasāraṇa before śa (6.1.16)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"विचति व्याजीकरणे / व्यचस्\" (पाणिनीयसूत्रे 'ग्रहिज्यावयिव्यधिवष्टिविचति...' ६.१.१६ सम्प्रसारणे विचति; तुदादिः परस्मैपदी सेट् — 'व्यच व्याजीकरणे')",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Ṛgveda · Mādhavīya Dhātuvṛtti",
+        "translation": "Cited directly in Pāṇini 6.1.16 for undergoing samprasāraṇa (`य → इ` → `विचति`, 'deceives, encompasses, extends wide'; kta `विचितः`), attested in the Ṛgveda as व्यचस् (vast cosmic expanse) and उरुव्यचाः ('wide-expanding')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "व्यचस् / उरुव्यचाः",
+        "meaning": "vast expanse / wide-encompassing (Vedic)"
+      },
+      {
+        "word": "विचितः",
+        "meaning": "encompassed / deceived (samprasāraṇa by Pāṇini 6.1.16)"
+      }
+    ],
     "iast": "vyac[a]",
     "alpha_rank": 921,
     "alpha_aksara": "व"
@@ -37529,8 +37914,23 @@
     "artha_en": "to heap up, collect, erect",
     "lat_3sg": "स्तूपयति",
     "panini_note": "Pāṇinian ṣopadeśa: ष्टूप",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"स्तूपयति समुच्छ्राये\" (माधवीयधातुवृत्तौ — \"स्तूप समुच्छ्राये चुरादिः परस्मैपदी सेट् — स्तूपयति; स्तूपः = शिखरं चैत्यं च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti · Indian Architecture",
+        "translation": "Belonging to Gaṇa 10P (`स्तूपयति` — stūpayati, 'piles high, erects a lofty mound or dome'), this root names स्तूपः (a sacred monumental dome/stūpa, e.g. Sāñcī Stūpa — also a Vedic top-knot/crest of fire in the Ṛgveda!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्तूपः",
+        "meaning": "sacred dome-shaped monument (Stūpa) / lofty pile / crest"
+      },
+      {
+        "word": "स्तूपीकृतः",
+        "meaning": "heaped high into a mound"
+      }
+    ],
     "iast": "ṣṭūp[a]",
     "alpha_rank": 1036,
     "alpha_aksara": "ष"
@@ -37878,8 +38278,27 @@
     "artha_en": "to expend, perish, change",
     "lat_3sg": "व्याययति / व्यययति",
     "panini_note": "Pāṇinian DP: वित्तसमुत्सर्गे (Jīva Gosvāmī: क्षये)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"अविनाशि तु तद्विद्धि येन सर्वमिदं ततम्। विनाशमव्ययस्यास्य न कश्चित्कर्तुमर्हति॥\" (श्रीमद्भगवद्गीता २.१७) (माधवीयधातुवृत्तौ — \"व्यय गतौ भ्वादिः व्ययति/व्ययते; वित्तसमुत्सर्गे चुरादिः व्यययति; न व्येति इति अव्ययम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to spend, expend, dwindle, or pass away (`व्ययति/व्ययते` 1U, `व्यययति` 10P, seṭ). Gives व्ययः (expenditure/decay) and its glorious negation अव्ययः / अव्ययम् — both the Imperishable Self/Lord (Bhagavad Gītā 2.17, 4.1 `इमं... अव्ययम्`) AND Pāṇini's indeclinable Avyaya (`सदृशं त्रिषु लिङ्गेषु... यन्न व्येति तदव्ययम्`)!"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अव्ययः / अव्ययम्",
+        "meaning": "imperishable / immutable Self (Gītā 2.17, 4.1) · indeclinable Sanskrit Avyaya"
+      },
+      {
+        "word": "व्ययः / अपव्ययः",
+        "meaning": "expenditure / passing away · wasteful extravagance"
+      },
+      {
+        "word": "व्ययितः / मितव्ययः",
+        "meaning": "spent / expended · frugal / wise moderation"
+      }
+    ],
     "iast": "vyay[a]",
     "alpha_rank": 924,
     "alpha_aksara": "व"
@@ -38940,8 +39359,27 @@
     "artha_en": "to honor, worship",
     "lat_3sg": "यक्षयते",
     "panini_note": "Ākusmīya 10A",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"वित्तेशो यक्षरक्षसाम्\" (श्रीमद्भगवद्गीता १०.२३) तथा च केनोपनिषदि ३.२ — \"किमिदं यक्षमिति\" (माधवीयधातुवृत्तौ — \"यक्ष पूजायां चुरादिः आत्मनेपदी सेट् — यक्षयते; यक्षः = पूज्यो देवयोनिविशेषः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Kena Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10A (`यक्षयते` — yakṣayate, 'worships, reveres, marvels at'), this root yields यक्षः (a wondrous celestial being — used in Kena Upaniṣad 3.2 when the Devas wonder at the mysterious apparition of Brahman `किमिदं यक्षम्`, in Bhagavad Gītā 10.23, and in the Mahābhārata's immortal Yakṣa-praśna dialogue!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "यक्षः / यक्षिणी",
+        "meaning": "wondrous celestial spirit / guardian of Kubera's treasures (Gītā 10.23, Kena 3.2)"
+      },
+      {
+        "word": "यक्षप्रश्नः",
+        "meaning": "the celebrated Dharma-dialogue between Yudhiṣṭhira and the Yakṣa (Mahābhārata)"
+      },
+      {
+        "word": "यक्षणम्",
+        "meaning": "worshipping / honoring with reverence"
+      }
+    ],
     "iast": "yakṣ[a]",
     "alpha_rank": 743,
     "alpha_aksara": "य"
@@ -40258,8 +40696,23 @@
     "artha_en": "to ask for, choose, desire",
     "lat_3sg": "वरयति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"रामं वरयामास सीता स्वयम्बरे\" (वाल्मीकिरामायणे बालकाण्डे) (माधवीयधातुवृत्तौ — \"वर ईप्सायां चुरादिः कथादिः परस्मैपदी सेट् — वरयति; वरणं प्रार्थनं च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to the kathādi subgroup of Gaṇa 10P (`वरयति` — varayati, 'chooses as spouse, seeks eagerly, solicits a boon'; distinct from 5U `वृञ्` & 9A `वृङ्`), celebrated in epic svayaṁvara scenes (`वरयामास` — 'chose her groom')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वरयात्रा",
+        "meaning": "wedding procession of the bridegroom"
+      },
+      {
+        "word": "वरितः / वरयिता",
+        "meaning": "chosen / suitor / wooer"
+      }
+    ],
     "iast": "vara",
     "alpha_rank": 867,
     "alpha_aksara": "व"
@@ -40764,6 +41217,11 @@
     "panini_note": "",
     "examples": [
       {
+        "quote_html": "\"तत्त्वं सूचयति गुरुः\" (माधवीयधातुवृत्तौ — \"सूच पैशुन्ये / ज्ञापने चुरादिः परस्मैपदी सेट् — सूचयति; सूचना = निदर्शनं वृत्तान्तश्च, सूची = सीवनी अनुक्रमणिका च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10P (`सूचयति` — sūcayati, 'points out, indicates, reveals subtly, informs'), this clear verb yields सूचना (information/indication/notice), सूची (index/list/needle), सूचकः (indicator), and सूचितः (indicated/hinted)."
+      },
+      {
         "quote_html": "<u>सूच</u>यति / <u>सूच</u>ना।",
         "source": "Itihāsa (इतिहासः) · Mahābhārata (महाभारतम्)",
         "translation": "Sūcayati means to indicate, reveal, point out, or foreshadow coming events."
@@ -40777,7 +41235,7 @@
     "derived_words": [
       {
         "word": "सूचना",
-        "meaning": "indication / intimation / notice"
+        "meaning": "information / indication / notification / subtle hint"
       },
       {
         "word": "सूचकः",
@@ -40786,6 +41244,14 @@
       {
         "word": "सूची",
         "meaning": "needle / table of contents / index"
+      },
+      {
+        "word": "सूची / विषयसूची",
+        "meaning": "index / catalog / table of contents / sewing needle"
+      },
+      {
+        "word": "सूचकः / सूचितः",
+        "meaning": "indicator / signifier · indicated / suggested"
       }
     ],
     "iast": "sūca",
@@ -41014,8 +41480,27 @@
     "artha_en": "to perfume, infuse, season",
     "lat_3sg": "वासयति",
     "panini_note": "Pāṇinian DP: उपसेवायाम् (Jīva Gosvāmī: गुणान्तराधाने)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"पुष्पगन्धेन वासयति वनम्\" (योगवासिष्ठे / वेदान्ते — \"वासनाक्षयः\") (माधवीयधातुवृत्तौ — \"वास उपसेवायां / गन्धने चुरादिः परस्मैपदी सेट् — वासयति; वासना = सूक्ष्मसंस्कारः सुगन्धश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Yoga Vāsiṣṭha · Vedānta Tradition · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10P (`वासयति` — vāsayati, 'perfumes, infuses with lingering fragrance, honors/serves'), this root yields one of the deepest psychological concepts of Yoga & Vedānta: वासना (vāsanā — literally the lingering subtle 'fragrance/imprint' of past desires and habits stored in the subconscious mind, `वासनाक्षयः`!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वासना",
+        "meaning": "subtle subconscious impression/tendency ('lingering scent of past karmas')"
+      },
+      {
+        "word": "सुवासः / सुवासितः",
+        "meaning": "sweet fragrance / pleasantly perfumed"
+      },
+      {
+        "word": "अधिवासः / अधिवासनम्",
+        "meaning": "perfuming / preliminary sacred consecration rite before a temple festival"
+      }
+    ],
     "iast": "vāsa",
     "alpha_rank": 880,
     "alpha_aksara": "व"
@@ -41414,8 +41899,27 @@
     "artha_en": "to be heroic, valiant, powerful",
     "lat_3sg": "वीरयते",
     "panini_note": "Āgarvīya 10A",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"वीर्यं तेजः क्षमा धृतिः\" (श्रीमद्भगवद्गीता ११.४० — \"अनन्तवीर्यामितविक्रमस्त्वम्\") (माधवीयधातुवृत्तौ — \"वीर विक्रान्तौ चुरादिः आत्मनेपदी सेट् — वीरयते; वीरः = शूरः, वीर्यम् = सामर्थ्यं पराक्रमश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Nāṭyaśāstra · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10A (`वीरयते` — vīrayate, 'displays heroic valor, acts fearlessly'), this inspiring root gives वीरः (hero, warrior, and the Heroic Vīra-rasa in Nāṭyaśāstra), महावीरः (epithet of Hanumān and Tīrthaṅkara Mahāvīra), and वीर्यम् (vigor, potency, spiritual energy — Bhagavad Gītā 11.40 `अनन्तवीर्यः` & Śānti-mantra `सह वीर्यं करवावहै`!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "वीरः / महावीरः",
+        "meaning": "valiant hero / Vīra-rasa · Great Hero (Hanumān & Lord Mahāvīra)"
+      },
+      {
+        "word": "वीर्यम्",
+        "meaning": "heroic vigor / spiritual potency (Gītā 11.40; सह वीर्यं करवावहै)"
+      },
+      {
+        "word": "वीरत्वम् / वीरगतिः",
+        "meaning": "heroism · glorious martyrdom of a righteous warrior"
+      }
+    ],
     "iast": "vīra",
     "alpha_rank": 898,
     "alpha_aksara": "व"
@@ -41434,8 +41938,27 @@
     "artha_en": "to increase, grow stout",
     "lat_3sg": "स्थूलयते",
     "panini_note": "Āgarvīya 10A",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"स्थूलशरीरम् / स्थूलदृष्टिः\" (वेदान्तसारे — \"स्थूलसूक्ष्मकारणशरीराणि\") (माधवीयधातुवृत्तौ — \"स्थूल परिबृंहणे चुरादिः आत्मनेपदी सेट् — स्थूलयते; स्थूलः = विशालः प्रकटश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vedāntasāra · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10A (`स्थूलयते` — sthūlayate, 'grows large, stout, tangible, or gross'), this root provides the core Vedānta & Sāṅkhya contrast between स्थूलः (gross, physical, visible — `स्थूलशरीरम्`) and सूक्ष्मः (subtle, invisible — `सूक्ष्मशरीरम्`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "स्थूलः / स्थूलशरीरम्",
+        "meaning": "gross / tangible / bulky · the gross physical body (Vedānta)"
+      },
+      {
+        "word": "स्थौल्यम् / स्थूलता",
+        "meaning": "bulkiness / obesity (Āyurveda) / grossness"
+      },
+      {
+        "word": "स्थविष्ठः / स्थवीयान्",
+        "meaning": "stoutest / grosser (superlative/comparative of स्थूल, Pāṇini 6.4.156)"
+      }
+    ],
     "iast": "sthūla",
     "alpha_rank": 1088,
     "alpha_aksara": "स"
@@ -41604,8 +42127,27 @@
     "artha_en": "to string, bind together, compose sūtras",
     "lat_3sg": "सूत्रयति",
     "panini_note": "Pāṇinian DP: वेष्टने / विमोचने (JG: अवमोचने)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"अल्पाक्षरमसन्दिग्धं सारवद्विश्वतोमुखम्। अस्तोभमनवद्यं च सूत्रं सूत्रविदो विदुः॥\" (वायु/पद्मपुराणे सूत्रलक्षणम्) (माधवीयधातुवृत्तौ — \"सूत्र वेष्टने ग्रन्थने च चुरादिः कथादिः — सूत्रयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śāstra Tradition · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10P (`सूत्रयति` — sūtrayati, 'threads together, formulates concisely in aphorisms, orchestrates'), this root defines India's signature intellectual genre: सूत्रम् (an ultra-concise, crystal-clear aphorism — Pāṇini's Aṣṭādhyāyī, Brahma Sūtra, Yoga Sūtra) and सूत्रधारः (stage-director / Cosmic Orchestrator)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सूत्रम्",
+        "meaning": "concise philosophical/grammatical aphorism / thread (Gītā 7.7: सूत्रे मणिगणा इव)"
+      },
+      {
+        "word": "सूत्रधारः",
+        "meaning": "stage director in Sanskrit drama / supreme Orchestrator"
+      },
+      {
+        "word": "सूत्रकारः",
+        "meaning": "master composer of a Sūtra work (Pāṇini, Vyāsa, Patañjali, Gautama)"
+      }
+    ],
     "iast": "sūtra",
     "alpha_rank": 1067,
     "alpha_aksara": "स"
@@ -42118,8 +42660,27 @@
     "artha_en": "to delight, make happy, feel happy",
     "lat_3sg": "सुखयति",
     "panini_note": "Pāṇinian: also sakarmaka ('to gladden'; JG table: ak)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"समदुःखसुखं धीरं सोऽमृतत्वाय कल्पते॥\" (श्रीमद्भगवद्गीता २.१५) तथा च उपनिषदि — \"सर्वे भवन्तु सुखिनः\" (माधवीयधातुवृत्तौ — \"सुख तत्क्रियायां चुरादिः कथादिः परस्मैपदी सेट् — सुखयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Universal Śānti Prayer · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to the kathādi subgroup of Gaṇa 10P (`सुखयति` — sukhayati, 'makes happy, delights, comforts'), this root crowns India's universal benediction (`सर्वे भवन्तु सुखिनः` — 'May all beings be happy!') and Bhagavad Gītā 18.37 distinguishing fleeting pleasure from enduring sāttvic happiness (`सुखम्`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सुखम्",
+        "meaning": "happiness / bliss / ease (Gītā 2.15, 18.37)"
+      },
+      {
+        "word": "सुखी (सुखिन्)",
+        "meaning": "happy / joyful / contented (`सर्वे भवन्तु सुखिनः`)"
+      },
+      {
+        "word": "सुखदः / सुखकरः",
+        "meaning": "bestowing happiness / pleasant / comforting"
+      }
+    ],
     "iast": "sukha",
     "alpha_rank": 1065,
     "alpha_aksara": "स"
@@ -43469,8 +44030,23 @@
     "artha_en": "to cleanse, purify, be clean",
     "lat_3sg": "शुन्धयते / शुन्धति",
     "panini_note": "Optional ṇic",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"शुन्धध्वं दैव्याय कर्मणे\" (यजुर्वेदे — शुद्धिप्रार्थना) (माधवीयधातुवृत्तौ — \"शुन्ध शुद्धौ भ्वादिः शुन्धति, दिवादिः शुन्ध्यति सेट्; शुन्धनं प्रक्षालनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Yajurveda · Mādhavīya Dhātuvṛtti",
+        "translation": "A nasalized Vedic kin of `शुध` meaning to cleanse, purify, or become ritually spotless (`शुन्धति` 1P / `शुन्ध्यति` 4P), resounding in the Yajurvedic consecration mantra `शुन्धध्वं दैव्याय कर्मणे` ('Be purified for the divine rite!')."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "शुन्धनम्",
+        "meaning": "ritual purification / cleansing"
+      },
+      {
+        "word": "शुन्ध्युः",
+        "meaning": "pure / bright / purifying fire or water (Vedic)"
+      }
+    ],
     "iast": "śundh[a]",
     "alpha_rank": 966,
     "alpha_aksara": "श"
