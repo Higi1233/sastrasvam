@@ -2169,3 +2169,46 @@ html[data-theme="light"] .tk-chip-cat { filter: brightness(0.72); }
   .tk-dock, .tk-restore-pill { display: none !important; }
   body.tk-active { padding-bottom: 0 !important; }
 }
+
+/* ==================== Unified Mastery Rule Pill (1x Easy / 2x Good) ==================== */
+.stats-pill.ap-mastery-pill,
+.avy-mastery-pill.ap-mastery-pill {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0.08rem;
+  line-height: 1.2;
+  padding: 0.32rem 0.78rem;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.stats-pill.ap-mastery-pill:hover,
+.avy-mastery-pill.ap-mastery-pill:hover {
+  border-color: var(--accent, #e0a952);
+}
+.ap-mastery-count {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text, #e8e6e1);
+  white-space: nowrap;
+}
+.ap-mastery-rule {
+  font-size: 0.66rem;
+  font-weight: 500;
+  color: var(--muted, #9aa0ad);
+  opacity: 0.82;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.status-badge.good1 {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fcd34d;
+  border: 1px solid rgba(245, 158, 11, 0.45);
+}
+@media (max-width: 600px) {
+  .stats-pill.ap-mastery-pill {
+    align-items: center;
+    padding: 0.28rem 0.65rem;
+  }
+}

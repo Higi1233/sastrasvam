@@ -32,9 +32,15 @@
   }
 
   function updateMasteryPill() {
+    if (window.SastrasvamAP && typeof window.SastrasvamAP.syncMasteryDisplays === "function") {
+      masteredSet = loadMastered();
+      window.SastrasvamAP.syncMasteryDisplays();
+      return;
+    }
     const pill = $("avy-mastery-pill");
     if (pill) {
-      pill.textContent = `${masteredSet.size} / ${allAvyayas.length || 358} Mastered`;
+      pill.classList.add("ap-mastery-pill");
+      pill.innerHTML = `<span class="ap-mastery-count">${masteredSet.size} / ${allAvyayas.length || 358} Mastered</span><span class="ap-mastery-rule">1× Easy · 2× Good</span>`;
     }
   }
 
@@ -75,7 +81,7 @@
       if (cat !== "all" && item.category !== cat) return false;
       if (grp !== "all" && getAksaraGroup(item.iast) !== grp) return false;
       if (qOnly && !(item.examples && item.examples.length)) return false;
-      if (uOnly && masteredSet.has(item.id)) return false;
+      if (uOnly && (window.SastrasvamAP ? window.SastrasvamAP.isCardMastered(window.SastrasvamAP.getState()?.decks?.avyaya?.srs?.[item.id]) : masteredSet.has(item.id))) return false;
       return true;
     });
 

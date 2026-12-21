@@ -104,11 +104,27 @@ function renderFlashcard() {
   }
 
   const d = filteredDhatus[currentIndex];
-  const state = mastery[d.id] || "new";
-
   el("card-counter").textContent = `${currentIndex + 1} / ${filteredDhatus.length}`;
-  badge.textContent = state === "mastered" ? "Mastered" : state === "learning" ? "Learning" : "New";
-  badge.className = `status-badge ${state}`;
+  if (window.SastrasvamAP && typeof window.SastrasvamAP.isCardMastered === "function") {
+    const rec = window.SastrasvamAP.getState()?.decks?.dhatu?.srs?.[d.id];
+    if (window.SastrasvamAP.isCardMastered(rec)) {
+      badge.textContent = "Mastered";
+      badge.className = "status-badge mastered";
+    } else if (window.SastrasvamAP.getGoodStreak(rec) === 1) {
+      badge.textContent = "Good 1/2";
+      badge.className = "status-badge good1";
+    } else if (rec) {
+      badge.textContent = "Learning · 0/2";
+      badge.className = "status-badge learning";
+    } else {
+      badge.textContent = "New";
+      badge.className = "status-badge new";
+    }
+  } else {
+    const state = mastery[d.id] || "new";
+    badge.textContent = state === "mastered" ? "Mastered" : state === "learning" ? "Learning" : "New";
+    badge.className = `status-badge ${state}`;
+  }
 
   el("front-dhatu").textContent = d.dhatu;
   el("front-meta").textContent = formatMeta(d);
@@ -176,8 +192,16 @@ function prevCard() {
 }
 
 function updateMasterySummary() {
+  if (window.SastrasvamAP && typeof window.SastrasvamAP.syncMasteryDisplays === "function") {
+    window.SastrasvamAP.syncMasteryDisplays();
+    return;
+  }
   const count = allDhatus.filter((d) => mastery[d.id] === "mastered").length;
-  el("mastery-summary").textContent = `${count} / ${allDhatus.length} Mastered`;
+  const pill = el("mastery-summary");
+  if (pill) {
+    pill.classList.add("ap-mastery-pill");
+    pill.innerHTML = `<span class="ap-mastery-count">${count} / ${allDhatus.length} Mastered</span><span class="ap-mastery-rule">1× Easy · 2× Good</span>`;
+  }
 }
 
 /* MCQ Mode with Fixed Homophone / Same-Gaṇa Distractor Prioritization */
@@ -311,8 +335,10 @@ function bindEvents() {
     if (e.code === "Space") { e.preventDefault(); flipCard(); }
     if (e.code === "ArrowRight") nextCard();
     if (e.code === "ArrowLeft") prevCard();
-    if (e.key === "1") rateCard("learning");
-    if (e.key === "2") rateCard("mastered");
+    if (!window.SastrasvamAP) {
+      if (e.key === "1") rateCard("learning");
+      if (e.key === "2") rateCard("mastered");
+    }
   });
 }
 

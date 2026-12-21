@@ -1353,7 +1353,7 @@
         const cards = TEN_GANAS.map(([gNum, gName]) => {
           const g = Number(gNum);
           const items = datasets.dhatu.filter((c) => c.gana === g);
-          const mastered = items.filter((c) => dhSrs[c.id] && dhSrs[c.id].reps >= 1 && dhSrs[c.id].lastGrade !== "again").length;
+          const mastered = items.filter((c) => window.SastrasvamAP && window.SastrasvamAP.isCardMastered ? window.SastrasvamAP.isCardMastered(dhSrs[c.id]) : (dhSrs[c.id] && dhSrs[c.id].reps >= 2)).length;
           const errs = items.filter((c) => dhErr[c.id] && dhErr[c.id].stage < 2).length;
           const pct = items.length ? Math.round((mastered / items.length) * 100) : 0;
           return `
@@ -1375,7 +1375,7 @@
         ];
         const cards = catOrder.map(([k, lbl]) => {
           const items = datasets.avyaya.filter((c) => c.category === k);
-          const mastered = items.filter((c) => avSrs[c.id] && avSrs[c.id].reps >= 1 && avSrs[c.id].lastGrade !== "again").length;
+          const mastered = items.filter((c) => window.SastrasvamAP && window.SastrasvamAP.isCardMastered ? window.SastrasvamAP.isCardMastered(avSrs[c.id]) : (avSrs[c.id] && avSrs[c.id].reps >= 2)).length;
           const errs = items.filter((c) => avErr[c.id] && avErr[c.id].stage < 2).length;
           const pct = items.length ? Math.round((mastered / items.length) * 100) : 0;
           return `
@@ -1396,7 +1396,7 @@
           .filter((x) => !q || `${x.word} ${x.sub} ${x.en} ${x.deck}`.toLowerCase().includes(q) || devToIast(x.word).includes(q))
           .slice(0, 60);
         const rows = filtered.map((x) => {
-          const status = x.err && x.err.leech ? "⚠ Leech" : x.err && x.err.stage < 2 ? "🔴 Error Log" : x.srs && x.srs.reps >= 1 ? `✓ SM-2 (${x.srs.interval}d)` : "New";
+          const isM = window.SastrasvamAP?.isCardMastered ? window.SastrasvamAP.isCardMastered(x.srs) : false; const gs = window.SastrasvamAP?.getGoodStreak ? window.SastrasvamAP.getGoodStreak(x.srs) : 0; const status = x.err && x.err.leech ? "⚠ Leech" : x.err && x.err.stage < 2 ? "🔴 Error Log" : isM ? `✓ Mastered (${x.srs.interval}d)` : gs === 1 ? `Good 1/2 (${x.srs.interval}d)` : x.srs ? `Learning 0/2` : "New";
           return `<tr>
             <td>${x.deck}</td>
             <td class="sa" style="font-weight:700;color:var(--accent)">${escapeHtml(x.word)}</td>

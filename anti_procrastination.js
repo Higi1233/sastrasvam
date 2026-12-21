@@ -152,11 +152,109 @@
     };
   }
 
+  /* -------------------- Unified Mastery Rule (1x Easy or 2x Good; Hard/Again -> 0/2) -------------------- */
+  function isCardMastered(rec) {
+    if (!rec) return false;
+    if (typeof rec.mastered === "boolean") return rec.mastered;
+    // Backward-compatible migration for pre-patch SM-2 records
+    if (rec.lastGrade === "again" || rec.lastGrade === "hard") return false;
+    if (rec.lastGrade === "easy" && rec.reps >= 1) return true;
+    if (rec.lastGrade === "good" && rec.reps >= 2) return true;
+    return false;
+  }
+
+  function getGoodStreak(rec) {
+    if (!rec) return 0;
+    if (typeof rec.goodStreak === "number") return rec.goodStreak;
+    if (rec.lastGrade === "again" || rec.lastGrade === "hard") return 0;
+    if (rec.lastGrade === "easy" && rec.reps >= 1) return 2;
+    if (rec.lastGrade === "good") return Math.min(2, rec.reps || 0);
+    return 0;
+  }
+
+  function getMasteredCount(deck) {
+    const srs = state.decks[deck]?.srs || {};
+    return Object.values(srs).filter((rec) => isCardMastered(rec)).length;
+  }
+
+  function syncNativeMastery(deck) {
+    const srs = state.decks[deck]?.srs || {};
+    if (deck === "dhatu") {
+      try {
+        const out = {};
+        for (const [id, rec] of Object.entries(srs)) {
+          out[id] = isCardMastered(rec) ? "mastered" : "learning";
+        }
+        localStorage.setItem("sastrasvam_mastery_v1", JSON.stringify(out));
+      } catch (_) {}
+    } else if (deck === "avyaya") {
+      try {
+        const masteredIds = Object.entries(srs)
+          .filter(([_, rec]) => isCardMastered(rec))
+          .map(([id]) => id);
+        localStorage.setItem("sastrasvam_avyaya_mastered_v1", JSON.stringify(masteredIds));
+      } catch (_) {}
+    }
+  }
+
+  function syncMasteryDisplays() {
+    const slug = window.location.pathname.replace(/^\/|\/$/g, "") || "dhatu";
+    const deck = slug === "avyaya" ? "avyaya" : "dhatu";
+    const dhMastered = getMasteredCount("dhatu");
+    const dhTotal = datasets.dhatu.length || 1142;
+    const avMastered = getMasteredCount("avyaya");
+    const avTotal = datasets.avyaya.length || 358;
+
+    const topPill = document.getElementById("mastery-summary");
+    if (topPill) {
+      const m = deck === "avyaya" ? avMastered : dhMastered;
+      const tot = deck === "avyaya" ? avTotal : dhTotal;
+      topPill.classList.add("ap-mastery-pill");
+      topPill.innerHTML = `<span class="ap-mastery-count">${m} / ${tot} Mastered</span><span class="ap-mastery-rule">1× Easy · 2× Good</span>`;
+      topPill.title = "Mastery rule (all decks): 1× Easy or 2× Good (Hard/Again resets to 0/2) · Click to inspect";
+      topPill.onclick = () => {
+        if (window.SastrasvamSuite) window.SastrasvamSuite.openMasteryInspector(deck);
+      };
+    }
+
+    const avyPill = document.getElementById("avy-mastery-pill");
+    if (avyPill) {
+      avyPill.classList.add("ap-mastery-pill");
+      avyPill.innerHTML = `<span class="ap-mastery-count">${avMastered} / ${avTotal} Mastered</span><span class="ap-mastery-rule">1× Easy · 2× Good</span>`;
+      avyPill.title = "Mastery rule (all decks): 1× Easy or 2× Good (Hard/Again resets to 0/2) · Click to inspect";
+      avyPill.onclick = () => {
+        if (window.SastrasvamSuite) window.SastrasvamSuite.openMasteryInspector("avyaya");
+      };
+    }
+
+    // Update Dhātu flashcard status badge (top right of card)
+    const dhBadge = document.getElementById("card-status-badge");
+    const dhCard = identifyDisplayedDhatu();
+    if (dhBadge && dhCard) {
+      const rec = state.decks.dhatu?.srs?.[dhCard.id];
+      if (isCardMastered(rec)) {
+        dhBadge.textContent = "Mastered";
+        dhBadge.className = "status-badge mastered";
+      } else if (getGoodStreak(rec) === 1) {
+        dhBadge.textContent = "Good 1/2";
+        dhBadge.className = "status-badge good1";
+      } else if (rec) {
+        dhBadge.textContent = "Learning · 0/2";
+        dhBadge.className = "status-badge learning";
+      } else {
+        dhBadge.textContent = "New";
+        dhBadge.className = "status-badge new";
+      }
+    }
+  }
+
   /* -------------------- SM-2 Algorithm & Intervals -------------------- */
   function computeNextSrs(prev, grade) {
+    const prevGoodStreak = getGoodStreak(prev);
+    const prevMastered = isCardMastered(prev);
     const rec = prev
       ? { ...prev }
-      : { reps: 0, interval: 0, ef: 2.5, dueDate: todayKey(), lastGrade: null, lapses: 0, totalReviews: 0 };
+      : { reps: 0, interval: 0, ef: 2.5, dueDate: todayKey(), lastGrade: null, lapses: 0, totalReviews: 0, goodStreak: 0, mastered: false };
     rec.totalReviews += 1;
     rec.lastGrade = grade;
 
@@ -166,17 +264,23 @@
       rec.lapses += 1;
       rec.ef = Math.max(1.3, Number((rec.ef - 0.2).toFixed(2)));
       rec.dueDate = todayKey(0);
+      rec.goodStreak = 0;
+      rec.mastered = false;
     } else if (grade === "hard") {
       rec.reps = Math.max(1, rec.reps);
       rec.interval = rec.reps <= 1 ? 1 : Math.max(1, Math.round(rec.interval * 1.2));
       rec.ef = Math.max(1.3, Number((rec.ef - 0.14).toFixed(2)));
       rec.dueDate = todayKey(rec.interval);
+      rec.goodStreak = 0;
+      rec.mastered = false;
     } else if (grade === "good") {
       rec.reps += 1;
       if (rec.reps === 1) rec.interval = 1;
       else if (rec.reps === 2) rec.interval = 6;
       else rec.interval = Math.max(2, Math.round(rec.interval * rec.ef));
       rec.dueDate = todayKey(rec.interval);
+      rec.goodStreak = prevGoodStreak + 1;
+      rec.mastered = prevMastered || rec.goodStreak >= 2;
     } else if (grade === "easy") {
       rec.reps += 1;
       if (rec.reps === 1) rec.interval = 4;
@@ -184,6 +288,8 @@
       else rec.interval = Math.max(4, Math.round(rec.interval * rec.ef * 1.3));
       rec.ef = Math.min(3.0, Number((rec.ef + 0.1).toFixed(2)));
       rec.dueDate = todayKey(rec.interval);
+      rec.goodStreak = Math.max(2, prevGoodStreak + 1);
+      rec.mastered = true;
     }
     return rec;
   }
@@ -278,7 +384,7 @@
   function getMilestoneInfo(deck) {
     const ds = state.decks[deck];
     const masteredIds = Object.entries(ds.srs)
-      .filter(([_, rec]) => rec.reps >= 1 && rec.lastGrade !== "again" && rec.lastGrade !== "hard")
+      .filter(([_, rec]) => isCardMastered(rec))
       .map(([id]) => id);
 
     const count = masteredIds.length;
@@ -399,15 +505,7 @@
       }
       ds.checkpointCount += 1;
 
-      // Sync Avyaya native mastery if mastered
-      if (deck === "avyaya" && ds.srs[cardId].reps >= 1) {
-        try {
-          const avyKey = "sastrasvam_avyaya_mastered_v1";
-          const m = new Set(JSON.parse(localStorage.getItem(avyKey) || "[]"));
-          m.add(cardId);
-          localStorage.setItem(avyKey, JSON.stringify([...m]));
-        } catch (_) {}
-      }
+      // Mastery synced uniformly below via syncNativeMastery(deck)
 
       if (ds.checkpointCount >= CHECKPOINT_TARGET) {
         // Check Exclusive Milestone Gate first (skips standard checkpoint to avoid double-testing!)
@@ -421,10 +519,12 @@
       }
     }
 
+    syncNativeMastery(deck);
     saveState();
     hideLegacyRatingButtons();
     renderHud();
     renderLockOverlays();
+    syncMasteryDisplays();
     renderInlineGradeBar("dhatu");
     renderInlineGradeBar("avyaya");
 
@@ -1206,7 +1306,9 @@
             enqueueRecovery(s.deck, cardId, `srs_${g}`);
             logError(s.deck, cardId, `srs_${g}`, g === "again" ? "srs_lapse" : "srs_hard", null);
           }
+          syncNativeMastery(s.deck);
           saveState();
+          syncMasteryDisplays();
           s.index += 1;
           s.flipped = false;
           renderSrsDueCard();
@@ -1436,8 +1538,11 @@
           if (!parsed.decks || !parsed.decks.dhatu || !parsed.decks.avyaya) throw new Error("Invalid schema");
           state = parsed;
           saveState();
+          syncNativeMastery("dhatu");
+          syncNativeMastery("avyaya");
           renderHud();
           renderLockOverlays();
+          syncMasteryDisplays();
           document.getElementById("ap-backup-msg").textContent = "Backup restored successfully!";
         } catch (err) {
           document.getElementById("ap-backup-msg").style.color = "#fca5a5";
@@ -1450,9 +1555,11 @@
       resetBtn.onclick = () => {
         if (confirm(`Reset ALL SM-2, Checkpoint, Recovery, and Error Log data for ${deckTitle}?`)) {
           state.decks[s.deck] = defaultDeckState();
+          syncNativeMastery(s.deck);
           saveState();
           renderHud();
           renderLockOverlays();
+          syncMasteryDisplays();
           renderInspector();
         }
       };
@@ -1687,36 +1794,44 @@
     const err = ds.errorLog[card.id];
     const rec = ds.recoveryQueue[card.id];
 
+    const curMastered = isCardMastered(prev);
+    const curStreak = getGoodStreak(prev);
     const badges = [];
     if (!prev) badges.push(`<span class="ap-badge-mini">New Card</span>`);
     else badges.push(`<span class="ap-badge-mini">SM-2: ${prev.interval}d · EF ${prev.ef.toFixed(2)}</span>`);
+    if (curMastered) badges.push(`<span class="ap-badge-mini grad">✓ Mastered</span>`);
+    else if (curStreak === 1) badges.push(`<span class="ap-badge-mini err">Good 1/2</span>`);
+    else if (prev) badges.push(`<span class="ap-badge-mini">Mastery 0/2</span>`);
     if (rec && rec.remaining > 0) badges.push(`<span class="ap-badge-mini leech">2× Rec (${2 - rec.remaining}/2)</span>`);
     if (err && err.stage < 2) badges.push(`<span class="ap-badge-mini err">${err.stage === 0 ? "Day+1" : "Day+3"} Error Log</span>`);
     if (err && err.stage === 2) badges.push(`<span class="ap-badge-mini grad">🎓 Graduated</span>`);
     if (err && err.leech) badges.push(`<span class="ap-badge-mini leech">⚠ Leech (${err.errorCount}×)</span>`);
 
+    const goodMasteryHint = curMastered ? "Mastered" : (curStreak >= 1 ? "2/2 ★ Master" : "1/2 Good");
+    const easyMasteryHint = curMastered ? "Mastered" : "★ Master";
+
     bar.dataset.cardId = card.id;
     bar.innerHTML = `
       <div class="ap-grade-status">
-        <span>Grade Active Recall <span style="opacity:.7">(Keys 1–4)</span></span>
+        <span>Grade Active Recall <span style="opacity:.7">(Keys 1–4 · Mastery: 1× Easy or 2× Good)</span></span>
         <span class="ap-status-badges">${badges.join("")}</span>
       </div>
       <div class="ap-grade-grid">
         <button type="button" class="ap-grade-btn g-again" data-ap-g="again">
           <span class="ap-g-title">1 · Again</span>
-          <span class="ap-g-sub">${previewIntervalLabel(prev, "again")}</span>
+          <span class="ap-g-sub">${previewIntervalLabel(prev, "again")} · 0/2</span>
         </button>
         <button type="button" class="ap-grade-btn g-hard" data-ap-g="hard">
           <span class="ap-g-title">2 · Hard</span>
-          <span class="ap-g-sub">${previewIntervalLabel(prev, "hard")}</span>
+          <span class="ap-g-sub">${previewIntervalLabel(prev, "hard")} · 0/2</span>
         </button>
         <button type="button" class="ap-grade-btn g-good" data-ap-g="good">
           <span class="ap-g-title">3 · Good</span>
-          <span class="ap-g-sub">${previewIntervalLabel(prev, "good")} (+1/10)</span>
+          <span class="ap-g-sub">${previewIntervalLabel(prev, "good")} · ${goodMasteryHint}</span>
         </button>
         <button type="button" class="ap-grade-btn g-easy" data-ap-g="easy">
           <span class="ap-g-title">4 · Easy</span>
-          <span class="ap-g-sub">${previewIntervalLabel(prev, "easy")} (+1/10)</span>
+          <span class="ap-g-sub">${previewIntervalLabel(prev, "easy")} · ${easyMasteryHint}</span>
         </button>
       </div>`;
 
@@ -1767,6 +1882,7 @@
         const obs2 = new MutationObserver(() => {
           const b = document.getElementById(backId);
           if (b && !b.classList.contains("hidden")) renderInlineGradeBar(deck);
+          syncMasteryDisplays();
         });
         obs2.observe(coreEl, { childList: true, characterData: true, subtree: true });
       }
@@ -1778,6 +1894,7 @@
         setTimeout(() => {
           renderHud();
           renderLockOverlays();
+          syncMasteryDisplays();
         }, 40);
       });
     });
@@ -1840,6 +1957,7 @@
     hideLegacyRatingButtons();
     renderHud();
     renderLockOverlays();
+    syncMasteryDisplays();
     renderInlineGradeBar("dhatu");
     renderInlineGradeBar("avyaya");
 
@@ -1847,11 +1965,16 @@
     setTimeout(() => {
       renderHud();
       renderLockOverlays();
+      syncMasteryDisplays();
     }, 350);
   }
 
   window.SastrasvamAP = {
     getState: () => state,
+    isCardMastered,
+    getGoodStreak,
+    getMasteredCount,
+    syncMasteryDisplays,
     openErrorInspector,
     renderHud,
     renderLockOverlays,

@@ -71,28 +71,9 @@
   /* -------------------- 2. Live Header Mastery Pill Sync -------------------- */
   function syncHeaderMasteryPill() {
     if (!window.SastrasvamAP) return;
-    const ap = window.SastrasvamAP.getState();
-    if (!ap || !ap.decks) return;
-
-    const header = document.querySelector("header");
-    if (!header) return;
-    const pill = Array.from(header.querySelectorAll("div, span, button")).find((el) =>
-      /\d+\s*\/\s*\d+\s*(Mastered|SM-2)/i.test(el.textContent || "")
-    );
-    if (!pill) return;
-
-    const slug = window.location.pathname.replace(/^\/|\/$/g, "") || "dhatu";
-    const deck = slug === "avyaya" ? "avyaya" : "dhatu";
-    const srs = ap.decks[deck]?.srs || {};
-    const mastered = Object.values(srs).filter((r) => r.reps >= 1 && r.lastGrade !== "again" && r.lastGrade !== "hard").length;
-    const total = deck === "avyaya" ? (allAvyayas.length || 358) : (allDhatus.length || 1138);
-    const label = `${mastered} / ${total} SM-2`;
-    if (pill.textContent.trim() !== label) pill.textContent = label;
-    pill.title = "Synced live with SM-2 Anti-Procrastination mastery (click to inspect)";
-    pill.style.cursor = "pointer";
-    pill.onclick = () => {
-      if (window.SastrasvamSuite) window.SastrasvamSuite.openMasteryInspector(deck);
-    };
+    if (typeof window.SastrasvamAP.syncMasteryDisplays === "function") {
+      window.SastrasvamAP.syncMasteryDisplays();
+    }
   }
 
   /* -------------------- 3. Global Command Palette (Ctrl+K / /) -------------------- */
@@ -975,12 +956,24 @@
     syncHeaderMasteryPill();
 
     document.addEventListener("click", (e) => {
-      if (e.target.closest && e.target.closest("[data-ap-g]")) {
-        const g = e.target.closest("[data-ap-g]").dataset.apG;
-        if (g === "good" || g === "easy") showToast(`Graded ${g.toUpperCase()} · +1 toward 10-card Checkpoint`, "ok");
-        else showToast(`Graded ${g.toUpperCase()} · Queued for 2× Recovery & Day+1 Error Log`, "warn");
-        setTimeout(syncHeaderMasteryPill, 80);
-      }
+      const btn = e.target.closest && e.target.closest("[data-ap-g]");
+      if (!btn) return;
+      const g = btn.dataset.apG;
+      const bar = btn.closest(".ap-grade-wrap");
+      const cardId = bar?.dataset?.cardId;
+      const deck = bar?.id === "ap-grade-avyaya" ? "avyaya" : "dhatu";
+      setTimeout(() => {
+        const rec = cardId && window.SastrasvamAP ? window.SastrasvamAP.getState()?.decks?.[deck]?.srs?.[cardId] : null;
+        if (g === "easy") {
+          showToast("Graded EASY · Mastered! (+1/10 Checkpoint)", "ok");
+        } else if (g === "good") {
+          const isM = window.SastrasvamAP && window.SastrasvamAP.isCardMastered(rec);
+          showToast(isM ? "Graded GOOD · 2/2 Mastered! (+1/10 Checkpoint)" : "Graded GOOD · 1/2 toward Mastery (+1/10 Checkpoint)", "ok");
+        } else {
+          showToast(`Graded ${g.toUpperCase()} · Mastery reset to 0/2 · Queued for 2× Recovery`, "warn");
+        }
+        syncHeaderMasteryPill();
+      }, 60);
     });
   }
 
