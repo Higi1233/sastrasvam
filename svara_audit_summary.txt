@@ -1,0 +1,51 @@
+Śāstrasvam — Complete Vedic Svara Audit Summary
+==================================================
+Total Dhātus Audited        : 1142
+Total Derived-Word Entries  : 3726
+Total Unique Word Tokens    : 4603
+
+Unique Word Tokens by Svara Tier:
+  2136  same_svara_context
+  1592  krt_svara
+   732  classical_or_verb
+    83  compound_svara
+    22  svarita_tit
+    17  minimal_pair
+    16  trc_vs_trn
+     5  dirgha_svarita
+
+Derived-Word Entries by Primary Svara Tier:
+  2066  same_svara_context
+  1058  krt_svara
+   453  classical_or_verb
+    86  compound_svara
+    24  svarita_tit
+    19  trc_vs_trn
+    15  minimal_pair
+     5  dirgha_svarita
+
+Key Verified Minimal Pairs (udātta / anudātta / svarita):
+  • अजः [अज]: अज॑ः (ájaḥ) = unborn (the unborn Lord, Brahmā, King Aja) | अ॒जः (ajáḥ) = he-goat; driver, impeller
+  • अजा [अज]: अजा॑ (ájā) = unborn (Prakṛti / Māyā) | अ॒जा (ajā́) = she-goat
+  • इष्टिः [यज]: इष्टि॑ः (íṣṭiḥ) = sacrificial offering (yaj) / wish (iṣ) in Pāṇini | इ॒ष्टिः (iṣṭíḥ) = impulse, quest, desire, rite in Ṛgveda
+  • कालः [कल]: का॒लः (kāláḥ) = Time, appointed season, Fate, Death | काल॑ः (kā́laḥ) = dark-blue, black (lexical homonym)
+  • क्षयः [क्षि]: क्षय॑ः (kṣáyaḥ) = abode, dwelling (from क्षि 6P) | क्ष॒यः (kṣayáḥ) = decay, destruction, waning (from क्षि 1P)
+  • तपः [तप]: तप॑ः (tápaḥ) = heat, warmth, spiritual austerity (tapas) | त॒पाः (tapā́ḥ) = glowing, burning, ascetic
+  • देवः [दिवु]: दे॒वः (deváḥ) = shining deity, god (statement/subject) | देव॑ (déva) = 'O Lord / O Deity!' (direct address, clause-initial)
+  • पाकः [डुपचष्]: पाक॑ः (pā́kaḥ) = cooking, baking, ripening, digestion | पा॒कः (pākáḥ) = simple, young, guileless, raw (Ṛgvedic adj.)
+  • ब्रह्म [बृहि]: ब्रह्म॑ (bráhma) = sacred hymn, prayer, Veda, Infinite Absolute | ब्र॒ह्मा (brahmā́) = Brahmā priest / Lord Brahmā, the Creator
+  • ब्रह्मन् [बृहि]: ब्रह्म॑न् (bráhman) = sacred utterance, Veda, Supreme Absolute | ब्र॒ह्मन् (brahmán) = priest, Creator Brahmā
+  • मनः [मन]: मन॑ः (mánaḥ) = mind, thought, inner organ | -म॒नाः (-manā́ḥ) = minded (e.g. सु॒म॒नाः, म॒न्म॒नाः)
+  • मनस् [मन]: मन॑स् (mánas) = mind, inner faculty | -म॒नस् (-manás) = '-minded' (in Tatpuruṣa/adj. stems)
+  • वरः [वृञ्]: वर॑ः (váraḥ) = choice, wish, boon, favor (ap action noun) | व॒रः (varáḥ) = suitor, bridegroom, chooser (ac agent noun)
+  • वरम् [वॄ]: वर॑म् (váram) = choice, boon; better, preferable | व॒रम् (varám) = suitor, bridegroom (accusative)
+  • वेदः [विद]: वेद॑ः (védaḥ) = sacred knowledge, the Veda (from विद 2P) | वे॒दः (vedáḥ) = tuft/bundle of kuśa grass used in ritual (from विद 6U)
+  • शमः [शमु]: शम॑ः (śámaḥ) = calmness, tranquility, inner peace | श॒मः (śamáḥ) = calming, tranquilizing (agentive adj.)
+  • सुरा [षुञ्]: सु॒रा (surā́) = fermented liquor / Soma-like spirituous brew (Vedic) | सुर॑ः (súraḥ) = deity / celestial being (distinct gender/origin)
+
+Dīrgha Svarita / Kṣaipra Svarita Words:
+  • अभ्यासः [असु]: When udātta i in abhí fuses with anudātta ā in āsáḥ (throwing/repetition), yaṇ-sandhi yields long svarita (᳚ in Taittirīya notation).
+  • द्यौः [दिवु]: Classic Vedic mobile-accent stem (div-/dyu-): udātta rests on the stem in strong cases and shifts to the case-ending in weak cases.
+  • न्यायः [णीञ्]: Textbook kṣaipra dīrgha svarita: when udātta í undergoes yaṇ-sandhi before anudātta ā́→ā, the resulting long syllable carries double-stroke dīrgha svarita (᳚) in Taittirīya/Yajurveda notation.
+  • प्रत्याहारः [हृञ्]: Long-vowel kṣaipra svarita arises from prati + āhāra; Yoga sense ('sense-withdrawal') vs grammatical sense ('Śiva-sūtra condensation') share this accent and differ by domain.
+  • वीर्यम् [वीर]: Classic Ṛgvedic/Yajurvedic independent (jātya) svarita word (RV 1.32.5 vīryā̀ṇi).
