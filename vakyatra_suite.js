@@ -924,6 +924,105 @@
     }
   }
 
+  /* -------------------- Timed Exam & RC Persistence (No Reset on Close/Refresh) -------------------- */
+  const VS_EXAM_STORE_KEY = "sastrasvam_vs_exam_v1";
+  const VS_RC_STORE_KEY = "sastrasvam_vs_rc_v1";
+  let activeTimedExamRef = null; // { mode, snapshot() }
+
+  function readVsExamStore() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(VS_EXAM_STORE_KEY) || "{}");
+      if (raw && typeof raw === "object") {
+        return {
+          placement: raw.placement || null,
+          mastery: raw.mastery || null,
+          activeOpenMode: raw.activeOpenMode || null,
+        };
+      }
+    } catch (_) {}
+    return { placement: null, mastery: null, activeOpenMode: null };
+  }
+
+  function writeVsExamStore(store) {
+    try {
+      localStorage.setItem(VS_EXAM_STORE_KEY, JSON.stringify(store));
+    } catch (_) {}
+    updateExamResumeButtons();
+  }
+
+  function saveVsExamProgress(snap, markOpen = true) {
+    if (!snap || !snap.mode) return;
+    const store = readVsExamStore();
+    store[snap.mode] = { ...snap, updatedAt: Date.now() };
+    if (markOpen) store.activeOpenMode = snap.mode;
+    writeVsExamStore(store);
+  }
+
+  function clearVsExamProgress(mode) {
+    const store = readVsExamStore();
+    store[mode] = null;
+    if (store.activeOpenMode === mode) store.activeOpenMode = null;
+    writeVsExamStore(store);
+  }
+
+  function getSavedVsExam(mode) {
+    const store = readVsExamStore();
+    const s = store[mode];
+    if (!s || !Array.isArray(s.questions) || !s.questions.length) return null;
+    if (typeof s.idx !== "number" || s.idx >= s.questions.length || s.secLeft <= 0) return null;
+    return s;
+  }
+
+  function updateExamResumeButtons() {
+    const pBtn = document.getElementById("vs-btn-place");
+    const mBtn = document.getElementById("vs-btn-mastery");
+    const sp = getSavedVsExam("placement");
+    const sm = getSavedVsExam("mastery");
+    if (pBtn) {
+      pBtn.textContent = sp ? `🎯 Resume Placement (Q${sp.idx + 1}/${sp.questions.length})` : "🎯 Placement";
+    }
+    if (mBtn) {
+      mBtn.textContent = sm ? `👑 Resume Mastery (Q${sm.idx + 1}/${sm.questions.length})` : "👑 Mastery Exam";
+    }
+  }
+
+  function readRcStore() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(VS_RC_STORE_KEY) || "{}");
+      if (raw && typeof raw === "object") return { selectedIdx: raw.selectedIdx || 0, answers: raw.answers || {} };
+    } catch (_) {}
+    return { selectedIdx: 0, answers: {} };
+  }
+
+  function writeRcStore(data) {
+    try {
+      localStorage.setItem(VS_RC_STORE_KEY, JSON.stringify(data));
+    } catch (_) {}
+  }
+
+  function isVsTimedExamOpen() {
+    const bd = document.getElementById("vs-backdrop");
+    return !!(bd && !bd.classList.contains("hidden") && activeTimedExamRef);
+  }
+
+  window.addEventListener("beforeunload", (e) => {
+    if (isVsTimedExamOpen()) {
+      saveVsExamProgress(activeTimedExamRef.snapshot(), true);
+      e.preventDefault();
+      e.returnValue = "";
+    }
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden" && isVsTimedExamOpen()) {
+      saveVsExamProgress(activeTimedExamRef.snapshot(), true);
+    }
+  });
+  window.addEventListener("pagehide", () => {
+    if (isVsTimedExamOpen()) {
+      saveVsExamProgress(activeTimedExamRef.snapshot(), true);
+    }
+  });
+
   function openVsModal(titleHtml, bodyHtml) {
     stopTimer();
     const bd = document.getElementById("vs-backdrop");
@@ -933,9 +1032,22 @@
   }
 
   function closeVsModal() {
+    if (activeTimedExamRef) {
+      const snap = activeTimedExamRef.snapshot();
+      if (snap && snap.idx < snap.questions.length && snap.secLeft > 0) {
+        saveVsExamProgress(snap, false);
+      }
+      activeTimedExamRef = null;
+    }
+    const store = readVsExamStore();
+    if (store.activeOpenMode) {
+      store.activeOpenMode = null;
+      writeVsExamStore(store);
+    }
     stopTimer();
     const bd = document.getElementById("vs-backdrop");
     if (bd) bd.classList.add("hidden");
+    updateExamResumeButtons();
   }
 
   function ensureSuiteModal() {
@@ -1020,14 +1132,21 @@
     };
   }
 
-  async function openPlacementExam() {
+  async function openPlacementExam(forceNew = false) {
+    if (!forceNew) {
+      const saved = getSavedVsExam("placement");
+      if (saved) {
+        runTimedExam({ ...saved, resumed: true });
+        return;
+      }
+    }
     if (!datasets.dhatu.length && window.SastrasvamCache) {
       datasets.dhatu = await window.SastrasvamCache.getDhatus();
       datasets.avyaya = await window.SastrasvamCache.getAvyayas();
     }
     if (!datasets.dhatu.length) return;
-    const dhQuoted = datasets.dhatu.filter((c) => Array.isArray(c.examples) && c.examples.some((e) => e && e.quote_html && e.quote_html.includes("<u>")));
-    const avyQuoted = datasets.avyaya.filter((c) => Array.isArray(c.examples) && c.examples.some((e) => e && e.quote_html && e.quote_html.includes("<u>")));
+    const dhQuoted = datasets.dhatu.filter((c) => c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>"));
+    const avyQuoted = datasets.avyaya.filter((c) => c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>"));
     const g1 = datasets.dhatu.filter((c) => c.gana === 1 && c.examples && c.examples.length);
     const otherG = datasets.dhatu.filter((c) => c.gana > 1 && c.examples && c.examples.length);
 
@@ -1053,14 +1172,21 @@
   }
 
   /* -------------------- 2. Gold-Border 60-Minute Grand Mastery Exam -------------------- */
-  async function openGrandMasteryExam() {
+  async function openGrandMasteryExam(forceNew = false) {
+    if (!forceNew) {
+      const saved = getSavedVsExam("mastery");
+      if (saved) {
+        runTimedExam({ ...saved, resumed: true });
+        return;
+      }
+    }
     if (!datasets.dhatu.length && window.SastrasvamCache) {
       datasets.dhatu = await window.SastrasvamCache.getDhatus();
       datasets.avyaya = await window.SastrasvamCache.getAvyayas();
     }
     if (!datasets.dhatu.length) return;
-    const dhQuoted = shuffle(datasets.dhatu.filter((c) => Array.isArray(c.examples) && c.examples.some((e) => e && e.quote_html && e.quote_html.includes("<u>"))));
-    const avyQuoted = shuffle(datasets.avyaya.filter((c) => Array.isArray(c.examples) && c.examples.some((e) => e && e.quote_html && e.quote_html.includes("<u>"))));
+    const dhQuoted = shuffle(datasets.dhatu.filter((c) => c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>")));
+    const avyQuoted = shuffle(datasets.avyaya.filter((c) => c.examples && c.examples.length && c.examples[0].quote_html.includes("<u>")));
 
     const qs = [];
     // 15 Dhātu Meaning + Laṭ + Gaṇa across all 10 Gaṇas
@@ -1103,14 +1229,36 @@
   }
 
   function runTimedExam(cfg) {
-    let idx = 0;
-    let score = 0;
-    let secLeft = cfg.durationSec;
-    let answered = false;
-    const domainScores = {};
+    let idx = typeof cfg.idx === "number" ? cfg.idx : 0;
+    let score = typeof cfg.score === "number" ? cfg.score : 0;
+    let secLeft = typeof cfg.secLeft === "number" ? cfg.secLeft : cfg.durationSec;
+    let answered = !!cfg.answered;
+    let selectedOptIdx = cfg.selectedOptIdx !== undefined ? cfg.selectedOptIdx : null;
+    let resumedNotice = !!cfg.resumed;
+    const domainScores = cfg.domainScores ? JSON.parse(JSON.stringify(cfg.domainScores)) : {};
+
+    function snapshot() {
+      return {
+        title: cfg.title,
+        mode: cfg.mode,
+        durationSec: cfg.durationSec,
+        questions: cfg.questions,
+        idx,
+        score,
+        secLeft,
+        answered,
+        selectedOptIdx,
+        domainScores,
+      };
+    }
+
+    activeTimedExamRef = { mode: cfg.mode, snapshot };
+    saveVsExamProgress(snapshot(), true);
 
     function finish(timedOut = false) {
       stopTimer();
+      activeTimedExamRef = null;
+      clearVsExamProgress(cfg.mode);
       const pct = Math.round((score / cfg.questions.length) * 100);
       let rank = "Praveśa (Foundation)";
       let rec = "Start with the 300 Scriptural Core Dhātus (toggle 'Scriptural quotes only') and Time/Conjunction Avyayas.";
@@ -1159,10 +1307,15 @@
     function renderQ() {
       if (idx >= cfg.questions.length) { finish(false); return; }
       const q = cfg.questions[idx];
-      answered = false;
       document.getElementById("vs-modal-title").innerHTML = `${cfg.title} <span class="vs-timer-pill" id="vs-clock" style="margin-left:0.6rem">⏱ ${formatClock(secLeft)}</span>`;
       const body = document.getElementById("vs-modal-body");
+      const resumeBar = resumedNotice
+        ? `<div style="margin-bottom:0.75rem;padding:0.5rem 0.75rem;border-radius:9px;background:rgba(16,185,129,0.12);border:1px solid rgba(16,185,129,0.35);color:#6ee7b7;font-size:0.8rem">
+             ↩ Resumed from <strong>Question ${idx + 1} / ${cfg.questions.length}</strong> (${formatClock(secLeft)} remaining — auto-saved).
+           </div>`
+        : "";
       body.innerHTML = `
+        ${resumeBar}
         <div class="ap-exam-meta">
           <span>Question <strong>${idx + 1}</strong> / ${cfg.questions.length} · Score: <strong>${score}</strong></span>
           <span class="ap-q-badge" style="margin:0">${escapeHtml(q.tierName)}</span>
@@ -1173,15 +1326,35 @@
         </div>
         <div class="ap-opts" id="vs-ex-opts"></div>
         <div class="ap-feedback hidden" id="vs-ex-fb"></div>
-        <div class="ap-modal-footer">
+        <div class="ap-modal-footer" style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap">
+          <button type="button" class="vs-btn" id="vs-ex-restart" style="font-size:0.78rem;opacity:0.8">↻ Restart Exam</button>
           <button type="button" class="ap-cta-btn hidden" id="vs-ex-next">${idx + 1 >= cfg.questions.length ? "Finish Exam →" : "Next Question →"}</button>
         </div>`;
 
       const optsWrap = document.getElementById("vs-ex-opts");
       const fb = document.getElementById("vs-ex-fb");
       const nextBtn = document.getElementById("vs-ex-next");
+      const restartBtn = document.getElementById("vs-ex-restart");
 
-      q.opts.forEach((o) => {
+      function showAnsweredState(chosenIdx) {
+        const chosen = q.opts[chosenIdx];
+        optsWrap.querySelectorAll("button").forEach((b, i) => {
+          b.disabled = true;
+          if (q.opts[i].ok) b.classList.add("correct");
+          if (i === chosenIdx && !q.opts[i].ok) b.classList.add("wrong");
+        });
+        if (chosen && chosen.ok) {
+          fb.className = "ap-feedback ok";
+          fb.innerHTML = `<strong>✓ Correct!</strong> ${q.exp}`;
+        } else {
+          fb.className = "ap-feedback bad";
+          fb.innerHTML = `<strong>✗ Incorrect.</strong> ${q.exp}`;
+        }
+        fb.classList.remove("hidden");
+        nextBtn.classList.remove("hidden");
+      }
+
+      q.opts.forEach((o, oIdx) => {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "ap-opt-btn";
@@ -1189,53 +1362,74 @@
         btn.onclick = () => {
           if (answered) return;
           answered = true;
+          selectedOptIdx = oIdx;
+          resumedNotice = false;
           domainScores[q.tierName] = domainScores[q.tierName] || { ok: 0, tot: 0 };
           domainScores[q.tierName].tot += 1;
-          optsWrap.querySelectorAll("button").forEach((b, i) => {
-            b.disabled = true;
-            if (q.opts[i].ok) b.classList.add("correct");
-          });
           if (o.ok) {
             score += 1;
             domainScores[q.tierName].ok += 1;
-            btn.classList.add("correct");
-            fb.className = "ap-feedback ok";
-            fb.innerHTML = `<strong>✓ Correct!</strong> ${q.exp}`;
-          } else {
-            btn.classList.add("wrong");
-            fb.className = "ap-feedback bad";
-            fb.innerHTML = `<strong>✗ Incorrect.</strong> ${q.exp}`;
           }
-          fb.classList.remove("hidden");
-          nextBtn.classList.remove("hidden");
+          saveVsExamProgress(snapshot(), true);
+          showAnsweredState(oIdx);
         };
         optsWrap.appendChild(btn);
       });
-      nextBtn.onclick = () => { idx++; renderQ(); };
+
+      if (answered && selectedOptIdx !== null && selectedOptIdx !== undefined) {
+        showAnsweredState(selectedOptIdx);
+      }
+
+      nextBtn.onclick = () => {
+        idx++;
+        answered = false;
+        selectedOptIdx = null;
+        resumedNotice = false;
+        saveVsExamProgress(snapshot(), true);
+        renderQ();
+      };
+
+      restartBtn.onclick = () => {
+        if (!confirm("Discard your current progress and restart this exam from Question 1?")) return;
+        stopTimer();
+        activeTimedExamRef = null;
+        clearVsExamProgress(cfg.mode);
+        if (cfg.mode === "placement") openPlacementExam(true);
+        else openGrandMasteryExam(true);
+      };
     }
 
     openVsModal(cfg.title, "");
     renderQ();
+    let tickCount = 0;
     activeTimer = setInterval(() => {
       secLeft--;
+      tickCount++;
       const cl = document.getElementById("vs-clock");
       if (cl) cl.textContent = `⏱ ${formatClock(secLeft)}`;
+      if (tickCount % 3 === 0 && secLeft > 0) {
+        saveVsExamProgress(snapshot(), true);
+      }
       if (secLeft <= 0) finish(true);
     }, 1000);
   }
 
   /* -------------------- 3. Śāstra Reading Comprehension & Word-by-Word Decoder -------------------- */
-  function openReadingComp(selectedIdx = 0) {
-    const p = RC_PASSAGES[selectedIdx] || RC_PASSAGES[0];
+  function openReadingComp(selectedIdxArg = null) {
+    const rcStore = readRcStore();
+    let selectedIdx = selectedIdxArg !== null && selectedIdxArg !== undefined ? selectedIdxArg : (rcStore.selectedIdx || 0);
     let selectedWordIdx = 0;
 
     function renderRc() {
+      rcStore.selectedIdx = selectedIdx;
+      writeRcStore(rcStore);
       const tabs = RC_PASSAGES.map((item, i) => {
         const done = examStats.rcCleared.includes(item.id);
         return `<button type="button" class="ap-tab-btn ${i === selectedIdx ? "active" : ""}" data-rc-i="${i}">${done ? "✓ " : ""}${escapeHtml(item.level.split("·")[0].trim())}: ${escapeHtml(item.title.split("—")[0].trim())}</button>`;
       }).join("");
 
-      const cur = RC_PASSAGES[selectedIdx];
+      const cur = RC_PASSAGES[selectedIdx] || RC_PASSAGES[0];
+      const savedAns = rcStore.answers[cur.id] || {};
       const wChips = cur.words
         .map((w, wi) => `<button type="button" class="vs-word-chip sa ${wi === selectedWordIdx ? "active" : ""}" data-wi="${wi}">${escapeHtml(w.w)}</button>`)
         .join("");
@@ -1294,33 +1488,43 @@
       document.getElementById("vs-rc-speak-all").onclick = () => speakSanskrit(cur.verse_dev);
       document.getElementById("vs-rc-speak-word").onclick = () => speakSanskrit(wObj.w);
 
-      let rightCount = 0;
-      const answeredQs = new Set();
+      function applyRcAnswerVisual(qi, oi) {
+        const qObj = cur.questions[qi];
+        const wrap = document.querySelector(`[data-rcq="${qi}"]`);
+        if (!wrap || !qObj) return;
+        wrap.querySelectorAll("button").forEach((x, idxOpt) => {
+          x.disabled = true;
+          if (idxOpt === qObj.ans) x.classList.add("correct");
+          if (idxOpt === oi && oi !== qObj.ans) x.classList.add("wrong");
+        });
+        const fb = document.getElementById(`vs-rc-fb-${qi}`);
+        if (oi === qObj.ans) {
+          fb.className = "ap-feedback ok";
+          fb.innerHTML = `<strong>✓ Correct!</strong> ${escapeHtml(qObj.exp)}`;
+        } else {
+          fb.className = "ap-feedback bad";
+          fb.innerHTML = `<strong>✗ Incorrect.</strong> ${escapeHtml(qObj.exp)}`;
+        }
+        fb.classList.remove("hidden");
+      }
+
+      // Restore any previously answered questions for this passage
+      Object.entries(savedAns).forEach(([qiK, oiV]) => applyRcAnswerVisual(Number(qiK), Number(oiV)));
+
       document.querySelectorAll("[data-rc-ans]").forEach((b) => {
         b.onclick = () => {
           const [qiS, oiS] = b.dataset.rcAns.split(":");
           const qi = Number(qiS), oi = Number(oiS);
-          if (answeredQs.has(qi)) return;
-          answeredQs.add(qi);
-          const qObj = cur.questions[qi];
-          const wrap = b.closest("[data-rcq]");
-          wrap.querySelectorAll("button").forEach((x, idxOpt) => {
-            x.disabled = true;
-            if (idxOpt === qObj.ans) x.classList.add("correct");
-          });
-          const fb = document.getElementById(`vs-rc-fb-${qi}`);
-          if (oi === qObj.ans) {
-            rightCount++;
-            b.classList.add("correct");
-            fb.className = "ap-feedback ok";
-            fb.innerHTML = `<strong>✓ Correct!</strong> ${escapeHtml(qObj.exp)}`;
-          } else {
-            b.classList.add("wrong");
-            fb.className = "ap-feedback bad";
-            fb.innerHTML = `<strong>✗ Incorrect.</strong> ${escapeHtml(qObj.exp)}`;
-          }
-          fb.classList.remove("hidden");
-          if (answeredQs.size === cur.questions.length && rightCount === cur.questions.length) {
+          rcStore.answers[cur.id] = rcStore.answers[cur.id] || {};
+          if (rcStore.answers[cur.id][qi] !== undefined) return;
+          rcStore.answers[cur.id][qi] = oi;
+          writeRcStore(rcStore);
+          applyRcAnswerVisual(qi, oi);
+
+          const ansMap = rcStore.answers[cur.id];
+          const allAnswered = cur.questions.every((_, idxQ) => ansMap[idxQ] !== undefined);
+          const allRight = cur.questions.every((qObj, idxQ) => ansMap[idxQ] === qObj.ans);
+          if (allAnswered && allRight) {
             if (!examStats.rcCleared.includes(cur.id)) {
               examStats.rcCleared.push(cur.id);
               saveExamStats();
@@ -1630,13 +1834,14 @@
       prefs.theme = prefs.theme === "dark" ? "light" : "dark";
       savePrefs();
     };
-    document.getElementById("vs-btn-place").onclick = openPlacementExam;
-    document.getElementById("vs-btn-rc").onclick = () => openReadingComp(0);
+    document.getElementById("vs-btn-place").onclick = () => openPlacementExam(false);
+    document.getElementById("vs-btn-rc").onclick = () => openReadingComp(null);
     document.getElementById("vs-btn-guide").onclick = () => openGrammarGuide("sutras");
     document.getElementById("vs-btn-mi").onclick = () => openMasteryInspector("dhatu");
-    document.getElementById("vs-btn-mastery").onclick = openGrandMasteryExam;
+    document.getElementById("vs-btn-mastery").onclick = () => openGrandMasteryExam(false);
     document.getElementById("vs-btn-settings").onclick = openSettingsModal;
     applyPrefs();
+    updateExamResumeButtons();
   }
 
   function syncDynamicIast() {
@@ -1816,6 +2021,13 @@
 
     syncDynamicIast();
     attachWatchers();
+    updateExamResumeButtons();
+    const _vsOpen = readVsExamStore().activeOpenMode;
+    if (_vsOpen === "placement" && getSavedVsExam("placement")) {
+      openPlacementExam(false);
+    } else if (_vsOpen === "mastery" && getSavedVsExam("mastery")) {
+      openGrandMasteryExam(false);
+    }
     setTimeout(syncDynamicIast, 400);
   }
 

@@ -485,19 +485,31 @@
       }
     }
     if (ds.pendingMilestone) {
+      const savedMs = getSavedExamSession(deck, "milestone");
+      const msCta = savedMs
+        ? `Resume ${ds.pendingMilestone.pct}% Milestone Exam (Q${savedMs.index + 1}/${savedMs.questions.length} · ${savedMs.hearts}♥)`
+        : `Take ${ds.pendingMilestone.pct}% Milestone Exam`;
       return {
         type: "milestone",
         title: `Exclusive ${ds.pendingMilestone.pct}% Milestone Śāstra Exam`,
-        desc: `You reached ${ds.pendingMilestone.pct}% of ${ds.pendingMilestone.label}! To prevent double-testing, the standard 10-card checkpoint is skipped in favor of this Compulsory 4-Heart Śāstra Comprehension Exam.`,
-        cta: `Take ${ds.pendingMilestone.pct}% Milestone Exam`,
+        desc: savedMs
+          ? `Milestone exam paused at Question ${savedMs.index + 1} of ${savedMs.questions.length} (${savedMs.correct} correct, ${savedMs.hearts}♥ left). Resume right where you left off!`
+          : `You reached ${ds.pendingMilestone.pct}% of ${ds.pendingMilestone.label}! To prevent double-testing, the standard 10-card checkpoint is skipped in favor of this Compulsory 4-Heart Śāstra Comprehension Exam.`,
+        cta: msCta,
       };
     }
     if (ds.pendingCheckpoint) {
+      const savedCp = getSavedExamSession(deck, "checkpoint");
+      const cpCta = savedCp
+        ? `Resume 4-Heart Exam (Q${savedCp.index + 1}/${savedCp.questions.length} · ${savedCp.hearts}♥)`
+        : `Start 4-Heart Exam (${EXAM_Q_COUNT} Qs)`;
       return {
         type: "checkpoint",
         title: `Compulsory 10-Card Checkpoint Exam`,
-        desc: `You completed ${CHECKPOINT_TARGET} Good/Easy cards! Pass this ${EXAM_Q_COUNT}-question, ${EXAM_HEARTS}-heart multi-format exam to unlock your next 10 cards.`,
-        cta: `Start 4-Heart Exam (${EXAM_Q_COUNT} Qs)`,
+        desc: savedCp
+          ? `Exam paused at Question ${savedCp.index + 1} of ${savedCp.questions.length} (${savedCp.correct} correct, ${savedCp.hearts}♥ left). Resume right where you left off!`
+          : `You completed ${CHECKPOINT_TARGET} Good/Easy cards! Pass this ${EXAM_Q_COUNT}-question, ${EXAM_HEARTS}-heart multi-format exam to unlock your next 10 cards.`,
+        cta: cpCta,
       };
     }
     return null;
@@ -857,8 +869,180 @@
     }
   }
 
+  /* -------------------- Exam & Session Persistence (No Reset on Close/Refresh) -------------------- */
+  const SESSION_STORE_KEY = "sastrasvam_ap_sessions_v1";
+  const PERSISTED_KINDS = new Set(["checkpoint", "milestone", "recovery", "error_due", "srs_due"]);
+
+  function readSessionStore() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(SESSION_STORE_KEY) || "{}");
+      if (raw && typeof raw === "object" && raw.sessions && typeof raw.sessions === "object") {
+        return raw;
+      }
+    } catch (_) {}
+    return { sessions: {}, activeOpen: null };
+  }
+
+  function writeSessionStore(store) {
+    try {
+      localStorage.setItem(SESSION_STORE_KEY, JSON.stringify(store));
+    } catch (_) {}
+  }
+
+  function sessionKey(deck, kind) {
+    return `${deck}::${kind}`;
+  }
+
+  function isSessionInProgress(s) {
+    if (!s || !PERSISTED_KINDS.has(s.kind)) return false;
+    if (s.kind === "checkpoint" || s.kind === "milestone") {
+      if (!Array.isArray(s.questions) || !s.questions.length) return false;
+      if (s.hearts <= 0) return false;
+      if (s.index >= s.questions.length) return false;
+      return true;
+    }
+    if (s.kind === "recovery") {
+      return getRecoveryIds(s.deck).length > 0;
+    }
+    if (s.kind === "error_due" || s.kind === "srs_due") {
+      return Array.isArray(s.queue) && s.index < s.queue.length;
+    }
+    return false;
+  }
+
+  function saveActiveExamSession(s, markOpen = true) {
+    if (!s || !PERSISTED_KINDS.has(s.kind)) return;
+    const store = readSessionStore();
+    const k = sessionKey(s.deck, s.kind);
+    if (!isSessionInProgress(s)) {
+      delete store.sessions[k];
+      if (store.activeOpen && store.activeOpen.key === k) store.activeOpen = null;
+      writeSessionStore(store);
+      return;
+    }
+    store.sessions[k] = { ...s, savedAt: Date.now() };
+    if (markOpen) {
+      store.activeOpen = { key: k, deck: s.deck, kind: s.kind, updatedAt: Date.now() };
+    }
+    writeSessionStore(store);
+  }
+
+  function clearSavedExamSession(deck, kind) {
+    const store = readSessionStore();
+    const k = sessionKey(deck, kind);
+    delete store.sessions[k];
+    if (store.activeOpen && store.activeOpen.key === k) store.activeOpen = null;
+    writeSessionStore(store);
+  }
+
+  function clearAllSavedSessionsForDeck(deck) {
+    const store = readSessionStore();
+    Object.keys(store.sessions).forEach((k) => {
+      if (k.startsWith(`${deck}::`)) delete store.sessions[k];
+    });
+    if (store.activeOpen && store.activeOpen.deck === deck) store.activeOpen = null;
+    writeSessionStore(store);
+  }
+
+  function markActiveOpenClosed() {
+    const store = readSessionStore();
+    if (store.activeOpen) {
+      store.activeOpen = null;
+      writeSessionStore(store);
+    }
+  }
+
+  function getSavedExamSession(deck, kind) {
+    const store = readSessionStore();
+    const s = store.sessions[sessionKey(deck, kind)];
+    if (!s || !isSessionInProgress(s)) return null;
+    const ds = state.decks[deck];
+    if (!ds) return null;
+    if (kind === "checkpoint" && !ds.pendingCheckpoint) return null;
+    if (kind === "milestone" && !ds.pendingMilestone) return null;
+    if (kind === "error_due") {
+      const rem = (s.queue || []).slice(s.index).filter((id) => {
+        const e = ds.errorLog[id];
+        return e && e.stage < 2 && e.dueDate && e.dueDate <= todayKey();
+      });
+      if (!rem.length) return null;
+    }
+    return s;
+  }
+
+  function resumeBannerHtml(s) {
+    if (!s || !s._resumed) return "";
+    const pos =
+      s.kind === "checkpoint" || s.kind === "milestone"
+        ? `Question ${s.index + 1} / ${s.questions.length}`
+        : s.kind === "recovery"
+          ? `${getRecoveryIds(s.deck).length} card(s) left`
+          : `Item ${s.index + 1} / ${s.queue.length}`;
+    return `<div style="margin-bottom:0.75rem;padding:0.5rem 0.75rem;border-radius:9px;background:rgba(16,185,129,0.12);border:1px solid rgba(16,185,129,0.35);color:#6ee7b7;font-size:0.8rem;display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap">
+      <span>↩ Resumed from <strong>${pos}</strong> — progress auto-saves after every answer.</span>
+    </div>`;
+  }
+
+  function tryAutoRestoreOpenSession() {
+    const store = readSessionStore();
+    const open = store.activeOpen;
+    if (!open || !open.deck || !open.kind) return false;
+    const saved = getSavedExamSession(open.deck, open.kind);
+    if (!saved) {
+      markActiveOpenClosed();
+      return false;
+    }
+    if (open.kind === "checkpoint") startCheckpointExam(open.deck);
+    else if (open.kind === "milestone") startMilestoneExam(open.deck);
+    else if (open.kind === "recovery") startRecoverySession(open.deck);
+    else if (open.kind === "error_due") startErrorLogSession(open.deck);
+    else if (open.kind === "srs_due") startSrsDueSession(open.deck);
+    else return false;
+    if (window.SastrasvamToast) {
+      const lbl =
+        saved.kind === "checkpoint" || saved.kind === "milestone"
+          ? `Question ${saved.index + 1} of ${saved.questions.length}`
+          : "where you left off";
+      window.SastrasvamToast(`Exam auto-resumed at ${lbl}`, "ok");
+    }
+    return true;
+  }
+
+  function isApExamActivelyOpen() {
+    const bd = document.getElementById("ap-modal-backdrop");
+    return !!(bd && !bd.classList.contains("hidden") && modalSession && isSessionInProgress(modalSession));
+  }
+
+  window.addEventListener("beforeunload", (e) => {
+    if (isApExamActivelyOpen()) {
+      saveActiveExamSession(modalSession, true);
+      e.preventDefault();
+      e.returnValue = "";
+    }
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden" && isApExamActivelyOpen()) {
+      saveActiveExamSession(modalSession, true);
+    }
+  });
+  window.addEventListener("pagehide", () => {
+    if (isApExamActivelyOpen()) {
+      saveActiveExamSession(modalSession, true);
+    }
+  });
+
   /* -------------------- Session Launchers -------------------- */
-  function startCheckpointExam(deck) {
+  function startCheckpointExam(deck, forceNew = false) {
+    if (!forceNew) {
+      const saved = getSavedExamSession(deck, "checkpoint");
+      if (saved) {
+        modalSession = { ...saved, _resumed: true };
+        saveActiveExamSession(modalSession, true);
+        openModal();
+        renderModalSession();
+        return;
+      }
+    }
     const ds = state.decks[deck];
     const recent = ds.checkpointCards.map((id) => getDeckCard(deck, id)).filter(Boolean);
     const srsStudied = Object.keys(ds.srs)
@@ -896,15 +1080,29 @@
       correct: 0,
       missed: [],
       answered: false,
+      selectedOptIdx: null,
+      _resumed: false,
     };
+    saveActiveExamSession(modalSession, true);
     openModal();
     renderModalSession();
   }
 
-  function startMilestoneExam(deck) {
+  function startMilestoneExam(deck, forceNew = false) {
     const ds = state.decks[deck];
     const ms = ds.pendingMilestone;
     if (!ms) return;
+
+    if (!forceNew) {
+      const saved = getSavedExamSession(deck, "milestone");
+      if (saved && saved.milestone && saved.milestone.key === ms.key) {
+        modalSession = { ...saved, _resumed: true };
+        saveActiveExamSession(modalSession, true);
+        openModal();
+        renderModalSession();
+        return;
+      }
+    }
 
     const studied = Object.keys(ds.srs).map((id) => getDeckCard(deck, id)).filter(Boolean);
     const quotedStudied = studied.filter((c) => !!findClozeExample(c));
@@ -938,14 +1136,34 @@
       correct: 0,
       missed: [],
       answered: false,
+      selectedOptIdx: null,
+      _resumed: false,
     };
+    saveActiveExamSession(modalSession, true);
     openModal();
     renderModalSession();
   }
 
-  function startRecoverySession(deck) {
+  function startRecoverySession(deck, forceNew = false) {
     const recIds = getRecoveryIds(deck);
-    if (!recIds.length) return;
+    if (!recIds.length) {
+      clearSavedExamSession(deck, "recovery");
+      return;
+    }
+    if (!forceNew) {
+      const saved = getSavedExamSession(deck, "recovery");
+      if (saved) {
+        modalSession = { ...saved, _resumed: true };
+        saveActiveExamSession(modalSession, true);
+        openModal();
+        if (modalSession.currentCardId && modalSession.currentQ && state.decks[deck].recoveryQueue[modalSession.currentCardId]) {
+          renderRecoveryQuestion();
+        } else {
+          nextRecoveryQuestion();
+        }
+        return;
+      }
+    }
     modalSession = {
       kind: "recovery",
       deck,
@@ -954,8 +1172,10 @@
       currentCardId: null,
       currentQ: null,
       answered: false,
+      selectedOptIdx: null,
       clearedCount: 0,
       initialTotal: recIds.length,
+      _resumed: false,
     };
     openModal();
     nextRecoveryQuestion();
@@ -966,6 +1186,7 @@
     const ds = state.decks[s.deck];
     const remainingIds = getRecoveryIds(s.deck);
     if (!remainingIds.length) {
+      clearSavedExamSession(s.deck, "recovery");
       renderSessionComplete(
         "2× Recovery Complete!",
         `All ${s.initialTotal} recovery card(s) achieved 2 consecutive active-recall passes. Your deck is unlocked!`
@@ -980,14 +1201,32 @@
     const fmt = rec.remaining === 2 ? "meaning" : "reverse";
     s.currentQ = buildQuestion(s.deck, card, fmt);
     s.answered = false;
+    s.selectedOptIdx = null;
+    saveActiveExamSession(s, true);
     renderRecoveryQuestion();
   }
 
-  function startErrorLogSession(deck) {
+  function startErrorLogSession(deck, forceNew = false) {
     const dueIds = getDueErrorIds(deck);
     if (!dueIds.length) {
+      clearSavedExamSession(deck, "error_due");
       openErrorInspector(deck);
       return;
+    }
+    if (!forceNew) {
+      const saved = getSavedExamSession(deck, "error_due");
+      if (saved) {
+        modalSession = { ...saved, _resumed: true };
+        saveActiveExamSession(modalSession, true);
+        openModal();
+        const cid = modalSession.queue[modalSession.index];
+        if (cid && modalSession.currentQ && state.decks[deck].errorLog[cid]) {
+          renderErrorLogQuestion();
+        } else {
+          nextErrorLogQuestion();
+        }
+        return;
+      }
     }
     modalSession = {
       kind: "error_due",
@@ -1000,6 +1239,8 @@
       failed: 0,
       currentQ: null,
       answered: false,
+      selectedOptIdx: null,
+      _resumed: false,
     };
     openModal();
     nextErrorLogQuestion();
@@ -1007,7 +1248,14 @@
 
   function nextErrorLogQuestion() {
     const s = modalSession;
+    while (s.index < s.queue.length) {
+      const cid = s.queue[s.index];
+      const e = state.decks[s.deck].errorLog[cid];
+      if (e && e.stage < 2) break;
+      s.index += 1;
+    }
     if (s.index >= s.queue.length) {
+      clearSavedExamSession(s.deck, "error_due");
       const msg =
         `Graduated (Day+3 Cleared): <strong>${s.graduated}</strong> · ` +
         `Advanced to Day+3: <strong>${s.advancedToDay3}</strong> · ` +
@@ -1021,12 +1269,27 @@
     const fmt = errEntry && errEntry.stage === 1 ? "reverse" : "meaning";
     s.currentQ = buildQuestion(s.deck, card, fmt);
     s.answered = false;
+    s.selectedOptIdx = null;
+    saveActiveExamSession(s, true);
     renderErrorLogQuestion();
   }
 
-  function startSrsDueSession(deck) {
+  function startSrsDueSession(deck, forceNew = false) {
     const dueIds = getSrsDueIds(deck);
-    if (!dueIds.length) return;
+    if (!dueIds.length) {
+      clearSavedExamSession(deck, "srs_due");
+      return;
+    }
+    if (!forceNew) {
+      const saved = getSavedExamSession(deck, "srs_due");
+      if (saved) {
+        modalSession = { ...saved, _resumed: true };
+        saveActiveExamSession(modalSession, true);
+        openModal();
+        renderSrsDueCard();
+        return;
+      }
+    }
     modalSession = {
       kind: "srs_due",
       deck,
@@ -1034,7 +1297,9 @@
       queue: shuffle(dueIds),
       index: 0,
       flipped: false,
+      _resumed: false,
     };
+    saveActiveExamSession(modalSession, true);
     openModal();
     renderSrsDueCard();
   }
@@ -1046,6 +1311,14 @@
   }
 
   function closeModal() {
+    if (modalSession && PERSISTED_KINDS.has(modalSession.kind)) {
+      if (isSessionInProgress(modalSession)) {
+        saveActiveExamSession(modalSession, false);
+      } else {
+        clearSavedExamSession(modalSession.deck, modalSession.kind);
+      }
+    }
+    markActiveOpenClosed();
     const bd = document.getElementById("ap-modal-backdrop");
     if (bd) bd.classList.add("hidden");
     modalSession = null;
@@ -1073,6 +1346,7 @@
     titleEl.textContent = s.title;
 
     if (s.hearts <= 0) {
+      clearSavedExamSession(s.deck, s.kind);
       state.decks[s.deck].examsFailed += 1;
       saveState();
       bodyEl.innerHTML = `
@@ -1093,12 +1367,13 @@
       const recBtn = document.getElementById("ap-go-recovery");
       if (recBtn) recBtn.onclick = () => startRecoverySession(s.deck);
       document.getElementById("ap-retake-exam").onclick = () =>
-        s.kind === "milestone" ? startMilestoneExam(s.deck) : startCheckpointExam(s.deck);
+        s.kind === "milestone" ? startMilestoneExam(s.deck, true) : startCheckpointExam(s.deck, true);
       document.getElementById("ap-close-fail").onclick = closeModal;
       return;
     }
 
     if (s.index >= s.questions.length) {
+      clearSavedExamSession(s.deck, s.kind);
       const ds = state.decks[s.deck];
       ds.examsPassed += 1;
       ds.checkpointCount = 0;
@@ -1129,6 +1404,7 @@
 
     const q = s.questions[s.index];
     bodyEl.innerHTML = `
+      ${resumeBannerHtml(s)}
       <div class="ap-exam-meta">
         <span>Question <strong>${s.index + 1}</strong> of <strong>${s.questions.length}</strong> · Correct: ${s.correct}</span>
         ${heartsHtml(s.hearts, s.maxHearts)}
@@ -1148,7 +1424,26 @@
     const fb = document.getElementById("ap-fb");
     const nextBtn = document.getElementById("ap-next-q");
 
-    q.options.forEach((opt) => {
+    function showAnsweredVisual(chosenIdx) {
+      const chosen = q.options[chosenIdx];
+      optsWrap.querySelectorAll("button").forEach((b, i) => {
+        b.disabled = true;
+        if (q.options[i].isCorrect) b.classList.add("correct");
+        if (i === chosenIdx && !q.options[i].isCorrect) b.classList.add("wrong");
+      });
+      if (chosen && chosen.isCorrect) {
+        fb.className = "ap-feedback ok";
+        fb.innerHTML = `<strong>✓ Correct!</strong> ${q.explanation}`;
+      } else {
+        fb.className = "ap-feedback bad";
+        fb.innerHTML = `<strong>✗ Heart Lost (-1 ♥) — Logged for 2× Recovery & Day+1 Error Log.</strong><br>${q.explanation}`;
+      }
+      fb.classList.remove("hidden");
+      nextBtn.textContent = s.hearts <= 0 ? "View Exam Result →" : (s.index + 1 >= s.questions.length ? "Finish Exam →" : "Next Question →");
+      nextBtn.classList.remove("hidden");
+    }
+
+    q.options.forEach((opt, optIdx) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "ap-opt-btn";
@@ -1156,36 +1451,34 @@
       btn.addEventListener("click", () => {
         if (s.answered) return;
         s.answered = true;
-        optsWrap.querySelectorAll("button").forEach((b, i) => {
-          b.disabled = true;
-          if (q.options[i].isCorrect) b.classList.add("correct");
-        });
+        s.selectedOptIdx = optIdx;
+        s._resumed = false;
         if (opt.isCorrect) {
           s.correct += 1;
-          btn.classList.add("correct");
-          fb.className = "ap-feedback ok";
-          fb.innerHTML = `<strong>✓ Correct!</strong> ${q.explanation}`;
         } else {
           s.hearts -= 1;
-          btn.classList.add("wrong");
           s.missed.push(q.cardId);
           const missReason = s.kind === "milestone" ? "milestone_miss" : "exam_miss";
           enqueueRecovery(s.deck, q.cardId, missReason);
           logError(s.deck, q.cardId, missReason, q.format, opt.label);
           saveState();
-          fb.className = "ap-feedback bad";
-          fb.innerHTML = `<strong>✗ Heart Lost (-1 ♥) — Logged for 2× Recovery & Day+1 Error Log.</strong><br>${q.explanation}`;
         }
-        fb.classList.remove("hidden");
-        nextBtn.textContent = s.hearts <= 0 ? "View Exam Result →" : (s.index + 1 >= s.questions.length ? "Finish Exam →" : "Next Question →");
-        nextBtn.classList.remove("hidden");
+        saveActiveExamSession(s, true);
+        showAnsweredVisual(optIdx);
       });
       optsWrap.appendChild(btn);
     });
 
+    if (s.answered && s.selectedOptIdx !== null && s.selectedOptIdx !== undefined) {
+      showAnsweredVisual(s.selectedOptIdx);
+    }
+
     nextBtn.addEventListener("click", () => {
       s.index += 1;
       s.answered = false;
+      s.selectedOptIdx = null;
+      s._resumed = false;
+      saveActiveExamSession(s, true);
       renderModalSession();
     });
   }
@@ -1194,6 +1487,7 @@
     const s = modalSession;
     const ds = state.decks[s.deck];
     const rec = ds.recoveryQueue[s.currentCardId];
+    if (!rec) { nextRecoveryQuestion(); return; }
     const q = s.currentQ;
     const remainingTotal = getRecoveryIds(s.deck).length;
 
@@ -1202,12 +1496,13 @@
     const passesDone = 2 - rec.remaining;
 
     bodyEl.innerHTML = `
+      ${resumeBannerHtml(s)}
       <div class="ap-exam-meta">
         <span>Cards Remaining: <strong>${remainingTotal}</strong></span>
         <span>This Card Progress: <strong>${passesDone} / 2 Consecutive Passes</strong></span>
       </div>
       <div class="ap-q-box">
-        <div class="ap-q-badge">Recovery Pass ${passesDone + 1} of 2 · ${escapeHtml(q.badge)}</div>
+        <div class="ap-q-badge">Recovery Pass ${Math.min(passesDone + 1, 2)} of 2 · ${escapeHtml(q.badge)}</div>
         <div class="ap-q-main">${q.promptMain}</div>
         <div class="ap-q-sub">${q.promptSub}</div>
       </div>
@@ -1221,7 +1516,27 @@
     const fb = document.getElementById("ap-fb");
     const nextBtn = document.getElementById("ap-next-q");
 
-    q.options.forEach((opt) => {
+    function showRecFeedback(chosenIdx, clearedNow) {
+      const chosen = q.options[chosenIdx];
+      optsWrap.querySelectorAll("button").forEach((b, i) => {
+        b.disabled = true;
+        if (q.options[i].isCorrect) b.classList.add("correct");
+        if (i === chosenIdx && !q.options[i].isCorrect) b.classList.add("wrong");
+      });
+      if (chosen && chosen.isCorrect) {
+        fb.className = "ap-feedback ok";
+        fb.innerHTML = clearedNow
+          ? `<strong>✓ 2/2 Cleared from Recovery!</strong> (Still scheduled in Day+1 Error Log for long-term retention.)<br>${q.explanation}`
+          : `<strong>✓ Pass 1/2 Complete!</strong> You'll see this card once more in reverse format to finish 2× recovery.<br>${q.explanation}`;
+      } else {
+        fb.className = "ap-feedback bad";
+        fb.innerHTML = `<strong>✗ Missed — Counter Reset to 0/2!</strong> Study the answer carefully:<br>${q.explanation}`;
+      }
+      fb.classList.remove("hidden");
+      nextBtn.classList.remove("hidden");
+    }
+
+    q.options.forEach((opt, optIdx) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "ap-opt-btn";
@@ -1229,38 +1544,37 @@
       btn.addEventListener("click", () => {
         if (s.answered) return;
         s.answered = true;
-        optsWrap.querySelectorAll("button").forEach((b, i) => {
-          b.disabled = true;
-          if (q.options[i].isCorrect) b.classList.add("correct");
-        });
+        s.selectedOptIdx = optIdx;
+        s._resumed = false;
         rec.attempts += 1;
+        let clearedNow = false;
         if (opt.isCorrect) {
           rec.remaining -= 1;
-          btn.classList.add("correct");
           if (rec.remaining <= 0) {
             delete ds.recoveryQueue[s.currentCardId];
             s.clearedCount += 1;
-            fb.className = "ap-feedback ok";
-            fb.innerHTML = `<strong>✓ 2/2 Cleared from Recovery!</strong> (Still scheduled in Day+1 Error Log for long-term retention.)<br>${q.explanation}`;
-          } else {
-            fb.className = "ap-feedback ok";
-            fb.innerHTML = `<strong>✓ Pass 1/2 Complete!</strong> You'll see this card once more in reverse format to finish 2× recovery.<br>${q.explanation}`;
+            clearedNow = true;
           }
         } else {
           rec.remaining = 2; // strict reset to 0/2
-          btn.classList.add("wrong");
           logError(s.deck, s.currentCardId, "recovery_miss", q.format, opt.label);
-          fb.className = "ap-feedback bad";
-          fb.innerHTML = `<strong>✗ Missed — Counter Reset to 0/2!</strong> Study the answer carefully:<br>${q.explanation}`;
         }
+        s._clearedNow = clearedNow;
         saveState();
-        fb.classList.remove("hidden");
-        nextBtn.classList.remove("hidden");
+        saveActiveExamSession(s, true);
+        showRecFeedback(optIdx, clearedNow);
       });
       optsWrap.appendChild(btn);
     });
 
-    nextBtn.addEventListener("click", nextRecoveryQuestion);
+    if (s.answered && s.selectedOptIdx !== null && s.selectedOptIdx !== undefined) {
+      showRecFeedback(s.selectedOptIdx, !!s._clearedNow);
+    }
+
+    nextBtn.addEventListener("click", () => {
+      s._resumed = false;
+      nextRecoveryQuestion();
+    });
   }
 
   function renderErrorLogQuestion() {
@@ -1268,6 +1582,7 @@
     const ds = state.decks[s.deck];
     const cardId = s.queue[s.index];
     const entry = ds.errorLog[cardId];
+    if (!entry) { s.index += 1; nextErrorLogQuestion(); return; }
     const q = s.currentQ;
     const stageLbl = entry.stage === 0 ? "Day+1 Check" : "Day+3 Final Graduation";
 
@@ -1275,6 +1590,7 @@
     const bodyEl = document.getElementById("ap-modal-body");
 
     bodyEl.innerHTML = `
+      ${resumeBannerHtml(s)}
       <div class="ap-exam-meta">
         <span>Stage: <strong>${stageLbl}</strong> ${entry.leech ? '· <span style="color:#fca5a5">⚠ Leech</span>' : ""}</span>
         <span>Past Misses: <strong>${entry.errorCount}</strong> · Relapses: <strong>${entry.relapseCount}</strong></span>
@@ -1294,7 +1610,19 @@
     const fb = document.getElementById("ap-fb");
     const nextBtn = document.getElementById("ap-next-q");
 
-    q.options.forEach((opt) => {
+    function showErrFeedback(chosenIdx, fbHtml, ok) {
+      optsWrap.querySelectorAll("button").forEach((b, i) => {
+        b.disabled = true;
+        if (q.options[i].isCorrect) b.classList.add("correct");
+        if (i === chosenIdx && !q.options[i].isCorrect) b.classList.add("wrong");
+      });
+      fb.className = `ap-feedback ${ok ? "ok" : "bad"}`;
+      fb.innerHTML = fbHtml;
+      fb.classList.remove("hidden");
+      nextBtn.classList.remove("hidden");
+    }
+
+    q.options.forEach((opt, optIdx) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "ap-opt-btn";
@@ -1302,45 +1630,46 @@
       btn.addEventListener("click", () => {
         if (s.answered) return;
         s.answered = true;
-        optsWrap.querySelectorAll("button").forEach((b, i) => {
-          b.disabled = true;
-          if (q.options[i].isCorrect) b.classList.add("correct");
-        });
+        s.selectedOptIdx = optIdx;
+        s._resumed = false;
+        let fbHtml = "";
         if (opt.isCorrect) {
-          btn.classList.add("correct");
           if (entry.stage === 0) {
             entry.stage = 1;
             entry.dueDate = todayKey(3);
             entry.history.push({ date: todayKey(), event: "day1_pass", detail: "Scheduled for Day+3" });
             s.advancedToDay3 += 1;
-            fb.className = "ap-feedback ok";
-            fb.innerHTML = `<strong>✓ Day+1 Passed!</strong> Advanced to <strong>Day+3 Check</strong> (due ${entry.dueDate}).<br>${q.explanation}`;
+            fbHtml = `<strong>✓ Day+1 Passed!</strong> Advanced to <strong>Day+3 Check</strong> (due ${entry.dueDate}).<br>${q.explanation}`;
           } else {
             entry.stage = 2;
             entry.dueDate = "";
             entry.history.push({ date: todayKey(), event: "day3_graduated", detail: "Graduated from Error Log" });
             ds.totalGraduated += 1;
             s.graduated += 1;
-            fb.className = "ap-feedback ok";
-            fb.innerHTML = `<strong>🎓 Day+3 Passed — Graduated from Error Log!</strong><br>${q.explanation}`;
+            fbHtml = `<strong>🎓 Day+3 Passed — Graduated from Error Log!</strong><br>${q.explanation}`;
           }
         } else {
-          btn.classList.add("wrong");
           s.failed += 1;
           logError(s.deck, cardId, "error_miss", q.format, opt.label);
           enqueueRecovery(s.deck, cardId, "error_miss");
-          fb.className = "ap-feedback bad";
-          fb.innerHTML = `<strong>✗ Relapsed!</strong> Reset to <strong>Day+1</strong> and added to <strong>2× Recovery</strong>.<br>${q.explanation}`;
+          fbHtml = `<strong>✗ Relapsed!</strong> Reset to <strong>Day+1</strong> and added to <strong>2× Recovery</strong>.<br>${q.explanation}`;
         }
+        s._fbHtml = fbHtml;
+        s._fbOk = !!opt.isCorrect;
         saveState();
-        fb.classList.remove("hidden");
-        nextBtn.classList.remove("hidden");
+        saveActiveExamSession(s, true);
+        showErrFeedback(optIdx, fbHtml, !!opt.isCorrect);
       });
       optsWrap.appendChild(btn);
     });
 
+    if (s.answered && s.selectedOptIdx !== null && s.selectedOptIdx !== undefined) {
+      showErrFeedback(s.selectedOptIdx, s._fbHtml || q.explanation, !!s._fbOk);
+    }
+
     nextBtn.addEventListener("click", () => {
       s.index += 1;
+      s._resumed = false;
       nextErrorLogQuestion();
     });
   }
@@ -1349,16 +1678,19 @@
     const s = modalSession;
     const bodyEl = document.getElementById("ap-modal-body");
     if (s.index >= s.queue.length) {
+      clearSavedExamSession(s.deck, "srs_due");
       renderSessionComplete("SM-2 Due Queue Cleared!", `You reviewed all <strong>${s.queue.length}</strong> due SM-2 cards.`);
       return;
     }
     const cardId = s.queue[s.index];
     const card = getDeckCard(s.deck, cardId);
+    if (!card) { s.index += 1; renderSrsDueCard(); return; }
     const info = cardDisplayHead(s.deck, card);
     const prev = state.decks[s.deck].srs[cardId];
 
     document.getElementById("ap-modal-title").textContent = `SM-2 Due Review (${s.index + 1} / ${s.queue.length})`;
     bodyEl.innerHTML = `
+      ${resumeBannerHtml(s)}
       <div class="ap-q-box" id="ap-srs-box" style="cursor:pointer">
         <div class="ap-q-badge">${s.flipped ? "Rate Your Recall" : "Tap to Flip"}</div>
         <div class="ap-q-main sa">${escapeHtml(info.main)}</div>
@@ -1373,7 +1705,7 @@
         </div>` : `<div style="text-align:center"><button type="button" class="ap-cta-btn" id="ap-srs-flip">Reveal Answer</button></div>`}`;
 
     if (!s.flipped) {
-      const doFlip = () => { s.flipped = true; renderSrsDueCard(); };
+      const doFlip = () => { s.flipped = true; saveActiveExamSession(s, true); renderSrsDueCard(); };
       document.getElementById("ap-srs-box").onclick = doFlip;
       document.getElementById("ap-srs-flip").onclick = doFlip;
     } else {
@@ -1392,6 +1724,8 @@
           syncMasteryDisplays();
           s.index += 1;
           s.flipped = false;
+          s._resumed = false;
+          saveActiveExamSession(s, true);
           renderSrsDueCard();
         };
       });
@@ -1636,6 +1970,7 @@
       resetBtn.onclick = () => {
         if (confirm(`Reset ALL SM-2, Checkpoint, Recovery, and Error Log data for ${deckTitle}?`)) {
           state.decks[s.deck] = defaultDeckState();
+          clearAllSavedSessionsForDeck(s.deck);
           syncNativeMastery(s.deck);
           saveState();
           renderHud();
@@ -2062,6 +2397,7 @@
     renderInlineGradeBar("avyaya");
 
     // Delayed second pass in case app.js / avyaya.js finishes async init slightly after
+    tryAutoRestoreOpenSession();
     setTimeout(() => {
       renderHud();
       renderLockOverlays();
