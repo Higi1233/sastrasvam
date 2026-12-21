@@ -1598,8 +1598,23 @@
     "artha_en": "to go, move, dangle",
     "lat_3sg": "चञ्चति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"चञ्चति गच्छति\" (माधवीयधातुवृत्तौ — \"चञ्चु गत्यर्थे भ्वादिः परस्मैपदी सेट् — चञ्चति; चञ्चुः = पक्षिमुखं प्रवीणश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to leap, move lightly, or dance (`चञ्चति` — cañcati, Gaṇa 1P seṭ), yielding चञ्चुः (a bird's beak, and the suffix `-चञ्चुः` denoting someone celebrated/renowned in a field, Pāṇini 5.2.26 `तेन वित्तश्चुञ्चुप्-चणपौ`!) and चञ्चरीकः (bumblebee)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "चञ्चुः",
+        "meaning": "bird's beak / renowned expert (e.g. विद्याचञ्चुः)"
+      },
+      {
+        "word": "चञ्चरीकः",
+        "meaning": "hovering bumblebee (in Sanskrit kāvya)"
+      }
+    ],
     "iast": "cañc[u]",
     "alpha_rank": 287,
     "alpha_aksara": "च"
@@ -1944,8 +1959,23 @@
     "artha_en": "to speak indistinctly",
     "lat_3sg": "म्लेच्छति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"तस्माद्ब्राह्मणेन न म्लेच्छितवै नापभाषितवै। म्लेच्छो ह वा एष यदपशब्दः। म्लेच्छा मा भूमेत्यध्येयं व्याकरणम्॥\" (पतञ्जलिमहाभाष्यम् पस्पशाह्निकम्) (माधवीयधातुवृत्तौ — \"म्लेच्छ अव्यक्तायां वाचि भ्वादिः परस्मैपदी सेट् — म्लेच्छति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Patañjali Mahābhāṣya · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to speak indistinctly or corruptly (`म्लेच्छति` — mlecchati, Gaṇa 1P seṭ; kta `म्लिष्टः`). Immortalized in the opening Paspaśāhnika of Patañjali's Mahābhāṣya explaining why one must study Vyākaraṇa: 'Corrupt speech itself is mleccha; so that we may never utter corrupted speech, Vyākaraṇa must be studied!'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "म्लेच्छः",
+        "meaning": "indistinct/corrupt speech (Patañjali Mahābhāṣya) / non-Vedic outsider"
+      },
+      {
+        "word": "म्लिष्टः",
+        "meaning": "indistinctly pronounced / garbled (kta of म्लेच्छ)"
+      }
+    ],
     "iast": "mlecch[a]",
     "alpha_rank": 740,
     "alpha_aksara": "म"
@@ -2512,8 +2542,23 @@
     "artha_en": "to coo, warble, cry",
     "lat_3sg": "कूजति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"कूजन्तं रामरामेति मधुरं मधुराक्षरम्। आरुह्य कविताशाखां वन्दे वाल्मीकिकोकिलम्॥\" (वाल्मीकिरामायणध्यानश्लोकः) (माधवीयधातुवृत्तौ — \"कूज अव्यक्ते शब्दे भ्वादिः परस्मैपदी सेट् — कूजति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Vālmīki Rāmāyaṇa Tradition · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to coo melodiously, warble, or sing sweetly like a cuckoo (`कूजति` — kūjati, Gaṇa 1P seṭ), immortalized in the beloved invocation to Ādikavi Vālmīki: 'I bow to the Vālmīki-cuckoo perched on the branch of poetry, sweetly warbling (kūjantam) Rāma, Rāma!'"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "कूजनम् / कूजितम्",
+        "meaning": "sweet warbling / melodious cooing of birds"
+      },
+      {
+        "word": "निकूजनम्",
+        "meaning": "soft humming / chirping in a forest grove"
+      }
+    ],
     "iast": "kūj[a]",
     "alpha_rank": 141,
     "alpha_aksara": "क"
@@ -2994,8 +3039,31 @@
     "artha_en": "to adorn",
     "lat_3sg": "मण्डति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"मण्डयति सभाम् / मण्डनम्\" (माधवीयधातुवृत्तौ — \"मडि भूषायां भ्वादिः मण्डते; विभागे/भूषायां चुरादिः मण्डयति; इदित्त्वान्नुमागमः; मण्डलम् = वृत्तम्, मण्डपः = सभास्थानम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śāstra & Temple Architecture · Mādhavīya Dhātuvṛtti",
+        "translation": "Taking the nasal augment num because of its i-marker (idit), maḍ[i] forms `मण्डते / मण्डयति` ('adorns, embellishes, establishes in debate, encircles'). Generates an iconic cultural family: मण्डलम् (sacred geometric Maṇḍala / Ṛgvedic Book / orbit), मण्डपः (pillared temple hall), and मण्डनम् (adornment / establishing a thesis, paired with खण्डनम् refutation; also Mīmāṁsā master Maṇḍana Miśra!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "मण्डलम्",
+        "meaning": "sacred circular diagram (Maṇḍala) / 10 Maṇḍalas of the Ṛgveda / realm or sphere"
+      },
+      {
+        "word": "मण्डपः",
+        "meaning": "pillared temple hall / ceremonial pavilion"
+      },
+      {
+        "word": "मण्डनम् / मण्डितः",
+        "meaning": "adorning / substantiating a thesis (vs खण्डनम्) · adorned / graced"
+      },
+      {
+        "word": "मण्डः",
+        "meaning": "nourishing creamy rice-broth (Āyurveda) / scum or essence"
+      }
+    ],
     "iast": "maḍ[i]",
     "alpha_rank": 668,
     "alpha_aksara": "म"
@@ -3243,8 +3311,23 @@
     "artha_en": "to dwell",
     "lat_3sg": "मठति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"मठति निवसति यतिः\" (माधवीयधातुवृत्तौ — \"मठ मदनिवासयोः भ्वादिः परस्मैपदी सेट् — मठति; मठः = यतिनिवासः विद्यापीठं च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Advaita & Monastic Tradition · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to dwell quietly in contemplation (`मठति` — maṭhati, Gaṇa 1P seṭ), this root names the sacred institution मठः (monastery / monastic seat of Vedic learning — such as Ādi Śaṅkarācārya's four cardinal Āmnāya Maṭhas at Śṛṅgerī, Dvārakā, Purī, and Jyotirmaṭha!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "मठः / मठिका",
+        "meaning": "monastery / monastic seat of Śāstra learning / small hermitage"
+      },
+      {
+        "word": "मठाधीशः",
+        "meaning": "abbot / head Pontiff of a sacred Maṭha"
+      }
+    ],
     "iast": "maṭh[a]",
     "alpha_rank": 667,
     "alpha_aksara": "म"
@@ -15893,8 +15976,23 @@
     "artha_en": "to crush, rub",
     "lat_3sg": "म्रदते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"म्रदते मर्दने\" (माधवीयधातुवृत्तौ — \"म्रद मर्दने भ्वादिः आत्मनेपदी सेट् — म्रदते; मृदुः = कोमलः, म्रदीयान् / म्रदिष्ठः ६.४.१६१\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to crush, rub soft, or knead gently (`म्रदते` — mradate, Gaṇa 1A seṭ), directly forming the comparative/superlative of मृदुः (`म्रदीयान्` 'softer', `म्रदिष्ठः` 'softest' by Pāṇini 6.4.161) and म्रदिमा (tender softness)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "म्रदिमा (म्रदिमन्)",
+        "meaning": "delicate softness / tenderness"
+      },
+      {
+        "word": "म्रदीयान् / म्रदिष्ठः",
+        "meaning": "softer / softest (Pāṇini 6.4.161)"
+      }
+    ],
     "iast": "mrad[a]",
     "alpha_rank": 735,
     "alpha_aksara": "म"
@@ -16468,8 +16566,23 @@
     "artha_en": "to shine",
     "lat_3sg": "भ्लाशते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"भ्लाशते भ्लाश्यते वा दीप्यते\" (पाणिनीयसूत्रे 'वा भ्राशभ्लाशभ्रमुक्रमुक्लमुत्रसित्रुटिलषः' ३.१.७० — भ्वादौ भ्लाशते, दिवादौ भ्लाश्यते सेट्)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "The second root of Pāṇini 3.1.70 (`वा भ्राशभ्लाश...`), optionally taking śap (`भ्लाशते` 1A) or śyan (`भ्लाश्यते` 4A) in the sense of gleaming, flashing, or shining radiantly — twin of `टुभ्राशृ`."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भ्लाशनम्",
+        "meaning": "gleaming / shining brightly"
+      },
+      {
+        "word": "भ्लाशितः",
+        "meaning": "illuminated / radiant"
+      }
+    ],
     "iast": "[ṭu]bhlāś[ṛ]",
     "alpha_rank": 665,
     "alpha_aksara": "भ"
@@ -17737,8 +17850,31 @@
     "artha_en": "to understand; to hurt; to meet",
     "lat_3sg": "मेधति / मेधते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"मेधावी छिन्नसंशयः।\" (श्रीमद्भगवद्गीता १८.१०) तथा च गीतायाम् १०.३४ — \"कीर्तिः श्रीर्वाक्च नारीणां स्मृतिर्मेधा धृतिः क्षमा॥\" (माधवीयधातुवृत्तौ — \"मेधृ मेधाहिंसनयोः सङ्गमे च भ्वादिः उभयपदी सेट् — मेधति, मेधते\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Taittirīya Upaniṣad · Mādhavīya Dhātuvṛtti",
+        "translation": "A radiant Gaṇa 1U seṭ root meaning to grasp swiftly with keen intelligence, unite, or consecrate (`मेधति / मेधते` — medhati / medhate). Gives मेधा (brilliant retentive intellect — hailed by Lord Kṛṣṇa in Bhagavad Gītā 10.34 and prayed for in Taittirīya Upaniṣad 1.4.1 `मा मेधया स्पृणोतु`), मेधावी (brilliant sage, Gītā 18.10), मेध्यः (pure/sacred), and अश्वमेधः (imperial horse-sacrifice)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "मेधा",
+        "meaning": "luminous retentive intelligence / brilliance (Gītā 10.34; Medhā-sūkta)"
+      },
+      {
+        "word": "मेधावी (मेधाविन्)",
+        "meaning": "brilliant / incisively intelligent sage (Gītā 18.10)"
+      },
+      {
+        "word": "मेध्यः",
+        "meaning": "pure / sacred / fit for sacrifice (e.g. सुमेधाः)"
+      },
+      {
+        "word": "अश्वमेधः / नरमेधः",
+        "meaning": "grand Vedic Aśvamedha sacrifice"
+      }
+    ],
     "iast": "medh[ṛ]",
     "alpha_rank": 731,
     "alpha_aksara": "म"
@@ -17889,8 +18025,27 @@
     "artha_en": "to worship; to perceive, observe",
     "lat_3sg": "चायति / चायते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"अपचायति गुरुं शिष्यः\" (माधवीयधातुवृत्तौ — \"चायृ पूजानिशामनयोः भ्वादिः उभयपदी सेट् — चायति, चायते; अपचायति = पूजयति, अपचितिः = पूजा\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Pāṇini Aṣṭādhyāyī · Mādhavīya Dhātuvṛtti",
+        "translation": "A refined Gaṇa 1U seṭ root meaning to revere, worship, honor, or observe attentively (`चायति / चायते` — cāyati / cāyate; especially with अप → `अपचायति` 'pays deep reverence', Pāṇini 3.3.41). Yields अपचितिः (reverent homage/worship — distinct from अपचयः 'decline' from चिञ्!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "अपचितिः",
+        "meaning": "reverent worship / honoring a deity or Guru (अप + चायृ)"
+      },
+      {
+        "word": "अपचायितः",
+        "meaning": "honored / revered"
+      },
+      {
+        "word": "चायनम्",
+        "meaning": "observing attentively / honoring"
+      }
+    ],
     "iast": "cāy[ṛ]",
     "alpha_rank": 299,
     "alpha_aksara": "च"
@@ -17929,8 +18084,23 @@
     "artha_en": "to give",
     "lat_3sg": "दाशति / दाशते",
     "panini_note": "Pāṇinian DP: दाशृ (long ā)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"दाशति ददाति देवाय हविः\" (ऋग्वेदे बहुशः — \"दाशुषे मर्त्याय\") (माधवीयधातुवृत्तौ — \"दाशृ दाने भ्वादिः उभयपदी सेट् — दाशति, दाशते; स्वादौ हिंसायां दाश्नोति, क्र्यादौ दाश्नाति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Ṛgveda · Mādhavīya Dhātuvṛtti",
+        "translation": "A major Ṛgvedic root meaning to offer reverently, serve the gods, or give generously (`दाशति / दाशते` 1U, `दाश्नाति` 9P), immortalized in the very first hymn of the Ṛgveda (`अग्ने दाशुषे` — 'O Agni, to the generous worshipper [dāśuṣe]!'). Also gives दाशः (fisherman/boatman, e.g. Satyavatī's father Dāśarāja)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "दाश्वान् (दाश्वस्)",
+        "meaning": "generous pious worshipper offering oblations (Ṛgveda 1.1.6)"
+      },
+      {
+        "word": "दाशः",
+        "meaning": "generous giver / boatman / fisherman"
+      }
+    ],
     "iast": "dāś[ṛ]",
     "alpha_rank": 462,
     "alpha_aksara": "द"
@@ -17969,8 +18139,23 @@
     "artha_en": "to go, move, totter",
     "lat_3sg": "भ्रेषति / भ्रेषते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"भ्रेषति गच्छति स्खलति वा\" (माधवीयधातुवृत्तौ — \"भ्रेषृ गतौ भ्वादिः उभयपदी सेट् — भ्रेषति, भ्रेषते; भ्रेषः = स्खलनं भ्रंशश्च\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to totter, slip, deviate, or move unsteadily (`भ्रेषति / भ्रेषते` — bhreṣati / bhreṣate, Gaṇa 1U seṭ), yielding भ्रेषः (faltering, error, deviation from Vedic ritual or duty) and अभ्रेषः (unerring precision)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "भ्रेषः / अभ्रेषः",
+        "meaning": "faltering / deviation / loss vs unerring correctness"
+      },
+      {
+        "word": "भ्रेषणम्",
+        "meaning": "tottering / slipping"
+      }
+    ],
     "iast": "bhreṣ[ṛ]",
     "alpha_rank": 664,
     "alpha_aksara": "भ"
@@ -19498,8 +19683,23 @@
     "artha_en": "to eat, devour",
     "lat_3sg": "प्साति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"प्साति भक्षयति\" (पाणिनीयसूत्रे 'अत्सिप्साति...' / माधवीयधातुवृत्तौ — \"प्सा भक्षणे अदादिः परस्मैपदी अनिट् — प्साति, प्सातः, प्सान्ति; प्सानम् = भोजनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "An aniṭ Gaṇa 2P root meaning to chew, devour, or consume food (`प्साति` — psāti; historically reduced zero-grade of `भस्` `बभस्ति`!), yielding प्सानम् (eating/food) and अप्सराः (in traditional nirukti, celestial nymph emerging from the waters)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "प्सानम् / प्सातः",
+        "meaning": "eating / devoured / food"
+      },
+      {
+        "word": "अप्सु-प्साः",
+        "meaning": "consuming / feeding (Vedic compound)"
+      }
+    ],
     "iast": "psā",
     "alpha_rank": 604,
     "alpha_aksara": "प"
@@ -19817,8 +20017,23 @@
     "artha_en": "to sneeze, cough, sound",
     "lat_3sg": "क्षौति",
     "panini_note": "Vṛddhi in strong P (7.3.89)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"क्षौति क्षवथुं करोति\" (माधवीयधातुवृत्तौ — \"क्षु शब्दे अदादिः परस्मैपदी सेट् — क्षौति, क्षुतः, क्षुवन्ति; क्षवथुः / क्षुतम् = छिक्का\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Caraka Saṁhitā · Mādhavīya Dhātuvṛtti",
+        "translation": "A Gaṇa 2P seṭ root taking vṛddhi (`क्षौति` — kṣauti, 'sneezes, utters a sharp sound'), yielding क्षवथुः and क्षुतम् (sneezing — listed among the 13 natural urges `अधारणीयवेगाः` never to be suppressed in Caraka Saṁhitā!)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्षवथुः / क्षुतम्",
+        "meaning": "sneezing (one of the 13 non-suppressible natural urges in Āyurveda)"
+      },
+      {
+        "word": "क्षवः",
+        "meaning": "sneeze / sharp cough"
+      }
+    ],
     "iast": "[ṭu]kṣu",
     "alpha_rank": 193,
     "alpha_aksara": "क"
@@ -23865,8 +24080,23 @@
     "artha_en": "to putrefy, stink",
     "lat_3sg": "कुथ्यति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"कुथ्यति पूतीभवति\" (माधवीयधातुवृत्तौ — \"कुथ पूतीभावे दिवादिः परस्मैपदी सेट् — कुथ्यति; कोथः = पूतीभावः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Suśruta Saṁhitā · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to decay, ferment, or putrefy (`कुथ्यति` — kuthyati, Gaṇa 4P seṭ), this root is a standard clinical term in Suśruta Saṁhitā (`कोथः` — tissue necrosis/putrefaction, `कुथितः` — decayed)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "कोथः",
+        "meaning": "putrefaction / gangrene / decay in Āyurveda"
+      },
+      {
+        "word": "कुथितः / अकुथितः",
+        "meaning": "decayed / fetid vs fresh / uncorrupted"
+      }
+    ],
     "iast": "kuth[a]",
     "alpha_rank": 132,
     "alpha_aksara": "क"
@@ -29421,8 +29651,27 @@
     "artha_en": "to deceive, injure",
     "lat_3sg": "दभ्नोति",
     "panini_note": "Drops nasal before śnu (6.4.24)",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"दम्भो दर्पोऽभिमानश्च क्रोधः पारुष्यमेव च।\" (श्रीमद्भगवद्गीता १६.४) तथा च गीतायाम् १३.७ — \"अमानित्वमदम्भित्वम्\" (पाणिनीयसूत्रे 'दम्भ इच्च' ७.४.५६ सन्प्रत्यये धिप्सति / धीप्सति / दिदम्भिषति; स्वादिः अनिट् — दभ्नोति; क्तप्रत्यये दब्धः)",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "A famous Gaṇa 5P root (`दभ्नोति` — dabhnoti, 'deceives, puts on a hypocritical show, harms'; famous triple desiderative `धिप्सति / धीप्सति / दिदम्भिषति` by Pāṇini 7.4.56!). Gives दम्भः (ostentatious hypocrisy — heading the demoniac list in Gītā 16.4!) and अदम्भित्वम् (sincere unpretentiousness, Gītā 13.7)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "दम्भः / दम्भी",
+        "meaning": "hypocrisy / pompous show of piety (Gītā 16.4, 17.5) · hypocrite"
+      },
+      {
+        "word": "अदम्भित्वम्",
+        "meaning": "unpretentiousness / humility without show (Gītā 13.7)"
+      },
+      {
+        "word": "दब्धः / अदब्धः",
+        "meaning": "deceived / harmed vs infallible / undeceived (Vedic)"
+      }
+    ],
     "iast": "dambh[u]",
     "alpha_rank": 449,
     "alpha_aksara": "द"
@@ -34164,8 +34413,23 @@
     "artha_en": "to hurt, injure, kill",
     "lat_3sg": "क्षिणोति / क्षिणुते",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"क्षिणोति हिनस्ति\" (माधवीयधातुवृत्तौ — \"क्षिणु हिंसायां तनादिः उभयपदी सेट् — क्षिणोति, क्षिणुते; क्तप्रत्यये क्षितः; णोपदेशाद् णत्वम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 8 (Tanādi, Ubhayapada: `क्षिणोति / क्षिणुते`, 'injures, wounds, diminishes, wastes away'), paired with `क्षणु` in Tanādi and distinct from Gaṇa 1P/5P `क्षि` (`क्षयति / क्षिणोति`)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "क्षिण्वन्",
+        "meaning": "wasting / diminishing / injuring"
+      },
+      {
+        "word": "क्षितः",
+        "meaning": "diminished / wasted / injured (kta of क्षिणु)"
+      }
+    ],
     "iast": "kṣiṇ[u]",
     "alpha_rank": 189,
     "alpha_aksara": "क"
@@ -36727,8 +36991,23 @@
     "artha_en": "to crush, grind, break",
     "lat_3sg": "मोटयति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"मुटति आक्षेपे प्रमर्दने च\" (माधवीयधातुवृत्तौ — \"मुट आक्षेपप्रमर्दनयोः तुदादिः कुटादिः मुटति, भ्वादिः मोटति, चुरादिः मोटयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "A kuṭādi Gaṇa 6P root (`मुटति` 6P / `मोटयति` 10P, 'crushes, breaks, twists, grinds'), yielding मोटनम् (crushing/snapping/cracking the knuckles) and त्रोटन-मोटन compounds."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "मोटनम् / विमोटनम्",
+        "meaning": "crushing / breaking / snapping"
+      },
+      {
+        "word": "मोटितः",
+        "meaning": "crushed / broken"
+      }
+    ],
     "iast": "muṭ[a]",
     "alpha_rank": 705,
     "alpha_aksara": "म"
@@ -37962,6 +38241,11 @@
     "panini_note": "Substitutes इर् + lengthening (7.1.101, 8.2.77)",
     "examples": [
       {
+        "quote_html": "\"सततं कीर्तयन्तो मां यतन्तश्च दृढव्रताः।\" (श्रीमद्भगवद्गीता ९.१४) (पाणिनीयसूत्रे 'ऋत इद्धातोः' ७.१.१०० + 'हलि च' ८.२.७७ — कीर्तयति; चुरादिः परस्मैपदी सेट् — 'कॄत संशाब्दने')",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Pāṇini Aṣṭādhyāyī",
+        "translation": "By Pāṇini 7.1.100 & 8.2.77, long ॠ turns to ईर् before त् to form `कीर्तयति` (kīrtayati — 'glorifies, chants aloud, proclaims the fame of'). Immortalized in Bhagavad Gītā 9.14 ('Ever glorifying [kīrtayantaḥ] Me with firm vow') and anchors कीर्तनम् / संकीर्तनम् (2nd limb of Navadhā Bhakti) and कीर्तिः (enduring fame, Gītā 10.34)."
+      },
+      {
         "quote_html": "सततं <u>कीर्त</u>यन्तो मां यतन्तश्च दृढव्रताः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 9.14 (श्रीमद्भगवद्गीता ९.१४)",
         "translation": "Always glorifying/chanting (kīrtayantaḥ — śatṛ of kṝt 10P) My names and glories, firm in their vows, the great souls worship Me."
@@ -37989,6 +38273,22 @@
       {
         "word": "अनुकीर्तनम्",
         "meaning": "recounting / singing praises"
+      },
+      {
+        "word": "कीर्तिः / सुकीर्तिः",
+        "meaning": "glory / spotless renown (Gītā 2.33, 10.34)"
+      },
+      {
+        "word": "कीर्तनम् / संकीर्तनम्",
+        "meaning": "devotional chanting of the Lord's Names (2nd limb of Navadhā Bhakti)"
+      },
+      {
+        "word": "कीर्तितः / परिकीर्तितः",
+        "meaning": "celebrated / declared / glorified (Gītā 18.7)"
+      },
+      {
+        "word": "अकीर्तिः",
+        "meaning": "infamy / dishonor (Gītā 2.34)"
       }
     ],
     "iast": "kṝt[a]",
@@ -38049,8 +38349,23 @@
     "artha_en": "to anoint, smear; to accumulate",
     "lat_3sg": "म्रक्षयति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"म्रक्षति सङ्घाते / म्रक्षयति लिम्पति\" (माधवीयधातुवृत्तौ — \"मृक्ष सङ्घाते भ्वादिः म्रक्षति; म्रक्ष म्लेच्छने/म्रक्षणे चुरादिः म्रक्षयति; म्रक्षणम् = अभ्यङ्गः लेपनम्\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Āyurveda · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to smear with oil, rub gently, or heap together (`म्रक्षति` 1P / `म्रक्षयति` 10P), this root yields म्रक्षणम् (anointing/oiling — e.g. Āyurvedic oil application) and is the source of the Sanskrit word for butter, `म्रक्षणम्` → Prakrit/Hindi 'makkhan'!"
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "म्रक्षणम् / अभिम्रक्षणम्",
+        "meaning": "anointing / oiling / rubbing gently (ancestor of 'makkhan')"
+      },
+      {
+        "word": "म्रक्षितः",
+        "meaning": "anointed / smeared with oil or balm"
+      }
+    ],
     "iast": "mrakṣ[a]",
     "alpha_rank": 734,
     "alpha_aksara": "म"
@@ -41021,8 +41336,27 @@
     "artha_en": "to surprise, astonish, cheat",
     "lat_3sg": "कुहयते",
     "panini_note": "Āgarvīya 10A",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"कुहयते विस्मयमुत्पादयति\" (माधवीयधातुवृत्तौ — \"कुह विस्मापने चुरादिः आत्मनेपदी सेट् — कुहयति / कुहयते; कुहकः = इन्द्रजालिकः वञ्चकश्च, कुहूः = अमावास्या\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to Gaṇa 10A (`कुहयते` — kuhayate, 'astonishes, conjures wonders, tricks'), this root yields कुहकः (magician/juggler/deceiver), कुहना (hypocritical trickery), and कुहूः (the dark new-moon night / sweet call of the koel)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "कुहकः / कुहकविद्या",
+        "meaning": "magician / conjurer / art of illusion"
+      },
+      {
+        "word": "कुहना",
+        "meaning": "feigned sanctity / trickery"
+      },
+      {
+        "word": "कुहूः",
+        "meaning": "new-moon night (Amāvāsyā) / call of the Indian cuckoo"
+      }
+    ],
     "iast": "kuha",
     "alpha_rank": 139,
     "alpha_aksara": "क"
@@ -41519,8 +41853,27 @@
     "artha_en": "to mix, mingle, combine",
     "lat_3sg": "मिश्रयति",
     "panini_note": "",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"मिश्रयति संयोजयति\" (श्रीमद्भगवद्गीता १८.१२ — \"अनिष्टमिष्टं मिश्रं च त्रिविधं कर्मणः फलम्।\") (माधवीयधातुवृत्तौ — \"मिश्र सम्पर्के चुरादिः कथादिः परस्मैपदी सेट् — मिश्रयति\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Śrīmad Bhagavad Gītā · Mādhavīya Dhātuvṛtti",
+        "translation": "Belonging to the kathādi subgroup of Gaṇa 10P (`मिश्रयति` — miśrayati, 'mixes, blends, combines together'), this root appears in Bhagavad Gītā 18.12 (`मिश्रम्` — mixed karmic fruit), yields मिश्रणम् (mixture/blending), and is an honored scholarly title of polymathic erudition (`मिश्रः` — e.g. Vācaspati Miśra, Maṇḍana Miśra, Pārthasārathi Miśra)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "मिश्रः / मिश्रितः",
+        "meaning": "mixed / blended (Gītā 18.12) · honored title of a learned Śāstra master"
+      },
+      {
+        "word": "मिश्रणम् / सम्मिश्रणम्",
+        "meaning": "mixing / blending / synthesis"
+      },
+      {
+        "word": "अमिश्रितः",
+        "meaning": "pure / unmixed / unadulterated"
+      }
+    ],
     "iast": "miśra",
     "alpha_rank": 696,
     "alpha_aksara": "म"
@@ -42851,8 +43204,27 @@
     "artha_en": "to string together, arrange",
     "lat_3sg": "दर्भयति / दर्भति",
     "panini_note": "Ādhṛṣīya: optional ṇic",
-    "examples": [],
-    "derived_words": [],
+    "examples": [
+      {
+        "quote_html": "\"ग्रन्थं दृभति / सन्दर्भः\" (माधवीयधातुवृत्तौ — \"दृभ ग्रन्थे तुदादिः परस्मैपदी सेट् — दृभति; चुरादौ सन्दर्भे दर्भयति; सन्दर्भः = ग्रन्थरचना प्रसङ्गश्च, दर्भः = कुशः\")",
+        "source": "Śāstra & Dhātuvṛtti (शास्त्रधातुवृत्तिः) · Bhakti & Śāstra Tradition · Mādhavīya Dhātuvṛtti",
+        "translation": "Meaning to string together, weave into a coherent treatise, or tie in tufts (`दृभति` 6P / `दर्भयति` 10P, seṭ), this scholarly root yields सन्दर्भः (context, well-woven composition — e.g. Jīva Gosvāmī's monumental Ṣaṭ-Sandarbha!) and दर्भः (sacred kuśa grass used in Vedic rituals and meditation seats)."
+      }
+    ],
+    "derived_words": [
+      {
+        "word": "सन्दर्भः",
+        "meaning": "context / reference / woven philosophical treatise (e.g. Ṣaṭ-Sandarbha)"
+      },
+      {
+        "word": "दर्भः",
+        "meaning": "sacred kuśa grass (Desmostachya bipinnata, used in Vedic rites)"
+      },
+      {
+        "word": "दृब्धः / सन्दृब्धः",
+        "meaning": "strung together / composed coherently"
+      }
+    ],
     "iast": "dṛbh[a]",
     "alpha_rank": 478,
     "alpha_aksara": "द"
