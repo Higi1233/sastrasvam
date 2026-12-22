@@ -210,8 +210,9 @@
   }
 
   function syncMasteryDisplays() {
-    const slug = window.location.pathname.replace(/^\/|\/$/g, "") || "dhatu";
-    const deck = ALL_DECKS.includes(slug) ? slug : "dhatu";
+    const rawSlug = window.location.pathname.replace(/^\/|\/$/g, "");
+    const isHomeRoute = !rawSlug || rawSlug === "home";
+    const deck = ALL_DECKS.includes(rawSlug) ? rawSlug : "dhatu";
     const dhMastered = getMasteredCount("dhatu");
     const dhTotal = datasets.dhatu.length || 1142;
     const avMastered = getMasteredCount("avyaya");
@@ -220,10 +221,16 @@
     const topPill = document.getElementById("mastery-summary");
     if (topPill) {
       const defaults = { dhatu: 1142, avyaya: 358, tin: 65, sup: 65, krt: 85, taddhita: 85 };
-      const m = getMasteredCount(deck);
-      const tot = datasets[deck]?.length || defaults[deck] || 65;
       topPill.classList.add("ap-mastery-pill");
-      topPill.innerHTML = `<span class="ap-mastery-count">${m} / ${tot} Mastered</span><span class="ap-mastery-rule">1× Easy · 2× Good</span>`;
+      if (isHomeRoute) {
+        const totalM = ALL_DECKS.reduce((acc, dk) => acc + getMasteredCount(dk), 0);
+        const totalCards = ALL_DECKS.reduce((acc, dk) => acc + (datasets[dk]?.length || defaults[dk] || 0), 0);
+        topPill.innerHTML = `<span class="ap-mastery-count">${totalM} / ${totalCards.toLocaleString()} Mastered</span><span class="ap-mastery-rule">All 6 Modules</span>`;
+      } else {
+        const m = getMasteredCount(deck);
+        const tot = datasets[deck]?.length || defaults[deck] || 65;
+        topPill.innerHTML = `<span class="ap-mastery-count">${m} / ${tot} Mastered</span><span class="ap-mastery-rule">1× Easy · 2× Good</span>`;
+      }
       topPill.title = "Mastery rule (all decks): 1× Easy or 2× Good (Hard/Again resets to 0/2) · Click to inspect";
       topPill.onclick = () => {
         if (window.SastrasvamSuite) window.SastrasvamSuite.openMasteryInspector(deck);
@@ -2015,8 +2022,11 @@
 
   /* -------------------- HUD & Lockout Rendering -------------------- */
   function detectCurrentRouteDeck() {
-    const slug = window.location.pathname.replace(/^\/|\/$/g, "") || "dhatu";
+    const slug = window.location.pathname.replace(/^\/|\/$/g, "");
+    if (!slug || slug === "home") return null;
     if (ALL_DECKS.includes(slug)) return slug;
+    const homeSec = document.getElementById("section-home");
+    if (homeSec && !homeSec.classList.contains("hidden")) return null;
     const avySec = document.getElementById("section-avyaya");
     if (avySec && !avySec.classList.contains("hidden")) return "avyaya";
     return "dhatu";
@@ -2428,6 +2438,7 @@
     renderInlineGradeBar("avyaya");
 
     // Delayed second pass in case app.js / avyaya.js finishes async init slightly after
+    window.SastrasvamHome?.syncHomeIfVisible?.();
     tryAutoRestoreOpenSession();
     setTimeout(() => {
       renderHud();

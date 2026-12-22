@@ -13,6 +13,7 @@ const CORE_ASSETS = [
   "/vakyatra_suite.js",
   "/sastrasvam_peak.js",
   "/grammar_decks.js",
+  "/homepage.js",
   "/sastrasvam_public.js",
   "/sastrasvam_ticker.js",
   "/favicon.svg",

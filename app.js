@@ -354,6 +354,7 @@ function bindEvents() {
 
 /* Clean Path Routing (/dhatu, /tin, /sup, /krt, /taddhita) */
 const SECTION_INFO = {
+  home: { title: "Śāstrasvam — शास्त्रस्वम्", desc: "" },
   dhatu: { title: "Dhātus (धातवः)", desc: "" },
   tin: { title: "Tiṅ Pratyayas (तिङ्प्रत्ययाः)", desc: "All 10 Pāṇinian Lakāras, 18 Tiṅ Pratyayas, 10-Gaṇa paradigms, 65 flashcards & active conjugation drills." },
   sup: { title: "Sup Pratyayas (सुप्प्रत्ययाः)", desc: "20 complete nominal & pronominal declension tables, 21 Sup Pratyayas, Kāraka/Upapada rules & 65 flashcards." },
@@ -363,18 +364,24 @@ const SECTION_INFO = {
 };
 
 function navigateSection(slug, push = true) {
-  const key = SECTION_INFO[slug] ? slug : "dhatu";
-  if (push && window.location.pathname !== `/${key}`) {
-    window.history.pushState({}, "", `/${key}`);
+  const cleanSlug = (slug || "").replace(/^\/|\/$/g, "");
+  const key = SECTION_INFO[cleanSlug] ? cleanSlug : "home";
+  const targetPath = key === "home" ? "/" : `/${key}`;
+  if (push && window.location.pathname !== targetPath) {
+    window.history.pushState({}, "", targetPath);
   }
   document.querySelectorAll(".nav-tab").forEach((t) =>
     t.classList.toggle("active", t.dataset.section === key)
   );
+  const isHome = key === "home";
   const isDhatu = key === "dhatu";
   const isAvyaya = key === "avyaya";
+  document.body.classList.toggle("is-home", isHome);
+
+  const homeSec = el("section-home");
   const placeholder = el("section-placeholder");
   const avyayaSec = el("section-avyaya");
-  document.querySelectorAll("main > *:not(#section-placeholder):not(#section-avyaya):not(#ap-hud-root):not(#vs-utility-root)").forEach((node) => {
+  document.querySelectorAll("main > *:not(#section-home):not(#section-placeholder):not(#section-avyaya):not(#ap-hud-root):not(#vs-utility-root)").forEach((node) => {
     if (isDhatu) {
       if (node.classList.contains("view")) {
         node.classList.toggle("hidden", node.id !== `view-${currentMode}`);
@@ -385,6 +392,12 @@ function navigateSection(slug, push = true) {
       node.classList.add("hidden");
     }
   });
+  if (homeSec) {
+    homeSec.classList.toggle("hidden", !isHome);
+    if (isHome && window.SastrasvamHome && typeof window.SastrasvamHome.renderHome === "function") {
+      window.SastrasvamHome.renderHome();
+    }
+  }
   if (avyayaSec) {
     avyayaSec.classList.toggle("hidden", !isAvyaya);
     if (isAvyaya && typeof window.initAvyayaView === "function") {
@@ -392,13 +405,22 @@ function navigateSection(slug, push = true) {
     }
   }
   if (placeholder) {
-    placeholder.classList.toggle("hidden", isDhatu || isAvyaya);
-    if (!isDhatu && !isAvyaya) {
+    placeholder.classList.toggle("hidden", isHome || isDhatu || isAvyaya);
+    if (!isHome && !isDhatu && !isAvyaya) {
       el("placeholder-title").textContent = SECTION_INFO[key].title;
       el("placeholder-desc").textContent = SECTION_INFO[key].desc;
     }
   }
+  if (window.SastrasvamAP) {
+    window.SastrasvamAP.renderHud?.();
+    window.SastrasvamAP.syncMasteryDisplays?.();
+    window.SastrasvamAP.renderLockOverlays?.();
+  }
+  if (window.SastrasvamGrammarDecks && !isHome && !isDhatu && !isAvyaya) {
+    window.SastrasvamGrammarDecks.renderActiveModule?.();
+  }
 }
+window.navigateSection = navigateSection;
 
 function initRouter() {
   document.querySelectorAll(".nav-tab").forEach((tab) => {
@@ -407,11 +429,11 @@ function initRouter() {
   const backBtn = el("btn-back-dhatu");
   if (backBtn) backBtn.addEventListener("click", () => navigateSection("dhatu", true));
   window.addEventListener("popstate", () => {
-    const slug = window.location.pathname.replace(/^\/|\/$/g, "") || "dhatu";
+    const slug = window.location.pathname.replace(/^\/|\/$/g, "") || "home";
     navigateSection(slug, false);
   });
-  const initialSlug = window.location.pathname.replace(/^\/|\/$/g, "") || "dhatu";
-  navigateSection(initialSlug, window.location.pathname === "/");
+  const initialSlug = window.location.pathname.replace(/^\/|\/$/g, "") || "home";
+  navigateSection(initialSlug, false);
 }
 
 init().then(initRouter);
