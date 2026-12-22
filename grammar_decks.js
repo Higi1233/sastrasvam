@@ -139,8 +139,8 @@
     if (err && err.stage === 2) badges.push(`<span class="ap-badge-mini grad">🎓 Graduated</span>`);
 
     const pLbl = (g) => (ap && ap.previewIntervalLabel ? ap.previewIntervalLabel(prev, g) : (g === "again" ? "2× Rec" : g === "hard" ? "1d" : g === "good" ? "1d" : "4d"));
-    const goodHint = info.mastered ? "Mastered" : (info.streak >= 1 ? "2/2 ★ Master" : "1/2 Good");
-    const easyHint = info.mastered ? "Mastered" : "★ Master";
+    const goodHint = info.mastered ? "Review only" : (info.streak >= 1 ? "2/2 ★ Master" : "1/2 Good");
+    const easyHint = info.mastered ? "Review only" : "★ Master";
 
     return `
       <div class="ap-grade-wrap ap-grade-outside" id="gd-grade-${mod}" data-deck="${mod}" data-card-id="${esc(card.id)}">
@@ -175,10 +175,17 @@
       const ok = ap.gradeCard(mod, cardId, grade);
       if (window.SastrasvamToast) {
         const rec = ap.getState()?.decks?.[mod]?.srs?.[cardId];
-        if (grade === "easy") window.SastrasvamToast("Graded EASY · Mastered! (+1/10 Checkpoint)", "ok");
-        else if (grade === "good") {
+        const meta = ap.getLastGradeMeta ? ap.getLastGradeMeta() : null;
+        const sameAction = meta && meta.cardId === cardId && meta.deck === mod;
+        if (sameAction && meta.wasAlreadyMastered && (grade === "easy" || grade === "good")) {
+          window.SastrasvamToast("Reviewed mastered card · Not counted toward 15-Q Checkpoint", "ok");
+        } else if (grade === "easy") {
+          const cpTxt = sameAction && !meta.countedForCheckpoint ? "Already in cycle" : "+1/10 Checkpoint";
+          window.SastrasvamToast(`Graded EASY · Mastered! (${cpTxt})`, "ok");
+        } else if (grade === "good") {
           const isM = ap.isCardMastered && ap.isCardMastered(rec);
-          window.SastrasvamToast(isM ? "Graded GOOD · 2/2 Mastered! (+1/10 Checkpoint)" : "Graded GOOD · 1/2 toward Mastery (+1/10 Checkpoint)", "ok");
+          const cpTxt = sameAction && !meta.countedForCheckpoint ? "Already in cycle" : "+1/10 Checkpoint";
+          window.SastrasvamToast(isM ? `Graded GOOD · 2/2 Mastered! (${cpTxt})` : `Graded GOOD · 1/2 toward Mastery (${cpTxt})`, "ok");
         } else {
           window.SastrasvamToast(`Graded ${grade.toUpperCase()} · Mastery reset to 0/2 · Queued for 2× Recovery`, "warn");
         }

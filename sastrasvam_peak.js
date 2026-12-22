@@ -981,12 +981,19 @@
       const cardId = bar?.dataset?.cardId;
       const deck = bar?.id === "ap-grade-avyaya" ? "avyaya" : "dhatu";
       setTimeout(() => {
-        const rec = cardId && window.SastrasvamAP ? window.SastrasvamAP.getState()?.decks?.[deck]?.srs?.[cardId] : null;
-        if (g === "easy") {
-          showToast("Graded EASY · Mastered! (+1/10 Checkpoint)", "ok");
+        const ap = window.SastrasvamAP;
+        const rec = cardId && ap ? ap.getState()?.decks?.[deck]?.srs?.[cardId] : null;
+        const meta = ap && ap.getLastGradeMeta ? ap.getLastGradeMeta() : null;
+        const sameAction = meta && meta.cardId === cardId && meta.deck === deck && (Date.now() - meta.ts < 1500);
+        if (sameAction && meta.wasAlreadyMastered && (g === "easy" || g === "good")) {
+          showToast("Reviewed mastered card · Not counted toward 15-Q Checkpoint", "ok");
+        } else if (g === "easy") {
+          const cpTxt = sameAction && !meta.countedForCheckpoint ? "Already in cycle" : "+1/10 Checkpoint";
+          showToast(`Graded EASY · Mastered! (${cpTxt})`, "ok");
         } else if (g === "good") {
-          const isM = window.SastrasvamAP && window.SastrasvamAP.isCardMastered(rec);
-          showToast(isM ? "Graded GOOD · 2/2 Mastered! (+1/10 Checkpoint)" : "Graded GOOD · 1/2 toward Mastery (+1/10 Checkpoint)", "ok");
+          const isM = ap && ap.isCardMastered(rec);
+          const cpTxt = sameAction && !meta.countedForCheckpoint ? "Already in cycle" : "+1/10 Checkpoint";
+          showToast(isM ? `Graded GOOD · 2/2 Mastered! (${cpTxt})` : `Graded GOOD · 1/2 toward Mastery (${cpTxt})`, "ok");
         } else {
           showToast(`Graded ${g.toUpperCase()} · Mastery reset to 0/2 · Queued for 2× Recovery`, "warn");
         }

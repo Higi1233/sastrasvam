@@ -516,6 +516,27 @@
   }
 
   /* -------------------- Core Grading Handler -------------------- */
+  let lastGradeMeta = null;
+
+  function isLegacyNativeMastered(deck, cardId) {
+    try {
+      if (deck === "dhatu") {
+        const raw = JSON.parse(localStorage.getItem("sastrasvam_mastery_v1") || "{}");
+        return raw && raw[cardId] === "mastered";
+      }
+      if (deck === "avyaya") {
+        const raw = JSON.parse(localStorage.getItem("sastrasvam_avyaya_mastered_v1") || "[]");
+        return Array.isArray(raw) && raw.includes(cardId);
+      }
+    } catch (_) {}
+    return false;
+  }
+
+  function wasCardMasteredBeforeGrade(deck, cardId, prev) {
+    if (prev) return isCardMastered(prev);
+    return isLegacyNativeMastered(deck, cardId);
+  }
+
   function gradeCard(deck, cardId, grade) {
     if (!cardId) return;
     const gate = getActiveGate(deck);
@@ -527,22 +548,23 @@
 
     const ds = state.decks[deck];
     const prev = ds.srs[cardId];
+    const wasAlreadyMastered = wasCardMasteredBeforeGrade(deck, cardId, prev);
     ds.srs[cardId] = computeNextSrs(prev, grade);
 
     const isGoodEasy = grade === "good" || grade === "easy";
     recordDailyActivity(isGoodEasy);
 
+    let countedForCheckpoint = false;
     if (grade === "again" || grade === "hard") {
       enqueueRecovery(deck, cardId, `flashcard_${grade}`);
       logError(deck, cardId, `flashcard_${grade}`, grade === "again" ? "blackout" : "hesitation", null);
-    } else {
-      // Good or Easy
+    } else if (!wasAlreadyMastered) {
+      // Only NEW / UNMASTERED cards count toward the 10-card Checkpoint (15-Q quiz)
       if (!ds.checkpointCards.includes(cardId)) {
         ds.checkpointCards.push(cardId);
+        ds.checkpointCount += 1;
+        countedForCheckpoint = true;
       }
-      ds.checkpointCount += 1;
-
-      // Mastery synced uniformly below via syncNativeMastery(deck)
 
       if (ds.checkpointCount >= CHECKPOINT_TARGET) {
         // Check Exclusive Milestone Gate first (skips standard checkpoint to avoid double-testing!)
@@ -555,6 +577,15 @@
         }
       }
     }
+
+    lastGradeMeta = {
+      deck,
+      cardId,
+      grade,
+      wasAlreadyMastered,
+      countedForCheckpoint,
+      ts: Date.now(),
+    };
 
     syncNativeMastery(deck);
     saveState();
@@ -2229,8 +2260,8 @@
     if (err && err.stage === 2) badges.push(`<span class="ap-badge-mini grad">🎓 Graduated</span>`);
     if (err && err.leech) badges.push(`<span class="ap-badge-mini leech">⚠ Leech (${err.errorCount}×)</span>`);
 
-    const goodMasteryHint = curMastered ? "Mastered" : (curStreak >= 1 ? "2/2 ★ Master" : "1/2 Good");
-    const easyMasteryHint = curMastered ? "Mastered" : "★ Master";
+    const goodMasteryHint = curMastered ? "Review only" : (curStreak >= 1 ? "2/2 ★ Master" : "1/2 Good");
+    const easyMasteryHint = curMastered ? "Review only" : "★ Master";
 
     bar.dataset.cardId = card.id;
     bar.innerHTML = `
@@ -2407,6 +2438,7 @@
 
   window.SastrasvamAP = {
     getState: () => state,
+    getLastGradeMeta: () => lastGradeMeta,
     isCardMastered,
     getGoodStreak,
     getMasteredCount,
