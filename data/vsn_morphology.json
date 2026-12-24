@@ -1,0 +1,2266 @@
+{
+  "source": "Mahābhārata · Anuśāsana Parva 149 · Śrī Viṣṇu Sahasranāma",
+  "batches": [
+    "vsn_batch_01_s1_15"
+  ],
+  "names": {
+    "1": {
+      "num": 1,
+      "shloka": 1,
+      "shloka_text": "विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः । भूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः ॥ १ ॥",
+      "name": "विश्वम्",
+      "iast": "viśvam",
+      "declension": "Nom. Sg. Neut. (प्रथमा एक.)",
+      "derivation": "विश (6P, प्रवेशने) + कन्/वन् (Uṇādi 1.151 'विशति सर्वं कार्यजातमिति विश्वम्')",
+      "translation": "The All-Pervading Universe; the cosmic manifestation non-different from Brahman.",
+      "dhatu_keys": [
+        "viś_6P"
+      ],
+      "dhatu_ids": [
+        "jg_0778"
+      ]
+    },
+    "2": {
+      "num": 2,
+      "shloka": 1,
+      "shloka_text": "विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः । भूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः ॥ १ ॥",
+      "name": "विष्णुः",
+      "iast": "viṣṇuḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "विषॢ (3U, व्याप्तौ) + नुक् (Uṇādi 3.39 'वेवेष्टि व्याप्नोतीति विष्णुः')",
+      "translation": "The All-Pervader who permeates every atom of sentient and insentient creation.",
+      "dhatu_keys": [
+        "viṣ_3U"
+      ],
+      "dhatu_ids": [
+        "jg_0582"
+      ]
+    },
+    "3": {
+      "num": 3,
+      "shloka": 1,
+      "shloka_text": "विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः । भूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः ॥ १ ॥",
+      "name": "वषट्कारः",
+      "iast": "vaṣaṭkāraḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "वषट् (Vedic oblation avyaya) + डुकृञ् (8U) + घञ् (Pāṇ. 3.3.18; Upapada Tatpuruṣa)",
+      "translation": "Invoked by the Vedic oblation-call 'Vaṣaṭ'; the very embodiment of Yajña.",
+      "dhatu_keys": [
+        "kṛ_8U"
+      ],
+      "dhatu_ids": [
+        "jg_0844"
+      ]
+    },
+    "4": {
+      "num": 4,
+      "shloka": 1,
+      "shloka_text": "विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः । भूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः ॥ १ ॥",
+      "name": "भूतभव्यभवत्प्रभुः",
+      "iast": "bhūtabhavyabhavatprabhuḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "भू (1P) + क्त (भूत 'past') + यत् (भव्य 'future') + शतृ (भवत् 'present') + प्र + भू + डु (प्रभुः 'Lord')",
+      "translation": "Sovereign Master of all beings across Past (bhūta), Future (bhavya), and Present (bhavat).",
+      "dhatu_keys": [
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0001"
+      ]
+    },
+    "5": {
+      "num": 5,
+      "shloka": 1,
+      "shloka_text": "विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः । भूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः ॥ १ ॥",
+      "name": "भूतकृत्",
+      "iast": "bhūtakṛt",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "भूत (भू+क्त) + डुकृञ् (8U) + क्विप् + तुक् (Pāṇ. 3.2.76 & 6.1.71; Upapada Tatpuruṣa)",
+      "translation": "Creator of all living beings (and dissolver of Tamas in cosmic rest).",
+      "dhatu_keys": [
+        "kṛ_8U",
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0844",
+        "jg_0001"
+      ]
+    },
+    "6": {
+      "num": 6,
+      "shloka": 1,
+      "shloka_text": "विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः । भूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः ॥ १ ॥",
+      "name": "भूतभृत्",
+      "iast": "bhūtabhṛt",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "भूत (भू+क्त) + डुभृञ् (3U) + क्विप् + तुक् (Pāṇ. 3.2.76 & 6.1.71; Upapada Tatpuruṣa)",
+      "translation": "The Sustainer who bears and nourishes all created beings.",
+      "dhatu_keys": [
+        "bhṛ_3U",
+        "bhṛ_1U"
+      ],
+      "dhatu_ids": [
+        "jg_0585",
+        "jg_0486"
+      ]
+    },
+    "7": {
+      "num": 7,
+      "shloka": 1,
+      "shloka_text": "विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः । भूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः ॥ १ ॥",
+      "name": "भावः",
+      "iast": "bhāvaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "भू (1P, सत्तायाम्) + घञ् (Pāṇ. 3.3.18, vṛddhi ऊ→आव्)",
+      "translation": "Pure Being, Existence itself, from which all phenomena arise.",
+      "dhatu_keys": [
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0001"
+      ]
+    },
+    "8": {
+      "num": 8,
+      "shloka": 1,
+      "shloka_text": "विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः । भूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः ॥ १ ॥",
+      "name": "भूतात्मा",
+      "iast": "bhūtātmā",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., अन्-stem)",
+      "derivation": "भूत (भू+क्त) + आत्मन् (अत 1P 'सातत्यगमने' + मनिन् Uṇādi 4.152; Ṣaṣṭhī Tatpuruṣa)",
+      "translation": "The Indwelling Self (Ātman) of all living beings.",
+      "dhatu_keys": [
+        "at_1P",
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0003",
+        "jg_0001"
+      ]
+    },
+    "9": {
+      "num": 9,
+      "shloka": 1,
+      "shloka_text": "विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः । भूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः ॥ १ ॥",
+      "name": "भूतभावनः",
+      "iast": "bhūtabhāvanaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "भूत + भू (1P) + णिच् (Caus.) + ल्युट् (Pāṇ. 3.1.134/3.3.115; Upapada)",
+      "translation": "He who brings all beings into existence and nurtures their growth.",
+      "dhatu_keys": [
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0001"
+      ]
+    },
+    "10": {
+      "num": 10,
+      "shloka": 2,
+      "shloka_text": "पूतात्मा परमात्मा च मुक्तानां परमा गतिः । अव्ययः पुरुषः साक्षी क्षेत्रज्ञोऽक्षर एव च ॥ २ ॥",
+      "name": "पूतात्मा",
+      "iast": "pūtātmā",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., अन्-stem)",
+      "derivation": "पूञ् (9U, पवने) + क्त (पूत 'pure') + आत्मन् (Karmadhāraya / Bahuvrīhi)",
+      "translation": "He whose very essence is spotless, supreme Purity.",
+      "dhatu_keys": [
+        "pū_9U"
+      ],
+      "dhatu_ids": [
+        "jg_0856"
+      ]
+    },
+    "11": {
+      "num": 11,
+      "shloka": 2,
+      "shloka_text": "पूतात्मा परमात्मा च मुक्तानां परमा गतिः । अव्ययः पुरुषः साक्षी क्षेत्रज्ञोऽक्षर एव च ॥ २ ॥",
+      "name": "परमात्मा",
+      "iast": "paramātmā",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., अन्-stem)",
+      "derivation": "परम (पर+म) + आत्मन् (अत 1P + मनिन्; Karmadhāraya) + च (Avyaya)",
+      "translation": "The Supreme Self transcending both perishable matter and bound individual selves.",
+      "dhatu_keys": [
+        "at_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0003"
+      ]
+    },
+    "12": {
+      "num": 12,
+      "shloka": 2,
+      "shloka_text": "पूतात्मा परमात्मा च मुक्तानां परमा गतिः । अव्ययः पुरुषः साक्षी क्षेत्रज्ञोऽक्षर एव च ॥ २ ॥",
+      "name": "मुक्तानां परमा गतिः",
+      "iast": "muktānāṁ paramā gatiḥ",
+      "declension": "Gen. Pl. Masc. (षष्ठी बहु.) + Nom. Sg. Fem. (प्रथमा एक.)",
+      "derivation": "मुचॢ (6U) + क्त (मुक्त, Gen. Pl. -आनाम्) · परमा (f.) · गमॢ (1P) + क्तिन् (Pāṇ. 3.3.94, म-लोप 6.4.37 → गतिः)",
+      "translation": "The Supreme Goal and ultimate Refuge attained by all liberated souls.",
+      "dhatu_keys": [
+        "muc_6U",
+        "gam_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0738",
+        "jg_0239"
+      ]
+    },
+    "13": {
+      "num": 13,
+      "shloka": 2,
+      "shloka_text": "पूतात्मा परमात्मा च मुक्तानां परमा गतिः । अव्ययः पुरुषः साक्षी क्षेत्रज्ञोऽक्षर एव च ॥ २ ॥",
+      "name": "अव्ययः",
+      "iast": "avyayaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "नञ् (अ-) + वि + इण् (2P) / व्यय (1U) + अच् (Nañ-Tatpuruṣa)",
+      "translation": "The Imperishable, Immutable One who never suffers decay or diminution.",
+      "dhatu_keys": [
+        "vyay_1U",
+        "i_2P"
+      ],
+      "dhatu_ids": [
+        "jg_0934",
+        "jg_0519"
+      ]
+    },
+    "14": {
+      "num": 14,
+      "shloka": 2,
+      "shloka_text": "पूतात्मा परमात्मा च मुक्तानां परमा गतिः । अव्ययः पुरुषः साक्षी क्षेत्रज्ञोऽक्षर एव च ॥ २ ॥",
+      "name": "पुरुषः",
+      "iast": "puruṣaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "पृ (3P, पालनपूरणयोः) + कुषन् (Uṇādi 4.74) / पुरि (शरीरे) + शीङ् (2A) + ड",
+      "translation": "The Cosmic Person who fills all creation and abides within the city of every heart.",
+      "dhatu_keys": [
+        "pṛ_3P",
+        "śī_2A"
+      ],
+      "dhatu_ids": [
+        "jg_0574",
+        "jg_0561"
+      ]
+    },
+    "15": {
+      "num": 15,
+      "shloka": 2,
+      "shloka_text": "पूतात्मा परमात्मा च मुक्तानां परमा गतिः । अव्ययः पुरुषः साक्षी क्षेत्रज्ञोऽक्षर एव च ॥ २ ॥",
+      "name": "साक्षी",
+      "iast": "sākṣī",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., इन्-stem)",
+      "derivation": "साक्षात् + ईक्ष (1A, दर्शने) + इनि (Pāṇ. 5.2.91 'साक्षाद्द्रष्टरि संज्ञायाम्')",
+      "translation": "The Direct, Unclouded Witness who beholds all deeds and thoughts without mediation.",
+      "dhatu_keys": [
+        "īkṣ_1A"
+      ],
+      "dhatu_ids": [
+        "jg_0361"
+      ]
+    },
+    "16": {
+      "num": 16,
+      "shloka": 2,
+      "shloka_text": "पूतात्मा परमात्मा च मुक्तानां परमा गतिः । अव्ययः पुरुषः साक्षी क्षेत्रज्ञोऽक्षर एव च ॥ २ ॥",
+      "name": "क्षेत्रज्ञः",
+      "iast": "kṣetrajñaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "क्षेत्र (क्षि 6P 'निवासे' + ष्ट्रन्) + ज्ञा (9P) + क (Pāṇ. 3.2.3 आतोऽनुपसर्गे कः; Upapada)",
+      "translation": "The Knower of the Field (the body-mind cosmos), as taught in Bhagavad Gītā 13.2.",
+      "dhatu_keys": [
+        "jñā_9P",
+        "kṣi_6P"
+      ],
+      "dhatu_ids": [
+        "jg_0878",
+        "jg_0746"
+      ]
+    },
+    "17": {
+      "num": 17,
+      "shloka": 2,
+      "shloka_text": "पूतात्मा परमात्मा च मुक्तानां परमा गतिः । अव्ययः पुरुषः साक्षी क्षेत्रज्ञोऽक्षर एव च ॥ २ ॥",
+      "name": "अक्षरः",
+      "iast": "akṣaraḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "नञ् (अ-) + क्षर (1P, सञ्चलने) + अच् (followed by emphatic Avyayas एव + च)",
+      "translation": "The Indestructible, Unchanging Reality beyond all flux.",
+      "dhatu_keys": [
+        "kṣar_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0456"
+      ]
+    },
+    "18": {
+      "num": 18,
+      "shloka": 3,
+      "shloka_text": "योगो योगविदां नेता प्रधानपुरुषेश्वरः । नारसिंहवपुः श्रीमान् केशवः पुरुषोत्तमः ॥ ३ ॥",
+      "name": "योगः",
+      "iast": "yogaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "युजिर् (7U, योगे) + घञ् (Pāṇ. 3.3.18; कुत्व ज्→ग् by 7.3.52)",
+      "translation": "Union itself — attained through serene meditative absorption.",
+      "dhatu_keys": [
+        "yuj_7U"
+      ],
+      "dhatu_ids": [
+        "jg_0823"
+      ]
+    },
+    "19": {
+      "num": 19,
+      "shloka": 3,
+      "shloka_text": "योगो योगविदां नेता प्रधानपुरुषेश्वरः । नारसिंहवपुः श्रीमान् केशवः पुरुषोत्तमः ॥ ३ ॥",
+      "name": "योगविदां नेता",
+      "iast": "yogavidāṁ netā",
+      "declension": "Gen. Pl. Masc. (षष्ठी बहु.) + Nom. Sg. Masc. (प्रथमा एक., तृ-stem)",
+      "derivation": "योग + विद (2P) + क्विप् (योगविद्, Gen. Pl. योगविदाम्) · णीञ् (1U) + तृच् (Pāṇ. 3.1.133 → नेत्र् → नेता)",
+      "translation": "The Supreme Guide and Leader of all knowers of Yoga.",
+      "dhatu_keys": [
+        "vid_2P",
+        "nī_1U",
+        "yuj_7U"
+      ],
+      "dhatu_ids": [
+        "jg_0534",
+        "jg_0488",
+        "jg_0823"
+      ]
+    },
+    "20": {
+      "num": 20,
+      "shloka": 3,
+      "shloka_text": "योगो योगविदां नेता प्रधानपुरुषेश्वरः । नारसिंहवपुः श्रीमान् केशवः पुरुषोत्तमः ॥ ३ ॥",
+      "name": "प्रधानपुरुषेश्वरः",
+      "iast": "pradhānapuruṣeśvaraḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "प्र + डुधाञ् (3U) + ल्युट् (प्रधान 'Prakṛti') + पुरुष + ईश (2A) + वरच् (Pāṇ. 3.2.175 → ईश्वरः)",
+      "translation": "Sovereign Lord over both Prakṛti (Pradhāna) and all individual souls (Puruṣa).",
+      "dhatu_keys": [
+        "īś_2A",
+        "dhā_3U"
+      ],
+      "dhatu_ids": [
+        "jg_0550",
+        "jg_0584"
+      ]
+    },
+    "21": {
+      "num": 21,
+      "shloka": 3,
+      "shloka_text": "योगो योगविदां नेता प्रधानपुरुषेश्वरः । नारसिंहवपुः श्रीमान् केशवः पुरुषोत्तमः ॥ ३ ॥",
+      "name": "नारसिंहवपुः",
+      "iast": "nārasiṁhavapuḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., उस्-stem)",
+      "derivation": "नर + सिंह + अण् (नारसिंह) + वपुस् (डुवप् 1U + उसि Uṇādi 2.117 'body/form'; Bahuvrīhi)",
+      "translation": "He whose awe-inspiring form is the Man-Lion (Śrī Narasiṁha), protector of Prahlāda.",
+      "dhatu_keys": [
+        "vap_1U"
+      ],
+      "dhatu_ids": [
+        "jg_0498"
+      ]
+    },
+    "22": {
+      "num": 22,
+      "shloka": 3,
+      "shloka_text": "योगो योगविदां नेता प्रधानपुरुषेश्वरः । नारसिंहवपुः श्रीमान् केशवः पुरुषोत्तमः ॥ ३ ॥",
+      "name": "श्रीमान्",
+      "iast": "śrīmān",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., मतुप्-stem)",
+      "derivation": "श्रिञ् (1U, सेवायाम्) + क्विप् (दीर्घ → श्रीः) + मतुप् (Pāṇ. 5.2.94 & 8.2.9 → श्रीमान्)",
+      "translation": "Ever united with Goddess Śrī (Lakṣmī) and endowed with infinite auspicious glory.",
+      "dhatu_keys": [
+        "śri_1U"
+      ],
+      "dhatu_ids": [
+        "jg_0493"
+      ]
+    },
+    "23": {
+      "num": 23,
+      "shloka": 3,
+      "shloka_text": "योगो योगविदां नेता प्रधानपुरुषेश्वरः । नारसिंहवपुः श्रीमान् केशवः पुरुषोत्तमः ॥ ३ ॥",
+      "name": "केशवः",
+      "iast": "keśavaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "केश (radiant rays/locks) + व (Taddhita Pāṇ. 5.2.109) / केशिनं हतवान् (हन 2P) / क(ब्रह्मा)+अ(विष्णु)+ईश(रुद्र)",
+      "translation": "The Radiant-Rayed Lord (slayer of the asura Keśī; Sovereign of Brahmā and Śiva).",
+      "dhatu_keys": [
+        "han_2P"
+      ],
+      "dhatu_ids": [
+        "jg_0509"
+      ]
+    },
+    "24": {
+      "num": 24,
+      "shloka": 3,
+      "shloka_text": "योगो योगविदां नेता प्रधानपुरुषेश्वरः । नारसिंहवपुः श्रीमान् केशवः पुरुषोत्तमः ॥ ३ ॥",
+      "name": "पुरुषोत्तमः",
+      "iast": "puruṣottamaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "पुरुष + उत् + तमप् (Pāṇ. 5.3.55 superlative 'उत्तमः'; Saptamī Tatpuruṣa 'पुरुषेषु उत्तमः')",
+      "translation": "The Supreme Person transcending both the perishable (kṣara) and immutable (akṣara) (Gītā 15.18).",
+      "dhatu_keys": [
+        "pṛ_3P"
+      ],
+      "dhatu_ids": [
+        "jg_0574"
+      ]
+    },
+    "25": {
+      "num": 25,
+      "shloka": 4,
+      "shloka_text": "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः । सम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः ॥ ४ ॥",
+      "name": "सर्वः",
+      "iast": "sarvaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., सर्वनाम)",
+      "derivation": "सृ (1P, गतौ) + वन् (Uṇādi 1.154 'सरति सर्वत्रेति सर्वः')",
+      "translation": "The All; He who is the origin, sustenance, and indwelling essence of everything.",
+      "dhatu_keys": [
+        "sṛ_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0233"
+      ]
+    },
+    "26": {
+      "num": 26,
+      "shloka": 4,
+      "shloka_text": "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः । सम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः ॥ ४ ॥",
+      "name": "शर्वः",
+      "iast": "śarvaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "शॄ (9P, हिंसायाम्) + वन् (Uṇādi 1.154 'शृणाति संहरति अशुभमिति शर्वः')",
+      "translation": "He who dissolves all sorrow, ignorance, and the cosmos at cosmic rest.",
+      "dhatu_keys": [
+        "śṝ_9P"
+      ],
+      "dhatu_ids": [
+        "jg_0863"
+      ]
+    },
+    "27": {
+      "num": 27,
+      "shloka": 4,
+      "shloka_text": "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः । सम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः ॥ ४ ॥",
+      "name": "शिवः",
+      "iast": "śivaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "शीङ् (2A, स्वप्ने) + वन् (Uṇādi 1.153 'शेते सर्वस्मिन् / कल्याणस्वरूपः')",
+      "translation": "The Eternally Pure and Auspicious One, untouched by the three material guṇas.",
+      "dhatu_keys": [
+        "śī_2A"
+      ],
+      "dhatu_ids": [
+        "jg_0561"
+      ]
+    },
+    "28": {
+      "num": 28,
+      "shloka": 4,
+      "shloka_text": "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः । सम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः ॥ ४ ॥",
+      "name": "स्थाणुः",
+      "iast": "sthāṇuḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "ष्ठा (1P, गतिनिवृत्तौ) + णु (Uṇādi 3.34 'तिष्ठति स्थिरमिति स्थाणुः')",
+      "translation": "The Immovable, Steadfast Pillar of cosmic stability.",
+      "dhatu_keys": [
+        "sthā_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0226"
+      ]
+    },
+    "29": {
+      "num": 29,
+      "shloka": 4,
+      "shloka_text": "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः । सम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः ॥ ४ ॥",
+      "name": "भूतादिः",
+      "iast": "bhūtādiḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "भूत (भू+क्त) + आङ् + डुदाञ् (3U) + कि (Pāṇ. 3.3.92 → आदिः 'beginning/cause')",
+      "translation": "The Primordial Origin and First Cause of all five elements and beings.",
+      "dhatu_keys": [
+        "dā_3U",
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0583",
+        "jg_0001"
+      ]
+    },
+    "30": {
+      "num": 30,
+      "shloka": 4,
+      "shloka_text": "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः । सम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः ॥ ४ ॥",
+      "name": "निधिरव्ययः",
+      "iast": "nidhiravyayaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "नि + डुधाञ् (3U) + कि (Pāṇ. 3.3.92 → निधिः 'treasury') + अव्ययः (नञ्+वि+इ+अच्)",
+      "translation": "The Imperishable Cosmic Treasury in whom all beings rest safely during dissolution.",
+      "dhatu_keys": [
+        "dhā_3U",
+        "vyay_1U"
+      ],
+      "dhatu_ids": [
+        "jg_0584",
+        "jg_0934"
+      ]
+    },
+    "31": {
+      "num": 31,
+      "shloka": 4,
+      "shloka_text": "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः । सम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः ॥ ४ ॥",
+      "name": "सम्भवः",
+      "iast": "sambhavaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "सम् + भू (1P) + अप् (Pāṇ. 3.3.57)",
+      "translation": "He who manifests freely by His own divine will (Avatāra) for the uplift of Dharma.",
+      "dhatu_keys": [
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0001"
+      ]
+    },
+    "32": {
+      "num": 32,
+      "shloka": 4,
+      "shloka_text": "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः । सम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः ॥ ४ ॥",
+      "name": "भावनः",
+      "iast": "bhāvanaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "भू (1P) + णिच् (Caus.) + ल्युट् (Pāṇ. 3.1.134 → भावनः)",
+      "translation": "The Bestower of fruits of all actions and Cultivator of inner spiritual life.",
+      "dhatu_keys": [
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0001"
+      ]
+    },
+    "33": {
+      "num": 33,
+      "shloka": 4,
+      "shloka_text": "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः । सम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः ॥ ४ ॥",
+      "name": "भर्ता",
+      "iast": "bhartā",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., तृ-stem)",
+      "derivation": "डुभृञ् (3U) / भृञ् (1U) + तृच् (Pāṇ. 3.1.133 → भर्तृ → भर्ता)",
+      "translation": "The Universal Supporter and Nourisher who sustains the entire cosmos.",
+      "dhatu_keys": [
+        "bhṛ_3U",
+        "bhṛ_1U"
+      ],
+      "dhatu_ids": [
+        "jg_0585",
+        "jg_0486"
+      ]
+    },
+    "34": {
+      "num": 34,
+      "shloka": 4,
+      "shloka_text": "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः । सम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः ॥ ४ ॥",
+      "name": "प्रभवः",
+      "iast": "prabhavaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "प्र + भू (1P) + अप् (Pāṇ. 3.3.57 'प्रभवन्ति यस्माद् भूतानि')",
+      "translation": "The Radiant Source from whom the great elements and all worlds spring forth.",
+      "dhatu_keys": [
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0001"
+      ]
+    },
+    "35": {
+      "num": 35,
+      "shloka": 4,
+      "shloka_text": "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः । सम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः ॥ ४ ॥",
+      "name": "प्रभुः",
+      "iast": "prabhuḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "प्र + भू (1P) + डु (Pāṇ. 3.2.180 'विप्रसम्भ्यो ड्वसंज्ञायाम्')",
+      "translation": "The All-Powerful Sovereign endowed with supreme mastery in every undertaking.",
+      "dhatu_keys": [
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0001"
+      ]
+    },
+    "36": {
+      "num": 36,
+      "shloka": 4,
+      "shloka_text": "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः । सम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः ॥ ४ ॥",
+      "name": "ईश्वरः",
+      "iast": "īśvaraḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "ईश (2A, ऐश्वर्ये) + वरच् (Pāṇ. 3.2.175 'स्थेशभासपिसकसो वरच्'; sandhi प्रभुः+ईश्वरः→प्रभुरीश्वरः)",
+      "translation": "The Supreme Ruler wielding unobstructed sovereignty without need of external aid.",
+      "dhatu_keys": [
+        "īś_2A"
+      ],
+      "dhatu_ids": [
+        "jg_0550"
+      ]
+    },
+    "37": {
+      "num": 37,
+      "shloka": 5,
+      "shloka_text": "स्वयम्भूः शम्भुरादित्यः पुष्कराक्षो महास्वनः । अनादिनिधनो धाता विधाता धातुरुत्तमः ॥ ५ ॥",
+      "name": "स्वयम्भूः",
+      "iast": "svayambhūḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., ऊ-stem)",
+      "derivation": "स्वयम् (Avyaya) + भू (1P) + क्विप् (Pāṇ. 3.2.76 'स्वयमेव भवतीति स्वयम्भूः')",
+      "translation": "The Self-Existent One who depends on no prior cause.",
+      "dhatu_keys": [
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0001"
+      ]
+    },
+    "38": {
+      "num": 38,
+      "shloka": 5,
+      "shloka_text": "स्वयम्भूः शम्भुरादित्यः पुष्कराक्षो महास्वनः । अनादिनिधनो धाता विधाता धातुरुत्तमः ॥ ५ ॥",
+      "name": "शम्भुः",
+      "iast": "śambhuḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "शम् (Avyaya 'bliss/peace') + भू (1P) + डु (Pāṇ. 3.2.180)",
+      "translation": "The Fountain of supreme bliss and peace for all devotees.",
+      "dhatu_keys": [
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0001"
+      ]
+    },
+    "39": {
+      "num": 39,
+      "shloka": 5,
+      "shloka_text": "स्वयम्भूः शम्भुरादित्यः पुष्कराक्षो महास्वनः । अनादिनिधनो धाता विधाता धातुरुत्तमः ॥ ५ ॥",
+      "name": "आदित्यः",
+      "iast": "ādityaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "अदिति + ण्य (Taddhita Pāṇ. 4.1.85) / आङ् + डुदाञ् (3U) ('आदत्ते रसान्') + यत् (sandhi शम्भुः+आदित्यः→शम्भुरादित्यः)",
+      "translation": "Son of Aditi (Vāmana) and the Resplendent Golden Person abiding within the Sun.",
+      "dhatu_keys": [
+        "dā_3U"
+      ],
+      "dhatu_ids": [
+        "jg_0583"
+      ]
+    },
+    "40": {
+      "num": 40,
+      "shloka": 5,
+      "shloka_text": "स्वयम्भूः शम्भुरादित्यः पुष्कराक्षो महास्वनः । अनादिनिधनो धाता विधाता धातुरुत्तमः ॥ ५ ॥",
+      "name": "पुष्कराक्षः",
+      "iast": "puṣkarākṣaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "पुष्कर (lotus) + अक्षि (ईक्ष) + समासान्त षच् (Pāṇ. 5.4.113 'अक्ष्णोऽदर्शनात्'; Bahuvrīhi)",
+      "translation": "The Lotus-Eyed Lord whose serene gaze resembles blooming pink lotuses.",
+      "dhatu_keys": [
+        "īkṣ_1A"
+      ],
+      "dhatu_ids": [
+        "jg_0361"
+      ]
+    },
+    "41": {
+      "num": 41,
+      "shloka": 5,
+      "shloka_text": "स्वयम्भूः शम्भुरादित्यः पुष्कराक्षो महास्वनः । अनादिनिधनो धाता विधाता धातुरुत्तमः ॥ ५ ॥",
+      "name": "महास्वनः",
+      "iast": "mahāsvanaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "महत् (→ महा 6.3.46) + स्वन (1P, शब्दे) + अप् (Pāṇ. 3.3.57; Bahuvrīhi)",
+      "translation": "He of Thunderous, Majestic Resonance — whose breath is the eternal Vedas.",
+      "dhatu_keys": [
+        "svan_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0441"
+      ]
+    },
+    "42": {
+      "num": 42,
+      "shloka": 5,
+      "shloka_text": "स्वयम्भूः शम्भुरादित्यः पुष्कराक्षो महास्वनः । अनादिनिधनो धाता विधाता धातुरुत्तमः ॥ ५ ॥",
+      "name": "अनादिनिधनः",
+      "iast": "anādinidhanaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "नञ् + आदि (आङ्+दा+कि) + निधन (नि+डुधाञ्+ल्युट्/क; Bahuvrīhi)",
+      "translation": "He who is utterly without beginning (birth) or end (dissolution).",
+      "dhatu_keys": [
+        "dhā_3U",
+        "dā_3U"
+      ],
+      "dhatu_ids": [
+        "jg_0584",
+        "jg_0583"
+      ]
+    },
+    "43": {
+      "num": 43,
+      "shloka": 5,
+      "shloka_text": "स्वयम्भूः शम्भुरादित्यः पुष्कराक्षो महास्वनः । अनादिनिधनो धाता विधाता धातुरुत्तमः ॥ ५ ॥",
+      "name": "धाता",
+      "iast": "dhātā",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., तृ-stem)",
+      "derivation": "डुधाञ् (3U, धारणपोषणयोः) + तृच् (Pāṇ. 3.1.133 → धातृ → धाता)",
+      "translation": "The Universal Upholder who supports the entire cosmos effortlessly.",
+      "dhatu_keys": [
+        "dhā_3U"
+      ],
+      "dhatu_ids": [
+        "jg_0584"
+      ]
+    },
+    "44": {
+      "num": 44,
+      "shloka": 5,
+      "shloka_text": "स्वयम्भूः शम्भुरादित्यः पुष्कराक्षो महास्वनः । अनादिनिधनो धाता विधाता धातुरुत्तमः ॥ ५ ॥",
+      "name": "विधाता",
+      "iast": "vidhātā",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., तृ-stem)",
+      "derivation": "वि + डुधाञ् (3U) + तृच् (Pāṇ. 3.1.133 → विधातृ → विधाता)",
+      "translation": "The Cosmic Ordainer who dispenses all karma, dharma, and cosmic laws.",
+      "dhatu_keys": [
+        "dhā_3U"
+      ],
+      "dhatu_ids": [
+        "jg_0584"
+      ]
+    },
+    "45": {
+      "num": 45,
+      "shloka": 5,
+      "shloka_text": "स्वयम्भूः शम्भुरादित्यः पुष्कराक्षो महास्वनः । अनादिनिधनो धाता विधाता धातुरुत्तमः ॥ ५ ॥",
+      "name": "धातुरुत्तमः",
+      "iast": "dhāturuttamaḥ",
+      "declension": "Abl./Gen. Sg. (पञ्चमी/षष्ठी) + Nom. Sg. Masc.",
+      "derivation": "धातृ (डुधाञ्+तृच्, Abl./Gen. Sg. धातुः) + उत्तमः (उत्+तमप्)",
+      "translation": "Superior even to Brahmā (Dhātṛ); the Supreme Foundation of all foundations.",
+      "dhatu_keys": [
+        "dhā_3U"
+      ],
+      "dhatu_ids": [
+        "jg_0584"
+      ]
+    },
+    "46": {
+      "num": 46,
+      "shloka": 6,
+      "shloka_text": "अप्रमेयो हृषीकेशः पद्मनाभोऽमरप्रभुः । विश्वकर्मा मनुस्त्वष्टा स्थविष्ठः स्थविरो ध्रुवः ॥ ६ ॥",
+      "name": "अप्रमेयः",
+      "iast": "aprameyaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "नञ् (अ-) + प्र + मा (2P) / माङ् (3A, माने) + यत् (Pāṇ. 3.1.97 & 6.4.65 आ→ए)",
+      "translation": "The Immeasurable One, beyond the reach of finite instruments of knowledge.",
+      "dhatu_keys": [
+        "mā_2P",
+        "mā_3A"
+      ],
+      "dhatu_ids": [
+        "jg_0533",
+        "jg_0586"
+      ]
+    },
+    "47": {
+      "num": 47,
+      "shloka": 6,
+      "shloka_text": "अप्रमेयो हृषीकेशः पद्मनाभोऽमरप्रभुः । विश्वकर्मा मनुस्त्वष्टा स्थविष्ठः स्थविरो ध्रुवः ॥ ६ ॥",
+      "name": "हृषीकेशः",
+      "iast": "hṛṣīkeśaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "हृषीक (indriya/senses) + ईश (2A, ऐश्वर्ये) + क (Ṣaṣṭhī Tatpuruṣa)",
+      "translation": "Master of the Senses and Mind, who guides all inner faculties.",
+      "dhatu_keys": [
+        "īś_2A"
+      ],
+      "dhatu_ids": [
+        "jg_0550"
+      ]
+    },
+    "48": {
+      "num": 48,
+      "shloka": 6,
+      "shloka_text": "अप्रमेयो हृषीकेशः पद्मनाभोऽमरप्रभुः । विश्वकर्मा मनुस्त्वष्टा स्थविष्ठः स्थविरो ध्रुवः ॥ ६ ॥",
+      "name": "पद्मनाभः",
+      "iast": "padmanābhaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "पद्म (lotus) + नाभि + समासान्त अच् (Pāṇ. 5.4.75; Bahuvrīhi 'पद्मं नाभौ यस्य सः')",
+      "translation": "He from whose navel rises the cosmic lotus that births the universe.",
+      "dhatu_keys": [],
+      "dhatu_ids": []
+    },
+    "49": {
+      "num": 49,
+      "shloka": 6,
+      "shloka_text": "अप्रमेयो हृषीकेशः पद्मनाभोऽमरप्रभुः । विश्वकर्मा मनुस्त्वष्टा स्थविष्ठः स्थविरो ध्रुवः ॥ ६ ॥",
+      "name": "अमरप्रभुः",
+      "iast": "amaraprabhuḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "नञ् + मृङ् (6A, प्राणत्यागे) + अच् (अमर 'immortal Deva') + प्र + भू (1P) + डु (प्रभुः)",
+      "translation": "The Sovereign Lord of the Immortal Devas.",
+      "dhatu_keys": [
+        "mṛ_6A",
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0810",
+        "jg_0001"
+      ]
+    },
+    "50": {
+      "num": 50,
+      "shloka": 6,
+      "shloka_text": "अप्रमेयो हृषीकेशः पद्मनाभोऽमरप्रभुः । विश्वकर्मा मनुस्त्वष्टा स्थविष्ठः स्थविरो ध्रुवः ॥ ६ ॥",
+      "name": "विश्वकर्मा",
+      "iast": "viśvakarmā",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., अन्-stem)",
+      "derivation": "विश्व (विश्+कन्) + कर्मन् (डुकृञ् 8U + मनिन् Uṇādi 4.145; Bahuvrīhi)",
+      "translation": "The Supreme Architect whose creative power fashions all universes.",
+      "dhatu_keys": [
+        "kṛ_8U",
+        "viś_6P"
+      ],
+      "dhatu_ids": [
+        "jg_0844",
+        "jg_0778"
+      ]
+    },
+    "51": {
+      "num": 51,
+      "shloka": 6,
+      "shloka_text": "अप्रमेयो हृषीकेशः पद्मनाभोऽमरप्रभुः । विश्वकर्मा मनुस्त्वष्टा स्थविष्ठः स्थविरो ध्रुवः ॥ ६ ॥",
+      "name": "मनुः",
+      "iast": "manuḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "मन (4A, ज्ञाने) + उ (Uṇādi 1.10 'मननात् मनुः')",
+      "translation": "The Cosmic Thinker, Mantra-embodiment, and Primordial Progenitor of humanity.",
+      "dhatu_keys": [
+        "man_4A"
+      ],
+      "dhatu_ids": [
+        "jg_0696"
+      ]
+    },
+    "52": {
+      "num": 52,
+      "shloka": 6,
+      "shloka_text": "अप्रमेयो हृषीकेशः पद्मनाभोऽमरप्रभुः । विश्वकर्मा मनुस्त्वष्टा स्थविष्ठः स्थविरो ध्रुवः ॥ ६ ॥",
+      "name": "त्वष्टा",
+      "iast": "tvaṣṭā",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., तृ-stem)",
+      "derivation": "त्वक्षू (1P, तनूकरणे) + तृच् (Pāṇ. 3.1.133 & 8.2.36 → त्वष्टृ → त्वष्टा)",
+      "translation": "The Divine Sculptor who shapes all living forms (and refines them at dissolution).",
+      "dhatu_keys": [
+        "tvakṣ_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0167"
+      ]
+    },
+    "53": {
+      "num": 53,
+      "shloka": 6,
+      "shloka_text": "अप्रमेयो हृषीकेशः पद्मनाभोऽमरप्रभुः । विश्वकर्मा मनुस्त्वष्टा स्थविष्ठः स्थविरो ध्रुवः ॥ ६ ॥",
+      "name": "स्थविष्ठः",
+      "iast": "sthaviṣṭhaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "स्थूल (ष्ठा+उलच्) + इष्ठन् (Pāṇ. 5.3.64 & 6.4.156 स्थूल→स्थव् → स्थविष्ठः)",
+      "translation": "The Vastest, Most Massive Cosmic Form (Virāṭ).",
+      "dhatu_keys": [
+        "sthā_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0226"
+      ]
+    },
+    "54": {
+      "num": 54,
+      "shloka": 6,
+      "shloka_text": "अप्रमेयो हृषीकेशः पद्मनाभोऽमरप्रभुः । विश्वकर्मा मनुस्त्वष्टा स्थविष्ठः स्थविरो ध्रुवः ॥ ६ ॥",
+      "name": "स्थविरो ध्रुवः",
+      "iast": "sthaviro dhruvaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "ष्ठा (1P) + किरच् (स्थविर 'most ancient') · ध्रु (6P, स्थैर्ये) + क (ध्रुवः 'immutable/firm')",
+      "translation": "The Most Ancient yet Unchanging, Eternally Firm One.",
+      "dhatu_keys": [
+        "sthā_1P",
+        "dhru_6P"
+      ],
+      "dhatu_ids": [
+        "jg_0226",
+        "jg_0805"
+      ]
+    },
+    "55": {
+      "num": 55,
+      "shloka": 7,
+      "shloka_text": "अग्राह्यः शाश्वतः कृष्णो लोहिताक्षः प्रतर्दनः । प्रभूतस्त्रिककुब्धाम पवित्रं मङ्गलं परम् ॥ ७ ॥",
+      "name": "अग्राह्यः",
+      "iast": "agrāhyaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "नञ् (अ-) + ग्रह (9U, उपादाने) + ण्यत् (Pāṇ. 3.1.124, vṛddhi → ग्राह्यः)",
+      "translation": "Unfathomable — not graspable by organs of action, senses, or finite thought.",
+      "dhatu_keys": [
+        "grah_9U"
+      ],
+      "dhatu_ids": [
+        "jg_0862"
+      ]
+    },
+    "56": {
+      "num": 56,
+      "shloka": 7,
+      "shloka_text": "अग्राह्यः शाश्वतः कृष्णो लोहिताक्षः प्रतर्दनः । प्रभूतस्त्रिककुब्धाम पवित्रं मङ्गलं परम् ॥ ७ ॥",
+      "name": "शाश्वतः",
+      "iast": "śāśvataḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "शश्वत् (Avyaya 'always') + अण् (Taddhita Pāṇ. 4.3.23, ādi-vṛddhi श→शा)",
+      "translation": "Eternal — abiding uniformly across all cycles of time.",
+      "dhatu_keys": [],
+      "dhatu_ids": []
+    },
+    "57": {
+      "num": 57,
+      "shloka": 7,
+      "shloka_text": "अग्राह्यः शाश्वतः कृष्णो लोहिताक्षः प्रतर्दनः । प्रभूतस्त्रिककुब्धाम पवित्रं मङ्गलं परम् ॥ ७ ॥",
+      "name": "कृष्णः",
+      "iast": "kṛṣṇaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "कृष (1P/6U, विलेखने 'सत्तायाम् / आकर्षणे') + नक् (Uṇādi 3.4 'कृषिर्भूवाचकः शब्दो णश्च निर्वृतिवाचकः')",
+      "translation": "The All-Attractive Lord of Existence-Bliss (Śrī Kṛṣṇa).",
+      "dhatu_keys": [
+        "kṛṣ_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0175"
+      ]
+    },
+    "58": {
+      "num": 58,
+      "shloka": 7,
+      "shloka_text": "अग्राह्यः शाश्वतः कृष्णो लोहिताक्षः प्रतर्दनः । प्रभूतस्त्रिककुब्धाम पवित्रं मङ्गलं परम् ॥ ७ ॥",
+      "name": "लोहिताक्षः",
+      "iast": "lohitākṣaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "लोहित (ruddy/lotus-red) + अक्षि + समासान्त षच् (Pāṇ. 5.4.113; Bahuvrīhi)",
+      "translation": "The Red-Lotus-Eyed Lord whose compassionate gaze glows like dawn.",
+      "dhatu_keys": [
+        "īkṣ_1A"
+      ],
+      "dhatu_ids": [
+        "jg_0361"
+      ]
+    },
+    "59": {
+      "num": 59,
+      "shloka": 7,
+      "shloka_text": "अग्राह्यः शाश्वतः कृष्णो लोहिताक्षः प्रतर्दनः । प्रभूतस्त्रिककुब्धाम पवित्रं मङ्गलं परम् ॥ ७ ॥",
+      "name": "प्रतर्दनः",
+      "iast": "pratardanaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "प्र + तर्द (1P, हिंसायाम्) + ल्युट् (Pāṇ. 3.1.134/3.3.115 → प्रतर्दनः)",
+      "translation": "The Supreme Dissolver of adharma and cosmic obstacles at pralaya.",
+      "dhatu_keys": [
+        "tard_1P"
+      ],
+      "dhatu_ids": []
+    },
+    "60": {
+      "num": 60,
+      "shloka": 7,
+      "shloka_text": "अग्राह्यः शाश्वतः कृष्णो लोहिताक्षः प्रतर्दनः । प्रभूतस्त्रिककुब्धाम पवित्रं मङ्गलं परम् ॥ ७ ॥",
+      "name": "प्रभूतः",
+      "iast": "prabhūtaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "प्र + भू (1P) + क्त (Pāṇ. 3.2.102)",
+      "translation": "Ever-Full, Abundantly Endowed with infinite knowledge, power, and majesty.",
+      "dhatu_keys": [
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0001"
+      ]
+    },
+    "61": {
+      "num": 61,
+      "shloka": 7,
+      "shloka_text": "अग्राह्यः शाश्वतः कृष्णो लोहिताक्षः प्रतर्दनः । प्रभूतस्त्रिककुब्धाम पवित्रं मङ्गलं परम् ॥ ७ ॥",
+      "name": "त्रिककुब्धाम",
+      "iast": "trikakubdhāma",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., अन्-stem)",
+      "derivation": "त्रि + ककुभ् (quarters/regions) + धामन् (डुधाञ् 3U + मनिन् Uṇādi 4.144 → धाम)",
+      "translation": "The Supreme Abode and Support of the three cosmic realms (upper, middle, lower).",
+      "dhatu_keys": [
+        "dhā_3U"
+      ],
+      "dhatu_ids": [
+        "jg_0584"
+      ]
+    },
+    "62": {
+      "num": 62,
+      "shloka": 7,
+      "shloka_text": "अग्राह्यः शाश्वतः कृष्णो लोहिताक्षः प्रतर्दनः । प्रभूतस्त्रिककुब्धाम पवित्रं मङ्गलं परम् ॥ ७ ॥",
+      "name": "पवित्रम्",
+      "iast": "pavitram",
+      "declension": "Nom. Sg. Neut. (प्रथमा एक.)",
+      "derivation": "पूञ् (9U, पवने) + इत्र (Pāṇ. 3.2.184 'अर्तिलूधूसूखनसहचर इत्रः', guṇa ऊ→अव्)",
+      "translation": "The Supreme Purifier who sanctifies the hearts of all who contemplate Him.",
+      "dhatu_keys": [
+        "pū_9U"
+      ],
+      "dhatu_ids": [
+        "jg_0856"
+      ]
+    },
+    "63": {
+      "num": 63,
+      "shloka": 7,
+      "shloka_text": "अग्राह्यः शाश्वतः कृष्णो लोहिताक्षः प्रतर्दनः । प्रभूतस्त्रिककुब्धाम पवित्रं मङ्गलं परम् ॥ ७ ॥",
+      "name": "मङ्गलं परम्",
+      "iast": "maṅgalaṁ param",
+      "declension": "Nom. Sg. Neut. (प्रथमा एक.)",
+      "derivation": "मगि / मङ्ग (1P, गत्यर्थे) + अलच् (मङ्गलम्) · परम् (highest)",
+      "translation": "The Highest Auspiciousness and Well-Being itself.",
+      "dhatu_keys": [
+        "maṅg_1P"
+      ],
+      "dhatu_ids": []
+    },
+    "64": {
+      "num": 64,
+      "shloka": 8,
+      "shloka_text": "ईशानः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः । हिरण्यगर्भो भूगर्भो माधवो मधुसूदनः ॥ ८ ॥",
+      "name": "ईशानः",
+      "iast": "īśānaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "ईश (2A, ऐश्वर्ये) + चानश् / शानच् (Pāṇ. 3.2.129/124 → ईशानः)",
+      "translation": "The Supreme Controller who governs all beings from within.",
+      "dhatu_keys": [
+        "īś_2A"
+      ],
+      "dhatu_ids": [
+        "jg_0550"
+      ]
+    },
+    "65": {
+      "num": 65,
+      "shloka": 8,
+      "shloka_text": "ईशानः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः । हिरण्यगर्भो भूगर्भो माधवो मधुसूदनः ॥ ८ ॥",
+      "name": "प्राणदः",
+      "iast": "prāṇadaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "प्राण (प्र+अन 2P+अच्) + डुदाञ् (3U) + क (Pāṇ. 3.2.3; Upapada Tatpuruṣa)",
+      "translation": "The Bestower of vital life-breath (Prāṇa) to all creatures.",
+      "dhatu_keys": [
+        "dā_3U",
+        "an_2P"
+      ],
+      "dhatu_ids": [
+        "jg_0583",
+        "jg_0541"
+      ]
+    },
+    "66": {
+      "num": 66,
+      "shloka": 8,
+      "shloka_text": "ईशानः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः । हिरण्यगर्भो भूगर्भो माधवो मधुसूदनः ॥ ८ ॥",
+      "name": "प्राणः",
+      "iast": "prāṇaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "प्र + अन (2P, प्राणने) + घञ् / अच् (णत्व Pāṇ. 8.4.19)",
+      "translation": "The Vital Life-Force itself — the Living Breath of the cosmos.",
+      "dhatu_keys": [
+        "an_2P"
+      ],
+      "dhatu_ids": [
+        "jg_0541"
+      ]
+    },
+    "67": {
+      "num": 67,
+      "shloka": 8,
+      "shloka_text": "ईशानः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः । हिरण्यगर्भो भूगर्भो माधवो मधुसूदनः ॥ ८ ॥",
+      "name": "ज्येष्ठः",
+      "iast": "jyeṣṭhaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "वृद्ध / प्रशस्य + इष्ठन् (Pāṇ. 5.3.61 'ज्य च' → ज्येष्ठः 'eldest')",
+      "translation": "The Eldest of all, existing prior to every created being.",
+      "dhatu_keys": [],
+      "dhatu_ids": []
+    },
+    "68": {
+      "num": 68,
+      "shloka": 8,
+      "shloka_text": "ईशानः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः । हिरण्यगर्भो भूगर्भो माधवो मधुसूदनः ॥ ८ ॥",
+      "name": "श्रेष्ठः",
+      "iast": "śreṣṭhaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "प्रशस्य + इष्ठन् (Pāṇ. 5.3.60 'प्रशस्यस्य श्रः' → श्रेष्ठः 'most praiseworthy')",
+      "translation": "The Most Glorious, Supremely Praiseworthy One.",
+      "dhatu_keys": [],
+      "dhatu_ids": []
+    },
+    "69": {
+      "num": 69,
+      "shloka": 8,
+      "shloka_text": "ईशानः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः । हिरण्यगर्भो भूगर्भो माधवो मधुसूदनः ॥ ८ ॥",
+      "name": "प्रजापतिः",
+      "iast": "prajāpatiḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "प्र + जनी (4A) + अङ् + टाप् (प्रजा) + पा (2P, रक्षणे) + डति (पतिः)",
+      "translation": "Lord and Protector of all created beings.",
+      "dhatu_keys": [
+        "pā_2P",
+        "jan_4A"
+      ],
+      "dhatu_ids": [
+        "jg_0527",
+        "jg_0677"
+      ]
+    },
+    "70": {
+      "num": 70,
+      "shloka": 8,
+      "shloka_text": "ईशानः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः । हिरण्यगर्भो भूगर्भो माधवो मधुसूदनः ॥ ८ ॥",
+      "name": "हिरण्यगर्भः",
+      "iast": "hiraṇyagarbhaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "हिरण्य (golden/effulgent) + गर्भ (cosmic womb; Bahuvrīhi)",
+      "translation": "The Golden Cosmic Womb — indwelling Soul of Brahmā and the radiant cosmic egg.",
+      "dhatu_keys": [],
+      "dhatu_ids": []
+    },
+    "71": {
+      "num": 71,
+      "shloka": 8,
+      "shloka_text": "ईशानः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः । हिरण्यगर्भो भूगर्भो माधवो मधुसूदनः ॥ ८ ॥",
+      "name": "भूगर्भः",
+      "iast": "bhūgarbhaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "भूः (Earth, भू+क्विप्) + गर्भ (Bahuvrīhi 'भूः गर्भे यस्य सः')",
+      "translation": "He who holds the entire Earth safely within His cosmic being.",
+      "dhatu_keys": [
+        "bhū_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0001"
+      ]
+    },
+    "72": {
+      "num": 72,
+      "shloka": 8,
+      "shloka_text": "ईशानः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः । हिरण्यगर्भो भूगर्भो माधवो मधुसूदनः ॥ ८ ॥",
+      "name": "माधवः",
+      "iast": "mādhavaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "मा (Lakṣmī/Vidyā) + धव (Consort/Lord) / मधु (clan) + अण् (Pāṇ. 4.1.83 → माधवः)",
+      "translation": "Consort of Goddess Mā (Lakṣmī), Lord of spiritual wisdom, and scion of Madhu.",
+      "dhatu_keys": [],
+      "dhatu_ids": []
+    },
+    "73": {
+      "num": 73,
+      "shloka": 8,
+      "shloka_text": "ईशानः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः । हिरण्यगर्भो भूगर्भो माधवो मधुसूदनः ॥ ८ ॥",
+      "name": "मधुसूदनः",
+      "iast": "madhusūdanaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "मधु (asura / honeyed attachment) + सूद (10P, क्षरणे/हिंसायाम्) + ल्युट् (Pāṇ. 3.1.134; Upapada)",
+      "translation": "Slayer of the demon Madhu (and destroyer of deluding worldly attachment).",
+      "dhatu_keys": [
+        "sūd_10P"
+      ],
+      "dhatu_ids": []
+    },
+    "74": {
+      "num": 74,
+      "shloka": 9,
+      "shloka_text": "ईश्वरो विक्रमी धन्वी मेधावी विक्रमः क्रमः । अनुत्तमो दुराधर्षः कृतज्ञः कृतिरात्मवान् ॥ ९ ॥",
+      "name": "ईश्वरः",
+      "iast": "īśvaraḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "ईश (2A, ऐश्वर्ये) + वरच् (Pāṇ. 3.2.175 → ईश्वरः)",
+      "translation": "The Omnipotent Sovereign Lord of the universe.",
+      "dhatu_keys": [
+        "īś_2A"
+      ],
+      "dhatu_ids": [
+        "jg_0550"
+      ]
+    },
+    "75": {
+      "num": 75,
+      "shloka": 9,
+      "shloka_text": "ईश्वरो विक्रमी धन्वी मेधावी विक्रमः क्रमः । अनुत्तमो दुराधर्षः कृतज्ञः कृतिरात्मवान् ॥ ९ ॥",
+      "name": "विक्रमी",
+      "iast": "vikramī",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., इन्-stem)",
+      "derivation": "वि + क्रमु (1P, पादविक्षेपे) + घञ् (विक्रमः) + इनि (Pāṇ. 5.2.115)",
+      "translation": "The Hero of Infinite Prowess and Cosmic Strides (Trivikrama).",
+      "dhatu_keys": [
+        "kram_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0117"
+      ]
+    },
+    "76": {
+      "num": 76,
+      "shloka": 9,
+      "shloka_text": "ईश्वरो विक्रमी धन्वी मेधावी विक्रमः क्रमः । अनुत्तमो दुराधर्षः कृतज्ञः कृतिरात्मवान् ॥ ९ ॥",
+      "name": "धन्वी",
+      "iast": "dhanvī",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., इन्-stem)",
+      "derivation": "धनुस् (bow) + विनि / इनि (Pāṇ. 5.2.115/121 → धन्विन् → धन्वी)",
+      "translation": "The Divine Archer wielding the sacred Śārṅga bow.",
+      "dhatu_keys": [],
+      "dhatu_ids": []
+    },
+    "77": {
+      "num": 77,
+      "shloka": 9,
+      "shloka_text": "ईश्वरो विक्रमी धन्वी मेधावी विक्रमः क्रमः । अनुत्तमो दुराधर्षः कृतज्ञः कृतिरात्मवान् ॥ ९ ॥",
+      "name": "मेधावी",
+      "iast": "medhāvī",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., विन्-stem)",
+      "derivation": "मेधा (retentive wisdom) + विनि (Pāṇ. 5.2.121 'अस्मायामेधास्रजो विनिः' → मेधाविन्)",
+      "translation": "Endowed with infinite, all-comprehending Intelligence.",
+      "dhatu_keys": [],
+      "dhatu_ids": []
+    },
+    "78": {
+      "num": 78,
+      "shloka": 9,
+      "shloka_text": "ईश्वरो विक्रमी धन्वी मेधावी विक्रमः क्रमः । अनुत्तमो दुराधर्षः कृतज्ञः कृतिरात्मवान् ॥ ९ ॥",
+      "name": "विक्रमः",
+      "iast": "vikramaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "वि + क्रमु (1P) + अच् / घञ् ('विशिष्टाः क्रमाः यस्य')",
+      "translation": "He of the Three Cosmic Strides (Trivikrama) who rides upon Garuḍa.",
+      "dhatu_keys": [
+        "kram_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0117"
+      ]
+    },
+    "79": {
+      "num": 79,
+      "shloka": 9,
+      "shloka_text": "ईश्वरो विक्रमी धन्वी मेधावी विक्रमः क्रमः । अनुत्तमो दुराधर्षः कृतज्ञः कृतिरात्मवान् ॥ ९ ॥",
+      "name": "क्रमः",
+      "iast": "kramaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "क्रमु (1P, पादविक्षेपे) + घञ् (Pāṇ. 3.3.18 'क्रमते व्याप्नोतीति क्रमः')",
+      "translation": "The Orderly Progression and Pervasive Rhythm of all cosmic laws.",
+      "dhatu_keys": [
+        "kram_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0117"
+      ]
+    },
+    "80": {
+      "num": 80,
+      "shloka": 9,
+      "shloka_text": "ईश्वरो विक्रमी धन्वी मेधावी विक्रमः क्रमः । अनुत्तमो दुराधर्षः कृतज्ञः कृतिरात्मवान् ॥ ९ ॥",
+      "name": "अनुत्तमः",
+      "iast": "anuttamaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "नञ् (अन्-) + उत् + तमप् (Bahuvrīhi 'नास्ति उत्तमो यस्मात् सः')",
+      "translation": "The Unsurpassed One — none exists higher or greater than Him.",
+      "dhatu_keys": [],
+      "dhatu_ids": []
+    },
+    "81": {
+      "num": 81,
+      "shloka": 9,
+      "shloka_text": "ईश्वरो विक्रमी धन्वी मेधावी विक्रमः क्रमः । अनुत्तमो दुराधर्षः कृतज्ञः कृतिरात्मवान् ॥ ९ ॥",
+      "name": "दुराधर्षः",
+      "iast": "durādharṣaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "दुर् + आङ् + ञिधृषा (5P, प्रागल्भ्ये) + खल् (Pāṇ. 3.3.126 'ईषद्दुःसुषु... खल्')",
+      "translation": "Invincible — utterly unassailable by asuras or any opposing force.",
+      "dhatu_keys": [
+        "dhṛṣ_5P"
+      ],
+      "dhatu_ids": [
+        "jg_0724"
+      ]
+    },
+    "82": {
+      "num": 82,
+      "shloka": 9,
+      "shloka_text": "ईश्वरो विक्रमी धन्वी मेधावी विक्रमः क्रमः । अनुत्तमो दुराधर्षः कृतज्ञः कृतिरात्मवान् ॥ ९ ॥",
+      "name": "कृतज्ञः",
+      "iast": "kṛtajñaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "कृत (डुकृञ्+क्त) + ज्ञा (9P) + क (Pāṇ. 3.2.3; Upapada Tatpuruṣa)",
+      "translation": "The Grateful Knower of every humble act of devotion (even a single leaf or flower).",
+      "dhatu_keys": [
+        "jñā_9P",
+        "kṛ_8U"
+      ],
+      "dhatu_ids": [
+        "jg_0878",
+        "jg_0844"
+      ]
+    },
+    "83": {
+      "num": 83,
+      "shloka": 9,
+      "shloka_text": "ईश्वरो विक्रमी धन्वी मेधावी विक्रमः क्रमः । अनुत्तमो दुराधर्षः कृतज्ञः कृतिरात्मवान् ॥ ९ ॥",
+      "name": "कृतिः",
+      "iast": "kṛtiḥ",
+      "declension": "Nom. Sg. Fem. (प्रथमा एक., क्तिन्-stem)",
+      "derivation": "डुकृञ् (8U) + क्तिन् (Pāṇ. 3.3.94 'स्त्रियां क्तिन्')",
+      "translation": "Righteous Action itself, and the Ultimate Fruit of all noble effort.",
+      "dhatu_keys": [
+        "kṛ_8U"
+      ],
+      "dhatu_ids": [
+        "jg_0844"
+      ]
+    },
+    "84": {
+      "num": 84,
+      "shloka": 9,
+      "shloka_text": "ईश्वरो विक्रमी धन्वी मेधावी विक्रमः क्रमः । अनुत्तमो दुराधर्षः कृतज्ञः कृतिरात्मवान् ॥ ९ ॥",
+      "name": "आत्मवान्",
+      "iast": "ātmavān",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., मतुप्-stem)",
+      "derivation": "आत्मन् (अत+मनिन्) + मतुप् (Pāṇ. 5.2.94 & 8.2.9 → आत्मवत् → आत्मवान्)",
+      "translation": "Self-Possessed — ever established in His own infinite Self-glory.",
+      "dhatu_keys": [
+        "at_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0003"
+      ]
+    },
+    "85": {
+      "num": 85,
+      "shloka": 10,
+      "shloka_text": "सुरेशः शरणं शर्म विश्वरेताः प्रजाभवः । अहः संवत्सरो व्यालः प्रत्ययः सर्वदर्शनः ॥ १० ॥",
+      "name": "सुरेशः",
+      "iast": "sureśaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "सुर (Deva) + ईश (2A, ऐश्वर्ये) + क (Ṣaṣṭhī Tatpuruṣa 'सुराणाम् ईशः')",
+      "translation": "Supreme Lord of all celestial beings and bestower of auspicious blessings.",
+      "dhatu_keys": [
+        "īś_2A"
+      ],
+      "dhatu_ids": [
+        "jg_0550"
+      ]
+    },
+    "86": {
+      "num": 86,
+      "shloka": 10,
+      "shloka_text": "सुरेशः शरणं शर्म विश्वरेताः प्रजाभवः । अहः संवत्सरो व्यालः प्रत्ययः सर्वदर्शनः ॥ १० ॥",
+      "name": "शरणम्",
+      "iast": "śaraṇam",
+      "declension": "Nom. Sg. Neut. (प्रथमा एक.)",
+      "derivation": "शॄ (9P, 'शृणाति दुःखं नाशयतीति शरणम्') + ल्युट् (Pāṇ. 3.3.115)",
+      "translation": "The Ultimate Refuge who removes the distress of all who seek shelter in Him.",
+      "dhatu_keys": [
+        "śṝ_9P"
+      ],
+      "dhatu_ids": [
+        "jg_0863"
+      ]
+    },
+    "87": {
+      "num": 87,
+      "shloka": 10,
+      "shloka_text": "सुरेशः शरणं शर्म विश्वरेताः प्रजाभवः । अहः संवत्सरो व्यालः प्रत्ययः सर्वदर्शनः ॥ १० ॥",
+      "name": "शर्म",
+      "iast": "śarma",
+      "declension": "Nom. Sg. Neut. (प्रथमा एक., मन्-stem)",
+      "derivation": "शॄ (9P) + मनिन् (Uṇādi 4.144 → शर्मन् → शर्म)",
+      "translation": "Supreme Bliss and Inner Peace itself.",
+      "dhatu_keys": [
+        "śṝ_9P"
+      ],
+      "dhatu_ids": [
+        "jg_0863"
+      ]
+    },
+    "88": {
+      "num": 88,
+      "shloka": 10,
+      "shloka_text": "सुरेशः शरणं शर्म विश्वरेताः प्रजाभवः । अहः संवत्सरो व्यालः प्रत्ययः सर्वदर्शनः ॥ १० ॥",
+      "name": "विश्वरेताः",
+      "iast": "viśvaretāḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., अस्-stem)",
+      "derivation": "विश्व + रेतस् (रीङ् 4A 'क्षरणे' + असुन् + तुट् Uṇādi 4.205; Bahuvrīhi)",
+      "translation": "The Cosmic Seed from which the entire universe springs forth.",
+      "dhatu_keys": [
+        "rī_4A",
+        "viś_6P"
+      ],
+      "dhatu_ids": [
+        "jg_0669",
+        "jg_0778"
+      ]
+    },
+    "89": {
+      "num": 89,
+      "shloka": 10,
+      "shloka_text": "सुरेशः शरणं शर्म विश्वरेताः प्रजाभवः । अहः संवत्सरो व्यालः प्रत्ययः सर्वदर्शनः ॥ १० ॥",
+      "name": "प्रजाभवः",
+      "iast": "prajābhavaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "प्रजा (प्र+जनी+अङ्+टाप्) + भू (1P) + अप् (Pāṇ. 3.3.57 'प्रजाः भवन्ति यस्मात्')",
+      "translation": "The Source and Origin of all living creatures.",
+      "dhatu_keys": [
+        "bhū_1P",
+        "jan_4A"
+      ],
+      "dhatu_ids": [
+        "jg_0001",
+        "jg_0677"
+      ]
+    },
+    "90": {
+      "num": 90,
+      "shloka": 10,
+      "shloka_text": "सुरेशः शरणं शर्म विश्वरेताः प्रजाभवः । अहः संवत्सरो व्यालः प्रत्ययः सर्वदर्शनः ॥ १० ॥",
+      "name": "अहः",
+      "iast": "ahaḥ",
+      "declension": "Nom. Sg. Neut. (प्रथमा एक., अन्-stem अहन्)",
+      "derivation": "नञ् + ओहाक् (3P, त्यागे — 'न जहातीति अहः') / luminous Day (अहन्)",
+      "translation": "Effulgent Day — the luminous light of Consciousness that never forsakes His devotees.",
+      "dhatu_keys": [
+        "hā_3P"
+      ],
+      "dhatu_ids": [
+        "jg_0576"
+      ]
+    },
+    "91": {
+      "num": 91,
+      "shloka": 10,
+      "shloka_text": "सुरेशः शरणं शर्म विश्वरेताः प्रजाभवः । अहः संवत्सरो व्यालः प्रत्ययः सर्वदर्शनः ॥ १० ॥",
+      "name": "संवत्सरः",
+      "iast": "saṁvatsaraḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "सम् + वस (1P, निवासे) + सरन् (Uṇādi 3.72 'संवसन्ति भूतानि अस्मिन्')",
+      "translation": "The Cosmic Year (Time) in whom all beings dwell and cycles unfold.",
+      "dhatu_keys": [
+        "vas_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0503"
+      ]
+    },
+    "92": {
+      "num": 92,
+      "shloka": 10,
+      "shloka_text": "सुरेशः शरणं शर्म विश्वरेताः प्रजाभवः । अहः संवत्सरो व्यालः प्रत्ययः सर्वदर्शनः ॥ १० ॥",
+      "name": "व्यालः",
+      "iast": "vyālaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "वि + आङ् + ला (2P, आदाने) + क ('व्याददाति / गजवत् अग्राह्यः')",
+      "translation": "Ungraspably Majestic — accepting devotees with swift grace yet elusive to ego.",
+      "dhatu_keys": [
+        "lā_2P"
+      ],
+      "dhatu_ids": [
+        "jg_0529"
+      ]
+    },
+    "93": {
+      "num": 93,
+      "shloka": 10,
+      "shloka_text": "सुरेशः शरणं शर्म विश्वरेताः प्रजाभवः । अहः संवत्सरो व्यालः प्रत्ययः सर्वदर्शनः ॥ १० ॥",
+      "name": "प्रत्ययः",
+      "iast": "pratyayaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "प्रति + इण् (2P, गतौ) + अच् (Pāṇ. 3.3.56 'प्रतीतिः ज्ञानं विश्वासश्च')",
+      "translation": "Pure Direct Knowledge (Pratīti) and Unshakeable Trustworthiness.",
+      "dhatu_keys": [
+        "i_2P"
+      ],
+      "dhatu_ids": [
+        "jg_0519"
+      ]
+    },
+    "94": {
+      "num": 94,
+      "shloka": 10,
+      "shloka_text": "सुरेशः शरणं शर्म विश्वरेताः प्रजाभवः । अहः संवत्सरो व्यालः प्रत्ययः सर्वदर्शनः ॥ १० ॥",
+      "name": "सर्वदर्शनः",
+      "iast": "sarvadarśanaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "सर्व + दृशिर् (1P, प्रेक्षणे) + ल्युट् (Pāṇ. 3.3.115; Bahuvrīhi)",
+      "translation": "The All-Seeing One whose cosmic awareness perceives everything simultaneously.",
+      "dhatu_keys": [
+        "dṛś_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0247"
+      ]
+    },
+    "95": {
+      "num": 95,
+      "shloka": 11,
+      "shloka_text": "अजः सर्वेश्वरः सिद्धः सिद्धिः सर्वादिरच्युतः । वृषाकपिरमेयात्मा सर्वयोगविनिःसृतः ॥ ११ ॥",
+      "name": "अजः",
+      "iast": "ajaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "नञ् (अ-) + जनी (4A, प्रादुर्भावे) + ड (Pāṇ. 3.2.97 'न जायत इति अजः'; ādyudātta 6.2.2)",
+      "translation": "The Unborn Eternal Lord, ever free from birth and change.",
+      "dhatu_keys": [
+        "jan_4A"
+      ],
+      "dhatu_ids": [
+        "jg_0677"
+      ]
+    },
+    "96": {
+      "num": 96,
+      "shloka": 11,
+      "shloka_text": "अजः सर्वेश्वरः सिद्धः सिद्धिः सर्वादिरच्युतः । वृषाकपिरमेयात्मा सर्वयोगविनिःसृतः ॥ ११ ॥",
+      "name": "सर्वेश्वरः",
+      "iast": "sarveśvaraḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "सर्व + ईश (2A) + वरच् (Ṣaṣṭhī Tatpuruṣa 'सर्वेषाम् ईश्वरः')",
+      "translation": "Supreme Sovereign over all lords and all worlds.",
+      "dhatu_keys": [
+        "īś_2A"
+      ],
+      "dhatu_ids": [
+        "jg_0550"
+      ]
+    },
+    "97": {
+      "num": 97,
+      "shloka": 11,
+      "shloka_text": "अजः सर्वेश्वरः सिद्धः सिद्धिः सर्वादिरच्युतः । वृषाकपिरमेयात्मा सर्वयोगविनिःसृतः ॥ ११ ॥",
+      "name": "सिद्धः",
+      "iast": "siddhaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "षिधु (4P, संसिद्धौ) + क्त (Pāṇ. 3.2.102 & 8.2.40 Bartholomae ध्+त्→द्ध)",
+      "translation": "Eternally Perfected — naturally accomplished in all glory with nothing left to attain.",
+      "dhatu_keys": [
+        "sidh_4P"
+      ],
+      "dhatu_ids": [
+        "jg_0622"
+      ]
+    },
+    "98": {
+      "num": 98,
+      "shloka": 11,
+      "shloka_text": "अजः सर्वेश्वरः सिद्धः सिद्धिः सर्वादिरच्युतः । वृषाकपिरमेयात्मा सर्वयोगविनिःसृतः ॥ ११ ॥",
+      "name": "सिद्धिः",
+      "iast": "siddhiḥ",
+      "declension": "Nom. Sg. Fem. (प्रथमा एक., क्तिन्-stem)",
+      "derivation": "षिधु (4P) + क्तिन् (Pāṇ. 3.3.94 & 8.2.40 → सिद्धिः)",
+      "translation": "Perfection itself — the highest spiritual attainment of all yogīs.",
+      "dhatu_keys": [
+        "sidh_4P"
+      ],
+      "dhatu_ids": [
+        "jg_0622"
+      ]
+    },
+    "99": {
+      "num": 99,
+      "shloka": 11,
+      "shloka_text": "अजः सर्वेश्वरः सिद्धः सिद्धिः सर्वादिरच्युतः । वृषाकपिरमेयात्मा सर्वयोगविनिःसृतः ॥ ११ ॥",
+      "name": "सर्वादिः",
+      "iast": "sarvādiḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "सर्व + आदि (आङ्+डुदाञ्+कि; Ṣaṣṭhī Tatpuruṣa 'सर्वेषाम् आदिः')",
+      "translation": "The Primordial Beginning and First Cause of every being.",
+      "dhatu_keys": [
+        "dā_3U"
+      ],
+      "dhatu_ids": [
+        "jg_0583"
+      ]
+    },
+    "100": {
+      "num": 100,
+      "shloka": 11,
+      "shloka_text": "अजः सर्वेश्वरः सिद्धः सिद्धिः सर्वादिरच्युतः । वृषाकपिरमेयात्मा सर्वयोगविनिःसृतः ॥ ११ ॥",
+      "name": "अच्युतः",
+      "iast": "acyutaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "नञ् (अ-) + च्युङ् (1A, गतौ) + क्त (Pāṇ. 3.2.102 'न च्युतः स्वस्वरूपात्')",
+      "translation": "The Infallible One who never slips from His own nature nor lets His devotees fall.",
+      "dhatu_keys": [
+        "cyu_1A"
+      ],
+      "dhatu_ids": [
+        "jg_0380"
+      ]
+    },
+    "101": {
+      "num": 101,
+      "shloka": 11,
+      "shloka_text": "अजः सर्वेश्वरः सिद्धः सिद्धिः सर्वादिरच्युतः । वृषाकपिरमेयात्मा सर्वयोगविनिःसृतः ॥ ११ ॥",
+      "name": "वृषाकपिः",
+      "iast": "vṛṣākapiḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "वृष (वृषु 1P, सेचने 'Dharma/showerer of grace') + कपि (Śrī Varāha lifting Earth from waters)",
+      "translation": "The Supreme Upholder of Dharma (Śrī Varāha), showering grace and uplifting the Earth.",
+      "dhatu_keys": [
+        "vṛṣ_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0180"
+      ]
+    },
+    "102": {
+      "num": 102,
+      "shloka": 11,
+      "shloka_text": "अजः सर्वेश्वरः सिद्धः सिद्धिः सर्वादिरच्युतः । वृषाकपिरमेयात्मा सर्वयोगविनिःसृतः ॥ ११ ॥",
+      "name": "अमेयात्मा",
+      "iast": "ameyātmā",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., अन्-stem)",
+      "derivation": "नञ् + मा (2P/3A) + यत् (मेय 'measurable' → अमेय) + आत्मन् (Bahuvrīhi)",
+      "translation": "He of Immeasurable, Infinite Spirit beyond every boundary.",
+      "dhatu_keys": [
+        "mā_2P",
+        "mā_3A"
+      ],
+      "dhatu_ids": [
+        "jg_0533",
+        "jg_0586"
+      ]
+    },
+    "103": {
+      "num": 103,
+      "shloka": 11,
+      "shloka_text": "अजः सर्वेश्वरः सिद्धः सिद्धिः सर्वादिरच्युतः । वृषाकपिरमेयात्मा सर्वयोगविनिःसृतः ॥ ११ ॥",
+      "name": "सर्वयोगविनिःसृतः",
+      "iast": "sarvayogaviniḥsṛtaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "सर्व + योग (युजिर्+घञ्) + वि + निस् + सृ (1P) + क्त (Pāṇ. 3.2.102)",
+      "translation": "Completely free from entangling bonds yet realized through all paths of Yoga.",
+      "dhatu_keys": [
+        "sṛ_1P",
+        "yuj_7U"
+      ],
+      "dhatu_ids": [
+        "jg_0233",
+        "jg_0823"
+      ]
+    },
+    "104": {
+      "num": 104,
+      "shloka": 12,
+      "shloka_text": "वसुर्वसुमनाः सत्यः समात्मा सम्मितः समः । अमोघः पुण्डरीकाक्षो वृषकर्मा वृषाकृतिः ॥ १२ ॥",
+      "name": "वसुः",
+      "iast": "vasuḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "वस (1P, निवासे) + उ (Uṇādi 1.10 'वसति सर्वभूतेषु वसन्ति वास्मिन् भूतानि')",
+      "translation": "The Indweller in whom all beings reside and who resides within all beings.",
+      "dhatu_keys": [
+        "vas_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0503"
+      ]
+    },
+    "105": {
+      "num": 105,
+      "shloka": 12,
+      "shloka_text": "वसुर्वसुमनाः सत्यः समात्मा सम्मितः समः । अमोघः पुण्डरीकाक्षो वृषकर्मा वृषाकृतिः ॥ १२ ॥",
+      "name": "वसुमनाः",
+      "iast": "vasumanāḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., अस्-stem)",
+      "derivation": "वसु (wealth/radiance/indwelling) + मनस् (मन 4A + असुन् Uṇādi 4.188; Bahuvrīhi)",
+      "translation": "He of Noble, Generous, Serene Mind — unclouded by attachment or anger.",
+      "dhatu_keys": [
+        "man_4A",
+        "vas_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0696",
+        "jg_0503"
+      ]
+    },
+    "106": {
+      "num": 106,
+      "shloka": 12,
+      "shloka_text": "वसुर्वसुमनाः सत्यः समात्मा सम्मितः समः । अमोघः पुण्डरीकाक्षो वृषकर्मा वृषाकृतिः ॥ १२ ॥",
+      "name": "सत्यः",
+      "iast": "satyaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "अस (2P, भुवि) + शतृ (सत्) + यत् (Taddhita 'सति साधुः सत्यः')",
+      "translation": "Truth Incarnate — unchanging Reality and unfailing fidelity to His word.",
+      "dhatu_keys": [
+        "as_2P"
+      ],
+      "dhatu_ids": [
+        "jg_0535"
+      ]
+    },
+    "107": {
+      "num": 107,
+      "shloka": 12,
+      "shloka_text": "वसुर्वसुमनाः सत्यः समात्मा सम्मितः समः । अमोघः पुण्डरीकाक्षो वृषकर्मा वृषाकृतिः ॥ १२ ॥",
+      "name": "समात्मा",
+      "iast": "samātmā",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., अन्-stem)",
+      "derivation": "सम (equal/even) + आत्मन् (अत+मनिन्; Bahuvrīhi)",
+      "translation": "The Equanimous Self, equally present and impartial toward all beings (Gītā 9.29).",
+      "dhatu_keys": [
+        "at_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0003"
+      ]
+    },
+    "108": {
+      "num": 108,
+      "shloka": 12,
+      "shloka_text": "वसुर्वसुमनाः सत्यः समात्मा सम्मितः समः । अमोघः पुण्डरीकाक्षो वृषकर्मा वृषाकृतिः ॥ १२ ॥",
+      "name": "सम्मितः",
+      "iast": "sammitaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "सम् + मा (2P/3A, माने) + क्त (Pāṇ. 3.2.102 & 7.4.40 मा→मि → मितः)",
+      "translation": "Accurately ascertained through the valid testimony of the Vedas (and measured by love).",
+      "dhatu_keys": [
+        "mā_2P",
+        "mā_3A"
+      ],
+      "dhatu_ids": [
+        "jg_0533",
+        "jg_0586"
+      ]
+    },
+    "109": {
+      "num": 109,
+      "shloka": 12,
+      "shloka_text": "वसुर्वसुमनाः सत्यः समात्मा सम्मितः समः । अमोघः पुण्डरीकाक्षो वृषकर्मा वृषाकृतिः ॥ १२ ॥",
+      "name": "समः",
+      "iast": "samaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "सम (unchanging, uniform; also स + मा 'ever united with Goddess Lakṣmī')",
+      "translation": "Ever-Uniform and Untouched by modification (and eternally united with Śrī Lakṣmī).",
+      "dhatu_keys": [],
+      "dhatu_ids": []
+    },
+    "110": {
+      "num": 110,
+      "shloka": 12,
+      "shloka_text": "वसुर्वसुमनाः सत्यः समात्मा सम्मितः समः । अमोघः पुण्डरीकाक्षो वृषकर्मा वृषाकृतिः ॥ १२ ॥",
+      "name": "अमोघः",
+      "iast": "amoghaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "नञ् (अ-) + मुह (4P, वैचित्त्ये) + घञ् (मोघ 'vain/fruitless' → अमोघः 'unfailing')",
+      "translation": "Unfailing — worship, praise, or remembrance of Him is never in vain.",
+      "dhatu_keys": [
+        "muh_4P"
+      ],
+      "dhatu_ids": [
+        "jg_0626"
+      ]
+    },
+    "111": {
+      "num": 111,
+      "shloka": 12,
+      "shloka_text": "वसुर्वसुमनाः सत्यः समात्मा सम्मितः समः । अमोघः पुण्डरीकाक्षो वृषकर्मा वृषाकृतिः ॥ १२ ॥",
+      "name": "पुण्डरीकाक्षः",
+      "iast": "puṇḍarīkākṣaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "पुण्डरीक (white heart-lotus) + अक्षि + समासान्त षच् (Pāṇ. 5.4.113; Bahuvrīhi)",
+      "translation": "Lotus-Eyed Lord who shines within the sacred white lotus of the heart.",
+      "dhatu_keys": [
+        "īkṣ_1A"
+      ],
+      "dhatu_ids": [
+        "jg_0361"
+      ]
+    },
+    "112": {
+      "num": 112,
+      "shloka": 12,
+      "shloka_text": "वसुर्वसुमनाः सत्यः समात्मा सम्मितः समः । अमोघः पुण्डरीकाक्षो वृषकर्मा वृषाकृतिः ॥ १२ ॥",
+      "name": "वृषकर्मा",
+      "iast": "vṛṣakarmā",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., अन्-stem)",
+      "derivation": "वृष (वृषु 1P 'Dharma') + कर्मन् (डुकृञ् 8U + मनिन्; Bahuvrīhi)",
+      "translation": "He whose every cosmic action is pure Dharma and grace.",
+      "dhatu_keys": [
+        "vṛṣ_1P",
+        "kṛ_8U"
+      ],
+      "dhatu_ids": [
+        "jg_0180",
+        "jg_0844"
+      ]
+    },
+    "113": {
+      "num": 113,
+      "shloka": 12,
+      "shloka_text": "वसुर्वसुमनाः सत्यः समात्मा सम्मितः समः । अमोघः पुण्डरीकाक्षो वृषकर्मा वृषाकृतिः ॥ १२ ॥",
+      "name": "वृषाकृतिः",
+      "iast": "vṛṣākṛtiḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "वृष (Dharma) + आङ् + डुकृञ् (8U) + क्तिन् (आकृतिः 'form'; Bahuvrīhi)",
+      "translation": "He who embodies Dharma in His very divine Form.",
+      "dhatu_keys": [
+        "kṛ_8U",
+        "vṛṣ_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0844",
+        "jg_0180"
+      ]
+    },
+    "114": {
+      "num": 114,
+      "shloka": 13,
+      "shloka_text": "रुद्रो बहुशिरा बभ्रुर्विश्वयोनिः शुचिश्रवाः । अमृतः शाश्वतस्थाणुर्वरारोहो महातपाः ॥ १३ ॥",
+      "name": "रुद्रः",
+      "iast": "rudraḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "रुदिर् (2P, अश्रुविमोचने) + रक् (Uṇādi 2.22 'रोदयति / रुजं दुःखं द्रावयतीति रुद्रः')",
+      "translation": "He who dispels all suffering and dissolves sorrow in grace.",
+      "dhatu_keys": [
+        "rud_2P"
+      ],
+      "dhatu_ids": [
+        "jg_0538"
+      ]
+    },
+    "115": {
+      "num": 115,
+      "shloka": 13,
+      "shloka_text": "रुद्रो बहुशिरा बभ्रुर्विश्वयोनिः शुचिश्रवाः । अमृतः शाश्वतस्थाणुर्वरारोहो महातपाः ॥ १३ ॥",
+      "name": "बहुशिराः",
+      "iast": "bahuśirāḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., अस्-stem)",
+      "derivation": "बहु + शिरस् (head; Bahuvrīhi — cf. Puruṣa Sūkta 'सहस्रशीर्षा पुरुषः')",
+      "translation": "The Many-Headed Cosmic Person encompassing all sentient perception.",
+      "dhatu_keys": [],
+      "dhatu_ids": []
+    },
+    "116": {
+      "num": 116,
+      "shloka": 13,
+      "shloka_text": "रुद्रो बहुशिरा बभ्रुर्विश्वयोनिः शुचिश्रवाः । अमृतः शाश्वतस्थाणुर्वरारोहो महातपाः ॥ १३ ॥",
+      "name": "बभ्रुः",
+      "iast": "babhruḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "डुभृञ् (3U, धारणे) + कु (Reduplicated Uṇādi 'बिभर्ति लोकांश्चेति बभ्रुः')",
+      "translation": "The Radiant Tawny-Golden Sustainer who bears all the worlds.",
+      "dhatu_keys": [
+        "bhṛ_3U",
+        "bhṛ_1U"
+      ],
+      "dhatu_ids": [
+        "jg_0585",
+        "jg_0486"
+      ]
+    },
+    "117": {
+      "num": 117,
+      "shloka": 13,
+      "shloka_text": "रुद्रो बहुशिरा बभ्रुर्विश्वयोनिः शुचिश्रवाः । अमृतः शाश्वतस्थाणुर्वरारोहो महातपाः ॥ १३ ॥",
+      "name": "विश्वयोनिः",
+      "iast": "viśvayoniḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "विश्व (विश्+कन्) + योनि (यु 2P 'मिश्रणे' + नि; Ṣaṣṭhī Tatpuruṣa)",
+      "translation": "The Universal Womb and Material-Efficient Cause of the entire universe.",
+      "dhatu_keys": [
+        "yu_2P",
+        "viś_6P"
+      ],
+      "dhatu_ids": [
+        "jg_0510",
+        "jg_0778"
+      ]
+    },
+    "118": {
+      "num": 118,
+      "shloka": 13,
+      "shloka_text": "रुद्रो बहुशिरा बभ्रुर्विश्वयोनिः शुचिश्रवाः । अमृतः शाश्वतस्थाणुर्वरारोहो महातपाः ॥ १३ ॥",
+      "name": "शुचिश्रवाः",
+      "iast": "śuciśravāḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., अस्-stem)",
+      "derivation": "शुचि (शुच 1P + इ) + श्रवस् (श्रु 5P + असुन् Uṇādi 4.188 'fame/glory'; Bahuvrīhi)",
+      "translation": "He of Spotless, Sanctifying Glory whose sacred names purify all who hear them.",
+      "dhatu_keys": [
+        "śru_5P",
+        "śuc_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0235",
+        "jg_0035"
+      ]
+    },
+    "119": {
+      "num": 119,
+      "shloka": 13,
+      "shloka_text": "रुद्रो बहुशिरा बभ्रुर्विश्वयोनिः शुचिश्रवाः । अमृतः शाश्वतस्थाणुर्वरारोहो महातपाः ॥ १३ ॥",
+      "name": "अमृतः",
+      "iast": "amṛtaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "नञ् (अ-) + मृङ् (6A, प्राणत्यागे) + क्त (Pāṇ. 3.2.102 'न मृतः / अमरणधर्मा')",
+      "translation": "The Immortal Nectar — deathless and bestower of immortality.",
+      "dhatu_keys": [
+        "mṛ_6A"
+      ],
+      "dhatu_ids": [
+        "jg_0810"
+      ]
+    },
+    "120": {
+      "num": 120,
+      "shloka": 13,
+      "shloka_text": "रुद्रो बहुशिरा बभ्रुर्विश्वयोनिः शुचिश्रवाः । अमृतः शाश्वतस्थाणुर्वरारोहो महातपाः ॥ १३ ॥",
+      "name": "शाश्वतस्थाणुः",
+      "iast": "śāśvatasthāṇuḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "शाश्वत (eternal) + स्थाणु (ष्ठा 1P + णु 'immovable pillar'; Karmadhāraya)",
+      "translation": "The Eternal and Unshakeable Cosmic Pillar.",
+      "dhatu_keys": [
+        "sthā_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0226"
+      ]
+    },
+    "121": {
+      "num": 121,
+      "shloka": 13,
+      "shloka_text": "रुद्रो बहुशिरा बभ्रुर्विश्वयोनिः शुचिश्रवाः । अमृतः शाश्वतस्थाणुर्वरारोहो महातपाः ॥ १३ ॥",
+      "name": "वरारोहः",
+      "iast": "varārohaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "वर (वृञ् 5U + अप् 'supreme') + आङ् + रुह (1P) + घञ् (आरोहः 'ascent/lap')",
+      "translation": "The Supreme Ascent — having reached whom, souls never fall back into saṁsāra.",
+      "dhatu_keys": [
+        "ruh_1P",
+        "vṛ_5U"
+      ],
+      "dhatu_ids": [
+        "jg_0464",
+        "jg_0713"
+      ]
+    },
+    "122": {
+      "num": 122,
+      "shloka": 13,
+      "shloka_text": "रुद्रो बहुशिरा बभ्रुर्विश्वयोनिः शुचिश्रवाः । अमृतः शाश्वतस्थाणुर्वरारोहो महातपाः ॥ १३ ॥",
+      "name": "महातपाः",
+      "iast": "mahātapāḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., अस्-stem)",
+      "derivation": "महत् (→ महा) + तपस् (तप 1P, सन्तापे + असुन् Uṇādi 4.188; Bahuvrīhi)",
+      "translation": "He of Supreme Creative Contemplation (Tapas = omniscience, Muṇḍaka 1.1.9).",
+      "dhatu_keys": [
+        "tap_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0095"
+      ]
+    },
+    "123": {
+      "num": 123,
+      "shloka": 14,
+      "shloka_text": "सर्वगः सर्वविद्भानुर्विष्वक्सेनो जनार्दनः । वेदो वेदविदव्यङ्गो वेदाङ्गो वेदवित्कविः ॥ १४ ॥",
+      "name": "सर्वगः",
+      "iast": "sarvagaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "सर्व + गमॢ (1P, गतौ) + ड (Pāṇ. 3.2.48 'अन्तात्यन्ताध्वदूरपारसर्वानन्तेषु डः')",
+      "translation": "Omnipresent — pervading every place and being like boundless space.",
+      "dhatu_keys": [
+        "gam_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0239"
+      ]
+    },
+    "124": {
+      "num": 124,
+      "shloka": 14,
+      "shloka_text": "सर्वगः सर्वविद्भानुर्विष्वक्सेनो जनार्दनः । वेदो वेदविदव्यङ्गो वेदाङ्गो वेदवित्कविः ॥ १४ ॥",
+      "name": "सर्वविद्भानुः",
+      "iast": "sarvavidbhānuḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "सर्व + विद (2P) + क्विप् (सर्वविद्) + भा (2P, दीप्तौ) + नु (Uṇādi 3.32 → भानुः)",
+      "translation": "The Omniscient, Self-Luminous Effulgence who illuminates all consciousness.",
+      "dhatu_keys": [
+        "vid_2P",
+        "bhā_2P"
+      ],
+      "dhatu_ids": [
+        "jg_0534",
+        "jg_0521"
+      ]
+    },
+    "125": {
+      "num": 125,
+      "shloka": 14,
+      "shloka_text": "सर्वगः सर्वविद्भानुर्विष्वक्सेनो जनार्दनः । वेदो वेदविदव्यङ्गो वेदाङ्गो वेदवित्कविः ॥ १४ ॥",
+      "name": "विष्वक्सेनः",
+      "iast": "viṣvaksenaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "विष्वक् (Avyaya 'in all directions') + सेना (army/host; Bahuvrīhi)",
+      "translation": "Before whom hostile forces scatter in all directions; Sovereign of cosmic hosts.",
+      "dhatu_keys": [],
+      "dhatu_ids": []
+    },
+    "126": {
+      "num": 126,
+      "shloka": 14,
+      "shloka_text": "सर्वगः सर्वविद्भानुर्विष्वक्सेनो जनार्दनः । वेदो वेदविदव्यङ्गो वेदाङ्गो वेदवित्कविः ॥ १४ ॥",
+      "name": "जनार्दनः",
+      "iast": "janārdanaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "जन (जनी+अच्) + अर्द (1P, गत्याचनयोः/हिंसायाम्) + ल्युट् (Pāṇ. 3.1.134; Upapada)",
+      "translation": "He who is earnestly prayed to by all seekers for liberation (and subdues oppressors).",
+      "dhatu_keys": [
+        "ard_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0014"
+      ]
+    },
+    "127": {
+      "num": 127,
+      "shloka": 14,
+      "shloka_text": "सर्वगः सर्वविद्भानुर्विष्वक्सेनो जनार्दनः । वेदो वेदविदव्यङ्गो वेदाङ्गो वेदवित्कविः ॥ १४ ॥",
+      "name": "वेदः",
+      "iast": "vedaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "विद (2P, ज्ञाने) + घञ् (Pāṇ. 3.3.18 'विन्दन्ति जानन्ति धर्मादिकं येन स वेदः')",
+      "translation": "The Sacred Veda itself — the eternal embodiment of spiritual wisdom.",
+      "dhatu_keys": [
+        "vid_2P"
+      ],
+      "dhatu_ids": [
+        "jg_0534"
+      ]
+    },
+    "128": {
+      "num": 128,
+      "shloka": 14,
+      "shloka_text": "सर्वगः सर्वविद्भानुर्विष्वक्सेनो जनार्दनः । वेदो वेदविदव्यङ्गो वेदाङ्गो वेदवित्कविः ॥ १४ ॥",
+      "name": "वेदवित् (1st)",
+      "iast": "vedavit",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., द्-stem)",
+      "derivation": "वेद (विद्+घञ्) + विद (2P) + क्विप् (Pāṇ. 3.2.76; Upapada Tatpuruṣa)",
+      "translation": "The True Knower of the innermost essence of all the Vedas (Gītā 15.15).",
+      "dhatu_keys": [
+        "vid_2P"
+      ],
+      "dhatu_ids": [
+        "jg_0534"
+      ]
+    },
+    "129": {
+      "num": 129,
+      "shloka": 14,
+      "shloka_text": "सर्वगः सर्वविद्भानुर्विष्वक्सेनो जनार्दनः । वेदो वेदविदव्यङ्गो वेदाङ्गो वेदवित्कविः ॥ १४ ॥",
+      "name": "अव्यङ्गः",
+      "iast": "avyaṅgaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "नञ् (अ-) + वि + अङ्ग (अगि/अङ्ग 10P; Bahuvrīhi 'विगतम् अङ्गं न विद्यते यस्य')",
+      "translation": "Whole and Flawless — utterly devoid of any imperfection or deficiency.",
+      "dhatu_keys": [
+        "aṅg_10P"
+      ],
+      "dhatu_ids": [
+        "jg_0028"
+      ]
+    },
+    "130": {
+      "num": 130,
+      "shloka": 14,
+      "shloka_text": "सर्वगः सर्वविद्भानुर्विष्वक्सेनो जनार्दनः । वेदो वेदविदव्यङ्गो वेदाङ्गो वेदवित्कविः ॥ १४ ॥",
+      "name": "वेदाङ्गः",
+      "iast": "vedāṅgaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "वेद (विद्+घञ्) + अङ्ग (limb/auxiliary treatise; Bahuvrīhi)",
+      "translation": "He whose very limbs are the sacred Vedas and their six Vedāṅgas (including Vyākaraṇa!).",
+      "dhatu_keys": [
+        "vid_2P",
+        "aṅg_10P"
+      ],
+      "dhatu_ids": [
+        "jg_0534",
+        "jg_0028"
+      ]
+    },
+    "131": {
+      "num": 131,
+      "shloka": 14,
+      "shloka_text": "सर्वगः सर्वविद्भानुर्विष्वक्सेनो जनार्दनः । वेदो वेदविदव्यङ्गो वेदाङ्गो वेदवित्कविः ॥ १४ ॥",
+      "name": "वेदवित् (2nd)",
+      "iast": "vedavit",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., द्-stem)",
+      "derivation": "वेद + विद (2P, ज्ञाने / विचारणे) + क्विप् (Upapada)",
+      "translation": "He who contemplates, reveals, and teaches the true import of the Vedas.",
+      "dhatu_keys": [
+        "vid_2P"
+      ],
+      "dhatu_ids": [
+        "jg_0534"
+      ]
+    },
+    "132": {
+      "num": 132,
+      "shloka": 14,
+      "shloka_text": "सर्वगः सर्वविद्भानुर्विष्वक्सेनो जनार्दनः । वेदो वेदविदव्यङ्गो वेदाङ्गो वेदवित्कविः ॥ १४ ॥",
+      "name": "कविः",
+      "iast": "kaviḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "कु (2P, शब्दे) + इ (Uṇādi 4.138 'क्रान्तदर्शी कविः' — Īśāvāsya 8)",
+      "translation": "The Omniscient Seer-Poet who beholds beyond all limits of time and space.",
+      "dhatu_keys": [
+        "ku_2P"
+      ],
+      "dhatu_ids": [
+        "jg_0516"
+      ]
+    },
+    "133": {
+      "num": 133,
+      "shloka": 15,
+      "shloka_text": "लोकाध्यक्षः सुराध्यक्षो धर्माध्यक्षः कृताकृतः । चतुरात्मा चतुर्व्यूहश्चतुर्दंष्ट्रश्चतुर्भुजः ॥ १५ ॥",
+      "name": "लोकाध्यक्षः",
+      "iast": "lokādhyakṣaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "लोक + अधि + अक्षि (ईक्ष 1A) + समासान्त षच् (Pāṇ. 5.4.113; Ṣaṣṭhī Tatpuruṣa)",
+      "translation": "The Supreme Presiding Overseer watching over all the worlds.",
+      "dhatu_keys": [
+        "īkṣ_1A"
+      ],
+      "dhatu_ids": [
+        "jg_0361"
+      ]
+    },
+    "134": {
+      "num": 134,
+      "shloka": 15,
+      "shloka_text": "लोकाध्यक्षः सुराध्यक्षो धर्माध्यक्षः कृताकृतः । चतुरात्मा चतुर्व्यूहश्चतुर्दंष्ट्रश्चतुर्भुजः ॥ १५ ॥",
+      "name": "सुराध्यक्षः",
+      "iast": "surādhyakṣaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "सुर (Deva) + अधि + अक्षि (ईक्ष 1A) + षच्",
+      "translation": "The Presiding Sovereign over all the Devas and cosmic guardians.",
+      "dhatu_keys": [
+        "īkṣ_1A"
+      ],
+      "dhatu_ids": [
+        "jg_0361"
+      ]
+    },
+    "135": {
+      "num": 135,
+      "shloka": 15,
+      "shloka_text": "लोकाध्यक्षः सुराध्यक्षो धर्माध्यक्षः कृताकृतः । चतुरात्मा चतुर्व्यूहश्चतुर्दंष्ट्रश्चतुर्भुजः ॥ १५ ॥",
+      "name": "धर्माध्यक्षः",
+      "iast": "dharmādhyakṣaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "धर्म (धृञ् 1U + मन् Uṇādi 1.137 'धारयति लोकान्') + अधि + अक्षि (ईक्ष 1A) + षच्",
+      "translation": "The Supreme Guardian and Witness of Dharma who directly awards its fruits.",
+      "dhatu_keys": [
+        "dhṛ_1U",
+        "īkṣ_1A"
+      ],
+      "dhatu_ids": [
+        "jg_0487",
+        "jg_0361"
+      ]
+    },
+    "136": {
+      "num": 136,
+      "shloka": 15,
+      "shloka_text": "लोकाध्यक्षः सुराध्यक्षो धर्माध्यक्षः कृताकृतः । चतुरात्मा चतुर्व्यूहश्चतुर्दंष्ट्रश्चतुर्भुजः ॥ १५ ॥",
+      "name": "कृताकृतः",
+      "iast": "kṛtākṛtaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "कृत (डुकृञ् 8U + क्त 'manifest effect') + अकृत (नञ्+कृत 'unmanifest cause')",
+      "translation": "Both the Manifested Effect (kṛta) and the Uncreated Eternal Cause (akṛta).",
+      "dhatu_keys": [
+        "kṛ_8U"
+      ],
+      "dhatu_ids": [
+        "jg_0844"
+      ]
+    },
+    "137": {
+      "num": 137,
+      "shloka": 15,
+      "shloka_text": "लोकाध्यक्षः सुराध्यक्षो धर्माध्यक्षः कृताकृतः । चतुरात्मा चतुर्व्यूहश्चतुर्दंष्ट्रश्चतुर्भुजः ॥ १५ ॥",
+      "name": "चतुरात्मा",
+      "iast": "caturātmā",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक., अन्-stem)",
+      "derivation": "चतुर् (four) + आत्मन् (अत+मनिन्; Bahuvrīhi)",
+      "translation": "The Fourfold Self — manifesting fourfold for creation, preservation, dissolution, and grace.",
+      "dhatu_keys": [
+        "at_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0003"
+      ]
+    },
+    "138": {
+      "num": 138,
+      "shloka": 15,
+      "shloka_text": "लोकाध्यक्षः सुराध्यक्षो धर्माध्यक्षः कृताकृतः । चतुरात्मा चतुर्व्यूहश्चतुर्दंष्ट्रश्चतुर्भुजः ॥ १५ ॥",
+      "name": "चतुर्व्यूहः",
+      "iast": "caturvyūhaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "चतुर् + वि + ऊह (1A, वितर्के/समूहे) + घञ् (Pāṇ. 3.3.18 → व्यूहः; Bahuvrīhi)",
+      "translation": "Manifesting in the Four Cosmic Vyūhas: Vāsudeva, Saṅkarṣaṇa, Pradyumna, and Aniruddha.",
+      "dhatu_keys": [
+        "ūh_1A"
+      ],
+      "dhatu_ids": [
+        "jg_0375"
+      ]
+    },
+    "139": {
+      "num": 139,
+      "shloka": 15,
+      "shloka_text": "लोकाध्यक्षः सुराध्यक्षो धर्माध्यक्षः कृताकृतः । चतुरात्मा चतुर्व्यूहश्चतुर्दंष्ट्रश्चतुर्भुजः ॥ १५ ॥",
+      "name": "चतुर्दंष्ट्रः",
+      "iast": "caturdaṁṣṭraḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "चतुर् + दन्श (1P, दशने) + ष्ट्रन् (Pāṇ. 3.2.182 → दंष्ट्रा 'fang/tusk'; Bahuvrīhi)",
+      "translation": "He of Four Mighty Fangs (Śrī Narasiṁha; or the fourfold cosmic pillars of the Yugas).",
+      "dhatu_keys": [
+        "daṁś_1P"
+      ],
+      "dhatu_ids": [
+        "jg_0248"
+      ]
+    },
+    "140": {
+      "num": 140,
+      "shloka": 15,
+      "shloka_text": "लोकाध्यक्षः सुराध्यक्षो धर्माध्यक्षः कृताकृतः । चतुरात्मा चतुर्व्यूहश्चतुर्दंष्ट्रश्चतुर्भुजः ॥ १५ ॥",
+      "name": "चतुर्भुजः",
+      "iast": "caturbhujaḥ",
+      "declension": "Nom. Sg. Masc. (प्रथमा एक.)",
+      "derivation": "चतुर् + भुजो (6P, कौटिल्ये/बाहुः) + क (Pāṇ. 3.1.135 → भुजः 'arm'; Bahuvrīhi)",
+      "translation": "The Four-Armed Lord bearing Śaṅkha, Cakra, Gadā, and Padma.",
+      "dhatu_keys": [
+        "bhuj_6P"
+      ],
+      "dhatu_ids": [
+        "jg_0772"
+      ]
+    }
+  }
+}
