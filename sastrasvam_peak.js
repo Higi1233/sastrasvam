@@ -988,12 +988,16 @@
         if (sameAction && meta.wasAlreadyMastered && (g === "easy" || g === "good")) {
           showToast("Reviewed mastered card · Not counted toward 15-Q Checkpoint", "ok");
         } else if (g === "easy") {
-          const cpTxt = sameAction && !meta.countedForCheckpoint ? "Already in cycle" : "+1/10 Checkpoint";
+          const cpTxt = sameAction && meta.countedForCheckpoint ? "+1/10 Checkpoint" : "Mastered";
           showToast(`Graded EASY · Mastered! (${cpTxt})`, "ok");
         } else if (g === "good") {
           const isM = ap && ap.isCardMastered(rec);
-          const cpTxt = sameAction && !meta.countedForCheckpoint ? "Already in cycle" : "+1/10 Checkpoint";
-          showToast(isM ? `Graded GOOD · 2/2 Mastered! (${cpTxt})` : `Graded GOOD · 1/2 toward Mastery (${cpTxt})`, "ok");
+          if (isM) {
+            const cpTxt = sameAction && meta.countedForCheckpoint ? "+1/10 Checkpoint" : "Already counted";
+            showToast(`Graded GOOD · 2/2 Mastered! (${cpTxt})`, "ok");
+          } else {
+            showToast("Graded GOOD · 1/2 toward Mastery (1 more Good or Easy to count)", "ok");
+          }
         } else {
           showToast(`Graded ${g.toUpperCase()} · Mastery reset to 0/2 · Queued for 2× Recovery`, "warn");
         }

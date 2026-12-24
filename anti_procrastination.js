@@ -126,13 +126,13 @@
         } catch (_) {}
         ds._legacyMigrated = true;
       }
-      // Deduplicate checkpointCards and strip any already-mastered cards unless checkpoint is already triggered
+      // Deduplicate checkpointCards and remove any unmastered (e.g. 1/2-Good) cards from active cycle
       const seen = new Set();
       const cleaned = [];
       for (const cid of ds.checkpointCards) {
         if (!cid || seen.has(cid)) continue;
         seen.add(cid);
-        if (!ds.pendingCheckpoint && ds.srs[cid] && isCardMastered(ds.srs[cid])) continue;
+        if (!ds.pendingCheckpoint && !isCardMastered(ds.srs[cid])) continue;
         cleaned.push(cid);
       }
       ds.checkpointCards = cleaned;
@@ -564,7 +564,7 @@
         title: `Compulsory 10-Card Checkpoint Exam`,
         desc: savedCp
           ? `Exam paused at Question ${savedCp.index + 1} of ${savedCp.questions.length} (${savedCp.correct} correct, ${savedCp.hearts}♥ left). Resume right where you left off!`
-          : `You completed ${CHECKPOINT_TARGET} Good/Easy cards! Pass this ${EXAM_Q_COUNT}-question, ${EXAM_HEARTS}-heart multi-format exam to unlock your next 10 cards.`,
+          : `You mastered ${CHECKPOINT_TARGET} new cards! Pass this ${EXAM_Q_COUNT}-question, ${EXAM_HEARTS}-heart multi-format exam to unlock your next 10 cards.`,
         cta: cpCta,
       };
     }
@@ -606,6 +606,8 @@
     const prev = ds.srs[cardId];
     const wasAlreadyMastered = wasCardMasteredBeforeGrade(deck, cardId, prev);
     ds.srs[cardId] = computeNextSrs(prev, grade);
+    const isNowMastered = isCardMastered(ds.srs[cardId]);
+    const newlyMastered = !wasAlreadyMastered && isNowMastered;
 
     const isGoodEasy = grade === "good" || grade === "easy";
     recordDailyActivity(isGoodEasy);
@@ -621,8 +623,9 @@
       enqueueRecovery(deck, cardId, `flashcard_${grade}`);
       logError(deck, cardId, `flashcard_${grade}`, grade === "again" ? "blackout" : "hesitation", null);
       window.SastrasvamWC?.sfx?.miss?.();
-    } else if (!wasAlreadyMastered) {
-      // Only NEW / UNMASTERED cards count toward the 10-card Checkpoint (15-Q quiz)
+    } else if (newlyMastered) {
+      // STRICT RULE (VakYatra / VerbaVia parity): ONLY cards newly crossing into Mastered
+      // (2nd Good or 1st Easy) count +1/10 toward the 15-Q Checkpoint Exam!
       if (!ds.checkpointCards.includes(cardId)) {
         ds.checkpointCards.push(cardId);
         ds.checkpointCount = ds.checkpointCards.length;
@@ -639,10 +642,10 @@
           ds.pendingCheckpoint = true;
         }
       }
-      if (isCardMastered(ds.srs[cardId])) window.SastrasvamWC?.sfx?.mastered?.();
-      else window.SastrasvamWC?.sfx?.good?.();
+      window.SastrasvamWC?.sfx?.mastered?.();
     } else {
-      // Reviewing already-mastered card: gentle chime, never counted toward checkpoint
+      // Either 1st Good (1/2 toward Mastery, not yet mastered) OR reviewing an already-mastered card:
+      // NEVER increments the 15-Q Checkpoint counter!
       window.SastrasvamWC?.sfx?.good?.();
     }
 
@@ -651,6 +654,8 @@
       cardId,
       grade,
       wasAlreadyMastered,
+      isNowMastered,
+      newlyMastered,
       countedForCheckpoint,
       ts: Date.now(),
     };
@@ -2336,8 +2341,8 @@
     if (err && err.stage === 2) badges.push(`<span class="ap-badge-mini grad">🎓 Graduated</span>`);
     if (err && err.leech) badges.push(`<span class="ap-badge-mini leech">⚠ Leech (${err.errorCount}×)</span>`);
 
-    const goodMasteryHint = curMastered ? "Review only" : (curStreak >= 1 ? "2/2 ★ Master" : "1/2 Good");
-    const easyMasteryHint = curMastered ? "Review only" : "★ Master";
+    const goodMasteryHint = curMastered ? "Review only" : (curStreak >= 1 ? "2/2 ★ Master (+1 CP)" : "1/2 Good");
+    const easyMasteryHint = curMastered ? "Review only" : "★ Master (+1 CP)";
 
     bar.dataset.cardId = card.id;
     bar.innerHTML = `

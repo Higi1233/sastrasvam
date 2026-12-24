@@ -178,7 +178,7 @@
         <strong style="color:var(--accent)">Unified Card Mastery Criteria (All 6 Modules):</strong><br>
         • A card becomes <strong>✓ Mastered</strong> after <strong>1× Easy</strong> or <strong>2× Good</strong>.<br>
         • Rating <strong>Again</strong> or <strong>Hard</strong> resets mastery to <strong>0/2</strong> and queues 2× Recovery + Day+1 Error Log.<br>
-        • <strong>Already-mastered cards</strong> rated Good/Easy update SM-2 intervals quietly and are <strong>never counted</strong> toward the 15-question Checkpoint Exam.<br>
+        • <strong>Only newly mastered cards</strong> (2nd Good or 1st Easy) count +1/10 toward the 15-question Checkpoint Exam — a 1st Good (1/2) or reviewing an already-mastered card <strong>never</strong> increments it.<br>
         • Every active exam auto-saves after every tap and resumes right where you left off.
       </div>
       <div style="margin-top:0.95rem">${buildHeatmapHtml()}</div>`;
