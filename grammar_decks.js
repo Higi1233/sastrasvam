@@ -139,8 +139,8 @@
     if (err && err.stage === 2) badges.push(`<span class="ap-badge-mini grad">🎓 Graduated</span>`);
 
     const pLbl = (g) => (ap && ap.previewIntervalLabel ? ap.previewIntervalLabel(prev, g) : (g === "again" ? "2× Rec" : g === "hard" ? "1d" : g === "good" ? "1d" : "4d"));
-    const goodHint = info.mastered ? "Review only" : (info.streak >= 1 ? "2/2 ★ Master (+1 CP)" : "1/2 Good");
-    const easyHint = info.mastered ? "Review only" : "★ Master (+1 CP)";
+    const goodHint = info.mastered ? "Review only" : (info.streak >= 1 ? "2/2 ★ Master (+1 CP)" : "2× Good → Checkpoint (1/2)");
+    const easyHint = info.mastered ? "Review only" : "1× Best → Checkpoint";
 
     return `
       <div class="ap-grade-wrap ap-grade-outside" id="gd-grade-${mod}" data-deck="${mod}" data-card-id="${esc(card.id)}">
@@ -151,19 +151,19 @@
         <div class="ap-grade-grid">
           <button type="button" class="ap-grade-btn g-again" data-gd-g="again">
             <span class="ap-g-title">1 · Again</span>
-            <span class="ap-g-sub">${pLbl("again")} · 0/2</span>
+            <span class="ap-g-sub">2× Recovery Queue</span>
           </button>
           <button type="button" class="ap-grade-btn g-hard" data-gd-g="hard">
             <span class="ap-g-title">2 · Hard</span>
-            <span class="ap-g-sub">${pLbl("hard")} · 0/2</span>
+            <span class="ap-g-sub">Keep in Learning · 2× Rec</span>
           </button>
           <button type="button" class="ap-grade-btn g-good" data-gd-g="good">
             <span class="ap-g-title">3 · Good</span>
-            <span class="ap-g-sub">${pLbl("good")} · ${goodHint}</span>
+            <span class="ap-g-sub">${goodHint}</span>
           </button>
           <button type="button" class="ap-grade-btn g-easy" data-gd-g="easy">
-            <span class="ap-g-title">4 · Easy</span>
-            <span class="ap-g-sub">${pLbl("easy")} · ${easyHint}</span>
+            <span class="ap-g-title">4 · Best</span>
+            <span class="ap-g-sub">${easyHint}</span>
           </button>
         </div>
       </div>`;
@@ -237,16 +237,31 @@
     const status = getStatusInfo(mod, card.id);
     const ex = card.examples?.[0];
 
-    const frontHtml = `
-      <div class="gd-card-front">
-        <div class="gd-card-cat">${esc(card.category)} · <span class="sa">${esc(card.category_sa)}</span></div>
-        <div class="gd-card-head sa">${esc(card.head)}</div>
-        <div class="gd-card-iast">${esc(card.iast)}</div>
-        <button type="button" class="vs-speak-btn" id="gd-say-front">🔊 Listen</button>
-        <div class="flip-hint" style="margin-top:0.85rem">Click card or press Space to reveal</div>
+    const modTag = mod.toUpperCase();
+    const apDs = window.SastrasvamAP?.getState?.()?.decks?.[mod];
+    const cpCnt = apDs?.checkpointCount || 0;
+    const recQ = apDs?.recoveryQueue?.[card.id];
+    const stCls = recQ && recQ.remaining > 0 ? "vv-pill-rec" : status.cls === "mastered" ? "vv-pill-master" : status.cls === "good1" ? "vv-pill-good1" : status.cls === "learning" ? "vv-pill-learn" : "vv-pill-new";
+    const stTxt = recQ && recQ.remaining > 0 ? `2× RECOVERY (${recQ.remaining} left)` : status.text.toUpperCase();
+    const topBarHtml = `
+      <div class="vv-card-topbar">
+        <div class="vv-card-top-left">
+          <span class="vv-pill vv-pill-mod">${modTag}</span>
+          <span class="vv-pill ${stCls}">${stTxt}</span>
+          <span class="vv-pill vv-pill-tag">${esc(card.category)}</span>
+        </div>
+        <div class="vv-card-top-right">Card ${st.idx + 1}/${list.length} · Cycle ${cpCnt}/10</div>
       </div>`;
 
-    const backHtml = `
+    const frontHtml = `${topBarHtml}
+      <div class="gd-card-front">
+        <div class="gd-card-head sa">${esc(card.head)}</div>
+        <div class="gd-card-iast">${esc(card.iast)}</div>
+        <button type="button" class="vv-say-btn" id="gd-say-front">Pronounce (sa-IN)</button>
+        <div class="flip-hint">Click card or press <kbd class="vv-kbd">Space</kbd> to flip</div>
+      </div>`;
+
+    const backHtml = `${topBarHtml}
       <div class="gd-card-back">
         <div class="gd-back-top">
           <div>
@@ -282,11 +297,14 @@
         <div class="flashcard gd-flashcard" id="gd-card-${mod}" data-card-id="${esc(card.id)}" tabindex="0" role="button" aria-label="Flip ${mod} flashcard">
           ${st.flipped ? backHtml : frontHtml}
         </div>
-        ${st.flipped ? renderGradeBarHtml(mod, card) : ""}
-        <div class="action-bar" style="margin-top:0.75rem">
-          <button type="button" class="nav-btn" id="gd-prev-btn">← Prev</button>
-          <button type="button" class="nav-btn" id="gd-flip-btn">${st.flipped ? "Show Front" : "Reveal Answer (Space)"}</button>
-          <button type="button" class="nav-btn" id="gd-next-btn">Next →</button>
+        ${renderGradeBarHtml(mod, card)}
+        <div class="action-bar vv-footer-bar">
+          <div class="vv-footer-left">
+            <button type="button" class="nav-btn" id="gd-prev-btn">← Prev</button>
+            <button type="button" class="nav-btn" id="gd-next-btn">Next →</button>
+            <button type="button" class="nav-btn" id="gd-shuffle-btn-2">Shuffle</button>
+          </div>
+          <div class="vv-footer-shortcuts">Shortcuts: Space Flip · 1–4 Grade · A Audio · ? Guide</div>
         </div>
       </div>`;
   }
@@ -804,9 +822,9 @@
       if (st.tab !== "flashcards") return;
       if (document.activeElement && ["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
       const anyModal =
-        !document.getElementById("ap-modal-backdrop")?.classList.contains("hidden") ||
-        !document.getElementById("vs-backdrop")?.classList.contains("hidden") ||
-        !document.getElementById("pk-cmd-backdrop")?.classList.contains("hidden");
+        (document.getElementById("ap-modal-backdrop") && !document.getElementById("ap-modal-backdrop").classList.contains("hidden")) ||
+        (document.getElementById("vs-backdrop") && !document.getElementById("vs-backdrop").classList.contains("hidden")) ||
+        (document.getElementById("pk-cmd-backdrop") && !document.getElementById("pk-cmd-backdrop").classList.contains("hidden"));
       if (anyModal) return;
 
       if (e.code === "Space") {
@@ -819,7 +837,7 @@
       } else if (e.code === "ArrowLeft") {
         e.preventDefault();
         advanceCard(mod, -1);
-      } else if (st.flipped && ["1", "2", "3", "4"].includes(e.key)) {
+      } else if (!e.repeat && ["1", "2", "3", "4"].includes(e.key)) {
         const map = { "1": "again", "2": "hard", "3": "good", "4": "easy" };
         const cardId = document.getElementById(`gd-card-${mod}`)?.dataset?.cardId;
         if (cardId) {

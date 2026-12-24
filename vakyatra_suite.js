@@ -2287,7 +2287,7 @@
         prefs.theme = prefs.theme === "dark" ? "light" : "dark";
         savePrefs();
       } else if (e.key.toLowerCase() === "s" && !e.ctrlKey && !e.metaKey) {
-        const avyOpen = !document.getElementById("section-avyaya")?.classList.contains("hidden");
+        const avyOpen = (document.getElementById("section-avyaya") && !document.getElementById("section-avyaya").classList.contains("hidden"));
         const elW = document.getElementById(avyOpen ? "avy-front-word" : "front-dhatu") || document.getElementById("back-dhatu");
         if (elW) speakSanskrit(elW.textContent);
       }

@@ -396,7 +396,7 @@
       const sec = $("section-avyaya");
       if (!sec || sec.classList.contains("hidden")) return;
       if (document.activeElement && ["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
-      const anyModal = !$("ap-modal-backdrop")?.classList.contains("hidden") || !$("vs-backdrop")?.classList.contains("hidden") || !$("pk-cmd-backdrop")?.classList.contains("hidden");
+      const anyModal = ($("ap-modal-backdrop") && !$("ap-modal-backdrop").classList.contains("hidden")) || ($("vs-backdrop") && !$("vs-backdrop").classList.contains("hidden")) || ($("pk-cmd-backdrop") && !$("pk-cmd-backdrop").classList.contains("hidden"));
       if (anyModal) return;
       if (currentMode !== "flashcards") return;
       if (e.code === "Space") {

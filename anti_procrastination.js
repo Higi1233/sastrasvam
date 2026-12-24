@@ -2309,12 +2309,7 @@
       cardHost.insertAdjacentElement("afterend", bar);
     }
 
-    const isFlipped = !!(backEl && !backEl.classList.contains("hidden"));
-    if (!isFlipped) {
-      bar.classList.add("hidden");
-      bar.dataset.cardId = "";
-      return;
-    }
+    // VerbaVia parity: keep the 4 grading cards ALWAYS visible right outside below the card (before & after flipping!)
 
     const card = deck === "dhatu" ? identifyDisplayedDhatu() : identifyDisplayedAvyaya();
     if (!card) {
@@ -2341,8 +2336,8 @@
     if (err && err.stage === 2) badges.push(`<span class="ap-badge-mini grad">🎓 Graduated</span>`);
     if (err && err.leech) badges.push(`<span class="ap-badge-mini leech">⚠ Leech (${err.errorCount}×)</span>`);
 
-    const goodMasteryHint = curMastered ? "Review only" : (curStreak >= 1 ? "2/2 ★ Master (+1 CP)" : "1/2 Good");
-    const easyMasteryHint = curMastered ? "Review only" : "★ Master (+1 CP)";
+    const goodMasteryHint = curMastered ? "Review only" : (curStreak >= 1 ? "2/2 ★ Master (+1 CP)" : "2× Good → Checkpoint (1/2)");
+    const easyMasteryHint = curMastered ? "Review only" : "1× Best → Checkpoint";
 
     bar.dataset.cardId = card.id;
     bar.innerHTML = `
@@ -2353,19 +2348,19 @@
       <div class="ap-grade-grid">
         <button type="button" class="ap-grade-btn g-again" data-ap-g="again">
           <span class="ap-g-title">1 · Again</span>
-          <span class="ap-g-sub">${previewIntervalLabel(prev, "again")} · 0/2</span>
+          <span class="ap-g-sub">2× Recovery Queue</span>
         </button>
         <button type="button" class="ap-grade-btn g-hard" data-ap-g="hard">
           <span class="ap-g-title">2 · Hard</span>
-          <span class="ap-g-sub">${previewIntervalLabel(prev, "hard")} · 0/2</span>
+          <span class="ap-g-sub">Keep in Learning · 2× Rec</span>
         </button>
         <button type="button" class="ap-grade-btn g-good" data-ap-g="good">
           <span class="ap-g-title">3 · Good</span>
-          <span class="ap-g-sub">${previewIntervalLabel(prev, "good")} · ${goodMasteryHint}</span>
+          <span class="ap-g-sub">${goodMasteryHint}</span>
         </button>
         <button type="button" class="ap-grade-btn g-easy" data-ap-g="easy">
-          <span class="ap-g-title">4 · Easy</span>
-          <span class="ap-g-sub">${previewIntervalLabel(prev, "easy")} · ${easyMasteryHint}</span>
+          <span class="ap-g-title">4 · Best</span>
+          <span class="ap-g-sub">${easyMasteryHint}</span>
         </button>
       </div>`;
 
@@ -2414,11 +2409,19 @@
       const coreEl = document.getElementById(coreId);
       if (coreEl) {
         const obs2 = new MutationObserver(() => {
-          const b = document.getElementById(backId);
-          if (b && !b.classList.contains("hidden")) renderInlineGradeBar(deck);
+          renderInlineGradeBar(deck);
           syncMasteryDisplays();
+          window.SastrasvamVV?.syncAllDecorations?.();
         });
         obs2.observe(coreEl, { childList: true, characterData: true, subtree: true });
+      }
+      const frontWordEl = document.getElementById(deck === "dhatu" ? "front-dhatu" : "avy-front-word");
+      if (frontWordEl) {
+        const obs3 = new MutationObserver(() => {
+          renderInlineGradeBar(deck);
+          window.SastrasvamVV?.syncAllDecorations?.();
+        });
+        obs3.observe(frontWordEl, { childList: true, characterData: true, subtree: true });
       }
     });
 
@@ -2429,6 +2432,9 @@
           renderHud();
           renderLockOverlays();
           syncMasteryDisplays();
+          renderInlineGradeBar("dhatu");
+          renderInlineGradeBar("avyaya");
+          window.SastrasvamVV?.syncAllDecorations?.();
         }, 40);
       });
     });
@@ -2441,7 +2447,7 @@
 
     // Keyboard shortcuts 1-4 when card back is open and modal is closed
     document.addEventListener("keydown", (e) => {
-      const modalOpen = !document.getElementById("ap-modal-backdrop")?.classList.contains("hidden");
+      const modalOpen = (document.getElementById("ap-modal-backdrop") && !document.getElementById("ap-modal-backdrop").classList.contains("hidden"));
       if (modalOpen) return;
       if (document.activeElement && ["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
       const keyMap = { "1": "again", "2": "hard", "3": "good", "4": "easy" };
@@ -2450,9 +2456,14 @@
 
       const deck = detectCurrentRouteDeck();
       if (!deck) return;
-      const backEl = document.getElementById(deck === "dhatu" ? "card-back" : "avy-card-back");
-      if (!backEl || backEl.classList.contains("hidden")) return;
-      if (Date.now() - lastFlipTs < 250) return; // anti-spam guard
+      if (e.repeat) return;
+      const isFcOpen = deck === "dhatu"
+        ? (document.getElementById("view-flashcard") && !document.getElementById("view-flashcard").classList.contains("hidden"))
+        : (document.getElementById("avy-view-flashcards") && !document.getElementById("avy-view-flashcards").classList.contains("hidden"));
+      if (!isFcOpen) return;
+      if (!document.getElementById(deck === "dhatu" ? "ap-grade-dhatu" : "ap-grade-avyaya")?.dataset.cardId) {
+        renderInlineGradeBar(deck);
+      }
 
       const bar = document.getElementById(deck === "dhatu" ? "ap-grade-dhatu" : "ap-grade-avyaya");
       const cardId = bar?.dataset.cardId;
@@ -2549,6 +2560,7 @@
     openErrorInspector,
     renderHud,
     renderLockOverlays,
+    renderInlineGradeBar,
   };
 
   if (document.readyState === "loading") {

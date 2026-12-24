@@ -765,9 +765,9 @@
         return;
       }
       const anyModalOpen =
-        !document.getElementById("pk-cmd-backdrop")?.classList.contains("hidden") ||
-        !document.getElementById("vs-backdrop")?.classList.contains("hidden") ||
-        !document.getElementById("ap-modal-backdrop")?.classList.contains("hidden");
+        (document.getElementById("pk-cmd-backdrop") && !document.getElementById("pk-cmd-backdrop").classList.contains("hidden")) ||
+        (document.getElementById("vs-backdrop") && !document.getElementById("vs-backdrop").classList.contains("hidden")) ||
+        (document.getElementById("ap-modal-backdrop") && !document.getElementById("ap-modal-backdrop").classList.contains("hidden"));
       if (anyModalOpen && !inInput && ["Space", "ArrowLeft", "ArrowRight"].includes(e.code)) {
         e.stopImmediatePropagation();
       }

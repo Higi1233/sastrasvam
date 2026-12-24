@@ -186,6 +186,19 @@ function rateCard(status) {
   nextCard();
 }
 
+window.SastrasvamShuffleDhatus = function () {
+  if (!filteredDhatus.length) return;
+  for (let i = filteredDhatus.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [filteredDhatus[i], filteredDhatus[j]] = [filteredDhatus[j], filteredDhatus[i]];
+  }
+  currentIndex = 0;
+  isFlipped = false;
+  renderFlashcard();
+  window.SastrasvamAP?.renderInlineGradeBar?.("dhatu");
+  window.SastrasvamVV?.syncAllDecorations?.();
+};
+
 function nextCard() {
   if (!filteredDhatus.length) return;
   currentIndex = (currentIndex + 1) % filteredDhatus.length;
@@ -342,9 +355,10 @@ function bindEvents() {
     const tag = e.target.tagName;
     const fcView = el("view-flashcard");
     if (!fcView || fcView.classList.contains("hidden")) return;
-    const anyModal = !el("ap-modal-backdrop")?.classList.contains("hidden") || !el("vs-backdrop")?.classList.contains("hidden") || !el("pk-cmd-backdrop")?.classList.contains("hidden");
+    const anyModal = (el("ap-modal-backdrop") && !el("ap-modal-backdrop").classList.contains("hidden")) || (el("vs-backdrop") && !el("vs-backdrop").classList.contains("hidden")) || (el("pk-cmd-backdrop") && !el("pk-cmd-backdrop").classList.contains("hidden"));
     if (anyModal) return;
     if (currentMode !== "flashcard" || tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
+    if (e.code === "Space" && document.activeElement && document.activeElement.tagName === "BUTTON") document.activeElement.blur();
     if (e.code === "Space") { e.preventDefault(); flipCard(); }
     if (e.code === "ArrowRight") nextCard();
     if (e.code === "ArrowLeft") prevCard();
