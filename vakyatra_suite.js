@@ -592,7 +592,238 @@
         "exp": "ज्ञा + सन् (desiderative 'desire to know') + अ + टाप् → जिज्ञासा."
       }
     ]
-  }
+  },
+{
+  "id": "rc_06",
+  "level": "Madhyama · Taittirīya Upaniṣad 2.1.1",
+  "title": "Brahmavallī — The Definition of Infinite Brahman",
+  "verse_dev": "सत्यं ज्ञानमनन्तं ब्रह्म । यो वेद निहितं गुहायां परमे व्योमन् । सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता ।",
+  "verse_iast": "satyaṁ jñānamanantaṁ brahma | yo veda nihitaṁ guhāyāṁ parame vyoman | so'śnute sarvān kāmān saha brahmaṇā vipaścitā |",
+  "source": "Śruti · Taittirīya Upaniṣad 2.1.1",
+  "translation": "Brahman is Truth, Consciousness, and Infinite. One who realizes It enshrined in the cave of the heart, in the supreme ether, attains all noble aspirations in union with the omniscient Brahman.",
+  "words": [
+    {
+      "w": "सत्यम्",
+      "iast": "satyam",
+      "root": "अस + शतृ + यत्",
+      "type": "Neuter Nom. Sg.",
+      "gloss": "unchanging Reality, Truth"
+    },
+    {
+      "w": "ज्ञानम्",
+      "iast": "jñānam",
+      "root": "ज्ञा (9P) + ल्युट्",
+      "type": "Kṛdanta Neuter Noun",
+      "gloss": "pure Awareness, Consciousness"
+    },
+    {
+      "w": "अनन्तम्",
+      "iast": "anantam",
+      "root": "नञ् + अन्त",
+      "type": "Bahuvrīhi / Nañ-Tatpuruṣa",
+      "gloss": "boundless, infinite"
+    },
+    {
+      "w": "वेद",
+      "iast": "veda",
+      "root": "विद (2P) · 3.4.83",
+      "type": "Present-sense Perfect 3sg",
+      "gloss": "realizes, directly knows"
+    },
+    {
+      "w": "निहितम्",
+      "iast": "nihitam",
+      "root": "नि + डुधाञ् (3U) + क्त",
+      "type": "Past Participle (7.4.42)",
+      "gloss": "enshrined, placed deeply"
+    },
+    {
+      "w": "अश्नुते",
+      "iast": "aśnute",
+      "root": "अशू (5A)",
+      "type": "Laṭ 3sg Ātmanepada",
+      "gloss": "attains, pervades, enjoys"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which Pāṇinian Kṛt suffix forms ज्ञानम् from the root ज्ञा?",
+      "opts": [
+        "क्तिन् (ktin)",
+        "ल्युट् (lyuṭ → -अनम्)",
+        "तृच् (tṛc)",
+        "क्त (kta)"
+      ],
+      "ans": 1,
+      "exp": "ज्ञा + ल्युट् (यु→अन, Pāṇini 3.3.115 & 7.1.1) yields neuter action noun ज्ञानम्."
+    },
+    {
+      "q": "Why does नि + धा + क्त become निहितम् instead of *निधातम्?",
+      "opts": [
+        "By Pāṇini 7.4.42 (दधातेर्हिः)",
+        "By Samprasāraṇa (6.1.15)",
+        "By Ādi-Vṛddhi (7.2.117)",
+        "By Upasarga deletion"
+      ],
+      "ans": 0,
+      "exp": "Pāṇini 7.4.42 (दधातेर्हिः) substitutes हि for धा before क्त/क्त्वा → हितः, निहितम्, विहितम्."
+    }
+  ]
+},
+{
+  "id": "rc_07",
+  "level": "Praveśa · Bṛhadāraṇyaka Upaniṣad 1.3.28",
+  "title": "Pavamāna Mantra — Prayer From Darkness to Light",
+  "verse_dev": "असतो मा सद्गमय । तमसो मा ज्योतिर्गमय । मृत्योर्मामृतं गमय ।",
+  "verse_iast": "asato mā sadgamaya | tamaso mā jyotirgamaya | mṛtyormāmṛtaṁ gamaya |",
+  "source": "Śruti · Bṛhadāraṇyaka Upaniṣad 1.3.28",
+  "translation": "Lead me from the unreal to the Real; lead me from darkness to Light; lead me from mortality to Immortality.",
+  "words": [
+    {
+      "w": "असतः",
+      "iast": "asataḥ",
+      "root": "असत् (Consonant Stem)",
+      "type": "Ablative Sg. (5th)",
+      "gloss": "from the impermanent / unreal"
+    },
+    {
+      "w": "मा",
+      "iast": "mā",
+      "root": "अस्मद् (Enclitic)",
+      "type": "Accusative Sg. (2nd)",
+      "gloss": "me (short enclitic of माम्)"
+    },
+    {
+      "w": "गमय",
+      "iast": "gamaya",
+      "root": "गमॢ (1P) + णिच् + लोट्",
+      "type": "Causative Imperative 2sg",
+      "gloss": "cause to go, lead!"
+    },
+    {
+      "w": "तमसः",
+      "iast": "tamasaḥ",
+      "root": "तमस् (s-stem Neut.)",
+      "type": "Ablative Sg. (5th)",
+      "gloss": "from darkness / ignorance"
+    },
+    {
+      "w": "ज्योतिः",
+      "iast": "jyotiḥ",
+      "root": "ज्योतिस् (is-stem Neut.)",
+      "type": "Accusative Sg. (2nd)",
+      "gloss": "unto radiant Light"
+    },
+    {
+      "w": "अमृतम्",
+      "iast": "amṛtam",
+      "root": "नञ् + मृङ् + क्त",
+      "type": "Neuter Acc. Sg.",
+      "gloss": "Immortality, nectar"
+    }
+  ],
+  "questions": [
+    {
+      "q": "What grammatical formation is गमय ('lead!')?",
+      "opts": [
+        "Simple Laṭ of गम्",
+        "Causative (णिजन्त) Loṭ 2nd Sg. of गम्",
+        "Passive (कर्मणि) of गम्",
+        "Desiderative (सन्नन्त) of गम्"
+      ],
+      "ans": 1,
+      "exp": "गमॢ + णिच् (Pāṇini 3.1.26 हेतुमति च) gives causative गमयति; 2sg Loṭ is गमय ('lead!')."
+    },
+    {
+      "q": "Which Vibhakti is shared by असतः, तमसः, and मृत्योः?",
+      "opts": [
+        "Nominative (1st)",
+        "Dative (4th)",
+        "Ablative (5th — separation/origin)",
+        "Locative (7th)"
+      ],
+      "ans": 2,
+      "exp": "All three are Ablative singular (पञ्चमी विभक्तिः — 'from X' toward Y)."
+    }
+  ]
+},
+{
+  "id": "rc_08",
+  "level": "Pravīṇa · Śvetāśvatara Upaniṣad 6.23",
+  "title": "Parā Bhakti — Devotion to the Supreme and Guru",
+  "verse_dev": "यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ । तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः ॥",
+  "verse_iast": "yasya deve parā bhaktiryathā deve tathā gurau | tasyaite kathitā hyarthāḥ prakāśante mahātmanaḥ ||",
+  "source": "Śruti · Śvetāśvatara Upaniṣad 6.23",
+  "translation": "Unto that noble soul who holds supreme devotion to the Lord, and equally to the Guru as to the Lord, all these sacred truths shine forth spontaneously.",
+  "words": [
+    {
+      "w": "यस्य",
+      "iast": "yasya",
+      "root": "यद् (Relative Pronoun)",
+      "type": "Genitive Sg. Masc.",
+      "gloss": "of whom / whose"
+    },
+    {
+      "w": "भक्तिः",
+      "iast": "bhaktiḥ",
+      "root": "भज (1U) + क्तिन्",
+      "type": "Fem. Kṛdanta Nom. Sg.",
+      "gloss": "devotion, loving participation"
+    },
+    {
+      "w": "यथा... तथा",
+      "iast": "yathā... tathā",
+      "root": "यद्/तद् + थाल् (5.3.23)",
+      "type": "Correlative Taddhita Avyayas",
+      "gloss": "just as... so too"
+    },
+    {
+      "w": "गुरौ",
+      "iast": "gurau",
+      "root": "गुरु (u-Masc.)",
+      "type": "Locative Sg. (7th)",
+      "gloss": "toward / in the Guru"
+    },
+    {
+      "w": "कथिताः",
+      "iast": "kathitāḥ",
+      "root": "कथ (10P) + क्त",
+      "type": "Past Passive Participle Pl.",
+      "gloss": "taught, declared"
+    },
+    {
+      "w": "प्रकाशन्ते",
+      "iast": "prakāśante",
+      "root": "प्र + काशृ (1A)",
+      "type": "Laṭ 3pl Ātmanepada",
+      "gloss": "shine forth, become illuminated"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which Taddhita suffix forms the correlative Avyayas यथा and तथा?",
+      "opts": [
+        "तसिल् (5.3.7)",
+        "त्रल् (5.3.10)",
+        "थाल् (5.3.23)",
+        "दा (5.3.15)"
+      ],
+      "ans": 2,
+      "exp": "Pāṇini 5.3.23 (प्रकारवचने थाल्) forms manner avyayas यथा ('just as') and तथा ('so too')."
+    },
+    {
+      "q": "What Vibhakti and stem-type is गुरौ?",
+      "opts": [
+        "u-stem Masc. Locative Sg. (सप्तमी)",
+        "a-stem Masc. Nominative Dual",
+        "i-stem Fem. Genitive Sg.",
+        "Consonant stem Accusative Pl."
+      ],
+      "ans": 0,
+      "exp": "गुरु (उकारान्त पुंल्लिङ्ग) forms Locative Singular गुरौ (like हरौ from हरि)."
+    }
+  ]
+}
 ];
 
   const MAHESVARA_SUTRAS = [
@@ -877,7 +1108,7 @@
 
   function speakSanskrit(text) {
     if (!text || !("speechSynthesis" in window)) return;
-    const clean = text.replace(/<[^>]+>/g, "").replace(/\([^)]*\)/g, "").trim();
+    const clean = text.replace(/<[^>]+>/g, "").replace(/\[[^\]]*\]/g, "").replace(/\([^)]*\)/g, "").replace(/\s*\/\s*.*/, "").trim();
     if (!clean) return;
     try {
       window.speechSynthesis.cancel();
@@ -1074,6 +1305,15 @@
 
   /* -------------------- 1. Timed 15-Question Placement Exam -------------------- */
   function buildQuickQ(kind, item, pool) {
+    if (kind === "grammar_card") {
+      const dists = shuffle(pool.filter((x) => x.id !== item.id && x.artha_en !== item.artha_en)).slice(0, 3);
+      return {
+        prompt: `<span class="sa">${escapeHtml(item.head)}</span>`,
+        sub: `${escapeHtml(item.iast || "")} · ${escapeHtml(item.category || "")}`,
+        opts: shuffle([item, ...dists]).map((c) => ({ ok: c.id === item.id, html: `<span class="sa">${escapeHtml(c.artha_sa)}</span> — ${escapeHtml(c.artha_en.slice(0, 95))}` })),
+        exp: `<span class="sa">${escapeHtml(item.head)}</span>: ${escapeHtml(item.artha_en)} (${escapeHtml(item.panini_note || "")})`
+      };
+    }
     if (kind === "dhatu_m") {
       const dists = shuffle(pool.filter((x) => x.id !== item.id && x.artha_en !== item.artha_en)).slice(0, 3);
       return {
@@ -1195,9 +1435,18 @@
     shuffle(datasets.dhatu).slice(0, 10).forEach((c) => qs.push({ tier: 3, tierName: "Gaṇa / Pada / Iṭ", ...buildQuickQ("dhatu_gana", c, datasets.dhatu) }));
     // 10 Avyayas
     shuffle(datasets.avyaya).slice(0, 10).forEach((c) => qs.push({ tier: 4, tierName: "Avyaya Mastery", ...buildQuickQ("avy_m", c, datasets.avyaya) }));
+    // 10 Grammar Limbs (Tiṅ, Sup, Kṛt, Taddhita)
+    const gMod = window.SastrasvamGrammarDecks?.getData?.() || (window.SastrasvamCache ? await window.SastrasvamCache.getGrammar() : null);
+    if (gMod) {
+      const gSpecs = [["tin", "Tiṅ Conjugation", 3], ["sup", "Sup Declension", 3], ["krt", "Kṛt & Upasargas", 2], ["taddhita", "Taddhita", 2]];
+      for (const [gk, glbl, cnt] of gSpecs) {
+        const gPool = gMod[gk]?.cards || [];
+        shuffle(gPool).slice(0, cnt).forEach((c) => qs.push({ tier: 5, tierName: glbl, ...buildQuickQ("grammar_card", c, gPool) }));
+      }
+    }
     // 10 Śāstra Context Cloze
-    dhQuoted.slice(0, 6).forEach((c) => qs.push({ tier: 5, tierName: "Śāstra Comprehension", ...buildQuickQ("cloze", c, datasets.dhatu) }));
-    avyQuoted.slice(0, 4).forEach((c) => qs.push({ tier: 5, tierName: "Śāstra Comprehension", ...buildQuickQ("cloze", c, datasets.avyaya) }));
+    dhQuoted.slice(0, 6).forEach((c) => qs.push({ tier: 6, tierName: "Śāstra Comprehension", ...buildQuickQ("cloze", c, datasets.dhatu) }));
+    avyQuoted.slice(0, 4).forEach((c) => qs.push({ tier: 6, tierName: "Śāstra Comprehension", ...buildQuickQ("cloze", c, datasets.avyaya) }));
 
     openVsModal(
       "👑 60-Minute Grand Mastery Exam",
@@ -1205,8 +1454,8 @@
          <div style="font-size:2.4rem;margin-bottom:0.4rem">👑</div>
          <h3 style="color:var(--accent);margin:0 0 0.6rem">Śāstrasvam Comprehensive Mastery Certification</h3>
          <p style="color:var(--muted);font-size:0.9rem;line-height:1.6;max-width:560px;margin:0 auto 1.2rem">
-           <strong>50 Questions · 60 Minutes · 5 Domains</strong><br>
-           Dhātupāṭha Meaning (10) · Laṭ Conjugation (10) · Gaṇa/Pada/Iṭ (10) · Avyaya Nuances (10) · Prasthānatrayī &amp; Purāṇa Cloze (10).
+           <strong>60 Questions · 60 Minutes · All 6 Limbs of Śāstrasvam</strong><br>
+           Dhātupāṭha Meaning (10) · Laṭ Conjugation (10) · Gaṇa/Pada/Iṭ (10) · Avyayas (10) · Tiṅ/Sup/Kṛt/Taddhita (10) · Śāstra Cloze (10).
            ${examStats.masteryBestPct !== null ? `<br><br><strong style="color:#6ee7b7">Personal Best: ${examStats.masteryBestPct}% (${examStats.masteryAttempts} attempt${examStats.masteryAttempts > 1 ? "s" : ""})</strong>` : ""}
          </p>
          <button type="button" class="ap-cta-btn" id="vs-start-grand">Begin 60-Minute Exam</button>
@@ -1214,7 +1463,7 @@
     );
     document.getElementById("vs-start-grand").onclick = () => {
       runTimedExam({
-        title: "👑 Grand Mastery Exam (50 Questions)",
+        title: "👑 Grand Mastery Exam (60 Questions · All 6 Limbs)",
         durationSec: 3600,
         questions: shuffle(qs),
         mode: "mastery"
@@ -1620,16 +1869,36 @@
         }).join("");
         html = `<div class="vs-mi-grid">${cards}</div>`;
       } else {
+        const gData = window.SastrasvamGrammarDecks?.getData?.() || {};
+        const gmItems = [];
+        for (const [mk, mlbl] of [["tin", "Tiṅ"], ["sup", "Sup"], ["krt", "Kṛt"], ["taddhita", "Taddhita"]]) {
+          const sMap = apState?.decks?.[mk]?.srs || {};
+          const eMap = apState?.decks?.[mk]?.errorLog || {};
+          for (const c of (gData[mk]?.cards || [])) {
+            gmItems.push({ deck: mlbl, id: c.id, word: c.head, sub: c.category || c.iast, en: c.artha_en, srs: sMap[c.id], err: eMap[c.id] });
+          }
+        }
         const allItems = [
           ...datasets.dhatu.map((c) => ({ deck: "Dhātu", id: c.id, word: c.dhatu, sub: `${c.gana}${c.pada} · ${c.lat_3sg}`, en: c.artha_en, srs: dhSrs[c.id], err: dhErr[c.id] })),
-          ...datasets.avyaya.map((c) => ({ deck: "Avyaya", id: c.id, word: c.avyaya, sub: c.iast, en: c.artha_en, srs: avSrs[c.id], err: avErr[c.id] }))
+          ...datasets.avyaya.map((c) => ({ deck: "Avyaya", id: c.id, word: c.avyaya, sub: c.iast, en: c.artha_en, srs: avSrs[c.id], err: avErr[c.id] })),
+          ...gmItems,
         ];
+        const statusFilter = window._vsMiStatus || "all";
         const q = search.trim().toLowerCase();
-        const filtered = allItems
-          .filter((x) => !q || `${x.word} ${x.sub} ${x.en} ${x.deck}`.toLowerCase().includes(q) || devToIast(x.word).includes(q))
-          .slice(0, 60);
-        const rows = filtered.map((x) => {
-          const isM = window.SastrasvamAP?.isCardMastered ? window.SastrasvamAP.isCardMastered(x.srs) : false; const gs = window.SastrasvamAP?.getGoodStreak ? window.SastrasvamAP.getGoodStreak(x.srs) : 0; const status = x.err && x.err.leech ? "⚠ Leech" : x.err && x.err.stage < 2 ? "🔴 Error Log" : isM ? `✓ Mastered (${x.srs.interval}d)` : gs === 1 ? `Good 1/2 (${x.srs.interval}d)` : x.srs ? `Learning 0/2` : "New";
+        const filtered = allItems.filter((x) => {
+          const isM = window.SastrasvamAP?.isCardMastered ? window.SastrasvamAP.isCardMastered(x.srs) : false;
+          const gs = window.SastrasvamAP?.getGoodStreak ? window.SastrasvamAP.getGoodStreak(x.srs) : 0;
+          if (statusFilter === "mastered" && !isM) return false;
+          if (statusFilter === "good1" && (isM || gs !== 1)) return false;
+          if (statusFilter === "learning" && (isM || gs === 1 || !x.srs)) return false;
+          if (statusFilter === "error" && !(x.err && x.err.stage < 2)) return false;
+          if (statusFilter === "new" && x.srs) return false;
+          return !q || `${x.word} ${x.sub} ${x.en} ${x.deck}`.toLowerCase().includes(q) || devToIast(x.word).includes(q);
+        });
+        const rows = filtered.slice(0, 80).map((x) => {
+          const isM = window.SastrasvamAP?.isCardMastered ? window.SastrasvamAP.isCardMastered(x.srs) : false;
+          const gs = window.SastrasvamAP?.getGoodStreak ? window.SastrasvamAP.getGoodStreak(x.srs) : 0;
+          const status = x.err && x.err.leech ? "⚠ Leech" : x.err && x.err.stage < 2 ? "🔴 Error Log" : isM ? `✓ Mastered (${x.srs.interval}d)` : gs === 1 ? `Good 1/2 (${x.srs.interval}d)` : x.srs ? `Learning 0/2` : "New";
           return `<tr>
             <td>${x.deck}</td>
             <td class="sa" style="font-weight:700;color:var(--accent)">${escapeHtml(x.word)}</td>
@@ -1639,17 +1908,27 @@
           </tr>`;
         }).join("");
 
+        const stPills = [
+          ["all", "All (1,800)"], ["mastered", "✓ Mastered"], ["good1", "Good 1/2"], ["learning", "Learning 0/2"], ["error", "🔴 Error Log"], ["new", "New"]
+        ].map(([k, lbl]) => `<button type="button" class="ap-pill ${statusFilter === k ? "alert-warn" : ""}" data-mist="${k}">${lbl}</button>`).join("");
+
         html = `
-          <input type="search" id="vs-mi-search" class="avy-search" style="width:100%;margin-bottom:0.85rem" value="${escapeHtml(search)}" placeholder="Search any Dhātu or Avyaya (Devanāgarī, IAST, or English)..." />
+          ${window.SastrasvamWC ? `<div style="margin-bottom:0.85rem">${window.SastrasvamWC.buildHeatmapHtml()}</div>` : ""}
+          <div class="ap-pills" style="margin-bottom:0.75rem">${stPills}</div>
+          <input type="search" id="vs-mi-search" class="avy-search" style="width:100%;margin-bottom:0.7rem" value="${escapeHtml(search)}" placeholder="Search all 1,800 cards across Dhātu, Avyaya, Tiṅ, Sup, Kṛt & Taddhita..." />
+          <div style="font-size:0.78rem;color:var(--muted);margin-bottom:0.5rem">Showing ${Math.min(filtered.length, 80)} of ${filtered.length} matching cards</div>
           <table class="vs-table">
             <thead><tr><th>Deck</th><th>Entry</th><th>Info</th><th>Meaning</th><th>Status</th></tr></thead>
-            <tbody>${rows}</tbody>
+            <tbody>${rows || '<tr><td colspan="5" style="text-align:center;color:var(--muted)">No cards match this filter.</td></tr>'}</tbody>
           </table>`;
       }
 
       openVsModal("📊 Mastery Inspector", tabs + html);
       document.querySelectorAll("[data-mit]").forEach((b) => {
         b.onclick = () => { tab = b.dataset.mit; render(); };
+      });
+      document.querySelectorAll("[data-mist]").forEach((b) => {
+        b.onclick = () => { window._vsMiStatus = b.dataset.mist; render(); };
       });
       const inp = document.getElementById("vs-mi-search");
       if (inp) {
@@ -1762,6 +2041,20 @@
          </select>
        </div>
        <div class="vs-setting-row">
+         <div><div class="vs-setting-label">Harmonic Sound Effects</div><div class="vs-setting-desc">Gentle Web Audio chimes for card flips, mastery, and exam completion.</div></div>
+         <label class="avy-check"><input type="checkbox" id="vs-set-sfx" ${window.SastrasvamWC?.getPrefs?.().soundEnabled !== false ? "checked" : ""} /> Enabled</label>
+       </div>
+       <div class="vs-setting-row">
+         <div><div class="vs-setting-label">Daily Study Goal</div><div class="vs-setting-desc">Reviews per day target shown in your HUD &amp; 14-day heatmap.</div></div>
+         <select id="vs-set-goal" class="avy-select">
+           ${[10, 20, 30, 50].map((g) => `<option value="${g}" ${(window.SastrasvamWC?.getPrefs?.().dailyGoal || 20) === g ? "selected" : ""}>${g} reviews / day</option>`).join("")}
+         </select>
+       </div>
+       <div class="vs-setting-row">
+         <div><div class="vs-setting-label">Cross-Device Cloud Sync</div><div class="vs-setting-desc">Sync all 6 decks via passwordless Email OTP (Supabase).</div></div>
+         <button type="button" class="vs-btn" id="vs-set-cloud">${window.SastrasvamCloud?.isSignedIn?.() ? "☁ Manage Sync" : "☁ Sign In"}</button>
+       </div>
+       <div class="vs-setting-row">
          <div><div class="vs-setting-label">Offline PWA Cache</div><div class="vs-setting-desc">Datasets (1,142 Dhātus + 358 Avyayas) cached locally for offline study.</div></div>
          <span class="ap-pill alert-ok">${swStatus}</span>
        </div>
@@ -1778,6 +2071,12 @@
        </div>`
     );
 
+    const sfxEl = document.getElementById("vs-set-sfx");
+    if (sfxEl) sfxEl.onchange = (e) => window.SastrasvamWC?.setSoundEnabled?.(e.target.checked);
+    const goalEl = document.getElementById("vs-set-goal");
+    if (goalEl) goalEl.onchange = (e) => window.SastrasvamWC?.setDailyGoal?.(Number(e.target.value));
+    const clBtn = document.getElementById("vs-set-cloud");
+    if (clBtn) clBtn.onclick = () => window.SastrasvamCloud?.openCloudModal?.();
     document.getElementById("vs-set-theme").onclick = () => {
       prefs.theme = prefs.theme === "dark" ? "light" : "dark";
       savePrefs();

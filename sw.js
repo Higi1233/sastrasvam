@@ -14,6 +14,8 @@ const CORE_ASSETS = [
   "/sastrasvam_peak.js",
   "/grammar_decks.js",
   "/homepage.js",
+  "/sastrasvam_worldclass.js",
+  "/sastrasvam_cloud.js",
   "/sastrasvam_public.js",
   "/sastrasvam_ticker.js",
   "/favicon.svg",

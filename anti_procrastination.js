@@ -96,7 +96,54 @@
     };
   }
 
-  let state = loadState();
+  function sanitizeAllDecks(st) {
+    if (!st || !st.decks) return st;
+    for (const dk of ALL_DECKS) {
+      if (!st.decks[dk]) st.decks[dk] = defaultDeckState();
+      const ds = st.decks[dk];
+      ds.srs = ds.srs || {};
+      ds.checkpointCards = Array.isArray(ds.checkpointCards) ? ds.checkpointCards : [];
+      // One-time clean migration of legacy native mastered cards into SM-2 single source of truth
+      if ((dk === "dhatu" || dk === "avyaya") && !ds._legacyMigrated) {
+        try {
+          if (dk === "dhatu") {
+            const raw = JSON.parse(localStorage.getItem("sastrasvam_mastery_v1") || "{}");
+            for (const [cid, val] of Object.entries(raw || {})) {
+              if (val === "mastered" && !ds.srs[cid]) {
+                ds.srs[cid] = { reps: 2, interval: 6, ef: 2.5, dueDate: todayKey(6), lastGrade: "good", lapses: 0, totalReviews: 2, goodStreak: 2, mastered: true };
+              }
+            }
+          } else if (dk === "avyaya") {
+            const raw = JSON.parse(localStorage.getItem("sastrasvam_avyaya_mastered_v1") || "[]");
+            if (Array.isArray(raw)) {
+              for (const cid of raw) {
+                if (!ds.srs[cid]) {
+                  ds.srs[cid] = { reps: 2, interval: 6, ef: 2.5, dueDate: todayKey(6), lastGrade: "good", lapses: 0, totalReviews: 2, goodStreak: 2, mastered: true };
+                }
+              }
+            }
+          }
+        } catch (_) {}
+        ds._legacyMigrated = true;
+      }
+      // Deduplicate checkpointCards and strip any already-mastered cards unless checkpoint is already triggered
+      const seen = new Set();
+      const cleaned = [];
+      for (const cid of ds.checkpointCards) {
+        if (!cid || seen.has(cid)) continue;
+        seen.add(cid);
+        if (!ds.pendingCheckpoint && ds.srs[cid] && isCardMastered(ds.srs[cid])) continue;
+        cleaned.push(cid);
+      }
+      ds.checkpointCards = cleaned;
+      if (!ds.pendingCheckpoint) {
+        ds.checkpointCount = cleaned.length;
+      }
+    }
+    return st;
+  }
+
+  let state = sanitizeAllDecks(loadState());
 
   function saveState() {
     const t = todayKey();
@@ -105,6 +152,8 @@
       state.discipline.todayGoodEasy = 0;
     }
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    window.SastrasvamWC?.checkDailyGoalCelebration?.();
+    window.SastrasvamCloud?.scheduleAutoSync?.();
   }
 
   function recordDailyActivity(isGoodOrEasy) {
@@ -563,13 +612,20 @@
 
     let countedForCheckpoint = false;
     if (grade === "again" || grade === "hard") {
+      // If card was counted earlier in this same uncompleted cycle, remove it so checkpointCount stays exact
+      const cpIdx = ds.checkpointCards.indexOf(cardId);
+      if (cpIdx >= 0 && !ds.pendingCheckpoint) {
+        ds.checkpointCards.splice(cpIdx, 1);
+        ds.checkpointCount = ds.checkpointCards.length;
+      }
       enqueueRecovery(deck, cardId, `flashcard_${grade}`);
       logError(deck, cardId, `flashcard_${grade}`, grade === "again" ? "blackout" : "hesitation", null);
+      window.SastrasvamWC?.sfx?.miss?.();
     } else if (!wasAlreadyMastered) {
       // Only NEW / UNMASTERED cards count toward the 10-card Checkpoint (15-Q quiz)
       if (!ds.checkpointCards.includes(cardId)) {
         ds.checkpointCards.push(cardId);
-        ds.checkpointCount += 1;
+        ds.checkpointCount = ds.checkpointCards.length;
         countedForCheckpoint = true;
       }
 
@@ -583,6 +639,11 @@
           ds.pendingCheckpoint = true;
         }
       }
+      if (isCardMastered(ds.srs[cardId])) window.SastrasvamWC?.sfx?.mastered?.();
+      else window.SastrasvamWC?.sfx?.good?.();
+    } else {
+      // Reviewing already-mastered card: gentle chime, never counted toward checkpoint
+      window.SastrasvamWC?.sfx?.good?.();
     }
 
     lastGradeMeta = {
@@ -1432,6 +1493,7 @@
           ? `<span style="color:#fcd34d">Next Step: Clear <strong>${recLeft}</strong> card(s) in Mandatory 2× Recovery to unlock new cards.</span>`
           : `<span style="color:#6ee7b7">Zero unrecovered misses! Your next 10-card cycle is unlocked.</span>`);
 
+      window.SastrasvamWC?.celebrateLotus?.();
       renderSessionComplete(
         s.kind === "milestone" ? `${s.milestone.pct}% Milestone Cleared!` : "10-Card Checkpoint Passed!",
         summary,
@@ -1935,6 +1997,7 @@
           <div class="ap-kpi"><div class="ap-kpi-val">${ds.totalGraduated}</div><div class="ap-kpi-lbl">Graduated Errors</div></div>
           <div class="ap-kpi"><div class="ap-kpi-val">${leeches.length}</div><div class="ap-kpi-lbl">Active Leeches</div></div>
         </div>
+        <div style="margin-bottom:1.1rem">${window.SastrasvamWC ? window.SastrasvamWC.buildHeatmapHtml() : ""}</div>
         <div style="margin-bottom:1.1rem">
           <div style="font-size:0.82rem;font-weight:700;color:var(--accent);margin-bottom:0.45rem">EXCLUSIVE MILESTONE GATES (${mi.count} / ${mi.total} · ${mi.pct}%)</div>
           <div class="ap-pills">${msPills}</div>
@@ -2093,6 +2156,7 @@
             <button type="button" class="ap-pill" id="ap-pill-ms">
               Milestone: ${mi.pct}%${mi.nextMilestone ? ` → ${mi.nextMilestone}%` : " ✓"}
             </button>
+            <button type="button" class="ap-pill ${window.SastrasvamWC?.getTodayStats?.().reached ? "alert-ok" : "alert-info"}" id="ap-pill-goal" title="Daily study goal — click to view 14-day heatmap">🎯 ${window.SastrasvamWC?.getTodayStats?.().todayTotal || 0}/${window.SastrasvamWC?.getTodayStats?.().goal || 20}</button>
             <button type="button" class="ap-pill alert-ok" id="ap-pill-streak">🔥 ${state.discipline.streak}d</button>
           </div>
         </div>
@@ -2106,6 +2170,8 @@
     const srsBtn = document.getElementById("ap-pill-srs");
     if (srsBtn) srsBtn.onclick = () => startSrsDueSession(deck);
     document.getElementById("ap-pill-ms").onclick = () => openErrorInspector(deck, "analytics");
+    const goalPill = document.getElementById("ap-pill-goal");
+    if (goalPill) goalPill.onclick = () => openErrorInspector(deck, "analytics");
     document.getElementById("ap-pill-streak").onclick = () => openErrorInspector(deck, "analytics");
     const launchBtn = document.getElementById("ap-hud-launch-gate");
     if (launchBtn) launchBtn.onclick = () => launchGate(deck, gate);
@@ -2447,9 +2513,27 @@
     }, 350);
   }
 
+  function reloadFromStorage() {
+    state = sanitizeAllDecks(loadState());
+    syncNativeMastery("dhatu");
+    syncNativeMastery("avyaya");
+    renderHud();
+    renderLockOverlays();
+    syncMasteryDisplays();
+    renderInlineGradeBar("dhatu");
+    renderInlineGradeBar("avyaya");
+    window.SastrasvamGrammarDecks?.renderActiveModule?.();
+    window.SastrasvamHome?.syncHomeIfVisible?.();
+  }
+
+  window.addEventListener("storage", (e) => {
+    if (e.key === STORAGE_KEY) reloadFromStorage();
+  });
+
   window.SastrasvamAP = {
     getState: () => state,
     getLastGradeMeta: () => lastGradeMeta,
+    reloadFromStorage,
     isCardMastered,
     getGoodStreak,
     getMasteredCount,

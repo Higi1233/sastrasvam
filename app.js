@@ -125,7 +125,10 @@ function renderFlashcard() {
       badge.className = "status-badge new";
     }
   } else {
-    const state = mastery[d.id] || "new";
+    const apRec = window.SastrasvamAP?.getState?.()?.decks?.dhatu?.srs?.[d.id];
+    const state = window.SastrasvamAP
+      ? (window.SastrasvamAP.isCardMastered(apRec) ? "mastered" : (window.SastrasvamAP.getGoodStreak(apRec) === 1 ? "good1" : (apRec ? "learning" : "new")))
+      : (mastery[d.id] || "new");
     badge.textContent = state === "mastered" ? "Mastered" : state === "learning" ? "Learning" : "New";
     badge.className = `status-badge ${state}`;
   }
@@ -174,6 +177,7 @@ function flipCard() {
 }
 
 function rateCard(status) {
+  if (window.SastrasvamAP && typeof window.SastrasvamAP.gradeCard === "function") return;
   if (!filteredDhatus.length) return;
   const d = filteredDhatus[currentIndex];
   mastery[d.id] = status;

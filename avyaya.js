@@ -284,7 +284,7 @@
     const frag = document.createDocumentFragment();
     list.forEach((item) => {
       const card = document.createElement("div");
-      card.className = "avy-browse-item" + (masteredSet.has(item.id) ? " mastered" : "");
+      const _apM = window.SastrasvamAP ? window.SastrasvamAP.isCardMastered(window.SastrasvamAP.getState()?.decks?.avyaya?.srs?.[item.id]) : masteredSet.has(item.id); card.className = "avy-browse-item" + (_apM ? " mastered" : "");
       card.innerHTML = `
         <div class="avy-browse-head">
           <span class="avy-browse-word sa">${item.avyaya}</span>
@@ -379,6 +379,7 @@
     });
 
     $("avy-btn-master").addEventListener("click", () => {
+      if (window.SastrasvamAP) return;
       if (!filtered.length) return;
       const item = filtered[currentIdx];
       if (masteredSet.has(item.id)) masteredSet.delete(item.id);
