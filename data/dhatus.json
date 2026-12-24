@@ -100,6 +100,26 @@
         "translation": "उद्भवः (udbhavaḥ, #373 · Nom. Sg. Masc. (प्रथमा एक.) · उत् + भू (1P, सत्तायाम्) + अप् (Pāṇ. 3.3.57 'उत्कृष्टं भवनम् / संसारोद्भवहेतुः')): Transcendent Origin of the cosmos, Himself above mundane birth."
       },
       {
+        "quote_html": "अनिर्विण्णः स्थविष्ठो<u>ऽभू</u>र्धर्मयूपो महामखः । नक्षत्रनेमिर्नक्षत्री क्षमः क्षामः समीहनः ॥ ४७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 47 (Name #437)",
+        "translation": "अभूः (abhūḥ, #437 · Nom. Sg. Masc. (प्रथमा एक., ऊ-stem) · नञ् (अ-) + भू (1P) + क्विप् ('नास्ति भूः उत्पत्तिः यस्य सः अभूः' — also read भूः 'Existence/Earth')): The Unborn One free from origin (and the very Ground of Being)."
+      },
+      {
+        "quote_html": "गभस्तिनेमिः सत्त्वस्थः सिंहो <u>भूतमहेश्वरः</u> । आदिदेवो महादेवो देवेशो देवभृद्गुरुः ॥ ५२ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 52 (Name #489)",
+        "translation": "भूतमहेश्वरः (bhūtamaheśvaraḥ, #489 · Nom. Sg. Masc. (प्रथमा एक.) · भूत (भू+क्त) + महत् + ईश (2A) + वरच् (Ṣaṣṭhī Tatpuruṣa)): The Great Sovereign Lord of all living beings (Gītā 5.29)."
+      },
+      {
+        "quote_html": "उत्तरो गोपतिर्गोप्ता ज्ञानगम्यः पुरातनः । <u>शरीरभूतभृद्</u>भोक्ता कपीन्द्रो भूरिदक्षिणः ॥ ५३ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 53 (Name #499)",
+        "translation": "शरीरभूतभृत् (śarīrabhūtabhṛt, #499 · Nom. Sg. Masc. (प्रथमा एक.) · शरीर (शॄ 9P + ईरन्) + भूत (भू 1P + क्त 'five elements') + डुभृञ् (3U) + क्विप्+तुक्): Sustainer of the five great elements that compose every living body."
+      },
+      {
+        "quote_html": "अजो महार्हः <u>स्वाभाव्यो</u> जितामित्रः प्रमोदनः । आनन्दो नन्दनो नन्दः सत्यधर्मा त्रिविक्रमः ॥ ५६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 56 (Name #523)",
+        "translation": "स्वाभाव्यः (svābhāvyaḥ, #523 · Nom. Sg. Masc. (प्रथमा एक.) · स्व + भाव (भू 1P + घञ्) + ष्यञ्/ण्यत् (Taddhita 'ever naturally established in perfection')): Naturally and Effortlessly Perfect — eternally free from acquired change."
+      },
+      {
         "quote_html": "नष्टप्रायेष्वभद्रेषु नित्यं भागवतसेवया। भगवत्युत्तमश्लोके भक्ति<u>र्भव</u>ति नैष्ठिकी॥",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.18 (श्रीमद्भागवतम् १.२.१८)",
         "translation": "By regular service to the Bhāgavatam and devotees, all inauspiciousness is nearly destroyed, and unwavering devotion arises (bhavati) toward the Supreme Lord."
@@ -235,6 +255,22 @@
       {
         "word": "भूतभव्यभवन्नाथः",
         "meaning": "Compassionate Sovereign prayed to by all beings of Past, Future, and Present. [VSN #290 · Śloka 32 · भू (1P) + क्त/यत्/शतृ (भूत·भव्य·भवत्) + नाथृ (1A, याच्ञायाम्/ऐश्वर्ये) + घञ्]"
+      },
+      {
+        "word": "अभूः",
+        "meaning": "The Unborn One free from origin (and the very Ground of Being). [VSN #437 · Śloka 47 · नञ् (अ-) + भू (1P) + क्विप् ('नास्ति भूः उत्पत्तिः यस्य सः अभूः' — also read भूः 'Existence/Earth')]"
+      },
+      {
+        "word": "भूतमहेश्वरः",
+        "meaning": "The Great Sovereign Lord of all living beings (Gītā 5.29). [VSN #489 · Śloka 52 · भूत (भू+क्त) + महत् + ईश (2A) + वरच् (Ṣaṣṭhī Tatpuruṣa)]"
+      },
+      {
+        "word": "शरीरभूतभृत्",
+        "meaning": "Sustainer of the five great elements that compose every living body. [VSN #499 · Śloka 53 · शरीर (शॄ 9P + ईरन्) + भूत (भू 1P + क्त 'five elements') + डुभृञ् (3U) + क्विप्+तुक्]"
+      },
+      {
+        "word": "स्वाभाव्यः",
+        "meaning": "Naturally and Effortlessly Perfect — eternally free from acquired change. [VSN #523 · Śloka 56 · स्व + भाव (भू 1P + घञ्) + ष्यञ्/ण्यत् (Taddhita 'ever naturally established in perfection')]"
       }
     ],
     "iast": "bhū",
@@ -424,6 +460,21 @@
         "translation": "वृद्धात्मा (vṛddhātmā, #352 · Nom. Sg. Masc. (प्रथमा एक., अन्-stem) · वृधु (1A, वृद्धौ) + क्त (वृद्ध 'ancient/primordial', 8.2.40) + आत्मन् (अत+मनिन्)): The Most Ancient, Primordial Self existing before time began."
       },
       {
+        "quote_html": "यज्ञ इज्यो महेज्यश्च क्रतुः सत्रं सतां गतिः । सर्वदर्शी <u>विमुक्तात्मा</u> सर्वज्ञो ज्ञानमुत्तमम् ॥ ४८ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 48 (Name #452)",
+        "translation": "विमुक्तात्मा (vimuktātmā, #452 · Nom. Sg. Masc. (प्रथमा एक., अन्-stem) · वि + मुचॢ (6U, मोक्षणे) + क्त (विमुक्त 'ever-free') + आत्मन् (अत+मनिन्; Bahuvrīhi)): The Eternally Free Self — completely unbound by karma or limitation."
+      },
+      {
+        "quote_html": "स्वापनः स्ववशो व्यापी <u>नैकात्मा</u> नैककर्मकृत् । वत्सरो वत्सलो वत्सी रत्नगर्भो धनेश्वरः ॥ ५० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 50 (Name #468)",
+        "translation": "नैकात्मा (naikātmā, #468 · Nom. Sg. Masc. (प्रथमा एक., अन्-stem) · न + एक + आत्मन् (अत+मनिन्; Bahuvrīhi 'manifesting in manifold divine forms')): Manifesting in Countless Divine Forms to protect Dharma across every age."
+      },
+      {
+        "quote_html": "जीवो विनयिता साक्षी मुकुन्दोऽमितविक्रमः । अम्भोनिधि<u>रनन्तात्मा</u> महोदधिशयोऽन्तकः ॥ ५५ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 55 (Name #518)",
+        "translation": "अनन्तात्मा (anantātmā, #518 · Nom. Sg. Masc. (प्रथमा एक., अन्-stem) · नञ् + अन्त (limitless in space, time & essence) + आत्मन् (अत 1P + मनिन्; Bahuvrīhi)): The Infinite Self completely unbounded by time, space, or form."
+      },
+      {
         "quote_html": "अ<u>न्त</u>कः सर्वभूतानाम्... अन<u>न्तः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 10.3.13 (श्रीमद्भागवतम् १०.३.१३)",
         "translation": "The Lord is Ananta (the Infinite One, also Śeṣa) and Antaka (the ultimate terminator/limit of all beings)."
@@ -565,6 +616,18 @@
       {
         "word": "वृद्धात्मा",
         "meaning": "The Most Ancient, Primordial Self existing before time began. [VSN #352 · Śloka 38 · वृधु (1A, वृद्धौ) + क्त (वृद्ध 'ancient/primordial', 8.2.40) + आत्मन् (अत+मनिन्)]"
+      },
+      {
+        "word": "विमुक्तात्मा",
+        "meaning": "The Eternally Free Self — completely unbound by karma or limitation. [VSN #452 · Śloka 48 · वि + मुचॢ (6U, मोक्षणे) + क्त (विमुक्त 'ever-free') + आत्मन् (अत+मनिन्; Bahuvrīhi)]"
+      },
+      {
+        "word": "नैकात्मा",
+        "meaning": "Manifesting in Countless Divine Forms to protect Dharma across every age. [VSN #468 · Śloka 50 · न + एक + आत्मन् (अत+मनिन्; Bahuvrīhi 'manifesting in manifold divine forms')]"
+      },
+      {
+        "word": "अनन्तात्मा",
+        "meaning": "The Infinite Self completely unbounded by time, space, or form. [VSN #518 · Śloka 55 · नञ् + अन्त (limitless in space, time & essence) + आत्मन् (अत 1P + मनिन्; Bahuvrīhi)]"
       }
     ],
     "iast": "at[a]",
@@ -1384,6 +1447,11 @@
         "translation": "महेन्द्रः (mahendraḥ, #268 · Nom. Sg. Masc. (प्रथमा एक.) · महत् + इन्द्र (इदि 1P, परमैश्वर्ये + रन् Uṇādi 2.28; Karmadhāraya)): The Great Sovereign — Lord of all lords and cosmic rulers."
       },
       {
+        "quote_html": "उत्तरो गोपतिर्गोप्ता ज्ञानगम्यः पुरातनः । शरीरभूतभृद्भोक्ता <u>कपीन्द्रो</u> भूरिदक्षिणः ॥ ५३ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 53 (Name #501)",
+        "translation": "कपीन्द्रः (kapīndraḥ, #501 · Nom. Sg. Masc. (प्रथमा एक.) · कपि (Varāha / monkeys of Śrī Rāma) + इन्द्र (इदि 1P + रन्; Ṣaṣṭhī Tatpuruṣa)): Lord of the Great Varāha Form and Sovereign beloved by Hanumān and the Vānaras (Śrī Rāma)."
+      },
+      {
         "quote_html": "तदिदं भगवन् राजन् जले<u>न्द्रि</u>य इवोदकम्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 8.5.25 (श्रीमद्भागवतम् ८.५.२५)",
         "translation": "Just as water delights the aquatic senses (jalendriya), the Lord's sovereign presence sustains every faculty of all beings."
@@ -1446,6 +1514,10 @@
       {
         "word": "अतीन्द्रियः",
         "meaning": "Transcending all senses — perceivable only through pure, illumined intuition. [VSN #169 · Śloka 18 · अति + इन्द्रिय (इदि 1P + रन् + घ; Bahuvrīhi 'अतिक्रान्तः इन्द्रियाणि')]"
+      },
+      {
+        "word": "कपीन्द्रः",
+        "meaning": "Lord of the Great Varāha Form and Sovereign beloved by Hanumān and the Vānaras (Śrī Rāma). [VSN #501 · Śloka 53 · कपि (Varāha / monkeys of Śrī Rāma) + इन्द्र (इदि 1P + रन्; Ṣaṣṭhī Tatpuruṣa)]"
       }
     ],
     "iast": "id[i]",
@@ -1560,6 +1632,16 @@
         "translation": "सुरानन्दः (surānandaḥ, #186 · Nom. Sg. Masc. (प्रथमा एक.) · सुर (Deva) + आङ् + टुनदि (1P, समृद्धौ) + घञ् (आनन्दः 'bliss')): The Source of Supreme Joy and Delight for all Devas and devotees."
       },
       {
+        "quote_html": "अजो महार्हः स्वाभाव्यो जितामित्रः प्रमोदनः । <u>आनन्दो</u> <u>नन्दनो</u> <u>नन्दः</u> सत्यधर्मा त्रिविक्रमः ॥ ५६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 56 (Names #526, #527, #528)",
+        "translation": "आनन्दः (ānandaḥ, #526 · Nom. Sg. Masc. (प्रथमा एक.) · आङ् + टुनदि (1P, समृद्धौ) + घञ् (Pāṇ. 3.3.18 → आनन्दः 'Supreme Bliss')): Pure, Unconditional Bliss itself (Taittirīya 3.6 'आनन्दो ब्रह्मेति व्यजानात्'). | नन्दनः (nandanaḥ, #527 · Nom. Sg. Masc. (प्रथमा एक.) · टुनदि (1P, समृद्धौ) + णिच् + ल्युट् (Pāṇ. 3.1.134 'नन्दयति सर्वान् भक्तान्')): The Giver of Joy who delights every living soul. | नन्दः (nandaḥ, #528 · Nom. Sg. Masc. (प्रथमा एक.) · टुनदि (1P) + अच् ('समृद्धः परमानन्देन नन्दः')): Abundant in Fullness — completely rich in eternal spiritual bliss."
+      },
+      {
+        "quote_html": "भगवान् भगहा<u>ऽऽनन्दी</u> वनमाली हलायुधः । आदित्यो ज्योतिरादित्यः सहिष्णुर्गतिसत्तमः ॥ ६० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 60 (Name #560)",
+        "translation": "आनन्दी (ānandī, #560 · Nom. Sg. Masc. (प्रथमा एक., इन्-stem) · आङ् + टुनदि (1P, समृद्धौ) + घञ् (आनन्दः) + इनि (Pāṇ. 5.2.115 → आनन्दिन् → आनन्दी)): Eternally Blissful — overflowing with pure, uncaused inner joy."
+      },
+      {
         "quote_html": "सच्चिदा<u>नन्द</u>विग्रहः / गोपाल<u>नन्द</u>नः।",
         "source": "Purāṇa (पुराणम्) · Brahma Saṁhitā 5.1 & Bhāgavatam (ब्रह्मसंहिता ५.१ / श्रीमद्भागवतम्)",
         "translation": "Śrī Kṛṣṇa's eternal form is embodiment of Existence, Consciousness, and Bliss (Ānanda), and He is Nanda-nandana (delighter of Nanda)."
@@ -1609,6 +1691,14 @@
       {
         "word": "सुरानन्दः",
         "meaning": "The Source of Supreme Joy and Delight for all Devas and devotees. [VSN #186 · Śloka 20 · सुर (Deva) + आङ् + टुनदि (1P, समृद्धौ) + घञ् (आनन्दः 'bliss')]"
+      },
+      {
+        "word": "नन्दः",
+        "meaning": "Abundant in Fullness — completely rich in eternal spiritual bliss. [VSN #528 · Śloka 56 · टुनदि (1P) + अच् ('समृद्धः परमानन्देन नन्दः')]"
+      },
+      {
+        "word": "आनन्दी",
+        "meaning": "Eternally Blissful — overflowing with pure, uncaused inner joy. [VSN #560 · Śloka 60 · आङ् + टुनदि (1P, समृद्धौ) + घञ् (आनन्दः) + इनि (Pāṇ. 5.2.115 → आनन्दिन् → आनन्दी)]"
       }
     ],
     "iast": "[ṭu]nad[i]",
@@ -5841,6 +5931,21 @@
         "quote_html": "माधवीयधातुवृत्तौ — गुपू रक्षणे भ्वादिः; 'गुपूधूपविच्छिपणपनिभ्य आयः' ३.१.२८ इति आयप्रत्ययः — गोपायति; पक्षे गोपिता/गोप्ता — वेट् (उदा. स्वधर्मं गोपायति राजा)",
         "source": "Dhātuvṛtti (धातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
         "translation": "By Pāṇini 3.1.28, गुपू takes the special present suffix -आय to form गोपायति (gopāyati — protects, guards, cherishes); from it come गोपः / गोपालः (protector/cowherd — Name of Lord Kṛṣṇa) and गुप्तिः (protection/preservation)."
+      },
+      {
+        "quote_html": "<u>धर्मगुब्</u>धर्मकृद्धर्मी सदसत्क्षरमक्षरम् । अविज्ञाता सहस्रांशुर्विधाता कृतलक्षणः ॥ ५१ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 51 (Name #475)",
+        "translation": "धर्मगुप् (dharmagup, #475 · Nom. Sg. Masc. (प्रथमा एक., प्-stem) · धर्म (धृञ् 1U + मन्) + गुपू (1P, रक्षणे) + क्विप् (Pāṇ. 3.2.76 → गुप्; sandhi प्→ब्)): The Vigilant Protector and Guardian of Eternal Dharma."
+      },
+      {
+        "quote_html": "उत्तरो गोपति<u>र्गोप्ता</u> ज्ञानगम्यः पुरातनः । शरीरभूतभृद्भोक्ता कपीन्द्रो भूरिदक्षिणः ॥ ५३ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 53 (Name #496)",
+        "translation": "गोप्ता (goptā, #496 · Nom. Sg. Masc. (प्रथमा एक., तृ-stem) · गुपू (1P, रक्षणे) + तृच् (Pāṇ. 3.1.133 → गोप्तृ → गोप्ता 'protector')): The Ever-Watchful Protector shielding all worlds and devotees."
+      },
+      {
+        "quote_html": "महावराहो गोविन्दः सुषेणः कनकाङ्गदी । गुह्यो गभीरो गहनो <u>गुप्त</u>श्चक्रगदाधरः ॥ ५८ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 58 (Name #545)",
+        "translation": "गुप्तः (guptaḥ, #545 · Nom. Sg. Masc. (प्रथमा एक.) · गुपू (1P, रक्षणे/गोपने) + क्त (Pāṇ. 3.2.102 → गुप्तः 'veiled from speech and thought')): Hidden beyond ordinary speech and finite concepts (Taittirīya 2.4.1)."
       }
     ],
     "derived_words": [
@@ -5871,6 +5976,14 @@
         "svara_tier": "krt_svara",
         "svara_forms": [],
         "svara_note": "Pāṇini 6.1.193 (liti): lyuṭ action nouns accent the syllable immediately before the suffix; agentive -aná (e.g. nandaná) is oxytone."
+      },
+      {
+        "word": "धर्मगुप्",
+        "meaning": "The Vigilant Protector and Guardian of Eternal Dharma. [VSN #475 · Śloka 51 · धर्म (धृञ् 1U + मन्) + गुपू (1P, रक्षणे) + क्विप् (Pāṇ. 3.2.76 → गुप्; sandhi प्→ब्)]"
+      },
+      {
+        "word": "गोप्ता",
+        "meaning": "The Ever-Watchful Protector shielding all worlds and devotees. [VSN #496 · Śloka 53 · गुपू (1P, रक्षणे) + तृच् (Pāṇ. 3.1.133 → गोप्तृ → गोप्ता 'protector')]"
       }
     ],
     "iast": "gup[ū]",
@@ -7137,6 +7250,16 @@
         "quote_html": "अमृतांशूद्भवो भानुः शशबिन्दुः सुरेश्वरः । औषधं जगतः सेतुः <u>सत्यधर्मपराक्रमः</u> ॥ ३१ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 31 (Name #289)",
         "translation": "सत्यधर्मपराक्रमः (satyadharmaparākramaḥ, #289 · Nom. Sg. Masc. (प्रथमा एक.) · सत्य (अस 2P+शतृ+यत्) + धर्म (धृञ् 1U+मन्) + परा + क्रमु (1P) + घञ् (Bahuvrīhi)): Whose Truth, Dharma, and Valor are all unfailingly genuine and supreme."
+      },
+      {
+        "quote_html": "जीवो विनयिता साक्षी मुकुन्दो<u>ऽमितविक्रमः</u> । अम्भोनिधिरनन्तात्मा महोदधिशयोऽन्तकः ॥ ५५ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 55 (Name #516)",
+        "translation": "अमितविक्रमः (amitavikramaḥ, #516 · Nom. Sg. Masc. (प्रथमा एक.) · नञ् + मा (2P) + क्त (अमित 'immeasurable') + वि + क्रमु (1P) + घञ् (Bahuvrīhi)): Of Immeasurable Strides and Boundless Valor (Trivikrama)."
+      },
+      {
+        "quote_html": "अजो महार्हः स्वाभाव्यो जितामित्रः प्रमोदनः । आनन्दो नन्दनो नन्दः सत्यधर्मा <u>त्रिविक्रमः</u> ॥ ५६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 56 (Name #530)",
+        "translation": "त्रिविक्रमः (trivikramaḥ, #530 · Nom. Sg. Masc. (प्रथमा एक.) · त्रि (three worlds) + वि + क्रमु (1P, पादविक्षेपे) + घञ् (Bahuvrīhi — Ṛgveda 1.22.17)): Śrī Trivikrama — who measured heaven, mid-space, and earth in three majestic strides."
       }
     ],
     "derived_words": [
@@ -7193,6 +7316,10 @@
       {
         "word": "सत्यधर्मपराक्रमः",
         "meaning": "Whose Truth, Dharma, and Valor are all unfailingly genuine and supreme. [VSN #289 · Śloka 31 · सत्य (अस 2P+शतृ+यत्) + धर्म (धृञ् 1U+मन्) + परा + क्रमु (1P) + घञ् (Bahuvrīhi)]"
+      },
+      {
+        "word": "अमितविक्रमः",
+        "meaning": "Of Immeasurable Strides and Boundless Valor (Trivikrama). [VSN #516 · Śloka 55 · नञ् + मा (2P) + क्त (अमित 'immeasurable') + वि + क्रमु (1P) + घञ् (Bahuvrīhi)]"
       }
     ],
     "iast": "kram[u]",
@@ -8794,6 +8921,11 @@
         "quote_html": "विहाय कामान्यः सर्वान्पुमांश्<u>चर</u>ति निःस्पृहः।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.71 (श्रीमद्भगवद्गीतायाम् २.७१)",
         "translation": "The person who, giving up all selfish cravings, moves through the world (carati — from car) free from longing attains true peace."
+      },
+      {
+        "quote_html": "<u>महर्षिः कपिलाचार्यः</u> कृतज्ञो मेदिनीपतिः । त्रिपदस्त्रिदशाध्यक्षो महाशृङ्गः कृतान्तकृत् ॥ ५७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 57 (Name #531)",
+        "translation": "महर्षिः कपिलाचार्यः (maharṣiḥ kapilācāryaḥ, #531 · Nom. Sg. Masc. (प्रथमा एक.) · महत् + ऋषि (ऋषी 6P 'गतौ/ज्ञाने' + इन्) · कपिल + आङ् + चर (1P) + ण्यत् (आचार्यः 'Preceptor')): The Great Seer and Preceptor Kapila Muni, revealer of Sāṅkhya wisdom (Gītā 10.26)."
       }
     ],
     "derived_words": [
@@ -8838,6 +8970,10 @@
         "svara_tier": "same_svara_context",
         "svara_forms": [],
         "svara_note": "Appears under 2 different dhātus in Śāstrasvam; context and verbal root distinguish the senses rather than Vedic svara."
+      },
+      {
+        "word": "महर्षिः कपिलाचार्यः",
+        "meaning": "The Great Seer and Preceptor Kapila Muni, revealer of Sāṅkhya wisdom (Gītā 10.26). [VSN #531 · Śloka 57 · महत् + ऋषि (ऋषी 6P 'गतौ/ज्ञाने' + इन्) · कपिल + आङ् + चर (1P) + ण्यत् (आचार्यः 'Preceptor')]"
       }
     ],
     "iast": "car[a]",
@@ -8939,6 +9075,26 @@
         "quote_html": "अतुलः शरभो भीमः समयज्ञो हविर्हरिः । सर्वलक्षणलक्षण्यो लक्ष्मीवान् <u>समितिञ्जयः</u> ॥ ३९ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 39 (Name #362)",
         "translation": "समितिञ्जयः (samitiñjayaḥ, #362 · Nom. Sg. Masc. (प्रथमा एक.) · समिति (सम्+इण् 2P+क्तिन् 'battle/assembly') + जि (1P, जये) + खच् (Pāṇ. 3.2.46 + मुम्)): Ever-Victorious in every spiritual and cosmic conflict."
+      },
+      {
+        "quote_html": "सुव्रतः सुमुखः सूक्ष्मः सुघोषः सुखदः सुहृत् । मनोहरो <u>जितक्रोधो</u> वीरबाहुर्विदारणः ॥ ४९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 49 (Name #462)",
+        "translation": "जितक्रोधः (jitakrodhaḥ, #462 · Nom. Sg. Masc. (प्रथमा एक.) · जि (1P, जये) + क्त (जित) + क्रोध (क्रुध 4P + घञ्; Bahuvrīhi)): Master over Anger — ever composed in tranquil equanimity."
+      },
+      {
+        "quote_html": "सोमपोऽमृतपः सोमः <u>पुरुजित्</u>पुरुसत्तमः । विनयो <u>जयः</u> सत्यसन्धो दाशार्हः सात्वतां पतिः ॥ ५४ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 54 (Names #506, #509)",
+        "translation": "पुरुजित् (purujit, #506 · Nom. Sg. Masc. (प्रथमा एक., त्-stem) · पुरु (many/all) + जि (1P, जये) + क्विप् + तुक् (Pāṇ. 3.2.76 & 6.1.71)): Conqueror of Many — effortlessly overcoming all obstacles to Dharma. | जयः (jayaḥ, #509 · Nom. Sg. Masc. (प्रथमा एक.) · जि (1P, जये) + अच् (Pāṇ. 3.3.56 → जयः 'triumph')): Victory Itself — naturally triumphant over every opposing force."
+      },
+      {
+        "quote_html": "अजो महार्हः स्वाभाव्यो <u>जितामित्रः</u> प्रमोदनः । आनन्दो नन्दनो नन्दः सत्यधर्मा त्रिविक्रमः ॥ ५६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 56 (Name #524)",
+        "translation": "जितामित्रः (jitāmitraḥ, #524 · Nom. Sg. Masc. (प्रथमा एक.) · जि (1P, जये) + क्त (जित) + अमित्र (inner/outer foes: kāma, krodha, asuras; Bahuvrīhi)): Conqueror of All Foes — both external adversaries and the inner six passions."
+      },
+      {
+        "quote_html": "वेधाः स्वाङ्गो<u>ऽजितः</u> कृष्णो दृढः सङ्कर्षणोऽच्युतः । वरुणो वारुणो वृक्षः पुष्कराक्षो महामनाः ॥ ५९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 59 (Name #549)",
+        "translation": "अजितः (ajitaḥ, #549 · Nom. Sg. Masc. (प्रथमा एक.) · नञ् (अ-) + जि (1P, जये) + क्त (Pāṇ. 3.2.102 → अजितः 'unconquered')): The Invincible One — never conquered in any realm or Avatāra."
       }
     ],
     "derived_words": [
@@ -9015,6 +9171,18 @@
       {
         "word": "समितिञ्जयः",
         "meaning": "Ever-Victorious in every spiritual and cosmic conflict. [VSN #362 · Śloka 39 · समिति (सम्+इण् 2P+क्तिन् 'battle/assembly') + जि (1P, जये) + खच् (Pāṇ. 3.2.46 + मुम्)]"
+      },
+      {
+        "word": "जितक्रोधः",
+        "meaning": "Master over Anger — ever composed in tranquil equanimity. [VSN #462 · Śloka 49 · जि (1P, जये) + क्त (जित) + क्रोध (क्रुध 4P + घञ्; Bahuvrīhi)]"
+      },
+      {
+        "word": "पुरुजित्",
+        "meaning": "Conqueror of Many — effortlessly overcoming all obstacles to Dharma. [VSN #506 · Śloka 54 · पुरु (many/all) + जि (1P, जये) + क्विप् + तुक् (Pāṇ. 3.2.76 & 6.1.71)]"
+      },
+      {
+        "word": "जितामित्रः",
+        "meaning": "Conqueror of All Foes — both external adversaries and the inner six passions. [VSN #524 · Śloka 56 · जि (1P, जये) + क्त (जित) + अमित्र (inner/outer foes: kāma, krodha, asuras; Bahuvrīhi)]"
       }
     ],
     "iast": "ji",
@@ -9055,6 +9223,11 @@
         "quote_html": "<u>जी</u>वनः पर्यवस्थितः / <u>जी</u>वो विनयिता साक्षी।",
         "source": "Itihāsa (इतिहासः) · Śrī Viṣṇu Sahasranāma (श्रीविष्णुसहस्रनाम)",
         "translation": "Lord Viṣṇu is praised as Jīvanaḥ (the Life-Giver of all creatures) and Jīvaḥ (the Supporter of the vital breaths)."
+      },
+      {
+        "quote_html": "<u>जीवो</u> विनयिता साक्षी मुकुन्दोऽमितविक्रमः । अम्भोनिधिरनन्तात्मा महोदधिशयोऽन्तकः ॥ ५५ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 55 (Name #513)",
+        "translation": "जीवः (jīvaḥ, #513 · Nom. Sg. Masc. (प्रथमा एक.) · जीव (1P, प्राणधारणे) + अच् (Pāṇ. 3.1.134 → जीवः 'living spirit')): The Living Indweller sustaining the vital breath of every creature."
       },
       {
         "quote_html": "अहस्तानि सहस्तानामपदानि चतुष्पदाम्। फल्गूनि तत्र महतां <u>जीवो</u> जीवस्य जीवनम्॥",
@@ -10687,6 +10860,11 @@
         "translation": "कृष्णः (kṛṣṇaḥ, #57 · Nom. Sg. Masc. (प्रथमा एक.) · कृष (1P/6U, विलेखने 'सत्तायाम् / आकर्षणे') + नक् (Uṇādi 3.4 'कृषिर्भूवाचकः शब्दो णश्च निर्वृतिवाचकः')): The All-Attractive Lord of Existence-Bliss (Śrī Kṛṣṇa)."
       },
       {
+        "quote_html": "वेधाः स्वाङ्गोऽजितः <u>कृष्णो</u> दृढः <u>सङ्कर्षणोऽच्युतः</u> । वरुणो वारुणो वृक्षः पुष्कराक्षो महामनाः ॥ ५९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 59 (Names #550, #552)",
+        "translation": "कृष्णः (kṛṣṇaḥ, #550 · Nom. Sg. Masc. (प्रथमा एक.) · कृष (1P, विलेखने/आकर्षणे) + नक् (Uṇādi 3.4 — Śrī Kṛṣṇa Dvaipāyana & Devakīnandana)): Śrī Kṛṣṇa — the All-Attractive Lord of radiant sapphire hue and infinite bliss. | सङ्कर्षणोऽच्युतः (saṅkarṣaṇo'cyutaḥ, #552 · Nom. Sg. Masc. (प्रथमा एक.) · सम् + कृष (1P, आकर्षणे) + ल्युट् (सङ्कर्षणः) · नञ् + च्युङ् (1A) + क्त (अच्युतः 'unfalling')): Śrī Saṅkarṣaṇa who draws all beings gently home at pralaya — and remains eternally Infallible (Acyuta)."
+      },
+      {
         "quote_html": "स<u>ङ्कर्ष</u>णो ह्यनन्तोऽयं भगवान्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Saṅkarṣaṇa (sam + kṛṣ — He who holds and draws together the entire cosmos) is a primary Vyūha expansion of Lord Viṣṇu."
@@ -10727,6 +10905,10 @@
         "svara_tier": "same_svara_context",
         "svara_forms": [],
         "svara_note": "Appears under 2 different dhātus in Śāstrasvam; context and verbal root distinguish the senses rather than Vedic svara."
+      },
+      {
+        "word": "सङ्कर्षणोऽच्युतः",
+        "meaning": "Śrī Saṅkarṣaṇa who draws all beings gently home at pralaya — and remains eternally Infallible (Acyuta). [VSN #552 · Śloka 59 · सम् + कृष (1P, आकर्षणे) + ल्युट् (सङ्कर्षणः) · नञ् + च्युङ् (1A) + क्त (अच्युतः 'unfalling')]"
       }
     ],
     "iast": "kṛṣ[a]",
@@ -12325,6 +12507,11 @@
         "quote_html": "<u>दृढ</u>व्रताः",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 7.28 (श्रीमद्भगवद्गीता ७.२८, ९.१४)",
         "translation": "Those of firm, unshakable spiritual vows (dṛḍha-vratāḥ — dṛḍha from dṛhi 'to grow firm') worship Me with steadfast devotion."
+      },
+      {
+        "quote_html": "वेधाः स्वाङ्गोऽजितः कृष्णो <u>दृढः</u> सङ्कर्षणोऽच्युतः । वरुणो वारुणो वृक्षः पुष्कराक्षो महामनाः ॥ ५९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 59 (Name #551)",
+        "translation": "दृढः (dṛḍhaḥ, #551 · Nom. Sg. Masc. (प्रथमा एक.) · दृहि (1P, वृद्धौ) + क्त (Pāṇ. 7.2.20 'दृढः स्थूलबलयोः' → दृढः 'firm/unyielding')): Unshakeably Firm — whose nature, grace, and power never weaken."
       }
     ],
     "derived_words": [
@@ -12568,6 +12755,16 @@
         "translation": "No one is capable/able (na kaścit kartum arhati) of bringing about the destruction of this Imperishable Self."
       },
       {
+        "quote_html": "सोमपोऽमृतपः सोमः पुरुजित्पुरुसत्तमः । विनयो जयः सत्यसन्धो <u>दाशार्हः</u> सात्वतां पतिः ॥ ५४ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 54 (Name #511)",
+        "translation": "दाशार्हः (dāśārhaḥ, #511 · Nom. Sg. Masc. (प्रथमा एक.) · दाश (दाशृ 1U, दाने 'gift/offering') + अर्ह (अर्ह 1P, पूजायाम् 'worthy'; also Yadu-Daśārha clan)): Supremely Worthy of every pure offering — and Jewel of the Daśārha (Yādava) lineage."
+      },
+      {
+        "quote_html": "अजो <u>महार्हः</u> स्वाभाव्यो जितामित्रः प्रमोदनः । आनन्दो नन्दनो नन्दः सत्यधर्मा त्रिविक्रमः ॥ ५६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 56 (Name #522)",
+        "translation": "महार्हः (mahārhaḥ, #522 · Nom. Sg. Masc. (प्रथमा एक.) · महत् (highest worship) + अर्ह (1P, पूजायाम्) + अच् (Upapada)): Supremely Worthy of the Highest Reverence and Devotion."
+      },
+      {
         "quote_html": "नूनं पापिष्ठतमो मया तुल्यो न कश्चन... योऽहं... <u>अर्ह</u>त्तमं न्यगादिषम्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.17.11 (श्रीमद्भागवते १.१७.११)",
         "translation": "King Parīkṣit humbly repents having slighted the most venerable, worthy sage (arhattamam — superlative of arh)."
@@ -12615,6 +12812,10 @@
         "svara_tier": "same_svara_context",
         "svara_forms": [],
         "svara_note": "Multiple glosses listed for this word are not known to be separated by a Vedic udātta/anudātta/svarita minimal pair."
+      },
+      {
+        "word": "दाशार्हः",
+        "meaning": "Supremely Worthy of every pure offering — and Jewel of the Daśārha (Yādava) lineage. [VSN #511 · Śloka 54 · दाश (दाशृ 1U, दाने 'gift/offering') + अर्ह (अर्ह 1P, पूजायाम् 'worthy'; also Yadu-Daśārha clan)]"
       }
     ],
     "iast": "arh[a]",
@@ -13075,6 +13276,11 @@
         "quote_html": "माधवीयधातुवृत्तौ — क्षै क्षये भ्वादिः परस्मैपदी अनिट् — क्षायति; क्तप्रत्यये 'क्षायो मः' ८.२.५३ इति तस्य मकारः — क्षामः (उदा. क्षायति वपुः शोकेन)",
         "source": "Dhātuvṛtti (धातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
         "translation": "Meaning to waste away or dwindle (क्षायति — kṣāyati), this root is famous for Pāṇini 8.2.53 (kṣāyo maḥ), which turns its kta-participle into क्षामः (kṣāmaḥ — wasted, slender, parched, as in क्षामोदरी)."
+      },
+      {
+        "quote_html": "अनिर्विण्णः स्थविष्ठोऽभूर्धर्मयूपो महामखः । नक्षत्रनेमिर्नक्षत्री क्षमः <u>क्षामः</u> समीहनः ॥ ४७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 47 (Name #443)",
+        "translation": "क्षामः (kṣāmaḥ, #443 · Nom. Sg. Masc. (प्रथमा एक.) · क्षै (1P, क्षये) + क्त (Pāṇ. 8.2.53 क्षायो मः → क्षामः 'remaining solely when all else dissolves')): The Sole Remainder abiding serenely in pure stillness after cosmic dissolution."
       }
     ],
     "derived_words": [
@@ -13454,6 +13660,11 @@
         "translation": "The knowers of the three Vedas, drinkers of Soma (somapāḥ — soma + pā), purified of sin, worship Me through sacrifices and pray for the path to heaven."
       },
       {
+        "quote_html": "<u>सोमपो</u><u>ऽमृतपः</u> सोमः पुरुजित्पुरुसत्तमः । विनयो जयः सत्यसन्धो दाशार्हः सात्वतां पतिः ॥ ५४ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 54 (Names #503, #504)",
+        "translation": "सोमपः (somapaḥ, #503 · Nom. Sg. Masc. (प्रथमा एक.) · सोम (षुञ् 5U, अभिषवे + मन्) + पा (1P, पाने 'पिबति') + क (Pāṇ. 3.2.3; Upapada Tatpuruṣa)): Partaker of the sacred Vedic Soma offering in every pure sacrifice. | अमृतपः (amṛtapaḥ, #504 · Nom. Sg. Masc. (प्रथमा एक.) · अमृत (नञ्+मृङ् 6A+क्त 'immortal nectar') + पा (1P, पाने) + क (Pāṇ. 3.2.3)): Ever Drinking the Immortal Nectar of His own infinite Bliss."
+      },
+      {
         "quote_html": "निगमकल्पतरोर्गलितं फलं शुकमुखादमृतद्रवसंयुतम्। <u>पिब</u>त भागवतं रसमालयं मुहुरहो रसिका भुवि भावुकाः॥",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.1.3 (श्रीमद्भागवतम् १.१.३)",
         "translation": "O connoisseurs of spiritual nectar on earth, drink (pibata — Loṭ of pā) again and again this Bhāgavatam, the ripened fruit of the Vedic wish-fulfilling tree steeped in nectar from Śukadeva's lips."
@@ -13508,6 +13719,14 @@
         "svara_tier": "same_svara_context",
         "svara_forms": [],
         "svara_note": "Multiple glosses listed for this word are not known to be separated by a Vedic udātta/anudātta/svarita minimal pair."
+      },
+      {
+        "word": "सोमपः",
+        "meaning": "Partaker of the sacred Vedic Soma offering in every pure sacrifice. [VSN #503 · Śloka 54 · सोम (षुञ् 5U, अभिषवे + मन्) + पा (1P, पाने 'पिबति') + क (Pāṇ. 3.2.3; Upapada Tatpuruṣa)]"
+      },
+      {
+        "word": "अमृतपः",
+        "meaning": "Ever Drinking the Immortal Nectar of His own infinite Bliss. [VSN #504 · Śloka 54 · अमृत (नञ्+मृङ् 6A+क्त 'immortal nectar') + पा (1P, पाने) + क (Pāṇ. 3.2.3)]"
       }
     ],
     "iast": "pā",
@@ -13722,6 +13941,21 @@
         "translation": "परमेष्ठी (parameṣṭhī, #419 · Nom. Sg. Masc. (प्रथमा एक., इन्-stem) · परमे (Loc. Sg. 'in the supreme heart-ether') + ष्ठा (1P) + इनि (Aluk Loc. & षत्व 8.3.97)): Abiding in the Supreme Ether of the heart and in His own highest majesty."
       },
       {
+        "quote_html": "विस्तारः <u>स्थावरस्थाणुः</u> प्रमाणं बीजमव्ययम् । अर्थोऽनर्थो महाकोशो महाभोगो महाधनः ॥ ४६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 46 (Name #427)",
+        "translation": "स्थावरस्थाणुः (sthāvarasthāṇuḥ, #427 · Nom. Sg. Masc. (प्रथमा एक.) · ष्ठा (1P) + वरच् (स्थावर 'steady') + ष्ठा (1P) + णु (स्थाणु 'pillar'; Karmadhāraya)): Steadfast and Unshakeable — the abiding support of all stationary realms (like Earth)."
+      },
+      {
+        "quote_html": "अनिर्विण्णः <u>स्थविष्ठो</u>ऽभूर्धर्मयूपो महामखः । नक्षत्रनेमिर्नक्षत्री क्षमः क्षामः समीहनः ॥ ४७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 47 (Name #436)",
+        "translation": "स्थविष्ठः (sthaviṣṭhaḥ, #436 · Nom. Sg. Masc. (प्रथमा एक.) · स्थूल (ष्ठा 1P + उलच्) + इष्ठन् (Pāṇ. 5.3.64 & 6.4.156 → स्थविष्ठः 'vastest')): The Most Immense Cosmic Being pervading every galaxy."
+      },
+      {
+        "quote_html": "गभस्तिनेमिः <u>सत्त्वस्थः</u> सिंहो भूतमहेश्वरः । आदिदेवो महादेवो देवेशो देवभृद्गुरुः ॥ ५२ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 52 (Name #487)",
+        "translation": "सत्त्वस्थः (sattvasthaḥ, #487 · Nom. Sg. Masc. (प्रथमा एक.) · सत्त्व (अस 2P + शतृ + त्व 'purity/beings') + ष्ठा (1P) + क (Pāṇ. 3.2.4 'सुपि स्थः')): Abiding serenely in pure Sattva and dwelling within all living beings."
+      },
+      {
         "quote_html": "ज्ञाने प्रयासमुदपास्य नमन्त एव जीवन्ति सन्मुखरितां भवदीयवार्ताम्। <u>स्था</u>ने <u>स्थि</u>ताः श्रुतिगतां तनुवाङ्मनोभिर्ये प्रायशोऽजित जितोऽप्यसि तैस्त्रिलोक्याम्॥",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 10.14.3 (श्रीमद्भागवतम् १०.१४.३)",
         "translation": "Those who, remaining (sthitāḥ) in their own station (sthāne), give up dry speculation and humbly hear Your glories from the lips of saintly devotees conquer even You, O Unconquerable Lord."
@@ -13819,6 +14053,14 @@
       {
         "word": "परमेष्ठी",
         "meaning": "Abiding in the Supreme Ether of the heart and in His own highest majesty. [VSN #419 · Śloka 45 · परमे (Loc. Sg. 'in the supreme heart-ether') + ष्ठा (1P) + इनि (Aluk Loc. & षत्व 8.3.97)]"
+      },
+      {
+        "word": "स्थावरस्थाणुः",
+        "meaning": "Steadfast and Unshakeable — the abiding support of all stationary realms (like Earth). [VSN #427 · Śloka 46 · ष्ठा (1P) + वरच् (स्थावर 'steady') + ष्ठा (1P) + णु (स्थाणु 'pillar'; Karmadhāraya)]"
+      },
+      {
+        "word": "सत्त्वस्थः",
+        "meaning": "Abiding serenely in pure Sattva and dwelling within all living beings. [VSN #487 · Śloka 52 · सत्त्व (अस 2P + शतृ + त्व 'purity/beings') + ष्ठा (1P) + क (Pāṇ. 3.2.4 'सुपि स्थः')]"
       }
     ],
     "iast": "ṣṭhā",
@@ -14864,6 +15106,21 @@
         "quote_html": "अमृतांशूद्भवो भानुः शशबिन्दुः सुरेश्वरः । औषधं <u>जगतः सेतुः</u> सत्यधर्मपराक्रमः ॥ ३१ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 31 (Name #288)",
         "translation": "जगतः सेतुः (jagataḥ setuḥ, #288 · Gen. Sg. Neut. (षष्ठी एक.) + Nom. Sg. Masc. (प्रथमा एक.) · जगत् (गमॢ 1P redup.+क्विप्, Gen. जगतः) · षिञ् (5U/9U, बन्धने) + तु (Uṇādi 1.70 → सेतुः 'bridge')): The Sacred Bridge carrying seekers safely across the ocean of worldly existence (Chāndogya 8.4.1)."
+      },
+      {
+        "quote_html": "यज्ञ इज्यो महेज्यश्च क्रतुः सत्रं <u>सतां गतिः</u> । सर्वदर्शी विमुक्तात्मा सर्वज्ञो ज्ञानमुत्तमम् ॥ ४८ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 48 (Name #450)",
+        "translation": "सतां गतिः (satāṁ gatiḥ, #450 · Gen. Pl. Masc. (षष्ठी बहु.) + Nom. Sg. Fem. (प्रथमा एक.) · अस (2P) + शतृ (सत्, Gen. Pl. सताम्) · गमॢ (1P) + क्तिन् (Pāṇ. 3.3.94 → गतिः)): The Ultimate Refuge and Goal of all seekers of Truth."
+      },
+      {
+        "quote_html": "उत्तरो गोपतिर्गोप्ता <u>ज्ञानगम्यः</u> पुरातनः । शरीरभूतभृद्भोक्ता कपीन्द्रो भूरिदक्षिणः ॥ ५३ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 53 (Name #497)",
+        "translation": "ज्ञानगम्यः (jñānagamyaḥ, #497 · Nom. Sg. Masc. (प्रथमा एक.) · ज्ञान (ज्ञा 9P + ल्युट्) + गमॢ (1P, गतौ) + यत् (Pāṇ. 3.1.98; Tṛtīyā Tatpuruṣa)): Attainable directly through Pure, Illumined Wisdom (Jñāna)."
+      },
+      {
+        "quote_html": "भगवान् भगहाऽऽनन्दी वनमाली हलायुधः । आदित्यो ज्योतिरादित्यः सहिष्णु<u>र्गतिसत्तमः</u> ॥ ६० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 60 (Name #566)",
+        "translation": "गतिसत्तमः (gatisattamaḥ, #566 · Nom. Sg. Masc. (प्रथमा एक.) · गति (गमॢ 1P + क्तिन् 'refuge/path') + सत् (अस 2P + शतृ) + तमप् (superlative)): The Highest, Most Excellent Refuge and Ultimate Destination of all souls."
       }
     ],
     "derived_words": [
@@ -14939,6 +15196,14 @@
       {
         "word": "जगतः सेतुः",
         "meaning": "The Sacred Bridge carrying seekers safely across the ocean of worldly existence (Chāndogya 8.4.1). [VSN #288 · Śloka 31 · जगत् (गमॢ 1P redup.+क्विप्, Gen. जगतः) · षिञ् (5U/9U, बन्धने) + तु (Uṇādi 1.70 → सेतुः 'bridge')]"
+      },
+      {
+        "word": "ज्ञानगम्यः",
+        "meaning": "Attainable directly through Pure, Illumined Wisdom (Jñāna). [VSN #497 · Śloka 53 · ज्ञान (ज्ञा 9P + ल्युट्) + गमॢ (1P, गतौ) + यत् (Pāṇ. 3.1.98; Tṛtīyā Tatpuruṣa)]"
+      },
+      {
+        "word": "गतिसत्तमः",
+        "meaning": "The Highest, Most Excellent Refuge and Ultimate Destination of all souls. [VSN #566 · Śloka 60 · गति (गमॢ 1P + क्तिन् 'refuge/path') + सत् (अस 2P + शतृ) + तमप् (superlative)]"
       }
     ],
     "iast": "gam[ḷ]",
@@ -15154,6 +15419,11 @@
         "translation": "तारणः (tāraṇaḥ, #337 · Nom. Sg. Masc. (प्रथमा एक.) · तॄ (1P, प्लवनतरणयोः) + णिच् (Caus.) + ल्युट् (Pāṇ. 3.1.134 'तारयति संसारसागरात्')): The Compassionate Ferryman who carries devotees across the ocean of saṁsāra. | तारः (tāraḥ, #338 · Nom. Sg. Masc. (प्रथमा एक.) · तॄ (1P, तरणे) + घञ् (Pāṇ. 3.3.18 → तारः 'deliverer / Praṇava Oṁ')): The Liberator from fear of birth and death (and the sacred syllable Oṁ)."
       },
       {
+        "quote_html": "<u>उत्तरो</u> गोपतिर्गोप्ता ज्ञानगम्यः पुरातनः । शरीरभूतभृद्भोक्ता कपीन्द्रो भूरिदक्षिणः ॥ ५३ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 53 (Name #494)",
+        "translation": "उत्तरः (uttaraḥ, #494 · Nom. Sg. Masc. (प्रथमा एक.) · उत् + तॄ (1P, तरणे) + अप् ('उत्तीर्णः संसारात् — utterly transcending saṁsāra')): Supreme and Transcendent — completely beyond the ocean of saṁsāra."
+      },
+      {
         "quote_html": "अव<u>तारा</u> ह्यसङ्ख्येया हरेः सत्त्वनिधेर्द्विजाः।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.3.26 (श्रीमद्भागवतम् १.३.२६)",
         "translation": "Countless indeed are the divine descents (avatārāḥ — ava + tṛ) of Lord Hari, the ocean of pure sattva."
@@ -15209,6 +15479,10 @@
       {
         "word": "तारः",
         "meaning": "The Liberator from fear of birth and death (and the sacred syllable Oṁ). [VSN #338 · Śloka 37 · तॄ (1P, तरणे) + घञ् (Pāṇ. 3.3.18 → तारः 'deliverer / Praṇava Oṁ')]"
+      },
+      {
+        "word": "उत्तरः",
+        "meaning": "Supreme and Transcendent — completely beyond the ocean of saṁsāra. [VSN #494 · Śloka 53 · उत् + तॄ (1P, तरणे) + अप् ('उत्तीर्णः संसारात् — utterly transcending saṁsāra')]"
       }
     ],
     "iast": "tṝ",
@@ -15491,6 +15765,11 @@
         "translation": "सुदर्शनः (sudarśanaḥ, #417 · Nom. Sg. Masc. (प्रथमा एक.) · सु + दृशिर् (1P, प्रेक्षणे) + ल्युट् (Pāṇ. 3.3.115 'whose vision grants liberation')): Of Auspicious, Liberating Vision — and wielder of the radiant Sudarśana discus."
       },
       {
+        "quote_html": "यज्ञ इज्यो महेज्यश्च क्रतुः सत्रं सतां गतिः । <u>सर्वदर्शी</u> विमुक्तात्मा सर्वज्ञो ज्ञानमुत्तमम् ॥ ४८ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 48 (Name #451)",
+        "translation": "सर्वदर्शी (sarvadarśī, #451 · Nom. Sg. Masc. (प्रथमा एक., इन्-stem) · सर्व + दृशिर् (1P, प्रेक्षणे) + णिनि (Pāṇ. 3.2.78 → दर्शिन् → दर्शी)): The All-Seeing Witness beholding every action and intention with crystal clarity."
+      },
+      {
         "quote_html": "भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः। क्षीयन्ते चास्य कर्माणि <u>दृष्ट</u> एवात्मनीश्वरे॥",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.21 (श्रीमद्भागवतम् १.२.२१)",
         "translation": "The knot of the heart is pierced, all doubts are severed, and one's karmas are exhausted when the Supreme Lord of the Self is directly beheld (dṛṣṭe)."
@@ -15567,6 +15846,10 @@
       {
         "word": "सुदर्शनः",
         "meaning": "Of Auspicious, Liberating Vision — and wielder of the radiant Sudarśana discus. [VSN #417 · Śloka 45 · सु + दृशिर् (1P, प्रेक्षणे) + ल्युट् (Pāṇ. 3.3.115 'whose vision grants liberation')]"
+      },
+      {
+        "word": "सर्वदर्शी",
+        "meaning": "The All-Seeing Witness beholding every action and intention with crystal clarity. [VSN #451 · Śloka 48 · सर्व + दृशिर् (1P, प्रेक्षणे) + णिनि (Pāṇ. 3.2.78 → दर्शिन् → दर्शी)]"
       }
     ],
     "iast": "dṛś[ir]",
@@ -16196,6 +16479,11 @@
         "translation": "Then one rejoices heartily (modate — from mud) in the uplifting company of the noble."
       },
       {
+        "quote_html": "अजो महार्हः स्वाभाव्यो जितामित्रः <u>प्रमोदनः</u> । आनन्दो नन्दनो नन्दः सत्यधर्मा त्रिविक्रमः ॥ ५६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 56 (Name #525)",
+        "translation": "प्रमोदनः (pramodanaḥ, #525 · Nom. Sg. Masc. (प्रथमा एक.) · प्र + मुद (1A, हर्षे) + णिच् + ल्युट् (Pāṇ. 3.1.134 'प्रमोदयति भक्तान्')): Ever-Joyful — filling the hearts of all who contemplate Him with radiant delight."
+      },
+      {
         "quote_html": "<u>मोद</u>न्ते साधवः सत्सङ्गे।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam Tradition (श्रीमद्भागवतपरम्परा)",
         "translation": "Saintly devotees rejoice (modante — Laṭ 1A of mud) in the association of pure souls."
@@ -16243,6 +16531,10 @@
         "svara_tier": "krt_svara",
         "svara_forms": [],
         "svara_note": "Past passive participle kta takes suffix-final udātta in simple stems."
+      },
+      {
+        "word": "प्रमोदनः",
+        "meaning": "Ever-Joyful — filling the hearts of all who contemplate Him with radiant delight. [VSN #525 · Śloka 56 · प्र + मुद (1A, हर्षे) + णिच् + ल्युट् (Pāṇ. 3.1.134 'प्रमोदयति भक्तान्')]"
       }
     ],
     "iast": "mud[a]",
@@ -20482,6 +20774,11 @@
         "quote_html": "अर्हसि देव <u>सोढु</u>म्",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 11.44 (गीतायाम् ११.४४)",
         "translation": "O Lord, You ought to bear with and forgive (soḍhum / kṣantum) my past familiarity as a father forgives his son."
+      },
+      {
+        "quote_html": "अनिर्विण्णः स्थविष्ठोऽभूर्धर्मयूपो महामखः । नक्षत्रनेमिर्नक्षत्री <u>क्षमः</u> क्षामः समीहनः ॥ ४७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 47 (Name #442)",
+        "translation": "क्षमः (kṣamaḥ, #442 · Nom. Sg. Masc. (प्रथमा एक.) · क्षमूष् (1A, सहने) + अच् ('क्षमते सर्वकार्याणि / सर्वसहिष्णुः')): All-Capable and Supremely Patient — able to bear and accomplish everything."
       }
     ],
     "derived_words": [
@@ -21732,6 +22029,11 @@
         "quote_html": "ऋतुः सुदर्शनः कालः परमेष्ठी परिग्रहः । उग्रः संवत्सरो <u>दक्षो</u> विश्रामो <u>विश्वदक्षिणः</u> ॥ ४५ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 45 (Names #423, #425)",
         "translation": "दक्षः (dakṣaḥ, #423 · Nom. Sg. Masc. (प्रथमा एक.) · दक्ष (1A, वृद्धौ शीघ्रार्थे च) + अच् ('दक्षते शीघ्रं निष्पादयति सर्वकार्यम्')): Supremely Skilful and Swift in accomplishing the cosmic welfare effortlessly. | विश्वदक्षिणः (viśvadakṣiṇaḥ, #425 · Nom. Sg. Masc. (प्रथमा एक.) · विश्व (विश 6P + कन्) + दक्ष (1A) + इनच् (दक्षिणः 'most skilled & generous')): Most Skilful and Generous in the entire universe — surpassing all in benevolence."
+      },
+      {
+        "quote_html": "उत्तरो गोपतिर्गोप्ता ज्ञानगम्यः पुरातनः । शरीरभूतभृद्भोक्ता कपीन्द्रो <u>भूरिदक्षिणः</u> ॥ ५३ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 53 (Name #502)",
+        "translation": "भूरिदक्षिणः (bhūridakṣiṇaḥ, #502 · Nom. Sg. Masc. (प्रथमा एक.) · भूरि (abundant) + दक्षिणा (दक्ष 1A + इनच् 'sacred gifts'; Bahuvrīhi)): Overflowing in Munificence — bestowing boundless gifts and spiritual grace in Yajñas."
       }
     ],
     "derived_words": [
@@ -21773,6 +22075,10 @@
       {
         "word": "विश्वदक्षिणः",
         "meaning": "Most Skilful and Generous in the entire universe — surpassing all in benevolence. [VSN #425 · Śloka 45 · विश्व (विश 6P + कन्) + दक्ष (1A) + इनच् (दक्षिणः 'most skilled & generous')]"
+      },
+      {
+        "word": "भूरिदक्षिणः",
+        "meaning": "Overflowing in Munificence — bestowing boundless gifts and spiritual grace in Yajñas. [VSN #502 · Śloka 53 · भूरि (abundant) + दक्षिणा (दक्ष 1A + इनच् 'sacred gifts'; Bahuvrīhi)]"
       }
     ],
     "iast": "dakṣ[a]",
@@ -21938,6 +22244,21 @@
         "translation": "अधोक्षजः (adhokṣajaḥ, #415 · Nom. Sg. Masc. (प्रथमा एक.) · अधः (downward) + अक्षि (ईक्ष 1A 'senses') + जनी (4A) + ड ('beyond outward senses; never diminished')): Adhokṣaja — transcending outward-facing senses and never diminishing in fullness."
       },
       {
+        "quote_html": "जीवो <u>विनयिता साक्षी</u> मुकुन्दोऽमितविक्रमः । अम्भोनिधिरनन्तात्मा महोदधिशयोऽन्तकः ॥ ५५ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 55 (Name #514)",
+        "translation": "विनयिता साक्षी (vinayitā sākṣī, #514 · Nom. Sg. Masc. (तृ-stem + इन्-stem) · वि + णीञ् (1U) + णिच् + तृच् (विनयितृ 'humble devotee's guide') · साक्षात् + ईक्ष (1A) + इनि (साक्षी)): Direct Witness of every devotee's humility, reverence, and inner sincerity."
+      },
+      {
+        "quote_html": "महर्षिः कपिलाचार्यः कृतज्ञो मेदिनीपतिः । त्रिपद<u>स्त्रिदशाध्यक्षो</u> महाशृङ्गः कृतान्तकृत् ॥ ५७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 57 (Name #535)",
+        "translation": "त्रिदशाध्यक्षः (tridaśādhyakṣaḥ, #535 · Nom. Sg. Masc. (प्रथमा एक.) · त्रिदश (the three states / the Devas) + अधि + अक्षि (ईक्ष 1A) + षच् (5.4.113)): Presiding Witness of waking, dream, and deep sleep — and Sovereign of all Devas."
+      },
+      {
+        "quote_html": "वेधाः स्वाङ्गोऽजितः कृष्णो दृढः सङ्कर्षणोऽच्युतः । वरुणो वारुणो वृक्षः <u>पुष्कराक्षो</u> महामनाः ॥ ५९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 59 (Name #556)",
+        "translation": "पुष्कराक्षः (puṣkarākṣaḥ, #556 · Nom. Sg. Masc. (प्रथमा एक.) · पुष्कर (space/lotus) + अक्षि (ईक्ष 1A) + समासान्त षच् (Pāṇ. 5.4.113; Bahuvrīhi)): Shining radiantly through the boundless sky and inside the lotus-eyes of grace."
+      },
+      {
         "quote_html": "स <u>ईक्ष</u>तात्मानम्... पद्मनेत्रः।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 3.5.24 (श्रीमद्भागवतम् ३.५.२४)",
         "translation": "By His mere glance (īkṣaṇa), the Supreme Lord energizes Prakṛti and initiates cosmic creation."
@@ -22066,6 +22387,14 @@
       {
         "word": "अधोक्षजः",
         "meaning": "Adhokṣaja — transcending outward-facing senses and never diminishing in fullness. [VSN #415 · Śloka 44 · अधः (downward) + अक्षि (ईक्ष 1A 'senses') + जनी (4A) + ड ('beyond outward senses; never diminished')]"
+      },
+      {
+        "word": "विनयिता साक्षी",
+        "meaning": "Direct Witness of every devotee's humility, reverence, and inner sincerity. [VSN #514 · Śloka 55 · वि + णीञ् (1U) + णिच् + तृच् (विनयितृ 'humble devotee's guide') · साक्षात् + ईक्ष (1A) + इनि (साक्षी)]"
+      },
+      {
+        "word": "त्रिदशाध्यक्षः",
+        "meaning": "Presiding Witness of waking, dream, and deep sleep — and Sovereign of all Devas. [VSN #535 · Śloka 57 · त्रिदश (the three states / the Devas) + अधि + अक्षि (ईक्ष 1A) + षच् (5.4.113)]"
       }
     ],
     "iast": "īkṣ[a]",
@@ -22601,6 +22930,11 @@
         "translation": "A noble, self-respecting person never strives for or covets (na adhīhate) what is unworthy."
       },
       {
+        "quote_html": "अनिर्विण्णः स्थविष्ठोऽभूर्धर्मयूपो महामखः । नक्षत्रनेमिर्नक्षत्री क्षमः क्षामः <u>समीहनः</u> ॥ ४७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 47 (Name #444)",
+        "translation": "समीहनः (samīhanaḥ, #444 · Nom. Sg. Masc. (प्रथमा एक.) · सम् + ईह (1A, चेष्टायाम्) + ल्युट् (Pāṇ. 3.1.134 'सम्यक् ईहते भूतानां कल्याणाय')): Graciously Active — exerting Himself harmoniously for the welfare of all worlds."
+      },
+      {
         "quote_html": "येन केनचित्प्रकारेण मनः कृष्णे निवेशयेत्... <u>ईह</u>ते।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.1.32 & 11.2.42 (श्रीमद्भागवतम् ७.१.३२ / ११.२.४२)",
         "translation": "In the Bhāgavatam, īhā denotes eager endeavor or spiritual aspiration; a devotee's entire īhā is directed toward Lord Hari."
@@ -22637,6 +22971,10 @@
         "svara_tier": "krt_svara",
         "svara_forms": [],
         "svara_note": "Past passive participle kta takes suffix-final udātta in simple stems."
+      },
+      {
+        "word": "समीहनः",
+        "meaning": "Graciously Active — exerting Himself harmoniously for the welfare of all worlds. [VSN #444 · Śloka 47 · सम् + ईह (1A, चेष्टायाम्) + ल्युट् (Pāṇ. 3.1.134 'सम्यक् ईहते भूतानां कल्याणाय')]"
       }
     ],
     "iast": "īh[a]",
@@ -22994,6 +23332,11 @@
         "quote_html": "उद्भवः क्षोभणो देवः श्रीगर्भः परमेश्वरः । करणं कारणं कर्ता विकर्ता <u>गहनो</u> गुहः ॥ ४१ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 41 (Name #382)",
         "translation": "गहनः (gahanaḥ, #382 · Nom. Sg. Masc. (प्रथमा एक.) · गाहू (1A, विलोडने 'depth') + युच्/अन (deep, unfathomable)): Unfathomably Deep — whose true nature, power, and compassion exceed finite reach."
+      },
+      {
+        "quote_html": "महावराहो गोविन्दः सुषेणः कनकाङ्गदी । गुह्यो गभीरो <u>गहनो</u> गुप्तश्चक्रगदाधरः ॥ ५८ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 58 (Name #544)",
+        "translation": "गहनः (gahanaḥ, #544 · Nom. Sg. Masc. (प्रथमा एक.) · गाहू (1A, विलोडने) + अन ('दुःप्रवेशः — impenetrable to ego yet witnessing all three states')): Impenetrable to pride, yet serenely illuminating waking, dream, and sleep."
       }
     ],
     "derived_words": [
@@ -23249,6 +23592,11 @@
         "quote_html": "<u>अच्युतः</u> प्रथितः प्राणः प्राणदो वासवानुजः । अपांनिधिरधिष्ठानमप्रमत्तः प्रतिष्ठितः ॥ ३५ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 35 (Name #318)",
         "translation": "अच्युतः (acyutaḥ, #318 · Nom. Sg. Masc. (प्रथमा एक.) · नञ् (अ-) + च्युङ् (1A, गतौ) + क्त (Pāṇ. 3.2.102 'षड्भावविकारशून्यः')): The Infallible One — untouched by the six worldly modifications of birth and decay."
+      },
+      {
+        "quote_html": "वेधाः स्वाङ्गोऽजितः कृष्णो दृढः <u>सङ्कर्षणोऽच्युतः</u> । वरुणो वारुणो वृक्षः पुष्कराक्षो महामनाः ॥ ५९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 59 (Name #552)",
+        "translation": "सङ्कर्षणोऽच्युतः (saṅkarṣaṇo'cyutaḥ, #552 · Nom. Sg. Masc. (प्रथमा एक.) · सम् + कृष (1P, आकर्षणे) + ल्युट् (सङ्कर्षणः) · नञ् + च्युङ् (1A) + क्त (अच्युतः 'unfalling')): Śrī Saṅkarṣaṇa who draws all beings gently home at pralaya — and remains eternally Infallible (Acyuta)."
       }
     ],
     "derived_words": [
@@ -23279,6 +23627,10 @@
         "svara_tier": "classical_or_verb",
         "svara_forms": [],
         "svara_note": "Unambiguous single gloss; Vedic pitch accent does not split distinct meanings here."
+      },
+      {
+        "word": "सङ्कर्षणोऽच्युतः",
+        "meaning": "Śrī Saṅkarṣaṇa who draws all beings gently home at pralaya — and remains eternally Infallible (Acyuta). [VSN #552 · Śloka 59 · सम् + कृष (1P, आकर्षणे) + ल्युट् (सङ्कर्षणः) · नञ् + च्युङ् (1A) + क्त (अच्युतः 'unfalling')]"
       }
     ],
     "iast": "cyu[ṅ]",
@@ -24213,6 +24565,11 @@
         "quote_html": "<u>ओजस्तेजोद्युतिधरः</u> प्रकाशात्मा प्रतापनः । ऋद्धः स्पष्टाक्षरो मन्त्रश्चन्द्रांशु<u>र्भास्करद्युतिः</u> ॥ ३० ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 30 (Names #275, #282)",
         "translation": "ओजस्तेजोद्युतिधरः (ojastejodyutidharaḥ, #275 · Nom. Sg. Masc. (प्रथमा एक.) · ओजस् (vitality) + तेजस् (तिज 1A + असुन् 'radiance') + द्युति (द्युत 1A + क्तिन्) + धृञ् (1U) + अच्): Bearer of Supreme Vitality (Ojas), Fiery Valor (Tejas), and Pure Radiance (Dyuti). | भास्करद्युतिः (bhāskaradyutiḥ, #282 · Nom. Sg. Masc. (प्रथमा एक.) · भास् (भा 2P + असुन्) + डुकृञ् (8U) + ट (Pāṇ. 3.2.21 → भास्करः 'Sun') + द्युति (द्युत 1A + क्तिन्; Bahuvrīhi)): Shining with the Dazzling Splendor of the Sun, dispelling all inner darkness."
+      },
+      {
+        "quote_html": "भगवान् भगहाऽऽनन्दी वनमाली हलायुधः । आदित्यो <u>ज्योतिरादित्यः</u> सहिष्णुर्गतिसत्तमः ॥ ६० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 60 (Name #564)",
+        "translation": "ज्योतिरादित्यः (jyotirādityaḥ, #564 · Nom. Sg. Masc. (प्रथमा एक.) · ज्योतिस् (द्युत 1A + इसि Uṇādi 2.113 'Light') + आदित्य (abiding in the solar orb)): The Pure Light of Consciousness shining within the orb of the Sun."
       }
     ],
     "derived_words": [
@@ -24255,6 +24612,10 @@
       {
         "word": "भास्करद्युतिः",
         "meaning": "Shining with the Dazzling Splendor of the Sun, dispelling all inner darkness. [VSN #282 · Śloka 30 · भास् (भा 2P + असुन्) + डुकृञ् (8U) + ट (Pāṇ. 3.2.21 → भास्करः 'Sun') + द्युति (द्युत 1A + क्तिन्; Bahuvrīhi)]"
+      },
+      {
+        "word": "ज्योतिरादित्यः",
+        "meaning": "The Pure Light of Consciousness shining within the orb of the Sun. [VSN #564 · Śloka 60 · ज्योतिस् (द्युत 1A + इसि Uṇādi 2.113 'Light') + आदित्य (abiding in the solar orb)]"
       }
     ],
     "iast": "dyut[a]",
@@ -27615,6 +27976,11 @@
         "quote_html": "<u>विक्षरो</u> रोहितो मार्गो हेतुर्दामोदरः सहः । महीधरो महाभागो वेगवानमिताशनः ॥ ४० ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 40 (Name #363)",
         "translation": "विक्षरः (vikṣaraḥ, #363 · Nom. Sg. Masc. (प्रथमा एक.) · वि (विगतः 'devoid of') + क्षर (1P, सञ्चलने) + अच् (Bahuvrīhi 'विगतः क्षरः नाशः यस्मात्')): Imperishable — utterly untouched by decay, waning, or loss."
+      },
+      {
+        "quote_html": "धर्मगुब्धर्मकृद्धर्मी सदसत्<u>क्षरम</u><u>क्षरम्</u> । अविज्ञाता सहस्रांशुर्विधाता कृतलक्षणः ॥ ५१ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 51 (Names #480, #481)",
+        "translation": "क्षरम् (kṣaram, #480 · Nom. Sg. Neut. (प्रथमा एक.) · क्षर (1P, सञ्चलने) + अच् (all changing, manifest creation — Gītā 15.16)): Manifested within all changing, moving creation. | अक्षरम् (akṣaram, #481 · Nom. Sg. Neut. (प्रथमा एक.) · नञ् (अ-) + क्षर (1P) + अच् (the unchanging, imperishable Kūṭastha Brahman — Gītā 15.16)): The Imperishable, Immutable Ground transcending all change."
       }
     ],
     "derived_words": [
@@ -27664,6 +28030,10 @@
       {
         "word": "विक्षरः",
         "meaning": "Imperishable — utterly untouched by decay, waning, or loss. [VSN #363 · Śloka 40 · वि (विगतः 'devoid of') + क्षर (1P, सञ्चलने) + अच् (Bahuvrīhi 'विगतः क्षरः नाशः यस्मात्')]"
+      },
+      {
+        "word": "क्षरम्",
+        "meaning": "Manifested within all changing, moving creation. [VSN #480 · Śloka 51 · क्षर (1P, सञ्चलने) + अच् (all changing, manifest creation — Gītā 15.16)]"
       }
     ],
     "iast": "kṣar[a]",
@@ -27719,6 +28089,11 @@
         "quote_html": "विक्षरो रोहितो मार्गो हेतुर्दामोदरः <u>सहः</u> । महीधरो महाभागो वेगवानमिताशनः ॥ ४० ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 40 (Name #368)",
         "translation": "सहः (sahaḥ, #368 · Nom. Sg. Masc. (प्रथमा एक.) · षह (1A, मर्षणे) + अच् ('सहते अभिभवति सर्वान् दोषान् / क्षमते')): All-Forbearing and All-Surpassing in patient strength."
+      },
+      {
+        "quote_html": "भगवान् भगहाऽऽनन्दी वनमाली हलायुधः । आदित्यो ज्योतिरादित्यः <u>सहिष्णु</u>र्गतिसत्तमः ॥ ६० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 60 (Name #565)",
+        "translation": "सहिष्णुः (sahiṣṇuḥ, #565 · Nom. Sg. Masc. (प्रथमा एक.) · षह (1A, मर्षणे) + इष्णुच् (Pāṇ. 3.2.136 'शीतोष्णादिद्वन्द्वसहिष्णुः')): All-Enduring — remaining serenely balanced amidst all pairs of opposites."
       }
     ],
     "derived_words": [
@@ -27907,6 +28282,11 @@
         "quote_html": "<u>सुप्रसादः</u> <u>प्रसन्नात्मा</u> विश्वधृग्विश्वभुग्विभुः । सत्कर्ता सत्कृतः साधुर्जह्नुर्नारायणो नरः ॥ २६ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 26 (Names #236, #237)",
         "translation": "सुप्रसादः (suprasādaḥ, #236 · Nom. Sg. Masc. (प्रथमा एक.) · सु + प्र + षदॢ (1P, विशरणगत्यवसादनेषु) + घञ् (Pāṇ. 3.3.18 → प्रसादः 'serene grace')): Of Abundant, Easily Won Grace — bestowing peace even upon a single sincere call. | प्रसन्नात्मा (prasannātmā, #237 · Nom. Sg. Masc. (प्रथमा एक., अन्-stem) · प्र + षदॢ (1P) + क्त (Pāṇ. 8.2.42 द्+त्→न्न → प्रसन्नः 'serene') + आत्मन् (Bahuvrīhi)): Of Eternally Serene, Unclouded, Compassionate Spirit."
+      },
+      {
+        "quote_html": "यज्ञ इज्यो महेज्यश्च क्रतुः <u>सत्रं</u> सतां गतिः । सर्वदर्शी विमुक्तात्मा सर्वज्ञो ज्ञानमुत्तमम् ॥ ४८ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 48 (Name #449)",
+        "translation": "सत्रम् (satram, #449 · Nom. Sg. Neut. (प्रथमा एक.) · षदॢ (1P) + ष्ट्रन् / सत् + त्रै (protection of the virtuous; extended sacred session)): The Sacred Sanctuary protecting all virtuous souls (and great Vedic Satra)."
       }
     ],
     "derived_words": [
@@ -27966,6 +28346,10 @@
       {
         "word": "प्रसन्नात्मा",
         "meaning": "Of Eternally Serene, Unclouded, Compassionate Spirit. [VSN #237 · Śloka 26 · प्र + षदॢ (1P) + क्त (Pāṇ. 8.2.42 द्+त्→न्न → प्रसन्नः 'serene') + आत्मन् (Bahuvrīhi)]"
+      },
+      {
+        "word": "सत्रम्",
+        "meaning": "The Sacred Sanctuary protecting all virtuous souls (and great Vedic Satra). [VSN #449 · Śloka 48 · षदॢ (1P) + ष्ट्रन् / सत् + त्रै (protection of the virtuous; extended sacred session)]"
       }
     ],
     "iast": "ṣad[ḷ]",
@@ -29134,6 +29518,11 @@
         "quote_html": "<u>दाश</u>ति ददाति देवाय हविः",
         "source": "Śruti (श्रुतिः) · Ṛgveda (ऋग्वेदे बहुशः)",
         "translation": "Offers sacred oblations reverently (dāśati — from dāśṛ) to the Devas in Vedic yajña."
+      },
+      {
+        "quote_html": "सोमपोऽमृतपः सोमः पुरुजित्पुरुसत्तमः । विनयो जयः सत्यसन्धो <u>दाशार्हः</u> सात्वतां पतिः ॥ ५४ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 54 (Name #511)",
+        "translation": "दाशार्हः (dāśārhaḥ, #511 · Nom. Sg. Masc. (प्रथमा एक.) · दाश (दाशृ 1U, दाने 'gift/offering') + अर्ह (अर्ह 1P, पूजायाम् 'worthy'; also Yadu-Daśārha clan)): Supremely Worthy of every pure offering — and Jewel of the Daśārha (Yādava) lineage."
       }
     ],
     "derived_words": [
@@ -29150,6 +29539,10 @@
         "svara_tier": "same_svara_context",
         "svara_forms": [],
         "svara_note": "Multiple glosses listed for this word are not known to be separated by a Vedic udātta/anudātta/svarita minimal pair."
+      },
+      {
+        "word": "दाशार्हः",
+        "meaning": "Supremely Worthy of every pure offering — and Jewel of the Daśārha (Yādava) lineage. [VSN #511 · Śloka 54 · दाश (दाशृ 1U, दाने 'gift/offering') + अर्ह (अर्ह 1P, पूजायाम् 'worthy'; also Yadu-Daśārha clan)]"
       }
     ],
     "iast": "dāś[ṛ]",
@@ -29393,6 +29786,11 @@
         "quote_html": "उद्भवः क्षोभणो देवः श्रीगर्भः परमेश्वरः । करणं कारणं कर्ता विकर्ता गहनो <u>गुहः</u> ॥ ४१ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 41 (Name #383)",
         "translation": "गुहः (guhaḥ, #383 · Nom. Sg. Masc. (प्रथमा एक.) · गुहू (1U, संवरणे) + क (Pāṇ. 3.1.135 'गूहति स्वस्वरूपं मायया / गुहायां हृदये वसति')): Abiding quietly within the secret cave of the heart (and veiled from ego)."
+      },
+      {
+        "quote_html": "महावराहो गोविन्दः सुषेणः कनकाङ्गदी । <u>गुह्यो</u> गभीरो गहनो गुप्तश्चक्रगदाधरः ॥ ५८ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 58 (Name #542)",
+        "translation": "गुह्यः (guhyaḥ, #542 · Nom. Sg. Masc. (प्रथमा एक.) · गुहू (1U, संवरणे) + क्यप् (Pāṇ. 3.1.109 → गुह्यः 'profoundly hidden in the Upaniṣads/heart')): The Deepest Sacred Mystery revealed in the Upaniṣads and inside the quiet heart."
       }
     ],
     "derived_words": [
@@ -29430,6 +29828,10 @@
         "svara_tier": "krt_svara",
         "svara_forms": [],
         "svara_note": "Pāṇini 6.1.193 (liti) governs -ana action-noun accent."
+      },
+      {
+        "word": "गुह्यः",
+        "meaning": "The Deepest Sacred Mystery revealed in the Upaniṣads and inside the quiet heart. [VSN #542 · Śloka 58 · गुहू (1U, संवरणे) + क्यप् (Pāṇ. 3.1.109 → गुह्यः 'profoundly hidden in the Upaniṣads/heart')]"
       }
     ],
     "iast": "guh[ū]",
@@ -29475,6 +29877,11 @@
         "quote_html": "अतुलः शरभो भीमः समयज्ञो <u>हविर्हरिः</u> । सर्वलक्षणलक्षण्यो लक्ष्मीवान् समितिञ्जयः ॥ ३९ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 39 (Name #359)",
         "translation": "हविर्हरिः (havirhariḥ, #359 · Nom. Sg. Masc. (प्रथमा एक.) · हविस् (हु 3P, दानादनयोः + इसि Uṇādi 2.107 'oblation') + हृञ् (1U, हरणे) + इ (हरिः)): Gracious Receiver of all sacred offerings — and Remover of every sorrow (Hari)."
+      },
+      {
+        "quote_html": "सुव्रतः सुमुखः सूक्ष्मः सुघोषः सुखदः <u>सुहृत्</u> । <u>मनोहरो</u> जितक्रोधो वीरबाहुर्विदारणः ॥ ४९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 49 (Names #460, #461)",
+        "translation": "सुहृत् (suhṛt, #460 · Nom. Sg. Masc. (प्रथमा एक., द्-stem) · सु + हृद् (हृञ् 1U 'heart' — Pāṇ. 5.4.150 'सुहृद्दुर्हृदौ मित्रामित्रयोः')): The Unconditional Friend of all beings, doing good without expecting anything in return (Gītā 5.29). | मनोहरः (manoharaḥ, #461 · Nom. Sg. Masc. (प्रथमा एक.) · मनस् (मन 4A + असुन्) + हृञ् (1U, हरणे) + अच् (Upapada Tatpuruṣa)): Captivator of Hearts and Minds through His boundless beauty and bliss."
       },
       {
         "quote_html": "यस्याहमनुगृह्णामि <u>हरि</u>ष्ये तद्धनं शनैः।",
@@ -29547,6 +29954,10 @@
       {
         "word": "हविर्हरिः",
         "meaning": "Gracious Receiver of all sacred offerings — and Remover of every sorrow (Hari). [VSN #359 · Śloka 39 · हविस् (हु 3P, दानादनयोः + इसि Uṇādi 2.107 'oblation') + हृञ् (1U, हरणे) + इ (हरिः)]"
+      },
+      {
+        "word": "सुहृत्",
+        "meaning": "The Unconditional Friend of all beings, doing good without expecting anything in return (Gītā 5.29). [VSN #460 · Śloka 49 · सु + हृद् (हृञ् 1U 'heart' — Pāṇ. 5.4.150 'सुहृद्दुर्हृदौ मित्रामित्रयोः')]"
       }
     ],
     "iast": "hṛ[ñ]",
@@ -29791,6 +30202,26 @@
         "translation": "धर्मः (dharmaḥ, #403 · Nom. Sg. Masc. (प्रथमा एक.) · धृञ् (1U, धारणे) + मन् (Uṇādi 1.137 'धारयति सर्वभूतानि इति धर्मः')): Dharma Itself — the sustaining moral and spiritual harmony of the cosmos. | धर्मविदुत्तमः (dharmaviduttamaḥ, #404 · Nom. Sg. Masc. (प्रथमा एक.) · धर्म (धृञ्+मन्) + विद (2P) + क्विप् (धर्मविद्) + उत्तमः (उत्+तमप्)): Supreme among all knowers and teachers of Dharma."
       },
       {
+        "quote_html": "अनिर्विण्णः स्थविष्ठोऽभू<u>र्धर्मयूपो</u> महामखः । नक्षत्रनेमिर्नक्षत्री क्षमः क्षामः समीहनः ॥ ४७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 47 (Name #438)",
+        "translation": "धर्मयूपः (dharmayūpaḥ, #438 · Nom. Sg. Masc. (प्रथमा एक.) · धर्म (धृञ् 1U + मन्) + यूप (sacred sacrificial post to which offerings are tied; Rūpaka)): The Sacred Pillar of Dharma around which all righteous deeds revolve."
+      },
+      {
+        "quote_html": "<u>धर्मगुब्</u><u>धर्मकृद्</u><u>धर्मी</u> सदसत्क्षरमक्षरम् । अविज्ञाता सहस्रांशुर्विधाता कृतलक्षणः ॥ ५१ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 51 (Names #475, #476, #477)",
+        "translation": "धर्मगुप् (dharmagup, #475 · Nom. Sg. Masc. (प्रथमा एक., प्-stem) · धर्म (धृञ् 1U + मन्) + गुपू (1P, रक्षणे) + क्विप् (Pāṇ. 3.2.76 → गुप्; sandhi प्→ब्)): The Vigilant Protector and Guardian of Eternal Dharma. | धर्मकृत् (dharmakṛt, #476 · Nom. Sg. Masc. (प्रथमा एक.) · धर्म (धृञ्+मन्) + डुकृञ् (8U) + क्विप् + तुक् (Pāṇ. 3.2.76 'practicing Dharma Himself to set an example')): Exemplar and Doer of Dharma — living righteously to guide humanity. | धर्मी (dharmī, #477 · Nom. Sg. Masc. (प्रथमा एक., इन्-stem) · धर्म (धृञ् 1U + मन्) + इनि (Pāṇ. 5.2.115 → धर्मिन् → धर्मी)): The Eternal Upholder of all sacred dharmas."
+      },
+      {
+        "quote_html": "अजो महार्हः स्वाभाव्यो जितामित्रः प्रमोदनः । आनन्दो नन्दनो नन्दः <u>सत्यधर्मा</u> त्रिविक्रमः ॥ ५६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 56 (Name #529)",
+        "translation": "सत्यधर्मा (satyadharmā, #529 · Nom. Sg. Masc. (प्रथमा एक., अन्-stem) · सत्य (अस 2P + शतृ+यत्) + धर्मन् (धृञ् 1U + मनिन्, समासान्त अनिच् Pāṇ. 5.4.124)): Whose Attributes and Laws of Dharma are eternally true and real."
+      },
+      {
+        "quote_html": "महावराहो गोविन्दः सुषेणः कनकाङ्गदी । गुह्यो गभीरो गहनो गुप्त<u>श्चक्रगदाधरः</u> ॥ ५८ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 58 (Name #546)",
+        "translation": "चक्रगदाधरः (cakragadādharaḥ, #546 · Nom. Sg. Masc. (प्रथमा एक.) · चक्र (Sudarśana = cosmic mind) + गदा (Kaumodakī = cosmic intellect) + धृञ् (1U) + अच्): Bearer of the Radiant Discus (Cakra) and Mace (Gadā) to uphold cosmic order."
+      },
+      {
         "quote_html": "स वै पुंसां परो <u>ध</u>र्मो यतो भक्तिरधोक्षजे।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.6 (श्रीमद्भागवतम् १.२.६)",
         "translation": "The supreme dharma (dharmaḥ — that which upholds all, from dhṛ) for humanity is that by which loving devotion arises toward Lord Adhokṣaja."
@@ -29896,6 +30327,30 @@
       {
         "word": "धर्मविदुत्तमः",
         "meaning": "Supreme among all knowers and teachers of Dharma. [VSN #404 · Śloka 43 · धर्म (धृञ्+मन्) + विद (2P) + क्विप् (धर्मविद्) + उत्तमः (उत्+तमप्)]"
+      },
+      {
+        "word": "धर्मयूपः",
+        "meaning": "The Sacred Pillar of Dharma around which all righteous deeds revolve. [VSN #438 · Śloka 47 · धर्म (धृञ् 1U + मन्) + यूप (sacred sacrificial post to which offerings are tied; Rūpaka)]"
+      },
+      {
+        "word": "धर्मगुप्",
+        "meaning": "The Vigilant Protector and Guardian of Eternal Dharma. [VSN #475 · Śloka 51 · धर्म (धृञ् 1U + मन्) + गुपू (1P, रक्षणे) + क्विप् (Pāṇ. 3.2.76 → गुप्; sandhi प्→ब्)]"
+      },
+      {
+        "word": "धर्मकृत्",
+        "meaning": "Exemplar and Doer of Dharma — living righteously to guide humanity. [VSN #476 · Śloka 51 · धर्म (धृञ्+मन्) + डुकृञ् (8U) + क्विप् + तुक् (Pāṇ. 3.2.76 'practicing Dharma Himself to set an example')]"
+      },
+      {
+        "word": "धर्मी",
+        "meaning": "The Eternal Upholder of all sacred dharmas. [VSN #477 · Śloka 51 · धर्म (धृञ् 1U + मन्) + इनि (Pāṇ. 5.2.115 → धर्मिन् → धर्मी)]"
+      },
+      {
+        "word": "सत्यधर्मा",
+        "meaning": "Whose Attributes and Laws of Dharma are eternally true and real. [VSN #529 · Śloka 56 · सत्य (अस 2P + शतृ+यत्) + धर्मन् (धृञ् 1U + मनिन्, समासान्त अनिच् Pāṇ. 5.4.124)]"
+      },
+      {
+        "word": "चक्रगदाधरः",
+        "meaning": "Bearer of the Radiant Discus (Cakra) and Mace (Gadā) to uphold cosmic order. [VSN #546 · Śloka 58 · चक्र (Sudarśana = cosmic mind) + गदा (Kaumodakī = cosmic intellect) + धृञ् (1U) + अच्]"
       }
     ],
     "iast": "dhṛ[ñ]",
@@ -29966,6 +30421,16 @@
         "quote_html": "रामो विरामो विरजो मार्गो <u>नेयो</u> <u>नयो</u><u>ऽनयः</u> । वीरः शक्तिमतां श्रेष्ठो धर्मो धर्मविदुत्तमः ॥ ४३ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 43 (Names #398, #399, #400)",
         "translation": "नेयः (neyaḥ, #398 · Nom. Sg. Masc. (प्रथमा एक.) · णीञ् (1U, प्रापणे) + यत् (Pāṇ. 3.1.97 & 6.4.65 → नेयः 'to be attained / lovingly led')): Attained by pure souls — and affectionately led by the devotion of His bhaktas. | नयः (nayaḥ, #399 · Nom. Sg. Masc. (प्रथमा एक.) · णीञ् (1U, प्रापणे) + अच् (Pāṇ. 3.3.56 → नयः 'wise leadership/guidance')): The Supreme Guide who leads seekers smoothly from darkness to Light. | अनयः (anayaḥ, #400 · Nom. Sg. Masc. (प्रथमा एक.) · नञ् (अ-) + णीञ् (1U) + अच् (Bahuvrīhi 'नास्ति नेता यस्य सः — guided by none above Him')): Self-Sovereign — having no superior ruler or controller above Him."
+      },
+      {
+        "quote_html": "सोमपोऽमृतपः सोमः पुरुजित्पुरुसत्तमः । <u>विनयो</u> जयः सत्यसन्धो दाशार्हः सात्वतां पतिः ॥ ५४ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 54 (Name #508)",
+        "translation": "विनयः (vinayaḥ, #508 · Nom. Sg. Masc. (प्रथमा एक.) · वि + णीञ् (1U, प्रापणे) + अच् (Pāṇ. 3.3.56 → विनयः 'humility / gentle discipline')): Humble Grace and Wise Discipline — gently correcting the arrogant and guiding seekers."
+      },
+      {
+        "quote_html": "जीवो <u>विनयिता साक्षी</u> मुकुन्दोऽमितविक्रमः । अम्भोनिधिरनन्तात्मा महोदधिशयोऽन्तकः ॥ ५५ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 55 (Name #514)",
+        "translation": "विनयिता साक्षी (vinayitā sākṣī, #514 · Nom. Sg. Masc. (तृ-stem + इन्-stem) · वि + णीञ् (1U) + णिच् + तृच् (विनयितृ 'humble devotee's guide') · साक्षात् + ईक्ष (1A) + इनि (साक्षी)): Direct Witness of every devotee's humility, reverence, and inner sincerity."
       }
     ],
     "derived_words": [
@@ -30065,6 +30530,10 @@
       {
         "word": "अनयः",
         "meaning": "Self-Sovereign — having no superior ruler or controller above Him. [VSN #400 · Śloka 43 · नञ् (अ-) + णीञ् (1U) + अच् (Bahuvrīhi 'नास्ति नेता यस्य सः — guided by none above Him')]"
+      },
+      {
+        "word": "विनयिता साक्षी",
+        "meaning": "Direct Witness of every devotee's humility, reverence, and inner sincerity. [VSN #514 · Śloka 55 · वि + णीञ् (1U) + णिच् + तृच् (विनयितृ 'humble devotee's guide') · साक्षात् + ईक्ष (1A) + इनि (साक्षी)]"
       }
     ],
     "iast": "ṇī[ñ]",
@@ -30303,6 +30772,11 @@
         "translation": "महाभागः (mahābhāgaḥ, #370 · Nom. Sg. Masc. (प्रथमा एक.) · महत् + भाग (भज 1U + घञ् 'fortune/divine share'; Bahuvrīhi)): Supremely Fortunate and Glorious — recipient of the highest offerings and love."
       },
       {
+        "quote_html": "<u>भगवान्</u> <u>भगहा</u>ऽऽनन्दी वनमाली हलायुधः । आदित्यो ज्योतिरादित्यः सहिष्णुर्गतिसत्तमः ॥ ६० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 60 (Names #558, #559)",
+        "translation": "भगवान् (bhagavān, #558 · Nom. Sg. Masc. (प्रथमा एक., मतुप्-stem) · भग (भज 1U + घञ् 'sixfold perfection: Aiśvarya, Dharma, Yaśas, Śrī, Jñāna, Vairāgya') + मतुप् (5.2.94)): Śrī Bhagavān — the Complete Embodiment of all six supreme divine splendors (Viṣṇu Purāṇa 6.5.74). | भगहा (bhagahā, #559 · Nom. Sg. Masc. (प्रथमा एक., हन्-stem) · भग (ephemeral worldly fortunes) + हन (2P) + क्विप् (Pāṇ. 3.2.87 → हा)): He who gracefully withdraws temporary material glories at cosmic dissolution."
+      },
+      {
         "quote_html": "अकामः सर्वकामो वा मोक्षकाम उदारधीः। तीव्रेण <u>भ</u>क्तियोगेन यजेत पुरुषं परम्॥",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 2.3.10 (श्रीमद्भागवतम् २.३.१०)",
         "translation": "Whether free from all desires, full of desires, or seeking liberation, a person of broad intelligence should worship the Supreme Person through intense bhakti-yoga."
@@ -30354,6 +30828,10 @@
       {
         "word": "महाभागः",
         "meaning": "Supremely Fortunate and Glorious — recipient of the highest offerings and love. [VSN #370 · Śloka 40 · महत् + भाग (भज 1U + घञ् 'fortune/divine share'; Bahuvrīhi)]"
+      },
+      {
+        "word": "भगहा",
+        "meaning": "He who gracefully withdraws temporary material glories at cosmic dissolution. [VSN #559 · Śloka 60 · भग (ephemeral worldly fortunes) + हन (2P) + क्विप् (Pāṇ. 3.2.87 → हा)]"
       }
     ],
     "iast": "bhaj[a]",
@@ -30737,6 +31215,11 @@
         "translation": "इष्टः (iṣṭaḥ, #308 · Nom. Sg. Masc. (प्रथमा एक.) · इषु (6P, इच्छायाम्) + क्त (beloved) / यज (1U, देवपूजायाम्) + क्त (Samprasāraṇa 6.1.15 'worshipped in Yajña')): Supremely Beloved (pure Bliss) and Worshipped through all sacred Yajñas."
       },
       {
+        "quote_html": "<u>यज्ञ</u> <u>इज्यो</u> <u>महेज्य</u>श्च क्रतुः सत्रं सतां गतिः । सर्वदर्शी विमुक्तात्मा सर्वज्ञो ज्ञानमुत्तमम् ॥ ४८ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 48 (Names #445, #446, #447)",
+        "translation": "यज्ञः (yajñaḥ, #445 · Nom. Sg. Masc. (प्रथमा एक.) · यज (1U, देवपूजासङ्गतिकरणदानेषु) + नङ् (Pāṇ. 3.3.90 'यजयाचयतविच्छप्रच्छरक्षो नङ्' → यज्ञः)): Sacred Sacrifice itself — the unifying offering that harmonizes creation (Taittirīya 'यज्ञो वै विष्णुः'). | इज्यः (ijyaḥ, #446 · Nom. Sg. Masc. (प्रथमा एक.) · यज (1U) + क्यप् (Pāṇ. 3.1.109 & 6.1.15 Samprasāraṇa य→इ → इज्यः 'fit to be worshipped')): Supremely Worthy of Worship in every sacred rite and contemplation. | महेज्यः (mahejyaḥ, #447 · Nom. Sg. Masc. (प्रथमा एक.) · महत् + इज्य (यज 1U + क्यप्; Karmadhāraya) + च (Avyaya)): The Greatest Object of Worship — alone capable of granting supreme liberation."
+      },
+      {
         "quote_html": "अकामः सर्वकामो वा मोक्षकाम उदारधीः। तीव्रेण भक्तियोगेन <u>यजे</u>त पुरुषं परम्॥",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 2.3.10 (श्रीमद्भागवतम् २.३.१०)",
         "translation": "Whether desireless, full of desires, or seeking liberation, a person of expansive intelligence should worship (yajeta — Vidhiliṅ of yaj) the Supreme Person through intense bhakti-yoga."
@@ -30811,6 +31294,14 @@
           }
         ],
         "svara_note": "Both kta participles carry identical final udātta (Pāṇ. 6.1.158/162); pitch accent does NOT separate them — context and root identify the meaning."
+      },
+      {
+        "word": "इज्यः",
+        "meaning": "Supremely Worthy of Worship in every sacred rite and contemplation. [VSN #446 · Śloka 48 · यज (1U) + क्यप् (Pāṇ. 3.1.109 & 6.1.15 Samprasāraṇa य→इ → इज्यः 'fit to be worshipped')]"
+      },
+      {
+        "word": "महेज्यः",
+        "meaning": "The Greatest Object of Worship — alone capable of granting supreme liberation. [VSN #447 · Śloka 48 · महत् + इज्य (यज 1U + क्यप्; Karmadhāraya) + च (Avyaya)]"
       }
     ],
     "iast": "yaj[a]",
@@ -31238,6 +31729,11 @@
         "quote_html": "ऋतुः सुदर्शनः कालः परमेष्ठी परिग्रहः । उग्रः <u>संवत्सरो</u> दक्षो विश्रामो विश्वदक्षिणः ॥ ४५ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 45 (Name #422)",
         "translation": "संवत्सरः (saṁvatsaraḥ, #422 · Nom. Sg. Masc. (प्रथमा एक.) · सम् + वस (1P, निवासे) + सरन् (Uṇādi 3.72 'संवसन्ति भूतानि अस्मिन्')): The Cosmic Year in whom all living beings dwell."
+      },
+      {
+        "quote_html": "स्वापनः स्ववशो व्यापी नैकात्मा नैककर्मकृत् । <u>वत्सरो</u> वत्सलो वत्सी रत्नगर्भो धनेश्वरः ॥ ५० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 50 (Name #470)",
+        "translation": "वत्सरः (vatsaraḥ, #470 · Nom. Sg. Masc. (प्रथमा एक.) · वस (1P, निवासे) + सरन् (Uṇādi 3.72 'वसति सर्वं यस्मिन् स वत्सरः')): The Cosmic Abode and Year in whom every living being dwells."
       }
     ],
     "derived_words": [
@@ -31313,6 +31809,10 @@
       {
         "word": "वसुदः",
         "meaning": "Generous Giver of both material abundance and the highest treasure of Self-knowledge. [VSN #269 · Śloka 29 · वसु (वस 1P + उ 'wealth/true treasure') + डुदाञ् (3U) + क (Pāṇ. 3.2.3; Upapada)]"
+      },
+      {
+        "word": "वत्सरः",
+        "meaning": "The Cosmic Abode and Year in whom every living being dwells. [VSN #470 · Śloka 50 · वस (1P, निवासे) + सरन् (Uṇādi 3.72 'वसति सर्वं यस्मिन् स वत्सरः')]"
       }
     ],
     "iast": "vas[a]",
@@ -31650,6 +32150,11 @@
         "quote_html": "तानि सर्वाणि संयम्य युक्त आसीत मत्परः। <u>वशे</u> हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता॥",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.61 (श्रीमद्भगवद्गीता २.६१)",
         "translation": "Restraining all the senses and meditating on Me, one whose senses stand under mastery (vaśe — from vaś) has truly steady wisdom."
+      },
+      {
+        "quote_html": "स्वापनः <u>स्ववशो</u> व्यापी नैकात्मा नैककर्मकृत् । वत्सरो वत्सलो वत्सी रत्नगर्भो धनेश्वरः ॥ ५० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 50 (Name #466)",
+        "translation": "स्ववशः (svavaśaḥ, #466 · Nom. Sg. Masc. (प्रथमा एक.) · स्व + वश (वश 2P, कान्तौ + अच् 'independent mastery'; Bahuvrīhi)): Completely Self-Governed — utterly independent in creation, preservation, and grace."
       }
     ],
     "derived_words": [
@@ -31687,6 +32192,10 @@
         "svara_tier": "classical_or_verb",
         "svara_forms": [],
         "svara_note": "Unambiguous single gloss; Vedic pitch accent does not split distinct meanings here."
+      },
+      {
+        "word": "स्ववशः",
+        "meaning": "Completely Self-Governed — utterly independent in creation, preservation, and grace. [VSN #466 · Śloka 50 · स्व + वश (वश 2P, कान्तौ + अच् 'independent mastery'; Bahuvrīhi)]"
       }
     ],
     "iast": "vaś[a]",
@@ -31767,6 +32276,11 @@
         "quote_html": "वैकुण्ठः पुरुषः प्राणः प्राणदः प्रणवः पृथुः । हिरण्यगर्भः <u>शत्रुघ्नो</u> व्याप्तो वायुरधोक्षजः ॥ ४४ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 44 (Name #412)",
         "translation": "शत्रुघ्नः (śatrughnaḥ, #412 · Nom. Sg. Masc. (प्रथमा एक.) · शत्रु (foe) + हन (2P, हिंसायाम्) + टक् (Pāṇ. 3.2.52 'लक्षणे जायापत्योष्टक्' / हन→घ्न)): Vanquisher of internal and external enemies of Dharma."
+      },
+      {
+        "quote_html": "भगवान् <u>भगहा</u>ऽऽनन्दी वनमाली हलायुधः । आदित्यो ज्योतिरादित्यः सहिष्णुर्गतिसत्तमः ॥ ६० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 60 (Name #559)",
+        "translation": "भगहा (bhagahā, #559 · Nom. Sg. Masc. (प्रथमा एक., हन्-stem) · भग (ephemeral worldly fortunes) + हन (2P) + क्विप् (Pāṇ. 3.2.87 → हा)): He who gracefully withdraws temporary material glories at cosmic dissolution."
       }
     ],
     "derived_words": [
@@ -31859,6 +32373,10 @@
       {
         "word": "शत्रुघ्नः",
         "meaning": "Vanquisher of internal and external enemies of Dharma. [VSN #412 · Śloka 44 · शत्रु (foe) + हन (2P, हिंसायाम्) + टक् (Pāṇ. 3.2.52 'लक्षणे जायापत्योष्टक्' / हन→घ्न)]"
+      },
+      {
+        "word": "भगहा",
+        "meaning": "He who gracefully withdraws temporary material glories at cosmic dissolution. [VSN #559 · Śloka 60 · भग (ephemeral worldly fortunes) + हन (2P) + क्विप् (Pāṇ. 3.2.87 → हा)]"
       }
     ],
     "iast": "han[a]",
@@ -32441,6 +32959,11 @@
         "quote_html": "अतुलः शरभो भीमः <u>समयज्ञो</u> हविर्हरिः । सर्वलक्षणलक्षण्यो लक्ष्मीवान् <u>समितिञ्जयः</u> ॥ ३९ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 39 (Names #358, #362)",
         "translation": "समयज्ञः (samayajñaḥ, #358 · Nom. Sg. Masc. (प्रथमा एक.) · समय (सम्+इण् 2P+अच् 'right season/covenant/impartiality') + ज्ञा (9P) + क (Pāṇ. 3.2.3)): Knower of Every Right Season for creation and grace (and Knower of inner equanimity). | समितिञ्जयः (samitiñjayaḥ, #362 · Nom. Sg. Masc. (प्रथमा एक.) · समिति (सम्+इण् 2P+क्तिन् 'battle/assembly') + जि (1P, जये) + खच् (Pāṇ. 3.2.46 + मुम्)): Ever-Victorious in every spiritual and cosmic conflict."
+      },
+      {
+        "quote_html": "विस्तारः स्थावरस्थाणुः प्रमाणं <u>बीजमव्ययम्</u> । अर्थोऽनर्थो महाकोशो महाभोगो महाधनः ॥ ४६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 46 (Name #429)",
+        "translation": "बीजमव्ययम् (bījamavyayam, #429 · Nom. Sg. Neut. (प्रथमा एक.) · बीज (imperishable cosmic seed) + नञ् + व्यय (1U) / वि + इण् (2P) + अच् (अव्ययम्)): The Imperishable Seed from which the universe blooms without ever diminishing Himself."
       }
     ],
     "derived_words": [
@@ -32547,6 +33070,10 @@
       {
         "word": "समितिञ्जयः",
         "meaning": "Ever-Victorious in every spiritual and cosmic conflict. [VSN #362 · Śloka 39 · समिति (सम्+इण् 2P+क्तिन् 'battle/assembly') + जि (1P, जये) + खच् (Pāṇ. 3.2.46 + मुम्)]"
+      },
+      {
+        "word": "बीजमव्ययम्",
+        "meaning": "The Imperishable Seed from which the universe blooms without ever diminishing Himself. [VSN #429 · Śloka 46 · बीज (imperishable cosmic seed) + नञ् + व्यय (1U) / वि + इण् (2P) + अच् (अव्ययम्)]"
       }
     ],
     "iast": "i[ṇ]",
@@ -33118,6 +33645,21 @@
         "translation": "वाचस्पतिरुदारधीः (vācaspatirudāradhīḥ, #217 · Nom. Sg. Masc. (प्रथमा एक., ई-stem) · वाच् (वच 2P + क्विप्, Gen. वाचः) + पति (पा 2P + डति) · उत्+आ+रा+धी (ध्यै 1P 'चिन्तायाम्' + क्विप् → धीः 'intellect')): Lord of Sacred Eloquence (Vācaspati) endowed with Vast, Generous, All-Perceiving Wisdom (Udāradhīḥ)."
       },
       {
+        "quote_html": "उत्तरो <u>गोपति</u>र्गोप्ता ज्ञानगम्यः पुरातनः । शरीरभूतभृद्भोक्ता कपीन्द्रो भूरिदक्षिणः ॥ ५३ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 53 (Name #495)",
+        "translation": "गोपतिः (gopatiḥ, #495 · Nom. Sg. Masc. (प्रथमा एक.) · गो (Earth / Vedas / Cows) + पा (2P, रक्षणे) + डति (पतिः)): Guardian of the Earth, Sovereign of Vedic speech, and Beloved Cowherd of Vṛndāvana."
+      },
+      {
+        "quote_html": "सोमपोऽमृतपः सोमः पुरुजित्पुरुसत्तमः । विनयो जयः सत्यसन्धो दाशार्हः <u>सात्वतां पतिः</u> ॥ ५४ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 54 (Name #512)",
+        "translation": "सात्वतां पतिः (sātvatāṁ patiḥ, #512 · Gen. Pl. Masc. (षष्ठी बहु.) + Nom. Sg. Masc. (प्रथमा एक.) · सात्वत् (pure Sāttvika devotees / Sātvata clan, Gen. Pl. सात्वताम्) · पा (2P, रक्षणे) + डति (पतिः)): Beloved Sovereign and Protector of all pure-hearted Sāttvika devotees."
+      },
+      {
+        "quote_html": "महर्षिः कपिलाचार्यः कृतज्ञो <u>मेदिनीपतिः</u> । त्रिपदस्त्रिदशाध्यक्षो महाशृङ्गः कृतान्तकृत् ॥ ५७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 57 (Name #533)",
+        "translation": "मेदिनीपतिः (medinīpatiḥ, #533 · Nom. Sg. Masc. (प्रथमा एक.) · मेदिनी (Earth) + पा (2P, रक्षणे) + डति (पतिः; Ṣaṣṭhī Tatpuruṣa)): Sovereign Consort and Protector of Mother Earth."
+      },
+      {
         "quote_html": "विश्वं <u>पा</u>ति स भगवान्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Unlike 1P pā ('to drink', pibati), 2P pā ('to protect', pāti) describes the Supreme Lord who protects and sustains the universe."
@@ -33190,6 +33732,18 @@
       {
         "word": "वाचस्पतिरुदारधीः",
         "meaning": "Lord of Sacred Eloquence (Vācaspati) endowed with Vast, Generous, All-Perceiving Wisdom (Udāradhīḥ). [VSN #217 · Śloka 23 · वाच् (वच 2P + क्विप्, Gen. वाचः) + पति (पा 2P + डति) · उत्+आ+रा+धी (ध्यै 1P 'चिन्तायाम्' + क्विप् → धीः 'intellect')]"
+      },
+      {
+        "word": "गोपतिः",
+        "meaning": "Guardian of the Earth, Sovereign of Vedic speech, and Beloved Cowherd of Vṛndāvana. [VSN #495 · Śloka 53 · गो (Earth / Vedas / Cows) + पा (2P, रक्षणे) + डति (पतिः)]"
+      },
+      {
+        "word": "सात्वतां पतिः",
+        "meaning": "Beloved Sovereign and Protector of all pure-hearted Sāttvika devotees. [VSN #512 · Śloka 54 · सात्वत् (pure Sāttvika devotees / Sātvata clan, Gen. Pl. सात्वताम्) · पा (2P, रक्षणे) + डति (पतिः)]"
+      },
+      {
+        "word": "मेदिनीपतिः",
+        "meaning": "Sovereign Consort and Protector of Mother Earth. [VSN #533 · Śloka 57 · मेदिनी (Earth) + पा (2P, रक्षणे) + डति (पतिः; Ṣaṣṭhī Tatpuruṣa)]"
       }
     ],
     "iast": "pā",
@@ -33562,6 +34116,16 @@
         "quote_html": "विक्षरो रोहितो मार्गो हेतुर्दामोदरः सहः । महीधरो महाभागो वेगवान<u>मिताशनः</u> ॥ ४० ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 40 (Name #372)",
         "translation": "अमिताशनः (amitāśanaḥ, #372 · Nom. Sg. Masc. (प्रथमा एक.) · नञ् + मा (2P/3A) + क्त (अमित 'boundless') + अश (9P, भोजने) + ल्युट् (sandhi वेगवान्+अमिताशनः)): Of Boundless Cosmic Absorption — peacefully drawing the cosmos back at pralaya."
+      },
+      {
+        "quote_html": "विस्तारः स्थावरस्थाणुः <u>प्रमाणं</u> बीजमव्ययम् । अर्थोऽनर्थो महाकोशो महाभोगो महाधनः ॥ ४६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 46 (Name #428)",
+        "translation": "प्रमाणम् (pramāṇam, #428 · Nom. Sg. Neut. (प्रथमा एक.) · प्र + मा (2P, माने) + ल्युट् (Pāṇ. 3.3.117 & 8.4.2 णत्व → प्रमाणम् 'valid authority/measure')): The Supreme Standard of Truth — self-validating Consciousness and scriptural authority."
+      },
+      {
+        "quote_html": "जीवो विनयिता साक्षी मुकुन्दो<u>ऽमितविक्रमः</u> । अम्भोनिधिरनन्तात्मा महोदधिशयोऽन्तकः ॥ ५५ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 55 (Name #516)",
+        "translation": "अमितविक्रमः (amitavikramaḥ, #516 · Nom. Sg. Masc. (प्रथमा एक.) · नञ् + मा (2P) + क्त (अमित 'immeasurable') + वि + क्रमु (1P) + घञ् (Bahuvrīhi)): Of Immeasurable Strides and Boundless Valor (Trivikrama)."
       }
     ],
     "derived_words": [
@@ -33623,6 +34187,10 @@
       {
         "word": "अमिताशनः",
         "meaning": "Of Boundless Cosmic Absorption — peacefully drawing the cosmos back at pralaya. [VSN #372 · Śloka 40 · नञ् + मा (2P/3A) + क्त (अमित 'boundless') + अश (9P, भोजने) + ल्युट् (sandhi वेगवान्+अमिताशनः)]"
+      },
+      {
+        "word": "अमितविक्रमः",
+        "meaning": "Of Immeasurable Strides and Boundless Valor (Trivikrama). [VSN #516 · Śloka 55 · नञ् + मा (2P) + क्त (अमित 'immeasurable') + वि + क्रमु (1P) + घञ् (Bahuvrīhi)]"
       }
     ],
     "iast": "mā",
@@ -33889,6 +34457,36 @@
         "translation": "सत्यधर्मपराक्रमः (satyadharmaparākramaḥ, #289 · Nom. Sg. Masc. (प्रथमा एक.) · सत्य (अस 2P+शतृ+यत्) + धर्म (धृञ् 1U+मन्) + परा + क्रमु (1P) + घञ् (Bahuvrīhi)): Whose Truth, Dharma, and Valor are all unfailingly genuine and supreme."
       },
       {
+        "quote_html": "यज्ञ इज्यो महेज्यश्च क्रतुः सत्रं <u>सतां गतिः</u> । सर्वदर्शी विमुक्तात्मा सर्वज्ञो ज्ञानमुत्तमम् ॥ ४८ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 48 (Name #450)",
+        "translation": "सतां गतिः (satāṁ gatiḥ, #450 · Gen. Pl. Masc. (षष्ठी बहु.) + Nom. Sg. Fem. (प्रथमा एक.) · अस (2P) + शतृ (सत्, Gen. Pl. सताम्) · गमॢ (1P) + क्तिन् (Pāṇ. 3.3.94 → गतिः)): The Ultimate Refuge and Goal of all seekers of Truth."
+      },
+      {
+        "quote_html": "धर्मगुब्धर्मकृद्धर्मी <u>सद</u><u>सत्</u>क्षरमक्षरम् । अविज्ञाता सहस्रांशुर्विधाता कृतलक्षणः ॥ ५१ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 51 (Names #478, #479)",
+        "translation": "सत् (sat, #478 · Nom. Sg. Neut. (प्रथमा एक., त्-stem) · अस (2P, भुवि) + शतृ (Pāṇ. 3.2.124 → सत् 'Pure Unchanging Existence')): Pure Existence (Parama-Sat) — unconditioned Reality itself. | असत् (asat, #479 · Nom. Sg. Neut. (प्रथमा एक., त्-stem) · नञ् (अ-) + अस (2P) + शतृ ('unmanifest / subtle transcendent Brahman beyond form')): Beyond Manifested Form — the subtle, unmanifest ground of creation."
+      },
+      {
+        "quote_html": "गभस्तिनेमिः <u>सत्त्वस्थः</u> सिंहो भूतमहेश्वरः । आदिदेवो महादेवो देवेशो देवभृद्गुरुः ॥ ५२ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 52 (Name #487)",
+        "translation": "सत्त्वस्थः (sattvasthaḥ, #487 · Nom. Sg. Masc. (प्रथमा एक.) · सत्त्व (अस 2P + शतृ + त्व 'purity/beings') + ष्ठा (1P) + क (Pāṇ. 3.2.4 'सुपि स्थः')): Abiding serenely in pure Sattva and dwelling within all living beings."
+      },
+      {
+        "quote_html": "सोमपोऽमृतपः सोमः पुरुजित्<u>पुरुसत्तमः</u> । विनयो जयः <u>सत्यसन्धो</u> दाशार्हः सात्वतां पतिः ॥ ५४ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 54 (Names #507, #510)",
+        "translation": "पुरुसत्तमः (purusattamaḥ, #507 · Nom. Sg. Masc. (प्रथमा एक.) · पुरु (manifold forms) + सत् (अस 2P + शतृ) + तमप् (superlative 'most excellent')): The Highest and Best in all His manifold forms and manifestations. | सत्यसन्धः (satyasandhaḥ, #510 · Nom. Sg. Masc. (प्रथमा एक.) · सत्य (अस 2P + शतृ+यत्) + सम् + डुधाञ् (3U) + अङ् (सन्धा 'vow/pledge'; Bahuvrīhi)): True to Every Promise — whose resolve and covenant never fail."
+      },
+      {
+        "quote_html": "अजो महार्हः स्वाभाव्यो जितामित्रः प्रमोदनः । आनन्दो नन्दनो नन्दः <u>सत्यधर्मा</u> त्रिविक्रमः ॥ ५६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 56 (Name #529)",
+        "translation": "सत्यधर्मा (satyadharmā, #529 · Nom. Sg. Masc. (प्रथमा एक., अन्-stem) · सत्य (अस 2P + शतृ+यत्) + धर्मन् (धृञ् 1U + मनिन्, समासान्त अनिच् Pāṇ. 5.4.124)): Whose Attributes and Laws of Dharma are eternally true and real."
+      },
+      {
+        "quote_html": "भगवान् भगहाऽऽनन्दी वनमाली हलायुधः । आदित्यो ज्योतिरादित्यः सहिष्णु<u>र्गतिसत्तमः</u> ॥ ६० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 60 (Name #566)",
+        "translation": "गतिसत्तमः (gatisattamaḥ, #566 · Nom. Sg. Masc. (प्रथमा एक.) · गति (गमॢ 1P + क्तिन् 'refuge/path') + सत् (अस 2P + शतृ) + तमप् (superlative)): The Highest, Most Excellent Refuge and Ultimate Destination of all souls."
+      },
+      {
         "quote_html": "अहमेवा<u>स</u>मेवाग्रे नान्यद्यत्सदसत्परम्।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 2.9.33 (श्रीमद्भागवतम् २.९.३३)",
         "translation": "Before creation, I alone existed (āsam); there was nothing else—neither gross (sat) nor subtle (asat)—other than Me."
@@ -33984,6 +34582,26 @@
       {
         "word": "सत्यधर्मपराक्रमः",
         "meaning": "Whose Truth, Dharma, and Valor are all unfailingly genuine and supreme. [VSN #289 · Śloka 31 · सत्य (अस 2P+शतृ+यत्) + धर्म (धृञ् 1U+मन्) + परा + क्रमु (1P) + घञ् (Bahuvrīhi)]"
+      },
+      {
+        "word": "सत्त्वस्थः",
+        "meaning": "Abiding serenely in pure Sattva and dwelling within all living beings. [VSN #487 · Śloka 52 · सत्त्व (अस 2P + शतृ + त्व 'purity/beings') + ष्ठा (1P) + क (Pāṇ. 3.2.4 'सुपि स्थः')]"
+      },
+      {
+        "word": "पुरुसत्तमः",
+        "meaning": "The Highest and Best in all His manifold forms and manifestations. [VSN #507 · Śloka 54 · पुरु (manifold forms) + सत् (अस 2P + शतृ) + तमप् (superlative 'most excellent')]"
+      },
+      {
+        "word": "सत्यसन्धः",
+        "meaning": "True to Every Promise — whose resolve and covenant never fail. [VSN #510 · Śloka 54 · सत्य (अस 2P + शतृ+यत्) + सम् + डुधाञ् (3U) + अङ् (सन्धा 'vow/pledge'; Bahuvrīhi)]"
+      },
+      {
+        "word": "सत्यधर्मा",
+        "meaning": "Whose Attributes and Laws of Dharma are eternally true and real. [VSN #529 · Śloka 56 · सत्य (अस 2P + शतृ+यत्) + धर्मन् (धृञ् 1U + मनिन्, समासान्त अनिच् Pāṇ. 5.4.124)]"
+      },
+      {
+        "word": "गतिसत्तमः",
+        "meaning": "The Highest, Most Excellent Refuge and Ultimate Destination of all souls. [VSN #566 · Śloka 60 · गति (गमॢ 1P + क्तिन् 'refuge/path') + सत् (अस 2P + शतृ) + तमप् (superlative)]"
       }
     ],
     "iast": "as[a]",
@@ -34285,6 +34903,11 @@
         "quote_html": "पश्यञ्शृण्वन्स्पृशञ्जिघ्रन्नश्नन्गच्छ<u>न्स्वप</u>ञ्श्वसन्।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 5.8 (श्रीमद्भगवद्गीता ५.८)",
         "translation": "Seeing, hearing, touching, smelling, eating, walking, sleeping (svapan — śatṛ of ṣvap), and breathing—the knower of truth remains detached from bodily identification."
+      },
+      {
+        "quote_html": "<u>स्वापनः</u> स्ववशो व्यापी नैकात्मा नैककर्मकृत् । वत्सरो वत्सलो वत्सी रत्नगर्भो धनेश्वरः ॥ ५० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 50 (Name #465)",
+        "translation": "स्वापनः (svāpanaḥ, #465 · Nom. Sg. Masc. (प्रथमा एक.) · ञिष्वप (2P, शये) + णिच् (Caus.) + ल्युट् (Pāṇ. 3.1.134 → स्वापनः 'giver of deep rest')): He who lulls the cosmos into restorative rest at pralaya."
       }
     ],
     "derived_words": [
@@ -34315,6 +34938,10 @@
         "svara_tier": "same_svara_context",
         "svara_forms": [],
         "svara_note": "Multiple glosses listed for this word are not known to be separated by a Vedic udātta/anudātta/svarita minimal pair."
+      },
+      {
+        "word": "स्वापनः",
+        "meaning": "He who lulls the cosmos into restorative rest at pralaya. [VSN #465 · Śloka 50 · ञिष्वप (2P, शये) + णिच् (Caus.) + ल्युट् (Pāṇ. 3.1.134 → स्वापनः 'giver of deep rest')]"
       }
     ],
     "iast": "[ñi]ṣvap[a]",
@@ -35202,6 +35829,16 @@
         "translation": "परमेश्वरः (parameśvaraḥ, #377 · Nom. Sg. Masc. (प्रथमा एक.) · परम + ईश (2A, ऐश्वर्ये) + वरच् (Karmadhāraya)): The Supreme Sovereign Lord above all rulers."
       },
       {
+        "quote_html": "स्वापनः स्ववशो व्यापी नैकात्मा नैककर्मकृत् । वत्सरो वत्सलो वत्सी रत्नगर्भो <u>धनेश्वरः</u> ॥ ५० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 50 (Name #474)",
+        "translation": "धनेश्वरः (dhaneśvaraḥ, #474 · Nom. Sg. Masc. (प्रथमा एक.) · धन (wealth/prosperity) + ईश (2A, ऐश्वर्ये) + वरच् (Ṣaṣṭhī Tatpuruṣa)): Sovereign Lord of all true wealth and spiritual abundance."
+      },
+      {
+        "quote_html": "गभस्तिनेमिः सत्त्वस्थः सिंहो <u>भूतमहेश्वरः</u> । आदिदेवो महादेवो <u>देवेशो</u> देवभृद्गुरुः ॥ ५२ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 52 (Names #489, #492)",
+        "translation": "भूतमहेश्वरः (bhūtamaheśvaraḥ, #489 · Nom. Sg. Masc. (प्रथमा एक.) · भूत (भू+क्त) + महत् + ईश (2A) + वरच् (Ṣaṣṭhī Tatpuruṣa)): The Great Sovereign Lord of all living beings (Gītā 5.29). | देवेशः (deveśaḥ, #492 · Nom. Sg. Masc. (प्रथमा एक.) · देव (दिवु 4P + अच्) + ईश (2A) + क (Ṣaṣṭhī Tatpuruṣa 'देवानाम् ईशः')): Sovereign Lord of all the Devas."
+      },
+      {
         "quote_html": "य एक <u>ईशो</u> जगदात्मलीलया सृजत्यवत्यत्ति न तत्र सज्जते।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.10.24 (श्रीमद्भागवतम् १.१०.२४)",
         "translation": "The one Supreme Sovereign (Īśaḥ) who by His own pastime creates, maintains, and withdraws the universe."
@@ -35278,6 +35915,18 @@
       {
         "word": "जनेश्वरः",
         "meaning": "Sovereign Lord of all living beings. [VSN #341 · Śloka 37 · जन (जनी 4A + अच्) + ईश (2A, ऐश्वर्ये) + वरच् (Ṣaṣṭhī Tatpuruṣa)]"
+      },
+      {
+        "word": "धनेश्वरः",
+        "meaning": "Sovereign Lord of all true wealth and spiritual abundance. [VSN #474 · Śloka 50 · धन (wealth/prosperity) + ईश (2A, ऐश्वर्ये) + वरच् (Ṣaṣṭhī Tatpuruṣa)]"
+      },
+      {
+        "word": "भूतमहेश्वरः",
+        "meaning": "The Great Sovereign Lord of all living beings (Gītā 5.29). [VSN #489 · Śloka 52 · भूत (भू+क्त) + महत् + ईश (2A) + वरच् (Ṣaṣṭhī Tatpuruṣa)]"
+      },
+      {
+        "word": "देवेशः",
+        "meaning": "Sovereign Lord of all the Devas. [VSN #492 · Śloka 52 · देव (दिवु 4P + अच्) + ईश (2A) + क (Ṣaṣṭhī Tatpuruṣa 'देवानाम् ईशः')]"
       }
     ],
     "iast": "īś[a]",
@@ -35930,6 +36579,11 @@
         "translation": "पुरुषः (puruṣaḥ, #406 · Nom. Sg. Masc. (प्रथमा एक.) · पृ (3P, पूरणे) + कुषन् / पुरि + शीङ् (2A) + ड ('पूर्वमेव असत् सर्वम् — existing prior to all')): The Primordial Cosmic Person existing before all creation."
       },
       {
+        "quote_html": "जीवो विनयिता साक्षी मुकुन्दोऽमितविक्रमः । अम्भोनिधिरनन्तात्मा <u>महोदधिशयो</u>ऽन्तकः ॥ ५५ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 55 (Name #519)",
+        "translation": "महोदधिशयः (mahodadhiśayaḥ, #519 · Nom. Sg. Masc. (प्रथमा एक.) · महत् + उदधि (उद+डुधाञ्+कि 'great ocean') + शीङ् (2A, स्वप्ने) + अच् (Pāṇ. 3.2.15 'अधिकरणे शेतेः')): Serenely Reclining upon the Great Cosmic Ocean (Kṣīrasāgara) during cosmic repose."
+      },
+      {
         "quote_html": "शेष<u>शायी</u> / क्षीराब्धि<u>शायी</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवतम्)",
         "translation": "Lord Viṣṇu is revered as Śeṣaśāyī — He who reclines (śete) upon the cosmic serpent Ananta Śeṣa in the Ocean of Milk."
@@ -35983,6 +36637,10 @@
       {
         "word": "शिवः",
         "meaning": "The Eternally Pure and Auspicious One, untouched by the three material guṇas. [VSN #27 · Śloka 4 · शीङ् (2A, स्वप्ने) + वन् (Uṇādi 1.153 'शेते सर्वस्मिन् / कल्याणस्वरूपः')]"
+      },
+      {
+        "word": "महोदधिशयः",
+        "meaning": "Serenely Reclining upon the Great Cosmic Ocean (Kṣīrasāgara) during cosmic repose. [VSN #519 · Śloka 55 · महत् + उदधि (उद+डुधाञ्+कि 'great ocean') + शीङ् (2A, स्वप्ने) + अच् (Pāṇ. 3.2.15 'अधिकरणे शेतेः')]"
       }
     ],
     "iast": "śī[ṅ]",
@@ -37135,6 +37793,11 @@
         "quote_html": "अयं दिव <u>इयर्</u>ति विश्वमा रजः सोमः पुनानः कलशेषु सीदति।",
         "source": "Śruti (श्रुतिः) · Ṛgveda 9.68.1 (ऋग्वेदे ९.६८.१)",
         "translation": "Purified Soma rises across the heavens (iyarti — 3P ṛ), filling all luminous space as it settles in the vessels."
+      },
+      {
+        "quote_html": "<u>महर्षिः कपिलाचार्यः</u> कृतज्ञो मेदिनीपतिः । त्रिपदस्त्रिदशाध्यक्षो महाशृङ्गः कृतान्तकृत् ॥ ५७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 57 (Name #531)",
+        "translation": "महर्षिः कपिलाचार्यः (maharṣiḥ kapilācāryaḥ, #531 · Nom. Sg. Masc. (प्रथमा एक.) · महत् + ऋषि (ऋषी 6P 'गतौ/ज्ञाने' + इन्) · कपिल + आङ् + चर (1P) + ण्यत् (आचार्यः 'Preceptor')): The Great Seer and Preceptor Kapila Muni, revealer of Sāṅkhya wisdom (Gītā 10.26)."
       }
     ],
     "derived_words": [
@@ -37193,6 +37856,10 @@
         "svara_tier": "same_svara_context",
         "svara_forms": [],
         "svara_note": "Multiple glosses listed for this word are not known to be separated by a Vedic udātta/anudātta/svarita minimal pair."
+      },
+      {
+        "word": "महर्षिः कपिलाचार्यः",
+        "meaning": "The Great Seer and Preceptor Kapila Muni, revealer of Sāṅkhya wisdom (Gītā 10.26). [VSN #531 · Śloka 57 · महत् + ऋषि (ऋषी 6P 'गतौ/ज्ञाने' + इन्) · कपिल + आङ् + चर (1P) + ण्यत् (आचार्यः 'Preceptor')]"
       }
     ],
     "iast": "ṛ",
@@ -37604,6 +38271,26 @@
         "quote_html": "वैकुण्ठः पुरुषः प्राणः <u>प्राणदः</u> प्रणवः पृथुः । हिरण्यगर्भः शत्रुघ्नो व्याप्तो वायुरधोक्षजः ॥ ४४ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 44 (Name #408)",
         "translation": "प्राणदः (prāṇadaḥ, #408 · Nom. Sg. Masc. (प्रथमा एक.) · प्राण (प्र+अन+घञ्) + डुदाञ् (3U) + क (Pāṇ. 3.2.3; Upapada)): Bestower of life-energy, vigor, and renewal to all beings."
+      },
+      {
+        "quote_html": "सुव्रतः सुमुखः सूक्ष्मः सुघोषः <u>सुखदः</u> सुहृत् । मनोहरो जितक्रोधो वीरबाहुर्विदारणः ॥ ४९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 49 (Name #459)",
+        "translation": "सुखदः (sukhadaḥ, #459 · Nom. Sg. Masc. (प्रथमा एक.) · सुख (joy/bliss) + डुदाञ् (3U, दाने) + क (Pāṇ. 3.2.3; Upapada Tatpuruṣa)): Bestower of True Inner Happiness and Liberation to all sincere seekers."
+      },
+      {
+        "quote_html": "गभस्तिनेमिः सत्त्वस्थः सिंहो भूतमहेश्वरः । <u>आदिदेवो</u> महादेवो देवेशो देवभृद्गुरुः ॥ ५२ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 52 (Name #490)",
+        "translation": "आदिदेवः (ādidevaḥ, #490 · Nom. Sg. Masc. (प्रथमा एक.) · आदि (आङ्+डुदाञ् 3U+कि) + देव (दिवु 4P + अच्; Karmadhāraya)): The Primordial Luminous Deity existing before all creation."
+      },
+      {
+        "quote_html": "जीवो विनयिता साक्षी <u>मुकुन्दो</u>ऽमितविक्रमः । अम्भोनिधिरनन्तात्मा महोदधिशयोऽन्तकः ॥ ५५ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 55 (Name #515)",
+        "translation": "मुकुन्दः (mukundaḥ, #515 · Nom. Sg. Masc. (प्रथमा एक.) · मुक्ति (मुचॢ 6U + क्तिन्) + डुदाञ् (3U, दाने) + क (Pṛṣodarādi 6.3.109 'मुक्तिं ददातीति मुकुन्दः')): Śrī Mukunda — the Joyful Bestower of Liberation (Mokṣa)."
+      },
+      {
+        "quote_html": "भगवान् भगहाऽऽनन्दी वनमाली हलायुधः । <u>आदित्यो</u> ज्योतिरादित्यः सहिष्णुर्गतिसत्तमः ॥ ६० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 60 (Name #563)",
+        "translation": "आदित्यः (ādityaḥ, #563 · Nom. Sg. Masc. (प्रथमा एक.) · अदिति + ण्य (Taddhita Pāṇ. 4.1.85 'son of Aditi' / आङ्+डुदाञ् 3U 'radiant Sun')): Son of Aditi (Śrī Vāmana) and the Resplendent Solar Spirit."
       }
     ],
     "derived_words": [
@@ -37720,6 +38407,14 @@
       {
         "word": "स्थानदः",
         "meaning": "Bestower of exalted spiritual stations (as He granted Dhruva the eternal pole-star). [VSN #387 · Śloka 42 · स्थान (ष्ठा 1P + ल्युट्) + डुदाञ् (3U) + क (Pāṇ. 3.2.3; Upapada Tatpuruṣa)]"
+      },
+      {
+        "word": "सुखदः",
+        "meaning": "Bestower of True Inner Happiness and Liberation to all sincere seekers. [VSN #459 · Śloka 49 · सुख (joy/bliss) + डुदाञ् (3U, दाने) + क (Pāṇ. 3.2.3; Upapada Tatpuruṣa)]"
+      },
+      {
+        "word": "मुकुन्दः",
+        "meaning": "Śrī Mukunda — the Joyful Bestower of Liberation (Mokṣa). [VSN #515 · Śloka 55 · मुक्ति (मुचॢ 6U + क्तिन्) + डुदाञ् (3U, दाने) + क (Pṛṣodarādi 6.3.109 'मुक्तिं ददातीति मुकुन्दः')]"
       }
     ],
     "iast": "[ḍu]dā[ñ]",
@@ -37800,6 +38495,26 @@
         "quote_html": "अच्युतः प्रथितः प्राणः प्राणदो वासवानुजः । <u>अपांनिधि</u>रधिष्ठानमप्रमत्तः प्रतिष्ठितः ॥ ३५ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 35 (Name #323)",
         "translation": "अपांनिधिः (apāṁnidhiḥ, #323 · Nom. Sg. Masc. (प्रथमा एक.) · अप् (water, Gen. Pl. अपाम्) + नि + डुधाञ् (3U) + कि (निधिः 'treasury'; Aluk Ṣaṣṭhī Tatpuruṣa)): The Infinite Ocean — supreme reservoir of all cosmic waters (Gītā 10.24)."
+      },
+      {
+        "quote_html": "धर्मगुब्धर्मकृद्धर्मी सदसत्क्षरमक्षरम् । अविज्ञाता सहस्रांशु<u>र्विधाता</u> कृतलक्षणः ॥ ५१ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 51 (Name #484)",
+        "translation": "विधाता (vidhātā, #484 · Nom. Sg. Masc. (प्रथमा एक., तृ-stem) · वि + डुधाञ् (3U, धारणपोषणयोः) + तृच् (Pāṇ. 3.1.133 → विधातृ → विधाता)): The Universal Sustainer who bears even Ādiśeṣa and the cosmic directions."
+      },
+      {
+        "quote_html": "सोमपोऽमृतपः सोमः पुरुजित्पुरुसत्तमः । विनयो जयः <u>सत्यसन्धो</u> दाशार्हः सात्वतां पतिः ॥ ५४ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 54 (Name #510)",
+        "translation": "सत्यसन्धः (satyasandhaḥ, #510 · Nom. Sg. Masc. (प्रथमा एक.) · सत्य (अस 2P + शतृ+यत्) + सम् + डुधाञ् (3U) + अङ् (सन्धा 'vow/pledge'; Bahuvrīhi)): True to Every Promise — whose resolve and covenant never fail."
+      },
+      {
+        "quote_html": "जीवो विनयिता साक्षी मुकुन्दोऽमितविक्रमः । <u>अम्भोनिधि</u>रनन्तात्मा <u>महोदधिशयो</u>ऽन्तकः ॥ ५५ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 55 (Names #517, #519)",
+        "translation": "अम्भोनिधिः (ambhonidhiḥ, #517 · Nom. Sg. Masc. (प्रथमा एक.) · अम्भस् (cosmic waters / all realms) + नि + डुधाञ् (3U) + कि (निधिः 'ocean/reservoir')): The Infinite Cosmic Ocean sustaining all Devas, humans, and worlds. | महोदधिशयः (mahodadhiśayaḥ, #519 · Nom. Sg. Masc. (प्रथमा एक.) · महत् + उदधि (उद+डुधाञ्+कि 'great ocean') + शीङ् (2A, स्वप्ने) + अच् (Pāṇ. 3.2.15 'अधिकरणे शेतेः')): Serenely Reclining upon the Great Cosmic Ocean (Kṣīrasāgara) during cosmic repose."
+      },
+      {
+        "quote_html": "<u>वेधाः</u> स्वाङ्गोऽजितः कृष्णो दृढः सङ्कर्षणोऽच्युतः । वरुणो वारुणो वृक्षः पुष्कराक्षो महामनाः ॥ ५९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 59 (Name #547)",
+        "translation": "वेधाः (vedhāḥ, #547 · Nom. Sg. Masc. (प्रथमा एक., अस्-stem) · वि + डुधाञ् (3U, धारणपोषणयोः) + असुन् (Uṇādi → वेधस् → वेधाः 'Creator/Ordainer')): The Cosmic Ordainer who shapes the universe with impeccable artistry."
       },
       {
         "quote_html": "तज्जोषणादाश्वपवर्गवर्त्मनि श्र<u>द्धा</u> रतिर्भक्तिरनुक्रमिष्यति।",
@@ -37899,6 +38614,22 @@
       {
         "word": "अपांनिधिः",
         "meaning": "The Infinite Ocean — supreme reservoir of all cosmic waters (Gītā 10.24). [VSN #323 · Śloka 35 · अप् (water, Gen. Pl. अपाम्) + नि + डुधाञ् (3U) + कि (निधिः 'treasury'; Aluk Ṣaṣṭhī Tatpuruṣa)]"
+      },
+      {
+        "word": "सत्यसन्धः",
+        "meaning": "True to Every Promise — whose resolve and covenant never fail. [VSN #510 · Śloka 54 · सत्य (अस 2P + शतृ+यत्) + सम् + डुधाञ् (3U) + अङ् (सन्धा 'vow/pledge'; Bahuvrīhi)]"
+      },
+      {
+        "word": "अम्भोनिधिः",
+        "meaning": "The Infinite Cosmic Ocean sustaining all Devas, humans, and worlds. [VSN #517 · Śloka 55 · अम्भस् (cosmic waters / all realms) + नि + डुधाञ् (3U) + कि (निधिः 'ocean/reservoir')]"
+      },
+      {
+        "word": "महोदधिशयः",
+        "meaning": "Serenely Reclining upon the Great Cosmic Ocean (Kṣīrasāgara) during cosmic repose. [VSN #519 · Śloka 55 · महत् + उदधि (उद+डुधाञ्+कि 'great ocean') + शीङ् (2A, स्वप्ने) + अच् (Pāṇ. 3.2.15 'अधिकरणे शेतेः')]"
+      },
+      {
+        "word": "वेधाः",
+        "meaning": "The Cosmic Ordainer who shapes the universe with impeccable artistry. [VSN #547 · Śloka 59 · वि + डुधाञ् (3U, धारणपोषणयोः) + असुन् (Uṇādi → वेधस् → वेधाः 'Creator/Ordainer')]"
       }
     ],
     "iast": "[ḍu]dhā[ñ]",
@@ -37954,6 +38685,16 @@
         "quote_html": "पद्मनाभोऽरविन्दाक्षः पद्मगर्भः <u>शरीरभृत्</u> । महर्द्धिरृद्धो वृद्धात्मा महाक्षो गरुडध्वजः ॥ ३८ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 38 (Name #349)",
         "translation": "शरीरभृत् (śarīrabhṛt, #349 · Nom. Sg. Masc. (प्रथमा एक.) · शरीर (शॄ 9P + ईरन् Uṇādi 4.30) + डुभृञ् (3U, धारणे) + क्विप् + तुक् (Pāṇ. 3.2.76)): Sustainer of all living bodies through vital Prāṇa and nourishment."
+      },
+      {
+        "quote_html": "गभस्तिनेमिः सत्त्वस्थः सिंहो भूतमहेश्वरः । आदिदेवो महादेवो देवेशो <u>देवभृद्गुरुः</u> ॥ ५२ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 52 (Name #493)",
+        "translation": "देवभृद्गुरुः (devabhṛdguruḥ, #493 · Nom. Sg. Masc. (प्रथमा एक.) · देव + डुभृञ् (3U) + क्विप्+तुक् (देवभृत् 'Indra/upholder of Devas') + गुरु (गॄ 9P + कु)): Preceptor and Sustainer even of Indra and all celestial guardians."
+      },
+      {
+        "quote_html": "उत्तरो गोपतिर्गोप्ता ज्ञानगम्यः पुरातनः । <u>शरीरभूतभृद्</u>भोक्ता कपीन्द्रो भूरिदक्षिणः ॥ ५३ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 53 (Name #499)",
+        "translation": "शरीरभूतभृत् (śarīrabhūtabhṛt, #499 · Nom. Sg. Masc. (प्रथमा एक.) · शरीर (शॄ 9P + ईरन्) + भूत (भू 1P + क्त 'five elements') + डुभृञ् (3U) + क्विप्+तुक्): Sustainer of the five great elements that compose every living body."
       }
     ],
     "derived_words": [
@@ -38024,6 +38765,14 @@
       {
         "word": "शरीरभृत्",
         "meaning": "Sustainer of all living bodies through vital Prāṇa and nourishment. [VSN #349 · Śloka 38 · शरीर (शॄ 9P + ईरन् Uṇādi 4.30) + डुभृञ् (3U, धारणे) + क्विप् + तुक् (Pāṇ. 3.2.76)]"
+      },
+      {
+        "word": "देवभृद्गुरुः",
+        "meaning": "Preceptor and Sustainer even of Indra and all celestial guardians. [VSN #493 · Śloka 52 · देव + डुभृञ् (3U) + क्विप्+तुक् (देवभृत् 'Indra/upholder of Devas') + गुरु (गॄ 9P + कु)]"
+      },
+      {
+        "word": "शरीरभूतभृत्",
+        "meaning": "Sustainer of the five great elements that compose every living body. [VSN #499 · Śloka 53 · शरीर (शॄ 9P + ईरन्) + भूत (भू 1P + क्त 'five elements') + डुभृञ् (3U) + क्विप्+तुक्]"
       }
     ],
     "iast": "[ḍu]bhṛ[ñ]",
@@ -38248,6 +38997,11 @@
         "quote_html": "उद्भवः क्षोभणो <u>देवः</u> श्रीगर्भः परमेश्वरः । करणं कारणं कर्ता विकर्ता गहनो गुहः ॥ ४१ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 41 (Name #375)",
         "translation": "देवः (devaḥ, #375 · Nom. Sg. Masc. (प्रथमा एक.) · दिवु (4P, क्रीडाविजिगीषाव्यवहारद्युतिस्तुतिषु) + अच् (→ देवः 'radiant playful Lord')): The Luminous, Playful Divine Being shining in every heart."
+      },
+      {
+        "quote_html": "गभस्तिनेमिः सत्त्वस्थः सिंहो भूतमहेश्वरः । <u>आदिदेवो</u> <u>महादेवो</u> <u>देवेशो</u> देवभृद्गुरुः ॥ ५२ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 52 (Names #490, #491, #492)",
+        "translation": "आदिदेवः (ādidevaḥ, #490 · Nom. Sg. Masc. (प्रथमा एक.) · आदि (आङ्+डुदाञ् 3U+कि) + देव (दिवु 4P + अच्; Karmadhāraya)): The Primordial Luminous Deity existing before all creation. | महादेवः (mahādevaḥ, #491 · Nom. Sg. Masc. (प्रथमा एक.) · महत् (→ महा) + देव (दिवु 4P + अच्; Karmadhāraya)): The Great Radiant Lord — shining with supreme Self-knowledge. | देवेशः (deveśaḥ, #492 · Nom. Sg. Masc. (प्रथमा एक.) · देव (दिवु 4P + अच्) + ईश (2A) + क (Ṣaṣṭhī Tatpuruṣa 'देवानाम् ईशः')): Sovereign Lord of all the Devas."
       }
     ],
     "derived_words": [
@@ -38320,6 +39074,14 @@
       {
         "word": "आदिदेवः",
         "meaning": "The Primordial Deity — first cause and radiant source of all celestial beings. [VSN #334 · Śloka 36 · आदि (आङ्+डुदाञ् 3U+कि) + देव (दिवु 4P + अच्; Karmadhāraya)]"
+      },
+      {
+        "word": "महादेवः",
+        "meaning": "The Great Radiant Lord — shining with supreme Self-knowledge. [VSN #491 · Śloka 52 · महत् (→ महा) + देव (दिवु 4P + अच्; Karmadhāraya)]"
+      },
+      {
+        "word": "देवेशः",
+        "meaning": "Sovereign Lord of all the Devas. [VSN #492 · Śloka 52 · देव (दिवु 4P + अच्) + ईश (2A) + क (Ṣaṣṭhī Tatpuruṣa 'देवानाम् ईशः')]"
       }
     ],
     "iast": "div[u]",
@@ -42409,6 +43171,11 @@
         "quote_html": "इष्टोऽविशिष्टः शिष्टेष्टः शिखण्डी नहुषो वृषः । <u>क्रोधहा</u> <u>क्रोधकृत्कर्ता</u> विश्वबाहुर्महीधरः ॥ ३४ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 34 (Names #314, #315)",
         "translation": "क्रोधहा (krodhahā, #314 · Nom. Sg. Masc. (प्रथमा एक., हन्-stem) · क्रोध (क्रुध 4P, कोपे + घञ्) + हन (2P) + क्विप् (Pāṇ. 3.2.87 → हा)): Gentle Dispeller of anger from the minds of sincere seekers. | क्रोधकृत्कर्ता (krodhakṛtkartā, #315 · Nom. Sg. Masc. (प्रथमा एक., तृ-stem) · क्रोधकृत् (क्रुध+घञ् + डुकृञ्+क्विप् 'wrathful ones') + डुकृञ् (8U) + तृच् ('कर्ता' / कृती 'छेदने')): Subduer of the wrathful and Supreme Creator of the cosmos."
+      },
+      {
+        "quote_html": "सुव्रतः सुमुखः सूक्ष्मः सुघोषः सुखदः सुहृत् । मनोहरो <u>जितक्रोधो</u> वीरबाहुर्विदारणः ॥ ४९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 49 (Name #462)",
+        "translation": "जितक्रोधः (jitakrodhaḥ, #462 · Nom. Sg. Masc. (प्रथमा एक.) · जि (1P, जये) + क्त (जित) + क्रोध (क्रुध 4P + घञ्; Bahuvrīhi)): Master over Anger — ever composed in tranquil equanimity."
       }
     ],
     "derived_words": [
@@ -42447,6 +43214,10 @@
       {
         "word": "क्रोधकृत्कर्ता",
         "meaning": "Subduer of the wrathful and Supreme Creator of the cosmos. [VSN #315 · Śloka 34 · क्रोधकृत् (क्रुध+घञ् + डुकृञ्+क्विप् 'wrathful ones') + डुकृञ् (8U) + तृच् ('कर्ता' / कृती 'छेदने')]"
+      },
+      {
+        "word": "जितक्रोधः",
+        "meaning": "Master over Anger — ever composed in tranquil equanimity. [VSN #462 · Śloka 49 · जि (1P, जये) + क्त (जित) + क्रोध (क्रुध 4P + घञ्; Bahuvrīhi)]"
       }
     ],
     "iast": "krudh[a]",
@@ -43859,6 +44630,11 @@
         "quote_html": "वैकुण्ठः पुरुषः प्राणः प्राणदः प्रणवः पृथुः । हिरण्यगर्भः शत्रुघ्नो व्याप्तो वायु<u>रधोक्षजः</u> ॥ ४४ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 44 (Name #415)",
         "translation": "अधोक्षजः (adhokṣajaḥ, #415 · Nom. Sg. Masc. (प्रथमा एक.) · अधः (downward) + अक्षि (ईक्ष 1A 'senses') + जनी (4A) + ड ('beyond outward senses; never diminished')): Adhokṣaja — transcending outward-facing senses and never diminishing in fullness."
+      },
+      {
+        "quote_html": "<u>अजो</u> महार्हः स्वाभाव्यो जितामित्रः प्रमोदनः । आनन्दो नन्दनो नन्दः सत्यधर्मा त्रिविक्रमः ॥ ५६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 56 (Name #521)",
+        "translation": "अजः (ajaḥ, #521 · Nom. Sg. Masc. (प्रथमा एक.) · नञ् (अ-) + जनी (4A) + ड (Unborn; also 'अ' = Viṣṇu + जनी 'manifested from Brahman')): The Unborn Eternal Lord (signified by the primordial syllable 'A' of Oṁ)."
       }
     ],
     "derived_words": [
@@ -44640,6 +45416,11 @@
         "quote_html": "अग्रणीर्ग्रामणीः श्रीमान् न्यायो नेता समीरणः । सहस्रमूर्धा विश्वात्मा सहस्राक्षः <u>सहस्रपात्</u> ॥ २४ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 24 (Name #227)",
         "translation": "सहस्रपात् (sahasrapāt, #227 · Nom. Sg. Masc. (प्रथमा एक., द्-stem) · सहस्र + पाद (पद 4A 'गतौ' + घञ्; समासान्त लोप Pāṇ. 5.4.138 'पादस्य लोपोऽहस्त्यादिभ्यः' → पात्)): The Thousand-Footed Cosmic Person reaching everywhere instantaneously."
+      },
+      {
+        "quote_html": "महर्षिः कपिलाचार्यः कृतज्ञो मेदिनीपतिः । <u>त्रिपद</u>स्त्रिदशाध्यक्षो महाशृङ्गः कृतान्तकृत् ॥ ५७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 57 (Name #534)",
+        "translation": "त्रिपदः (tripadaḥ, #534 · Nom. Sg. Masc. (प्रथमा एक.) · त्रि (three) + पद (पद 4A, गतौ + अच् 'three strides / three quarters beyond creation')): Of Three Cosmic Strides (and abiding across waking, dream, and deep sleep)."
       }
     ],
     "derived_words": [
@@ -44688,6 +45469,10 @@
       {
         "word": "सहस्रपात्",
         "meaning": "The Thousand-Footed Cosmic Person reaching everywhere instantaneously. [VSN #227 · Śloka 24 · सहस्र + पाद (पद 4A 'गतौ' + घञ्; समासान्त लोप Pāṇ. 5.4.138 'पादस्य लोपोऽहस्त्यादिभ्यः' → पात्)]"
+      },
+      {
+        "word": "त्रिपदः",
+        "meaning": "Of Three Cosmic Strides (and abiding across waking, dream, and deep sleep). [VSN #534 · Śloka 57 · त्रि (three) + पद (पद 4A, गतौ + अच् 'three strides / three quarters beyond creation')]"
       }
     ],
     "iast": "pad[a]",
@@ -44798,6 +45583,11 @@
         "quote_html": "न हि ज्ञानेन सदृशं पवित्रमिह <u>विद्य</u>ते।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 4.38 (श्रीमद्भगवद्गीता ४.३८)",
         "translation": "Indeed, nothing in this world exists (vidyate) as purifying as spiritual knowledge."
+      },
+      {
+        "quote_html": "<u>अनिर्विण्णः</u> स्थविष्ठोऽभूर्धर्मयूपो महामखः । नक्षत्रनेमिर्नक्षत्री क्षमः क्षामः समीहनः ॥ ४७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 47 (Name #435)",
+        "translation": "अनिर्विण्णः (anirviṇṇaḥ, #435 · Nom. Sg. Masc. (प्रथमा एक.) · नञ् + निर् + विद (7A, विचारणे / 4A) + क्त (Pāṇ. 8.2.42 द्+त्→न्न + 8.4.29 णत्व → निर्विण्णः)): Ever-Serene and Untroubled — never despondent, weary, or dissatisfied."
       }
     ],
     "derived_words": [
@@ -44814,6 +45604,10 @@
         "svara_tier": "same_svara_context",
         "svara_forms": [],
         "svara_note": "Multiple glosses listed for this word are not known to be separated by a Vedic udātta/anudātta/svarita minimal pair."
+      },
+      {
+        "word": "अनिर्विण्णः",
+        "meaning": "Ever-Serene and Untroubled — never despondent, weary, or dissatisfied. [VSN #435 · Śloka 47 · नञ् + निर् + विद (7A, विचारणे / 4A) + क्त (Pāṇ. 8.2.42 द्+त्→न्न + 8.4.29 णत्व → निर्विण्णः)]"
       }
     ],
     "iast": "vid[a]",
@@ -44957,6 +45751,11 @@
         "quote_html": "तस्माद्<u>युध्</u>यस्व भारत।",
         "source": "Itihāsa (इतिहासः) · Śrīmad Bhagavad Gītā 2.18 (गीतायाम् २.१८)",
         "translation": "Knowing the Soul to be eternal and indestructible, therefore fight with resolve (yudhyasva — from yudh), O Bhārata!"
+      },
+      {
+        "quote_html": "भगवान् भगहाऽऽनन्दी वनमाली <u>हलायुधः</u> । आदित्यो ज्योतिरादित्यः सहिष्णुर्गतिसत्तमः ॥ ६० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 60 (Name #562)",
+        "translation": "हलायुधः (halāyudhaḥ, #562 · Nom. Sg. Masc. (प्रथमा एक.) · हल (plough) + आङ् + युध (4A, सम्प्रहारे) + घञ् (आयुधम् 'weapon'; Bahuvrīhi)): Wielder of the Plough (Śrī Balarāma) — cultivator of abundance and strength."
       }
     ],
     "derived_words": [
@@ -45001,6 +45800,10 @@
         "svara_tier": "same_svara_context",
         "svara_forms": [],
         "svara_note": "Multiple glosses listed for this word are not known to be separated by a Vedic udātta/anudātta/svarita minimal pair."
+      },
+      {
+        "word": "हलायुधः",
+        "meaning": "Wielder of the Plough (Śrī Balarāma) — cultivator of abundance and strength. [VSN #562 · Śloka 60 · हल (plough) + आङ् + युध (4A, सम्प्रहारे) + घञ् (आयुधम् 'weapon'; Bahuvrīhi)]"
       }
     ],
     "iast": "yudh[a]",
@@ -45121,6 +45924,16 @@
         "translation": "वसुमनाः (vasumanāḥ, #105 · Nom. Sg. Masc. (प्रथमा एक., अस्-stem) · वसु (wealth/radiance/indwelling) + मनस् (मन 4A + असुन् Uṇādi 4.188; Bahuvrīhi)): He of Noble, Generous, Serene Mind — unclouded by attachment or anger."
       },
       {
+        "quote_html": "सुव्रतः सुमुखः सूक्ष्मः सुघोषः सुखदः सुहृत् । <u>मनोहरो</u> जितक्रोधो वीरबाहुर्विदारणः ॥ ४९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 49 (Name #461)",
+        "translation": "मनोहरः (manoharaḥ, #461 · Nom. Sg. Masc. (प्रथमा एक.) · मनस् (मन 4A + असुन्) + हृञ् (1U, हरणे) + अच् (Upapada Tatpuruṣa)): Captivator of Hearts and Minds through His boundless beauty and bliss."
+      },
+      {
+        "quote_html": "वेधाः स्वाङ्गोऽजितः कृष्णो दृढः सङ्कर्षणोऽच्युतः । वरुणो वारुणो वृक्षः पुष्कराक्षो <u>महामनाः</u> ॥ ५९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 59 (Name #557)",
+        "translation": "महामनाः (mahāmanāḥ, #557 · Nom. Sg. Masc. (प्रथमा एक., अस्-stem) · महत् (→ महा) + मनस् (मन 4A + असुन् Uṇādi 4.188; Bahuvrīhi)): The Magnanimous One — accomplishing creation, sustenance, and grace by sheer benevolent thought."
+      },
+      {
         "quote_html": "इति पुंसार्पिता विष्णौ भक्तिश्चेन्नवलक्षणा। क्रियेत भगवत्यद्धा त<u>न्मन्ये</u>ऽधीतमुत्तमम्॥",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.5.24 (श्रीमद्भागवतम् ७.५.२४)",
         "translation": "If ninefold devotion is offered directly to the Supreme Lord Viṣṇu, that alone I consider (manye) the highest learning."
@@ -45215,6 +46028,14 @@
       {
         "word": "वसुमनाः",
         "meaning": "He of Noble, Generous, Serene Mind — unclouded by attachment or anger. [VSN #105 · Śloka 12 · वसु (wealth/radiance/indwelling) + मनस् (मन 4A + असुन् Uṇādi 4.188; Bahuvrīhi)]"
+      },
+      {
+        "word": "मनोहरः",
+        "meaning": "Captivator of Hearts and Minds through His boundless beauty and bliss. [VSN #461 · Śloka 49 · मनस् (मन 4A + असुन्) + हृञ् (1U, हरणे) + अच् (Upapada Tatpuruṣa)]"
+      },
+      {
+        "word": "महामनाः",
+        "meaning": "The Magnanimous One — accomplishing creation, sustenance, and grace by sheer benevolent thought. [VSN #557 · Śloka 59 · महत् (→ महा) + मनस् (मन 4A + असुन् Uṇādi 4.188; Bahuvrīhi)]"
       }
     ],
     "iast": "man[a]",
@@ -45810,6 +46631,11 @@
         "quote_html": "<u>सुनो</u>ति सोममध्वर्युः",
         "source": "Śruti (श्रुतिः) · Ṛgveda (ऋग्वेदे / यजुर्वेदे)",
         "translation": "The Adhvaryu priest presses out (sunoti — from ṣuñ) the sacred Soma juice during Vedic yajña."
+      },
+      {
+        "quote_html": "<u>सोमपो</u>ऽमृतपः <u>सोमः</u> पुरुजित्पुरुसत्तमः । विनयो जयः सत्यसन्धो दाशार्हः सात्वतां पतिः ॥ ५४ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 54 (Names #503, #505)",
+        "translation": "सोमपः (somapaḥ, #503 · Nom. Sg. Masc. (प्रथमा एक.) · सोम (षुञ् 5U, अभिषवे + मन्) + पा (1P, पाने 'पिबति') + क (Pāṇ. 3.2.3; Upapada Tatpuruṣa)): Partaker of the sacred Vedic Soma offering in every pure sacrifice. | सोमः (somaḥ, #505 · Nom. Sg. Masc. (प्रथमा एक.) · षुञ् (5U, अभिषवे) + मन् (Uṇādi 1.139 → सोमः 'nourishing Moon / nectar of devotion')): The Nourishing Moon who ripens all herbs and cools the hearts of devotees (Gītā 15.13)."
       }
     ],
     "derived_words": [
@@ -45874,6 +46700,10 @@
           }
         ],
         "svara_note": "Vedic surā́ ('liquor', from ṣuñ 'to press') is antodātta feminine; 'deity' (suraḥ) is a later masculine back-formation re-analyzing ásura."
+      },
+      {
+        "word": "सोमपः",
+        "meaning": "Partaker of the sacred Vedic Soma offering in every pure sacrifice. [VSN #503 · Śloka 54 · सोम (षुञ् 5U, अभिषवे + मन्) + पा (1P, पाने 'पिबति') + क (Pāṇ. 3.2.3; Upapada Tatpuruṣa)]"
       }
     ],
     "iast": "ṣu[ñ]",
@@ -46321,6 +47151,16 @@
         "quote_html": "स्कन्दः स्कन्दधरो धुर्यो <u>वरदो</u> वायुवाहनः । वासुदेवो बृहद्भानुरादिदेवः पुरन्दरः ॥ ३६ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 36 (Name #330)",
         "translation": "वरदः (varadaḥ, #330 · Nom. Sg. Masc. (प्रथमा एक.) · वर (वृञ् 5U + अप् 'boon') + डुदाञ् (3U) + क (Pāṇ. 3.2.3; Upapada Tatpuruṣa)): The Generous Bestower of every auspicious boon."
+      },
+      {
+        "quote_html": "<u>सुव्रतः</u> सुमुखः सूक्ष्मः सुघोषः सुखदः सुहृत् । मनोहरो जितक्रोधो वीरबाहुर्विदारणः ॥ ४९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 49 (Name #455)",
+        "translation": "सुव्रतः (suvrataḥ, #455 · Nom. Sg. Masc. (प्रथमा एक.) · सु + व्रत (वृञ् 5U 'vow/noble resolve' — e.g. Rāma's vow to protect all who surrender)): True to His Noble Vow — unfailingly sheltering all who seek refuge in Him."
+      },
+      {
+        "quote_html": "वेधाः स्वाङ्गोऽजितः कृष्णो दृढः सङ्कर्षणोऽच्युतः । <u>वरुणो</u> <u>वारुणो</u> वृक्षः पुष्कराक्षो महामनाः ॥ ५९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 59 (Names #553, #554)",
+        "translation": "वरुणः (varuṇaḥ, #553 · Nom. Sg. Masc. (प्रथमा एक.) · वृञ् (5U, वरणे) + उनन् (Uṇādi 3.53 'वृणोति संवृणोति रश्मीन् / जगत्')): Varuṇa — the Encompassing Sovereign of cosmic waters and moral order (Ṛta). | वारुणः (vāruṇaḥ, #554 · Nom. Sg. Masc. (प्रथमा एक.) · वरुण (वृञ्+उनन्) + अण् (Taddhita Apatya Pāṇ. 4.1.83 'sages Vasiṣṭha & Agastya')): Manifested as the illustrious sages Vasiṣṭha and Agastya (sons of Varuṇa)."
       }
     ],
     "derived_words": [
@@ -46379,6 +47219,18 @@
       {
         "word": "वरदः",
         "meaning": "The Generous Bestower of every auspicious boon. [VSN #330 · Śloka 36 · वर (वृञ् 5U + अप् 'boon') + डुदाञ् (3U) + क (Pāṇ. 3.2.3; Upapada Tatpuruṣa)]"
+      },
+      {
+        "word": "सुव्रतः",
+        "meaning": "True to His Noble Vow — unfailingly sheltering all who seek refuge in Him. [VSN #455 · Śloka 49 · सु + व्रत (वृञ् 5U 'vow/noble resolve' — e.g. Rāma's vow to protect all who surrender)]"
+      },
+      {
+        "word": "वरुणः",
+        "meaning": "Varuṇa — the Encompassing Sovereign of cosmic waters and moral order (Ṛta). [VSN #553 · Śloka 59 · वृञ् (5U, वरणे) + उनन् (Uṇādi 3.53 'वृणोति संवृणोति रश्मीन् / जगत्')]"
+      },
+      {
+        "word": "वारुणः",
+        "meaning": "Manifested as the illustrious sages Vasiṣṭha and Agastya (sons of Varuṇa). [VSN #554 · Śloka 59 · वरुण (वृञ्+उनन्) + अण् (Taddhita Apatya Pāṇ. 4.1.83 'sages Vasiṣṭha & Agastya')]"
       }
     ],
     "iast": "vṛ[ñ]",
@@ -46687,6 +47539,11 @@
         "translation": "व्याप्तः (vyāptaḥ, #413 · Nom. Sg. Masc. (प्रथमा एक.) · वि + आपॢ (5P, व्याप्तौ) + क्त (Pāṇ. 3.2.102 → व्याप्तः 'all-pervading')): All-Pervading — saturating every effect seamlessly as its indwelling Cause."
       },
       {
+        "quote_html": "स्वापनः स्ववशो <u>व्यापी</u> नैकात्मा नैककर्मकृत् । वत्सरो वत्सलो वत्सी रत्नगर्भो धनेश्वरः ॥ ५० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 50 (Name #467)",
+        "translation": "व्यापी (vyāpī, #467 · Nom. Sg. Masc. (प्रथमा एक., इन्-stem) · वि + आपॢ (5P, व्याप्तौ) + णिनि (Pāṇ. 3.2.78 → व्यापिन् → व्यापी)): All-Pervading like boundless space, filling every atom within and without."
+      },
+      {
         "quote_html": "यत्पादपङ्कजपलाशविलासभक्त्या... परं पदम<u>वाप्नु</u>वन्ति।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 4.22.39 (श्रीमद्भागवतम् ४.२२.३९)",
         "translation": "Through devotion to the Lord's lotus feet, sages attain (avāpnuvanti) the supreme abode."
@@ -46766,6 +47623,10 @@
       {
         "word": "व्याप्तः",
         "meaning": "All-Pervading — saturating every effect seamlessly as its indwelling Cause. [VSN #413 · Śloka 44 · वि + आपॢ (5P, व्याप्तौ) + क्त (Pāṇ. 3.2.102 → व्याप्तः 'all-pervading')]"
+      },
+      {
+        "word": "व्यापी",
+        "meaning": "All-Pervading like boundless space, filling every atom within and without. [VSN #467 · Śloka 50 · वि + आपॢ (5P, व्याप्तौ) + णिनि (Pāṇ. 3.2.78 → व्यापिन् → व्यापी)]"
       }
     ],
     "iast": "āp[ḷ]",
@@ -48117,6 +48978,16 @@
         "quote_html": "पूतात्मा परमात्मा च <u>मुक्तानां परमा गतिः</u> । अव्ययः पुरुषः साक्षी क्षेत्रज्ञोऽक्षर एव च ॥ २ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 2 (Name #12)",
         "translation": "मुक्तानां परमा गतिः (muktānāṁ paramā gatiḥ, #12 · Gen. Pl. Masc. (षष्ठी बहु.) + Nom. Sg. Fem. (प्रथमा एक.) · मुचॢ (6U) + क्त (मुक्त, Gen. Pl. -आनाम्) · परमा (f.) · गमॢ (1P) + क्तिन् (Pāṇ. 3.3.94, म-लोप 6.4.37 → गतिः)): The Supreme Goal and ultimate Refuge attained by all liberated souls."
+      },
+      {
+        "quote_html": "यज्ञ इज्यो महेज्यश्च क्रतुः सत्रं सतां गतिः । सर्वदर्शी <u>विमुक्तात्मा</u> सर्वज्ञो ज्ञानमुत्तमम् ॥ ४८ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 48 (Name #452)",
+        "translation": "विमुक्तात्मा (vimuktātmā, #452 · Nom. Sg. Masc. (प्रथमा एक., अन्-stem) · वि + मुचॢ (6U, मोक्षणे) + क्त (विमुक्त 'ever-free') + आत्मन् (अत+मनिन्; Bahuvrīhi)): The Eternally Free Self — completely unbound by karma or limitation."
+      },
+      {
+        "quote_html": "जीवो विनयिता साक्षी <u>मुकुन्दो</u>ऽमितविक्रमः । अम्भोनिधिरनन्तात्मा महोदधिशयोऽन्तकः ॥ ५५ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 55 (Name #515)",
+        "translation": "मुकुन्दः (mukundaḥ, #515 · Nom. Sg. Masc. (प्रथमा एक.) · मुक्ति (मुचॢ 6U + क्तिन्) + डुदाञ् (3U, दाने) + क (Pṛṣodarādi 6.3.109 'मुक्तिं ददातीति मुकुन्दः')): Śrī Mukunda — the Joyful Bestower of Liberation (Mokṣa)."
       }
     ],
     "derived_words": [
@@ -48158,6 +49029,14 @@
       {
         "word": "मुक्तानां परमा गतिः",
         "meaning": "The Supreme Goal and ultimate Refuge attained by all liberated souls. [VSN #12 · Śloka 2 · मुचॢ (6U) + क्त (मुक्त, Gen. Pl. -आनाम्) · परमा (f.) · गमॢ (1P) + क्तिन् (Pāṇ. 3.3.94, म-लोप 6.4.37 → गतिः)]"
+      },
+      {
+        "word": "विमुक्तात्मा",
+        "meaning": "The Eternally Free Self — completely unbound by karma or limitation. [VSN #452 · Śloka 48 · वि + मुचॢ (6U, मोक्षणे) + क्त (विमुक्त 'ever-free') + आत्मन् (अत+मनिन्; Bahuvrīhi)]"
+      },
+      {
+        "word": "मुकुन्दः",
+        "meaning": "Śrī Mukunda — the Joyful Bestower of Liberation (Mokṣa). [VSN #515 · Śloka 55 · मुक्ति (मुचॢ 6U + क्तिन्) + डुदाञ् (3U, दाने) + क (Pṛṣodarādi 6.3.109 'मुक्तिं ददातीति मुकुन्दः')]"
       }
     ],
     "iast": "muc[ḷ]",
@@ -48268,6 +49147,11 @@
         "quote_html": "महेष्वासो महीभर्ता श्रीनिवासः सतां गतिः । अनिरुद्धः सुरानन्दो <u>गोविन्दो</u> गोविदां पतिः ॥ २० ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 20 (Name #187)",
         "translation": "गोविन्दः (govindaḥ, #187 · Nom. Sg. Masc. (प्रथमा एक.) · गो (Earth / Vedas / Cows / Senses) + विदॢ (6U, लाभे) + श (Pāṇ. 3.1.138 'गां विन्दतीति गोविन्दः')): Govinda — Finder of the Earth (Varāha), Knower through Vedānta words, and Protector of cows."
+      },
+      {
+        "quote_html": "महावराहो <u>गोविन्दः</u> सुषेणः कनकाङ्गदी । गुह्यो गभीरो गहनो गुप्तश्चक्रगदाधरः ॥ ५८ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 58 (Name #539)",
+        "translation": "गोविन्दः (govindaḥ, #539 · Nom. Sg. Masc. (प्रथमा एक.) · गो (Vedic mantras / Earth) + विदॢ (6U, लाभे) + श (Pāṇ. 3.1.138 'गोभिर्वेदैर्विन्द्यते')): Śrī Govinda — realized through the sacred words of the Vedas."
       }
     ],
     "derived_words": [
@@ -48755,6 +49639,11 @@
         "quote_html": "पाणिनीयसूत्रे 'ग्रहिज्यावयिव्यधिवष्टि... व्रश्च...' ६.१.१६ सम्प्रसारणे वृश्चति; 'ओदितश्च' ८.२.४५ क्तप्रत्यये वृक्णः; तुदादिः परस्मैपदी वेट् (उदा. वृश्चति छिनत्ति)",
         "source": "Dhātuvṛtti (धातुवृत्तिः) · Pāṇini & Mādhavīya Dhātuvṛtti",
         "translation": "A Gaṇa 6P Veṭ root marked with ओ ([o] → kta वृक्णः by 8.2.45) and undergoing samprasāraṇa (र → ऋ, 6.1.16 → वृश्चति, 'cuts, hews down, cleaves'). Yields वृश्चिकः (scorpion / zodiac sign Scorpio — 'that which stings/cuts') and वृक्षः (tree — traditionally linked to felling/hewing in Uṇādi)."
+      },
+      {
+        "quote_html": "वेधाः स्वाङ्गोऽजितः कृष्णो दृढः सङ्कर्षणोऽच्युतः । वरुणो वारुणो <u>वृक्षः</u> पुष्कराक्षो महामनाः ॥ ५९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 59 (Name #555)",
+        "translation": "वृक्षः (vṛkṣaḥ, #555 · Nom. Sg. Masc. (प्रथमा एक.) · ओव्रश्चू (6P, छेदने) + स (Uṇādi 3.66 → वृक्षः 'steadfast cosmic tree' — Śvetāśvatara 3.9)): Unshakeable like a mighty Cosmic Tree sheltering all living beings in its shade."
       }
     ],
     "derived_words": [
@@ -52478,6 +53367,11 @@
         "quote_html": "<u>अमृतांशूद्भवो</u> भानुः शशबिन्दुः सुरेश्वरः । औषधं जगतः सेतुः सत्यधर्मपराक्रमः ॥ ३१ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 31 (Name #283)",
         "translation": "अमृतांशूद्भवः (amṛtāṁśūdbhavaḥ, #283 · Nom. Sg. Masc. (प्रथमा एक.) · अमृत (नञ्+मृङ् 6A+क्त) + अंशु (ray → Moon) + उत् + भू (1P) + अप् (Pāṇ. 3.3.57; Bahuvrīhi)): Source of the Nectar-Rayed Moon (born during the Churning of the Milk Ocean, Kūrma Avatāra)."
+      },
+      {
+        "quote_html": "सोमपो<u>ऽमृतपः</u> सोमः पुरुजित्पुरुसत्तमः । विनयो जयः सत्यसन्धो दाशार्हः सात्वतां पतिः ॥ ५४ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 54 (Name #504)",
+        "translation": "अमृतपः (amṛtapaḥ, #504 · Nom. Sg. Masc. (प्रथमा एक.) · अमृत (नञ्+मृङ् 6A+क्त 'immortal nectar') + पा (1P, पाने) + क (Pāṇ. 3.2.3)): Ever Drinking the Immortal Nectar of His own infinite Bliss."
       }
     ],
     "derived_words": [
@@ -52537,6 +53431,10 @@
       {
         "word": "अमृतांशूद्भवः",
         "meaning": "Source of the Nectar-Rayed Moon (born during the Churning of the Milk Ocean, Kūrma Avatāra). [VSN #283 · Śloka 31 · अमृत (नञ्+मृङ् 6A+क्त) + अंशु (ray → Moon) + उत् + भू (1P) + अप् (Pāṇ. 3.3.57; Bahuvrīhi)]"
+      },
+      {
+        "word": "अमृतपः",
+        "meaning": "Ever Drinking the Immortal Nectar of His own infinite Bliss. [VSN #504 · Śloka 54 · अमृत (नञ्+मृङ् 6A+क्त 'immortal nectar') + पा (1P, पाने) + क (Pāṇ. 3.2.3)]"
       }
     ],
     "iast": "mṛ[ṅ]",
@@ -53806,6 +54704,16 @@
         "quote_html": "सुप्रसादः प्रसन्नात्मा विश्वधृग्<u>विश्वभुग्</u>विभुः । सत्कर्ता सत्कृतः साधुर्जह्नुर्नारायणो नरः ॥ २६ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 26 (Name #239)",
         "translation": "विश्वभुक् (viśvabhuk, #239 · Nom. Sg. Masc. (प्रथमा एक., क्-stem) · विश्व + भुज (7U, पालनाभ्यवहारयोः) + क्विप् (Pāṇ. 3.2.76 & 8.2.30 ज्→क् → भुक्)): Protector and Sovereign Experiencer of the entire universe."
+      },
+      {
+        "quote_html": "विस्तारः स्थावरस्थाणुः प्रमाणं बीजमव्ययम् । अर्थोऽनर्थो महाकोशो <u>महाभोगो</u> महाधनः ॥ ४६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 46 (Name #433)",
+        "translation": "महाभोगः (mahābhogaḥ, #433 · Nom. Sg. Masc. (प्रथमा एक.) · महत् + भुज (7U, पालनाभ्यवहारयोः) + घञ् (भोगः 'supreme bliss'; कुत्व ज्→ग् 7.3.52)): Of Infinite, Unalloyed Bliss (and reclining upon the cosmic serpent Ādiśeṣa)."
+      },
+      {
+        "quote_html": "उत्तरो गोपतिर्गोप्ता ज्ञानगम्यः पुरातनः । शरीरभूतभृद्<u>भोक्ता</u> कपीन्द्रो भूरिदक्षिणः ॥ ५३ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 53 (Name #500)",
+        "translation": "भोक्ता (bhoktā, #500 · Nom. Sg. Masc. (प्रथमा एक., तृ-stem) · भुज (7U, पालनाभ्यवहारयोः) + तृच् (Pāṇ. 3.1.133 → भोक्तृ → भोक्ता)): The Supreme Experiencer of infinite Bliss and Guardian of creation."
       }
     ],
     "derived_words": [
@@ -53847,6 +54755,10 @@
       {
         "word": "विश्वभुक्",
         "meaning": "Protector and Sovereign Experiencer of the entire universe. [VSN #239 · Śloka 26 · विश्व + भुज (7U, पालनाभ्यवहारयोः) + क्विप् (Pāṇ. 3.2.76 & 8.2.30 ज्→क् → भुक्)]"
+      },
+      {
+        "word": "महाभोगः",
+        "meaning": "Of Infinite, Unalloyed Bliss (and reclining upon the cosmic serpent Ādiśeṣa). [VSN #433 · Śloka 46 · महत् + भुज (7U, पालनाभ्यवहारयोः) + घञ् (भोगः 'supreme bliss'; कुत्व ज्→ग् 7.3.52)]"
       }
     ],
     "iast": "bhuj[a]",
@@ -53945,6 +54857,11 @@
         "quote_html": "अमृत्युः सर्वदृक् <u>सिंहः</u> सन्धाता सन्धिमान् स्थिरः । अजो दुर्मर्षणः शास्ता विश्रुतात्मा सुरारिहा ॥ २२ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 22 (Name #200)",
         "translation": "सिंहः (siṁhaḥ, #200 · Nom. Sg. Masc. (प्रथमा एक.) · हिसि (7P, हिंसायाम्) + अच् (वर्णव्यत्यय Pāṇ. Pṛṣodarādi 6.3.109 'हिनस्ति दोषान् इति सिंहः')): The Fearless Lion (Śrī Narasiṁha) who destroys all sin and fear."
+      },
+      {
+        "quote_html": "गभस्तिनेमिः सत्त्वस्थः <u>सिंहो</u> भूतमहेश्वरः । आदिदेवो महादेवो देवेशो देवभृद्गुरुः ॥ ५२ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 52 (Name #488)",
+        "translation": "सिंहः (siṁhaḥ, #488 · Nom. Sg. Masc. (प्रथमा एक.) · हिसि (7P, हिंसायाम्) + अच् (Pṛṣodarādi 6.3.109 → सिंहः 'courageous lion')): The Mighty Lion of fearlessness, vanquishing all inner and outer darkness."
       }
     ],
     "derived_words": [
@@ -54507,6 +55424,11 @@
         "quote_html": "माधवीयधातुवृत्तौ — विद विचारणे रुधादिः आत्मनेपदी अनिट् — विन्ते, विन्दाते, विन्दते; विचारणं तत्त्वान्वेषणम् (उदा. विन्ते विचारयति)",
         "source": "Dhātuvṛtti (धातुवृत्तिः) · Mādhavīya Dhātuvṛtti",
         "translation": "The fourth distinct Pāṇinian विद root (Gaṇa 7A Rudhādi: विन्ते — vinte, 'examines, deliberates, ponders carefully'), completing the famous grammatical quartet: वेत्ति (2P knows), विद्यते (4A exists), विन्दति (6U finds), and विन्ते (7A reflects)."
+      },
+      {
+        "quote_html": "<u>अनिर्विण्णः</u> स्थविष्ठोऽभूर्धर्मयूपो महामखः । नक्षत्रनेमिर्नक्षत्री क्षमः क्षामः समीहनः ॥ ४७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 47 (Name #435)",
+        "translation": "अनिर्विण्णः (anirviṇṇaḥ, #435 · Nom. Sg. Masc. (प्रथमा एक.) · नञ् + निर् + विद (7A, विचारणे / 4A) + क्त (Pāṇ. 8.2.42 द्+त्→न्न + 8.4.29 णत्व → निर्विण्णः)): Ever-Serene and Untroubled — never despondent, weary, or dissatisfied."
       }
     ],
     "derived_words": [
@@ -54530,6 +55452,10 @@
         "svara_tier": "krt_svara",
         "svara_forms": [],
         "svara_note": "Pāṇini 6.1.197 makes ktin action nouns ādyudātta (in compounds, gati accent rules apply per 6.2.49–50)."
+      },
+      {
+        "word": "अनिर्विण्णः",
+        "meaning": "Ever-Serene and Untroubled — never despondent, weary, or dissatisfied. [VSN #435 · Śloka 47 · नञ् + निर् + विद (7A, विचारणे / 4A) + क्त (Pāṇ. 8.2.42 द्+त्→न्न + 8.4.29 णत्व → निर्विण्णः)]"
       }
     ],
     "iast": "vid[a]",
@@ -54909,6 +55835,26 @@
         "translation": "करणम् (karaṇam, #378 · Nom. Sg. Neut. (प्रथमा एक.) · डुकृञ् (8U, करणे) + ल्युट् (Pāṇ. 3.3.117 'साधकतमं करणम्')): The Supreme Instrument through which the entire cosmos is fashioned. | कारणम् (kāraṇam, #379 · Nom. Sg. Neut. (प्रथमा एक.) · डुकृञ् (8U) + णिच् + ल्युट् (Pāṇ. 3.3.115 'कारयतीति कारणम्')): The Primal Cause — both material and efficient ground of all existence. | कर्ता (kartā, #380 · Nom. Sg. Masc. (प्रथमा एक., तृ-stem) · डुकृञ् (8U, करणे) + तृच् (Pāṇ. 3.1.133 → कर्तृ → कर्ता)): The Independent Creator acting freely without external compulsion. | विकर्ता (vikartā, #381 · Nom. Sg. Masc. (प्रथमा एक., तृ-stem) · वि + डुकृञ् (8U) + तृच् (Pāṇ. 3.1.133 'विचित्रं विश्वं करोतीति विकर्ता')): The Wondrous Artisan fashioning the infinite variety of the universe."
       },
       {
+        "quote_html": "यज्ञ इज्यो महेज्यश्च <u>क्रतुः</u> सत्रं सतां गतिः । सर्वदर्शी विमुक्तात्मा सर्वज्ञो ज्ञानमुत्तमम् ॥ ४८ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 48 (Name #448)",
+        "translation": "क्रतुः (kratuḥ, #448 · Nom. Sg. Masc. (प्रथमा एक.) · डुकृञ् (8U, करणे) + कतु (Uṇādi 1.76 → क्रतुः 'Vedic sacrificial resolve/rite')): Sacred Purposeful Rite and Spiritual Resolve (Gītā 9.16 'अहं क्रतुरहं यज्ञः')."
+      },
+      {
+        "quote_html": "स्वापनः स्ववशो व्यापी नैकात्मा <u>नैककर्मकृत्</u> । वत्सरो वत्सलो वत्सी रत्नगर्भो धनेश्वरः ॥ ५० ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 50 (Name #469)",
+        "translation": "नैककर्मकृत् (naikakarmakṛt, #469 · Nom. Sg. Masc. (प्रथमा एक.) · न + एक + कर्मन् (डुकृञ्+मनिन्) + डुकृञ् (8U) + क्विप् + तुक् (Pāṇ. 3.2.76)): Performer of Countless Cosmic Works of creation, preservation, and liberation."
+      },
+      {
+        "quote_html": "धर्मगुब्<u>धर्मकृद्</u>धर्मी सदसत्क्षरमक्षरम् । अविज्ञाता सहस्रांशुर्विधाता <u>कृतलक्षणः</u> ॥ ५१ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 51 (Names #476, #485)",
+        "translation": "धर्मकृत् (dharmakṛt, #476 · Nom. Sg. Masc. (प्रथमा एक.) · धर्म (धृञ्+मन्) + डुकृञ् (8U) + क्विप् + तुक् (Pāṇ. 3.2.76 'practicing Dharma Himself to set an example')): Exemplar and Doer of Dharma — living righteously to guide humanity. | कृतलक्षणः (kṛtalakṣaṇaḥ, #485 · Nom. Sg. Masc. (प्रथमा एक.) · कृत (डुकृञ्+क्त) + लक्षण (लक्ष 10P + ल्युट् 'eternal conscious nature / author of Śāstra')): Of Eternal Self-Luminous Nature and Author of sacred scriptures."
+      },
+      {
+        "quote_html": "महर्षिः कपिलाचार्यः <u>कृतज्ञो</u> मेदिनीपतिः । त्रिपदस्त्रिदशाध्यक्षो महाशृङ्गः <u>कृतान्तकृत्</u> ॥ ५७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 57 (Names #532, #537)",
+        "translation": "कृतज्ञः (kṛtajñaḥ, #532 · Nom. Sg. Masc. (प्रथमा एक.) · कृत (डुकृञ्+क्त 'universe/good deed') + ज्ञा (9P) + क (Pāṇ. 3.2.3; Upapada)): Both the Manifest Cosmos and the Grateful Knower of every sincere act of devotion. | कृतान्तकृत् (kṛtāntakṛt, #537 · Nom. Sg. Masc. (प्रथमा एक.) · कृत + अन्त (कृतान्तः 'Death/Yama') + डुकृञ् (8U) + क्विप् + तुक् (Pāṇ. 3.2.76)): Conqueror of Death itself — liberating devotees from the fear of mortality."
+      },
+      {
         "quote_html": "कायेन वाचा मनसेन्द्रियैर्वा बुद्ध्यात्मना वानुसृतस्वभावात्। <u>करो</u>ति यद्यत्सकलं परस्मै नारायणायेति समर्पयेत्तत्॥",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 11.2.36 (श्रीमद्भागवतम् ११.२.३६)",
         "translation": "Whatever one performs (karoti) with body, speech, mind, senses, intellect, or innate nature—one should offer all of it to the Supreme Lord Nārāyaṇa."
@@ -55044,6 +55990,26 @@
       {
         "word": "विकर्ता",
         "meaning": "The Wondrous Artisan fashioning the infinite variety of the universe. [VSN #381 · Śloka 41 · वि + डुकृञ् (8U) + तृच् (Pāṇ. 3.1.133 'विचित्रं विश्वं करोतीति विकर्ता')]"
+      },
+      {
+        "word": "क्रतुः",
+        "meaning": "Sacred Purposeful Rite and Spiritual Resolve (Gītā 9.16 'अहं क्रतुरहं यज्ञः'). [VSN #448 · Śloka 48 · डुकृञ् (8U, करणे) + कतु (Uṇādi 1.76 → क्रतुः 'Vedic sacrificial resolve/rite')]"
+      },
+      {
+        "word": "नैककर्मकृत्",
+        "meaning": "Performer of Countless Cosmic Works of creation, preservation, and liberation. [VSN #469 · Śloka 50 · न + एक + कर्मन् (डुकृञ्+मनिन्) + डुकृञ् (8U) + क्विप् + तुक् (Pāṇ. 3.2.76)]"
+      },
+      {
+        "word": "धर्मकृत्",
+        "meaning": "Exemplar and Doer of Dharma — living righteously to guide humanity. [VSN #476 · Śloka 51 · धर्म (धृञ्+मन्) + डुकृञ् (8U) + क्विप् + तुक् (Pāṇ. 3.2.76 'practicing Dharma Himself to set an example')]"
+      },
+      {
+        "word": "कृतलक्षणः",
+        "meaning": "Of Eternal Self-Luminous Nature and Author of sacred scriptures. [VSN #485 · Śloka 51 · कृत (डुकृञ्+क्त) + लक्षण (लक्ष 10P + ल्युट् 'eternal conscious nature / author of Śāstra')]"
+      },
+      {
+        "word": "कृतान्तकृत्",
+        "meaning": "Conqueror of Death itself — liberating devotees from the fear of mortality. [VSN #537 · Śloka 57 · कृत + अन्त (कृतान्तः 'Death/Yama') + डुकृञ् (8U) + क्विप् + तुक् (Pāṇ. 3.2.76)]"
       }
     ],
     "iast": "[ḍu]kṛ[ñ]",
@@ -55869,6 +56835,11 @@
         "quote_html": "पाणिनीयसूत्रे 'प्वादीनां ह्रस्वः' ७.३.८० — स्तृणाति, स्तृणीते; क्तप्रत्यये स्तीर्णः, विस्तीर्णः; क्र्यादिः उभयपदी सेट् (उदा. विस्तीर्णं गगनम् / आस्तरणम्)",
         "source": "Dhātuvṛtti (धातुवृत्तिः) · Pāṇini & Mādhavīya Dhātuvṛtti",
         "translation": "The long-ॠ Gaṇa 9U (Kryādi) partner of स्तृञ्, shortened by Pāṇini 7.3.80 (स्तृणाति / स्तृणीते, 'spreads wide, scatters, covers over') with kta स्तीर्णः (via ऋत इद्धातोः 7.1.100). Gives विस्तीर्णः (wide/expansive), आस्तरणम् (carpet/bed-spread), and संस्तरः (couch of grass/flowers)."
+      },
+      {
+        "quote_html": "<u>विस्तारः</u> स्थावरस्थाणुः प्रमाणं बीजमव्ययम् । अर्थोऽनर्थो महाकोशो महाभोगो महाधनः ॥ ४६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 46 (Name #426)",
+        "translation": "विस्तारः (vistāraḥ, #426 · Nom. Sg. Masc. (प्रथमा एक.) · वि + स्तॄञ् (9U, आच्छादने) + घञ् (Pāṇ. 3.3.18 → विस्तारः 'expanse')): The Boundless Expanse in whom all worlds unfold and rest."
       }
     ],
     "derived_words": [
@@ -55892,6 +56863,10 @@
         "svara_tier": "same_svara_context",
         "svara_forms": [],
         "svara_note": "Multiple glosses listed for this word are not known to be separated by a Vedic udātta/anudātta/svarita minimal pair."
+      },
+      {
+        "word": "विस्तारः",
+        "meaning": "The Boundless Expanse in whom all worlds unfold and rest. [VSN #426 · Śloka 46 · वि + स्तॄञ् (9U, आच्छादने) + घञ् (Pāṇ. 3.3.18 → विस्तारः 'expanse')]"
       }
     ],
     "iast": "stṝ[ñ]",
@@ -56221,6 +57196,11 @@
         "translation": "शरभः (śarabhaḥ, #356 · Nom. Sg. Masc. (प्रथमा एक.) · शर (perishable body, शॄ 9P) + भा (2P, दीप्तौ) + क ('शरेषु शरीरेषु भाति प्रत्यगात्मतया')): Shining forth as the luminous Indwelling Self within every living body."
       },
       {
+        "quote_html": "उत्तरो गोपतिर्गोप्ता ज्ञानगम्यः पुरातनः । <u>शरीरभूतभृद्</u>भोक्ता कपीन्द्रो भूरिदक्षिणः ॥ ५३ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 53 (Name #499)",
+        "translation": "शरीरभूतभृत् (śarīrabhūtabhṛt, #499 · Nom. Sg. Masc. (प्रथमा एक.) · शरीर (शॄ 9P + ईरन्) + भूत (भू 1P + क्त 'five elements') + डुभृञ् (3U) + क्विप्+तुक्): Sustainer of the five great elements that compose every living body."
+      },
+      {
         "quote_html": "<u>शीर्य</u>ते इति शरीरम्",
         "source": "Smṛti & Darśana (स्मृतिदर्शनम्) · Vedānta Tradition (वेदान्त-निरुक्तिः)",
         "translation": "Because the physical body gradually wears away and decays (śīryate — from śṝ), it is named śarīram."
@@ -56277,6 +57257,10 @@
       {
         "word": "शरभः",
         "meaning": "Shining forth as the luminous Indwelling Self within every living body. [VSN #356 · Śloka 39 · शर (perishable body, शॄ 9P) + भा (2P, दीप्तौ) + क ('शरेषु शरीरेषु भाति प्रत्यगात्मतया')]"
+      },
+      {
+        "word": "शरीरभूतभृत्",
+        "meaning": "Sustainer of the five great elements that compose every living body. [VSN #499 · Śloka 53 · शरीर (शॄ 9P + ईरन्) + भूत (भू 1P + क्त 'five elements') + डुभृञ् (3U) + क्विप्+तुक्]"
       }
     ],
     "iast": "śṝ",
@@ -56520,6 +57504,11 @@
         "translation": "पुरन्दरः (purandaraḥ, #335 · Nom. Sg. Masc. (प्रथमा एक.) · पुर (citadel of asuras / ego) + दॄ (9P, विदारणे) + खच् (Pāṇ. 3.2.41 'पूःसर्वयोर्दारिसहोः' + मुम् → पुरन्दरः)): Shatterer of the citadels of adharma and ego-illusion."
       },
       {
+        "quote_html": "सुव्रतः सुमुखः सूक्ष्मः सुघोषः सुखदः सुहृत् । मनोहरो जितक्रोधो वीरबाहु<u>र्विदारणः</u> ॥ ४९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 49 (Name #464)",
+        "translation": "विदारणः (vidāraṇaḥ, #464 · Nom. Sg. Masc. (प्रथमा एक.) · वि + दॄ (9P, विदारणे) + णिच् + ल्युट् (Pāṇ. 3.1.134 → विदारणः 'sunderer')): Sunderer of adharma and worldly bondage (as Śrī Narasiṁha)."
+      },
+      {
         "quote_html": "वि<u>दार</u>णम् / <u>दीर्णः</u>।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.8 (श्रीमद्भागवतम् ७.८)",
         "translation": "Lord Narasiṁha tore open (dadāra / vidārya) Hiraṇyakaśipu to protect Prahlāda."
@@ -56557,6 +57546,10 @@
       {
         "word": "पुरन्दरः",
         "meaning": "Shatterer of the citadels of adharma and ego-illusion. [VSN #335 · Śloka 36 · पुर (citadel of asuras / ego) + दॄ (9P, विदारणे) + खच् (Pāṇ. 3.2.41 'पूःसर्वयोर्दारिसहोः' + मुम् → पुरन्दरः)]"
+      },
+      {
+        "word": "विदारणः",
+        "meaning": "Sunderer of adharma and worldly bondage (as Śrī Narasiṁha). [VSN #464 · Śloka 49 · वि + दॄ (9P, विदारणे) + णिच् + ल्युट् (Pāṇ. 3.1.134 → विदारणः 'sunderer')]"
       }
     ],
     "iast": "dṝ",
@@ -56786,6 +57779,11 @@
         "translation": "गुरुः (guruḥ, #209 · Nom. Sg. Masc. (प्रथमा एक.) · गॄ (9P, शब्दे 'गृणाति उपदिशति सर्वविद्याः') + कु (Uṇādi 1.24 → गुरुः)): The Supreme Preceptor (Ādi-Guru) who imparts all sacred wisdom and dispels darkness. | गुरुतमः (gurutamaḥ, #210 · Nom. Sg. Masc. (प्रथमा एक.) · गुरु (गॄ 9P + कु) + तमप् (Pāṇ. 5.3.55 superlative)): The Greatest Teacher of Teachers — Guru even to Brahmā and the Ṛṣis."
       },
       {
+        "quote_html": "गभस्तिनेमिः सत्त्वस्थः सिंहो भूतमहेश्वरः । आदिदेवो महादेवो देवेशो <u>देवभृद्गुरुः</u> ॥ ५२ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 52 (Name #493)",
+        "translation": "देवभृद्गुरुः (devabhṛdguruḥ, #493 · Nom. Sg. Masc. (प्रथमा एक.) · देव + डुभृञ् (3U) + क्विप्+तुक् (देवभृत् 'Indra/upholder of Devas') + गुरु (गॄ 9P + कु)): Preceptor and Sustainer even of Indra and all celestial guardians."
+      },
+      {
         "quote_html": "<u>गृण</u>न्ति ते गुणान्मुनयः",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam (श्रीमद्भागवते)",
         "translation": "Realized sages continually sing and praise (gṛṇanti — from gṝ) Your infinite auspicious qualities."
@@ -56827,6 +57825,10 @@
       {
         "word": "गुरुतमः",
         "meaning": "The Greatest Teacher of Teachers — Guru even to Brahmā and the Ṛṣis. [VSN #210 · Śloka 23 · गुरु (गॄ 9P + कु) + तमप् (Pāṇ. 5.3.55 superlative)]"
+      },
+      {
+        "word": "देवभृद्गुरुः",
+        "meaning": "Preceptor and Sustainer even of Indra and all celestial guardians. [VSN #493 · Śloka 52 · देव + डुभृञ् (3U) + क्विप्+तुक् (देवभृत् 'Indra/upholder of Devas') + गुरु (गॄ 9P + कु)]"
       }
     ],
     "iast": "gṝ",
@@ -57058,6 +58060,26 @@
         "translation": "समयज्ञः (samayajñaḥ, #358 · Nom. Sg. Masc. (प्रथमा एक.) · समय (सम्+इण् 2P+अच् 'right season/covenant/impartiality') + ज्ञा (9P) + क (Pāṇ. 3.2.3)): Knower of Every Right Season for creation and grace (and Knower of inner equanimity)."
       },
       {
+        "quote_html": "यज्ञ इज्यो महेज्यश्च क्रतुः सत्रं सतां गतिः । सर्वदर्शी विमुक्तात्मा <u>सर्वज्ञो</u> <u>ज्ञानमुत्तमम्</u> ॥ ४८ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 48 (Names #453, #454)",
+        "translation": "सर्वज्ञः (sarvajñaḥ, #453 · Nom. Sg. Masc. (प्रथमा एक.) · सर्व + ज्ञा (9P, अवबोधने) + क (Pāṇ. 3.2.3 आतोऽनुपसर्गे कः; Upapada Tatpuruṣa)): Omniscient — directly knowing all things in all times (Muṇḍaka 1.1.9). | ज्ञानमुत्तमम् (jñānamuttamam, #454 · Nom. Sg. Neut. (प्रथमा एक.) · ज्ञा (9P) + ल्युट् (Pāṇ. 3.3.115 → ज्ञानम्) · उत् + तमप् (उत्तमम् 'highest')): Supreme, Self-Luminous Knowledge itself (Taittirīya 'सत्यं ज्ञानमनन्तं ब्रह्म')."
+      },
+      {
+        "quote_html": "धर्मगुब्धर्मकृद्धर्मी सदसत्क्षरमक्षरम् । <u>अविज्ञाता</u> सहस्रांशुर्विधाता कृतलक्षणः ॥ ५१ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 51 (Name #482)",
+        "translation": "अविज्ञाता (avijñātā, #482 · Nom. Sg. Masc. (प्रथमा एक., तृ-stem) · नञ् + वि + ज्ञा (9P) + तृच् ('beyond limited knower-known duality'; also विज्ञाता 'Knower')): Transcending limited individual knowing — Pure Witness Consciousness."
+      },
+      {
+        "quote_html": "उत्तरो गोपतिर्गोप्ता <u>ज्ञानगम्यः</u> पुरातनः । शरीरभूतभृद्भोक्ता कपीन्द्रो भूरिदक्षिणः ॥ ५३ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 53 (Name #497)",
+        "translation": "ज्ञानगम्यः (jñānagamyaḥ, #497 · Nom. Sg. Masc. (प्रथमा एक.) · ज्ञान (ज्ञा 9P + ल्युट्) + गमॢ (1P, गतौ) + यत् (Pāṇ. 3.1.98; Tṛtīyā Tatpuruṣa)): Attainable directly through Pure, Illumined Wisdom (Jñāna)."
+      },
+      {
+        "quote_html": "महर्षिः कपिलाचार्यः <u>कृतज्ञो</u> मेदिनीपतिः । त्रिपदस्त्रिदशाध्यक्षो महाशृङ्गः कृतान्तकृत् ॥ ५७ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 57 (Name #532)",
+        "translation": "कृतज्ञः (kṛtajñaḥ, #532 · Nom. Sg. Masc. (प्रथमा एक.) · कृत (डुकृञ्+क्त 'universe/good deed') + ज्ञा (9P) + क (Pāṇ. 3.2.3; Upapada)): Both the Manifest Cosmos and the Grateful Knower of every sincere act of devotion."
+      },
+      {
         "quote_html": "वदन्ति तत्तत्त्वविदस्तत्त्वं य<u>ज्ज्ञा</u>नमद्वयम्। ब्रह्मेति परमात्मेति भगवानिति शब्द्यते॥",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 1.2.11 (श्रीमद्भागवतम् १.२.११)",
         "translation": "Knowers of truth declare that Reality to be non-dual Consciousness (jñānam), designated as Brahman, Paramātmā, and Bhagavān."
@@ -57120,6 +58142,18 @@
       {
         "word": "समयज्ञः",
         "meaning": "Knower of Every Right Season for creation and grace (and Knower of inner equanimity). [VSN #358 · Śloka 39 · समय (सम्+इण् 2P+अच् 'right season/covenant/impartiality') + ज्ञा (9P) + क (Pāṇ. 3.2.3)]"
+      },
+      {
+        "word": "ज्ञानमुत्तमम्",
+        "meaning": "Supreme, Self-Luminous Knowledge itself (Taittirīya 'सत्यं ज्ञानमनन्तं ब्रह्म'). [VSN #454 · Śloka 48 · ज्ञा (9P) + ल्युट् (Pāṇ. 3.3.115 → ज्ञानम्) · उत् + तमप् (उत्तमम् 'highest')]"
+      },
+      {
+        "word": "अविज्ञाता",
+        "meaning": "Transcending limited individual knowing — Pure Witness Consciousness. [VSN #482 · Śloka 51 · नञ् + वि + ज्ञा (9P) + तृच् ('beyond limited knower-known duality'; also विज्ञाता 'Knower')]"
+      },
+      {
+        "word": "ज्ञानगम्यः",
+        "meaning": "Attainable directly through Pure, Illumined Wisdom (Jñāna). [VSN #497 · Śloka 53 · ज्ञान (ज्ञा 9P + ल्युट्) + गमॢ (1P, गतौ) + यत् (Pāṇ. 3.1.98; Tṛtīyā Tatpuruṣa)]"
       }
     ],
     "iast": "jñā",
@@ -58261,6 +59295,11 @@
         "translation": "सर्वलक्षणलक्षण्यः (sarvalakṣaṇalakṣaṇyaḥ, #360 · Nom. Sg. Masc. (प्रथमा एक.) · सर्व + लक्ष (10P, दर्शनाङ्कनयोः) + ल्युट् (लक्षणम्) + यत् (लक्षण्यः 'known by all valid proofs')): The Supreme Truth directly indicated by all authentic scriptural and intuitive signs. | लक्ष्मीवान् (lakṣmīvān, #361 · Nom. Sg. Masc. (प्रथमा एक., मतुप्-stem) · लक्ष (10P) + ई (लक्ष्मीः Uṇādi 3.160) + मतुप् (Pāṇ. 5.2.94 & 8.2.9 → लक्ष्मीवान्)): Eternally United with Goddess Lakṣmī upon His heart."
       },
       {
+        "quote_html": "धर्मगुब्धर्मकृद्धर्मी सदसत्क्षरमक्षरम् । अविज्ञाता सहस्रांशुर्विधाता <u>कृतलक्षणः</u> ॥ ५१ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 51 (Name #485)",
+        "translation": "कृतलक्षणः (kṛtalakṣaṇaḥ, #485 · Nom. Sg. Masc. (प्रथमा एक.) · कृत (डुकृञ्+क्त) + लक्षण (लक्ष 10P + ल्युट् 'eternal conscious nature / author of Śāstra')): Of Eternal Self-Luminous Nature and Author of sacred scriptures."
+      },
+      {
         "quote_html": "<u>लक्षण</u>म् / <u>लक्ष</u>यति।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.5.24 (श्रीमद्भागवतम् ७.५.२४)",
         "translation": "Navalakṣaṇā bhaktiḥ — devotion marked by nine defining characteristics (lakṣaṇa — from lakṣ)."
@@ -58314,6 +59353,10 @@
       {
         "word": "लक्ष्मीवान्",
         "meaning": "Eternally United with Goddess Lakṣmī upon His heart. [VSN #361 · Śloka 39 · लक्ष (10P) + ई (लक्ष्मीः Uṇādi 3.160) + मतुप् (Pāṇ. 5.2.94 & 8.2.9 → लक्ष्मीवान्)]"
+      },
+      {
+        "word": "कृतलक्षणः",
+        "meaning": "Of Eternal Self-Luminous Nature and Author of sacred scriptures. [VSN #485 · Śloka 51 · कृत (डुकृञ्+क्त) + लक्षण (लक्ष 10P + ल्युट् 'eternal conscious nature / author of Śāstra')]"
       }
     ],
     "iast": "lakṣ[a]",
@@ -60325,6 +61368,11 @@
         "quote_html": "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्<u>निधिरव्ययः</u> । सम्भवो भावनो भर्ता प्रभवः प्रभुरीश्वरः ॥ ४ ॥",
         "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 4 (Name #30)",
         "translation": "निधिरव्ययः (nidhiravyayaḥ, #30 · Nom. Sg. Masc. (प्रथमा एक.) · नि + डुधाञ् (3U) + कि (Pāṇ. 3.3.92 → निधिः 'treasury') + अव्ययः (नञ्+वि+इ+अच्)): The Imperishable Cosmic Treasury in whom all beings rest safely during dissolution."
+      },
+      {
+        "quote_html": "विस्तारः स्थावरस्थाणुः प्रमाणं <u>बीजमव्ययम्</u> । अर्थोऽनर्थो महाकोशो महाभोगो महाधनः ॥ ४६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 46 (Name #429)",
+        "translation": "बीजमव्ययम् (bījamavyayam, #429 · Nom. Sg. Neut. (प्रथमा एक.) · बीज (imperishable cosmic seed) + नञ् + व्यय (1U) / वि + इण् (2P) + अच् (अव्ययम्)): The Imperishable Seed from which the universe blooms without ever diminishing Himself."
       }
     ],
     "derived_words": [
@@ -60352,6 +61400,10 @@
       {
         "word": "निधिरव्ययः",
         "meaning": "The Imperishable Cosmic Treasury in whom all beings rest safely during dissolution. [VSN #30 · Śloka 4 · नि + डुधाञ् (3U) + कि (Pāṇ. 3.3.92 → निधिः 'treasury') + अव्ययः (नञ्+वि+इ+अच्)]"
+      },
+      {
+        "word": "बीजमव्ययम्",
+        "meaning": "The Imperishable Seed from which the universe blooms without ever diminishing Himself. [VSN #429 · Śloka 46 · बीज (imperishable cosmic seed) + नञ् + व्यय (1U) / वि + इण् (2P) + अच् (अव्ययम्)]"
       }
     ],
     "iast": "vyay[a]",
@@ -63568,6 +64620,11 @@
         "quote_html": "उ<u>द्घोष</u>यति / <u>घोष</u>णा।",
         "source": "Itihāsa (इतिहासः) · Vālmīki Rāmāyaṇa (वाल्मीकिरामायणम्)",
         "translation": "Udghoṣayati means to proclaim aloud; Vraja-ghoṣa denotes the cowherd settlement of Vṛndāvana."
+      },
+      {
+        "quote_html": "सुव्रतः सुमुखः सूक्ष्मः <u>सुघोषः</u> सुखदः सुहृत् । मनोहरो जितक्रोधो वीरबाहुर्विदारणः ॥ ४९ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 49 (Name #458)",
+        "translation": "सुघोषः (sughoṣaḥ, #458 · Nom. Sg. Masc. (प्रथमा एक.) · सु + घुष (10P, विशब्दने) + घञ् (घोषः 'auspicious sound / Vedic chant'; Bahuvrīhi)): Of Auspicious, Uplifting Resonance — whose voice is the sacred Vedas and Pāñcajanya conch."
       }
     ],
     "derived_words": [
@@ -63591,6 +64648,10 @@
         "svara_tier": "same_svara_context",
         "svara_forms": [],
         "svara_note": "Appears under 2 different dhātus in Śāstrasvam; context and verbal root distinguish the senses rather than Vedic svara."
+      },
+      {
+        "word": "सुघोषः",
+        "meaning": "Of Auspicious, Uplifting Resonance — whose voice is the sacred Vedas and Pāñcajanya conch. [VSN #458 · Śloka 49 · सु + घुष (10P, विशब्दने) + घञ् (घोषः 'auspicious sound / Vedic chant'; Bahuvrīhi)]"
       }
     ],
     "iast": "ghuṣ[ir]",
@@ -67282,6 +68343,11 @@
         "translation": "As much use/purpose (arthaḥ — from arth) as a small well holds when waters flood everywhere, so much do all limited rituals hold for a knower of Brahman."
       },
       {
+        "quote_html": "विस्तारः स्थावरस्थाणुः प्रमाणं बीजमव्ययम् । <u>अर्थो</u><u>ऽनर्थो</u> महाकोशो महाभोगो महाधनः ॥ ४६ ॥",
+        "source": "Itihāsa (इतिहासः) · Mahābhārata · Śrī Viṣṇu Sahasranāma · Śloka 46 (Names #430, #431)",
+        "translation": "अर्थः (arthaḥ, #430 · Nom. Sg. Masc. (प्रथमा एक.) · अर्थ (10A, उपयाच्ञायाम्) + अच् ('अर्थ्यते प्रार्थ्यते सर्वैः सुखस्वरूपत्वात्')): The Supreme Meaning and Cherished Goal sought by every living heart. | अनर्थः (anarthaḥ, #431 · Nom. Sg. Masc. (प्रथमा एक.) · नञ् (अन्-) + अर्थ (अर्थ 10A; Bahuvrīhi 'आप्तकामत्वात् नास्ति अर्थः प्रयोजनं यस्य')): Utterly Self-Fulfilled — having no unfulfilled want or selfish motive of His own."
+      },
+      {
         "quote_html": "न धनं न जनं न सुन्दरीं कवितां वा जगदीश कामये... <u>प्रार्थ</u>यामि।",
         "source": "Purāṇa (पुराणम्) · Śrīmad Bhāgavatam 7.9.43 (Context) (श्रीमद्भागवतम् ७.९.४३ (प्रसङ्गः))",
         "translation": "With pra-, prārthayate means to pray fervently or entreat the Lord."
@@ -67341,6 +68407,10 @@
         "svara_tier": "classical_or_verb",
         "svara_forms": [],
         "svara_note": "Unambiguous single gloss; Vedic pitch accent does not split distinct meanings here."
+      },
+      {
+        "word": "अनर्थः",
+        "meaning": "Utterly Self-Fulfilled — having no unfulfilled want or selfish motive of His own. [VSN #431 · Śloka 46 · नञ् (अन्-) + अर्थ (अर्थ 10A; Bahuvrīhi 'आप्तकामत्वात् नास्ति अर्थः प्रयोजनं यस्य')]"
       }
     ],
     "iast": "artha",
