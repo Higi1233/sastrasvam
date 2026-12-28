@@ -151,9 +151,9 @@
       state.discipline.todayDate = t;
       state.discipline.todayGoodEasy = 0;
     }
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-    window.SastrasvamWC?.checkDailyGoalCelebration?.();
-    window.SastrasvamCloud?.scheduleAutoSync?.();
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
+    try { window.SastrasvamWC?.checkDailyGoalCelebration?.(); } catch (_) {}
+    try { window.SastrasvamCloud?.scheduleAutoSync?.(); } catch (_) {}
   }
 
   function recordDailyActivity(isGoodOrEasy) {
@@ -1538,7 +1538,7 @@
       });
       if (chosen && chosen.isCorrect) {
         fb.className = "ap-feedback ok";
-        fb.innerHTML = `<strong>✓ Correct!</strong> ${q.explanation}` + (s.deck === "dhatu" && q.format === "gana" && window.SastrasvamExplain ? `<div style="margin-top:0.35rem;font-size:0.82rem;opacity:.92">${window.SastrasvamExplain.explainPadaRule(getCardById("dhatu", q.cardId))}</div>` : "");
+        fb.innerHTML = `<strong>✓ Correct!</strong> ${q.explanation}` + (s.deck === "dhatu" && q.format === "gana" && window.SastrasvamExplain && getDeckCard("dhatu", q.cardId) ? `<div style="margin-top:0.35rem;font-size:0.82rem;opacity:.92">${window.SastrasvamExplain.explainPadaRule(getDeckCard("dhatu", q.cardId))}</div>` : "");
       } else {
         fb.className = "ap-feedback bad";
         fb.innerHTML = `<strong>✗ Heart Lost (-1 ♥) — Logged for 2× Recovery & Day+1 Error Log.</strong>${buildContrastiveWrongHtml(s.deck, q, chosen)}`;
@@ -1589,20 +1589,25 @@
   }
 
   function buildContrastiveWrongHtml(deck, q, chosenOpt) {
-    const exp = window.SastrasvamExplain;
-    if (!exp) return q.explanation;
-    const targetCard = getCardById(deck, q.cardId);
-    const chosenCard = chosenOpt && chosenOpt.id ? getCardById(deck, chosenOpt.id) : null;
-    if (deck === "dhatu" && targetCard) {
-      return exp.explainDhatuWrong(q.format, targetCard, chosenCard, chosenOpt?.label || "");
+    try {
+      const exp = window.SastrasvamExplain;
+      if (!exp) return q.explanation || "";
+      const targetCard = getDeckCard(deck, q.cardId);
+      const chosenCard = chosenOpt && chosenOpt.id ? getDeckCard(deck, chosenOpt.id) : null;
+      if (deck === "dhatu" && targetCard) {
+        return exp.explainDhatuWrong(q.format, targetCard, chosenCard, chosenOpt?.label || "");
+      }
+      if (deck === "avyaya" && targetCard) {
+        return exp.explainAvyayaWrong(q.format, targetCard, chosenCard, chosenOpt?.label || "");
+      }
+      if (targetCard) {
+        return exp.explainGrammarWrong(deck, targetCard, chosenCard, chosenOpt?.label || "", q.explanation);
+      }
+      return q.explanation || "";
+    } catch (err) {
+      console.error("[SastrasvamAP] Contrastive explainer fallback:", err);
+      return q.explanation || "";
     }
-    if (deck === "avyaya" && targetCard) {
-      return exp.explainAvyayaWrong(q.format, targetCard, chosenCard, chosenOpt?.label || "");
-    }
-    if (targetCard) {
-      return exp.explainGrammarWrong(deck, targetCard, chosenCard, chosenOpt?.label || "", q.explanation);
-    }
-    return q.explanation;
   }
 
   function renderRecoveryQuestion() {

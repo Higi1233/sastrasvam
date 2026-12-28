@@ -1304,13 +1304,33 @@
   }
 
   /* -------------------- 1. Timed 15-Question Placement Exam -------------------- */
+  function slimCardForExam(c) {
+    if (!c) return null;
+    return {
+      id: c.id,
+      dhatu: c.dhatu,
+      gana: c.gana,
+      pada: c.pada,
+      it_status: c.it_status,
+      lat_3sg: c.lat_3sg,
+      artha_sa: c.artha_sa,
+      artha_en: c.artha_en,
+      panini_note: c.panini_note,
+      avyaya: c.avyaya,
+      iast: c.iast,
+      category_en: c.category_en,
+      head: c.head,
+      category: c.category,
+    };
+  }
+
   function buildQuickQ(kind, item, pool) {
     if (kind === "grammar_card") {
       const dists = shuffle(pool.filter((x) => x.id !== item.id && x.artha_en !== item.artha_en)).slice(0, 3);
       return {
         prompt: `<span class="sa">${escapeHtml(item.head)}</span>`,
         sub: `${escapeHtml(item.iast || "")} · ${escapeHtml(item.category || "")}`,
-        kind, targetCard: item, opts: shuffle([item, ...dists]).map((c) => ({ ok: c.id === item.id, metaCard: c, html: `<span class="sa">${escapeHtml(c.artha_sa)}</span> — ${escapeHtml(c.artha_en.slice(0, 95))}` })),
+        kind, targetCard: slimCardForExam(item), opts: shuffle([item, ...dists]).map((c) => ({ ok: c.id === item.id, metaCard: slimCardForExam(c), html: `<span class="sa">${escapeHtml(c.artha_sa)}</span> — ${escapeHtml(c.artha_en.slice(0, 95))}` })),
         exp: `<span class="sa">${escapeHtml(item.head)}</span>: ${escapeHtml(item.artha_en)} (${escapeHtml(item.panini_note || "")})`
       };
     }
@@ -1319,7 +1339,7 @@
       return {
         prompt: `<span class="sa">${escapeHtml(item.dhatu)}</span> <span style="font-size:0.95rem;opacity:.75">(${(item.iast || formatDhatuIast(item.dhatu, item.subgroup))} · ${item.gana}${item.pada})</span>`,
         sub: `Conjugation: <span class="sa">${escapeHtml(item.lat_3sg)}</span>`,
-        kind, targetCard: item, opts: shuffle([item, ...dists]).map((c) => ({ ok: c.id === item.id, metaCard: c, html: `<span class="sa">${escapeHtml(c.artha_sa)}</span> — ${escapeHtml(c.artha_en)}` })),
+        kind, targetCard: slimCardForExam(item), opts: shuffle([item, ...dists]).map((c) => ({ ok: c.id === item.id, metaCard: slimCardForExam(c), html: `<span class="sa">${escapeHtml(c.artha_sa)}</span> — ${escapeHtml(c.artha_en)}` })),
         exp: `<span class="sa">${escapeHtml(item.dhatu)}</span> (${item.gana}${item.pada}, ${item.it_status}): <span class="sa">${escapeHtml(item.artha_sa)}</span> — ${escapeHtml(item.artha_en)}`
       };
     }
@@ -1328,7 +1348,7 @@
       return {
         prompt: `<span class="sa">${escapeHtml(item.dhatu)}</span> <span style="font-size:0.95rem;opacity:.75">(${item.gana}${item.pada})</span>`,
         sub: `Select the Pāṇinian Laṭ 3rd Sg. form for "${escapeHtml(item.artha_en)}":`,
-        kind, targetCard: item, opts: shuffle([item, ...dists]).map((c) => ({ ok: c.id === item.id, metaCard: c, html: `<span class="sa">${escapeHtml(c.lat_3sg)}</span> (${devToIast(c.lat_3sg)})` })),
+        kind, targetCard: slimCardForExam(item), opts: shuffle([item, ...dists]).map((c) => ({ ok: c.id === item.id, metaCard: slimCardForExam(c), html: `<span class="sa">${escapeHtml(c.lat_3sg)}</span> (${devToIast(c.lat_3sg)})` })),
         exp: `<span class="sa">${escapeHtml(item.dhatu)}</span> → <span class="sa">${escapeHtml(item.lat_3sg)}</span>.`
       };
     }
@@ -1343,7 +1363,7 @@
       return {
         prompt: `<span class="sa">${escapeHtml(item.dhatu)}</span> — <span class="sa">${escapeHtml(item.lat_3sg)}</span>`,
         sub: `Identify the Gaṇa, Pada & Iṭ status (${escapeHtml(item.artha_en)}):`,
-        kind, targetCard: item, opts: shuffle([item, ...dists]).map((c) => ({ ok: c.id === item.id, metaCard: c, html: escapeHtml(tag(c)) })),
+        kind, targetCard: slimCardForExam(item), opts: shuffle([item, ...dists]).map((c) => ({ ok: c.id === item.id, metaCard: slimCardForExam(c), html: escapeHtml(tag(c)) })),
         exp: `<span class="sa">${escapeHtml(item.dhatu)}</span> is ${escapeHtml(tag(item))}.`
       };
     }
@@ -1352,7 +1372,7 @@
       return {
         prompt: `<span class="sa">${escapeHtml(item.avyaya)}</span> <span style="font-size:0.95rem;opacity:.75">(${escapeHtml(item.iast)})</span>`,
         sub: `Category: ${escapeHtml(item.category_en)}`,
-        kind, targetCard: item, opts: shuffle([item, ...dists]).map((c) => ({ ok: c.id === item.id, metaCard: c, html: `<span class="sa">${escapeHtml(c.artha_sa)}</span> — ${escapeHtml(c.artha_en.slice(0, 90))}` })),
+        kind, targetCard: slimCardForExam(item), opts: shuffle([item, ...dists]).map((c) => ({ ok: c.id === item.id, metaCard: slimCardForExam(c), html: `<span class="sa">${escapeHtml(c.artha_sa)}</span> — ${escapeHtml(c.artha_en.slice(0, 90))}` })),
         exp: `<span class="sa">${escapeHtml(item.avyaya)}</span> (${escapeHtml(item.iast)}): ${escapeHtml(item.artha_en)}`
       };
     }
@@ -1364,9 +1384,9 @@
     return {
       prompt: `<span class="sa" style="font-size:1.18rem">${cloze}</span>`,
       sub: `${escapeHtml(ex.source)}<br><em>${escapeHtml(ex.translation)}</em>`,
-      kind: isDh ? "cloze_dh" : "cloze_avy", targetCard: item,
+      kind: isDh ? "cloze_dh" : "cloze_avy", targetCard: slimCardForExam(item),
       opts: shuffle([item, ...dists]).map((c) => ({
-        ok: c.id === item.id, metaCard: c,
+        ok: c.id === item.id, metaCard: slimCardForExam(c),
         html: isDh ? `<span class="sa">${escapeHtml(c.dhatu)}</span> (${c.gana}${c.pada}) — ${escapeHtml(c.artha_en)}` : `<span class="sa">${escapeHtml(c.avyaya)}</span> (${escapeHtml(c.iast)})`
       })),
       exp: `Verse: <span class="sa">${ex.quote_html}</span>`
@@ -1599,13 +1619,13 @@
         } else {
           fb.className = "ap-feedback bad";
           const _exp = window.SastrasvamExplain;
-          if (_exp && q.targetCard) {
+          if (_exp && q.targetCard) try {
             if (q.kind === "dhatu_gana") fb.innerHTML = _exp.explainDhatuWrong("gana", q.targetCard, chosen?.metaCard, "");
             else if (q.kind === "dhatu_lat") fb.innerHTML = _exp.explainDhatuWrong("lat_form", q.targetCard, chosen?.metaCard, "");
             else if (q.kind === "dhatu_m" || q.kind === "cloze_dh") fb.innerHTML = _exp.explainDhatuWrong(q.kind === "cloze_dh" ? "cloze" : "meaning", q.targetCard, chosen?.metaCard, "");
             else if (q.kind === "avy_m" || q.kind === "cloze_avy") fb.innerHTML = _exp.explainAvyayaWrong("meaning", q.targetCard, chosen?.metaCard, "");
             else fb.innerHTML = _exp.explainGrammarWrong("grammar", q.targetCard, chosen?.metaCard, "", q.exp);
-          } else {
+          } catch (_) { fb.innerHTML = `<strong>✗ Incorrect.</strong> ${q.exp}`; } else {
             fb.innerHTML = `<strong>✗ Incorrect.</strong> ${q.exp}`;
           }
         }
