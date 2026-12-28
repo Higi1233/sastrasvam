@@ -274,9 +274,16 @@ function handleMcqAnswer(selectedBtn) {
     else if (btn === selectedBtn && !isCorrect) btn.classList.add("wrong");
   });
 
-  el("mcq-feedback").textContent = isCorrect
-    ? "Correct!"
-    : `Correct answer: ${currentMcqItem.lat_3sg} — ${currentMcqItem.artha_en}`;
+  const chosenObj = allDhatus.find((x) => x.id === chosenId) || null;
+  if (window.SastrasvamExplain) {
+    el("mcq-feedback").innerHTML = isCorrect
+      ? `<strong>✓ Correct!</strong> ` + window.SastrasvamExplain.renderDiagnosticBox("", `${window.SastrasvamExplain.explainGanaRule(currentMcqItem)}. ${window.SastrasvamExplain.explainPadaRule(currentMcqItem)} ${window.SastrasvamExplain.explainItRule(currentMcqItem)}`)
+      : window.SastrasvamExplain.explainDhatuWrong("meaning", currentMcqItem, chosenObj, selectedBtn.textContent);
+  } else {
+    el("mcq-feedback").textContent = isCorrect
+      ? "Correct!"
+      : `Correct answer: ${currentMcqItem.lat_3sg} — ${currentMcqItem.artha_en}`;
+  }
   el("btn-mcq-next").classList.remove("hidden");
 }
 

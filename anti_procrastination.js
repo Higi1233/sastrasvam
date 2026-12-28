@@ -1538,10 +1538,10 @@
       });
       if (chosen && chosen.isCorrect) {
         fb.className = "ap-feedback ok";
-        fb.innerHTML = `<strong>✓ Correct!</strong> ${q.explanation}`;
+        fb.innerHTML = `<strong>✓ Correct!</strong> ${q.explanation}` + (s.deck === "dhatu" && q.format === "gana" && window.SastrasvamExplain ? `<div style="margin-top:0.35rem;font-size:0.82rem;opacity:.92">${window.SastrasvamExplain.explainPadaRule(getCardById("dhatu", q.cardId))}</div>` : "");
       } else {
         fb.className = "ap-feedback bad";
-        fb.innerHTML = `<strong>✗ Heart Lost (-1 ♥) — Logged for 2× Recovery & Day+1 Error Log.</strong><br>${q.explanation}`;
+        fb.innerHTML = `<strong>✗ Heart Lost (-1 ♥) — Logged for 2× Recovery & Day+1 Error Log.</strong>${buildContrastiveWrongHtml(s.deck, q, chosen)}`;
       }
       fb.classList.remove("hidden");
       nextBtn.textContent = s.hearts <= 0 ? "View Exam Result →" : (s.index + 1 >= s.questions.length ? "Finish Exam →" : "Next Question →");
@@ -1586,6 +1586,23 @@
       saveActiveExamSession(s, true);
       renderModalSession();
     });
+  }
+
+  function buildContrastiveWrongHtml(deck, q, chosenOpt) {
+    const exp = window.SastrasvamExplain;
+    if (!exp) return q.explanation;
+    const targetCard = getCardById(deck, q.cardId);
+    const chosenCard = chosenOpt && chosenOpt.id ? getCardById(deck, chosenOpt.id) : null;
+    if (deck === "dhatu" && targetCard) {
+      return exp.explainDhatuWrong(q.format, targetCard, chosenCard, chosenOpt?.label || "");
+    }
+    if (deck === "avyaya" && targetCard) {
+      return exp.explainAvyayaWrong(q.format, targetCard, chosenCard, chosenOpt?.label || "");
+    }
+    if (targetCard) {
+      return exp.explainGrammarWrong(deck, targetCard, chosenCard, chosenOpt?.label || "", q.explanation);
+    }
+    return q.explanation;
   }
 
   function renderRecoveryQuestion() {
@@ -1635,7 +1652,7 @@
           : `<strong>✓ Pass 1/2 Complete!</strong> You'll see this card once more in reverse format to finish 2× recovery.<br>${q.explanation}`;
       } else {
         fb.className = "ap-feedback bad";
-        fb.innerHTML = `<strong>✗ Missed — Counter Reset to 0/2!</strong> Study the answer carefully:<br>${q.explanation}`;
+        fb.innerHTML = `<strong>✗ Missed — Counter Reset to 0/2!</strong>${buildContrastiveWrongHtml(s.deck, q, chosen)}`;
       }
       fb.classList.remove("hidden");
       nextBtn.classList.remove("hidden");
@@ -1757,7 +1774,7 @@
           s.failed += 1;
           logError(s.deck, cardId, "error_miss", q.format, opt.label);
           enqueueRecovery(s.deck, cardId, "error_miss");
-          fbHtml = `<strong>✗ Relapsed!</strong> Reset to <strong>Day+1</strong> and added to <strong>2× Recovery</strong>.<br>${q.explanation}`;
+          fbHtml = `<strong>✗ Relapsed!</strong> Reset to <strong>Day+1</strong> and added to <strong>2× Recovery</strong>.${buildContrastiveWrongHtml(s.deck, q, opt)}`;
         }
         s._fbHtml = fbHtml;
         s._fbOk = !!opt.isCorrect;

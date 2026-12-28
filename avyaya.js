@@ -259,9 +259,13 @@
         }
         optsWrap.querySelectorAll(".avy-mcq-opt").forEach((b) => (b.disabled = true));
         $("avy-mcq-score").textContent = `Score: ${mcqCorrect} / ${mcqTotal} · Streak: ${mcqStreak}`;
-        fb.innerHTML = `<strong>${isRight ? "Correct!" : "Incorrect."}</strong> ` +
-          `<span class="sa">${target.avyaya}</span> (${target.iast}): <span class="sa">${target.artha_sa}</span> — ${target.artha_en}` +
-          (target.panini_note ? `<br><em>${target.panini_note}</em>` : "");
+        if (!isRight && window.SastrasvamExplain) {
+          fb.innerHTML = window.SastrasvamExplain.explainAvyayaWrong("meaning", target, choice, shortMeaning(choice));
+        } else {
+          fb.innerHTML = `<strong>${isRight ? "✓ Correct!" : "✗ Incorrect."}</strong> ` +
+            `<span class="sa">${target.avyaya}</span> (${target.iast}): <span class="sa">${target.artha_sa}</span> — ${target.artha_en}` +
+            (target.panini_note ? `<br><em>${target.panini_note}</em>` : "");
+        }
         fb.classList.remove("hidden");
       });
       optsWrap.appendChild(btn);

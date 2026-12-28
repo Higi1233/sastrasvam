@@ -3589,3 +3589,208 @@ html[data-theme="light"] .vv-footer-left button {
     text-align: center;
   }
 }
+
+/* ==================== Vertical Auto-Scrolling Dhātu Conjugations & Quiz Explanations ==================== */
+.vv-conj-box {
+  margin: 0.9rem 0 0.85rem;
+  border: 1px solid rgba(224, 169, 82, 0.28);
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.58);
+  padding: 0.72rem 0.85rem;
+  text-align: left;
+  cursor: default;
+}
+html[data-theme="light"] .vv-conj-box {
+  background: rgba(255, 251, 240, 0.92);
+  border-color: rgba(180, 120, 30, 0.3);
+}
+.vv-conj-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.5rem;
+}
+.vv-conj-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent, #e0a952);
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+.vv-conj-pada-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.12rem 0.48rem;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.18);
+  border: 1px solid rgba(129, 140, 248, 0.38);
+  color: #c7d2fe;
+}
+html[data-theme="light"] .vv-conj-pada-tag {
+  color: #3730a3;
+  background: #eef2ff;
+}
+.vv-conj-actions {
+  display: flex;
+  gap: 0.35rem;
+}
+.vv-conj-ctrl {
+  background: rgba(148, 163, 184, 0.1);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  color: var(--text, #e2e8f0);
+  border-radius: 8px;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.vv-conj-ctrl:hover {
+  border-color: var(--accent, #e0a952);
+  color: var(--accent, #e0a952);
+}
+.vv-conj-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.32rem;
+  margin-bottom: 0.55rem;
+}
+.vv-conj-chip {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  color: var(--vv-muted, #94a3b8);
+  border-radius: 999px;
+  padding: 0.16rem 0.58rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.vv-conj-chip.active {
+  background: rgba(224, 169, 82, 0.2);
+  border-color: rgba(224, 169, 82, 0.65);
+  color: var(--accent, #f6d38b);
+}
+html[data-theme="light"] .vv-conj-chip.active {
+  color: #92400e;
+}
+
+.vv-conj-viewport {
+  position: relative;
+  height: 152px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: rgba(8, 13, 24, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+}
+html[data-theme="light"] .vv-conj-viewport {
+  background: rgba(255, 255, 255, 0.85);
+}
+.vv-conj-track {
+  display: flex;
+  flex-direction: column;
+  animation: vvConjLoop var(--vv-dur, 40s) linear infinite;
+  will-change: transform;
+}
+.vv-conj-viewport:hover .vv-conj-track,
+.vv-conj-viewport.is-paused .vv-conj-track {
+  animation-play-state: paused;
+}
+.vv-conj-viewport.is-paused {
+  overflow-y: auto;
+  mask-image: none;
+  -webkit-mask-image: none;
+}
+@keyframes vvConjLoop {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-50%); }
+}
+.vv-conj-row {
+  display: grid;
+  grid-template-columns: 96px minmax(92px, auto) 1fr;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.36rem 0.68rem;
+  border-bottom: 1px dashed rgba(148, 163, 184, 0.12);
+  cursor: pointer;
+  transition: background 0.14s;
+}
+.vv-conj-row:hover {
+  background: rgba(224, 169, 82, 0.12);
+}
+.vv-conj-tag {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.72rem;
+  color: var(--vv-muted, #94a3b8);
+  white-space: nowrap;
+}
+.vv-conj-form {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--accent, #f6d38b);
+  white-space: nowrap;
+}
+html[data-theme="light"] .vv-conj-form {
+  color: #9a5b0c;
+}
+.vv-conj-meta {
+  font-size: 0.75rem;
+  color: var(--vv-muted, #94a3b8);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.vv-conj-voice {
+  font-style: normal;
+  color: #a5b4fc;
+  font-weight: 600;
+}
+
+/* Contrastive Wrong/Right Quiz Explanation Card */
+.qe-box {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-align: left;
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+.qe-wrong {
+  padding: 0.55rem 0.75rem;
+  border-radius: 10px;
+  background: rgba(244, 63, 94, 0.1);
+  border-left: 3px solid #fb7185;
+  color: var(--text, #f1f5f9);
+}
+.qe-right {
+  padding: 0.55rem 0.75rem;
+  border-radius: 10px;
+  background: rgba(16, 185, 129, 0.1);
+  border-left: 3px solid #34d399;
+  color: var(--text, #f1f5f9);
+}
+.qe-lbl {
+  font-weight: 700;
+  margin-right: 0.25rem;
+}
+.qe-wrong .qe-lbl { color: #fda4af; }
+.qe-right .qe-lbl { color: #6ee7b7; }
+html[data-theme="light"] .qe-wrong { background: #fff1f2; color: #1c1917; }
+html[data-theme="light"] .qe-right { background: #ecfdf5; color: #1c1917; }
+html[data-theme="light"] .qe-wrong .qe-lbl { color: #be123c; }
+html[data-theme="light"] .qe-right .qe-lbl { color: #047857; }
+
+@media (max-width: 600px) {
+  .vv-conj-row {
+    grid-template-columns: 78px auto 1fr;
+    gap: 0.4rem;
+    padding: 0.34rem 0.5rem;
+  }
+  .vv-conj-form { font-size: 0.94rem; }
+}

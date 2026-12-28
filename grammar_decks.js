@@ -488,7 +488,7 @@
         badge: `Gaṇa ${v.gana}${v.pada} · ${lk} · ${persons[slot]}`,
         main: `${esc(v.dhatu)} <span style="font-size:1rem;opacity:.75">(${esc(v.iast)})</span>`,
         sub: `Select the <strong>${lk} · ${persons[slot]}</strong> form for "${esc(v.meaning)}":`,
-        opts: opts.map((o) => ({ ok: o === ans, html: `<span class="sa" style="font-size:1.1rem">${esc(o)}</span>`, say: o })),
+        opts: opts.map((o) => { const fIdx = v.forms[lk].indexOf(o); return { ok: o === ans, wrongHint: `You chose <strong class="sa">${esc(o)}</strong>, which is <strong>${lk} · ${persons[fIdx] || "another slot"}</strong> rather than <strong>${lk} · ${persons[slot]}</strong>.`, html: `<span class="sa" style="font-size:1.1rem">${esc(o)}</span>`, say: o }; }),
         exp: `${esc(v.dhatu)} (${lk}, ${persons[slot]}) = <strong class="sa">${esc(ans)}</strong>`,
         sayAns: ans,
       };
@@ -504,7 +504,7 @@
         badge: `${stem.rows[rIdx][0]} · ${numLbl}`,
         main: esc(stem.stem),
         sub: esc(stem.label),
-        opts: opts.map((o) => ({ ok: o === ans, html: `<span class="sa" style="font-size:1.1rem">${esc(o)}</span>`, say: o })),
+        opts: opts.map((o) => { let slotDesc = "another Vibhakti/Vacana"; for (let ri = 0; ri < 7; ri++) { for (let ci = 1; ci <= 3; ci++) { if (stem.rows[ri][ci] === o) slotDesc = `${stem.rows[ri][0]} · ${["","Sg.","Du.","Pl."][ci]}`; } } return { ok: o === ans, wrongHint: `You chose <strong class="sa">${esc(o)}</strong>, which is <strong>${esc(slotDesc)}</strong> of <span class="sa">${esc(stem.stem)}</span>, not <strong>${esc(stem.rows[rIdx][0])} · ${numLbl}</strong>.`, html: `<span class="sa" style="font-size:1.1rem">${esc(o)}</span>`, say: o }; }),
         exp: `${esc(stem.stem)} (${esc(stem.rows[rIdx][0])}, ${numLbl}) = <strong class="sa">${esc(ans)}</strong>`,
         sayAns: ans,
       };
@@ -515,7 +515,7 @@
         badge: "Kṛdanta Tense & Prakaraṇa Classification",
         main: esc(d.prompt),
         sub: "Identify the exact Pāṇinian Kṛdanta tense/classification:",
-        opts: d.opts.slice().sort(() => Math.random() - 0.5).map((o) => ({ ok: o === d.ans, html: `<span class="sa">${esc(o)}</span>` })),
+        opts: d.opts.slice().sort(() => Math.random() - 0.5).map((o) => ({ ok: o === d.ans, wrongHint: `You chose <strong>${esc(o)}</strong>, which does not match this Kṛdanta suffix/tense.`, html: `<span class="sa">${esc(o)}</span>` })),
         exp: esc(d.exp),
         sayAns: d.prompt.split(" ")[0].trim(),
       };
@@ -526,7 +526,7 @@
         badge: "Pāṇinian Taddhita Derivation",
         main: esc(d.prompt),
         sub: "Select the correctly derived Taddhita form:",
-        opts: d.opts.slice().sort(() => Math.random() - 0.5).map((o) => ({ ok: o === d.ans, html: `<span class="sa" style="font-size:1.1rem">${esc(o)}</span>`, say: o })),
+        opts: d.opts.slice().sort(() => Math.random() - 0.5).map((o) => ({ ok: o === d.ans, wrongHint: `You chose <strong class="sa">${esc(o)}</strong>, which does not apply the exact Taddhita Vṛddhi/suffix rule here.`, html: `<span class="sa" style="font-size:1.1rem">${esc(o)}</span>`, say: o })),
         exp: esc(d.exp),
         sayAns: d.ans,
       };
@@ -541,7 +541,7 @@
           badge: `${MOD_META[mod].short} Reverse Recall · ${target.category}`,
           main: `<span style="font-size:1.2rem">${esc(target.artha_sa)}</span>`,
           sub: esc(target.artha_en),
-          opts: choices.map((c) => ({ ok: c.id === target.id, html: `<span class="sa" style="font-weight:700">${esc(c.head)}</span> <span style="opacity:.75">(${esc(c.iast)})</span>` })),
+          opts: choices.map((c) => ({ ok: c.id === target.id, wrongHint: `You chose <strong class="sa">${esc(c.head)}</strong> (${esc(c.iast)}), which means <em>"${esc(c.artha_en)}"</em> (${esc(c.panini_note)}).`, html: `<span class="sa" style="font-weight:700">${esc(c.head)}</span> <span style="opacity:.75">(${esc(c.iast)})</span>` })),
           exp: `<strong class="sa">${esc(target.head)}</strong> — ${esc(target.panini_note)}`,
           sayAns: target.head,
         };
@@ -550,7 +550,7 @@
           badge: `${MOD_META[mod].short} Rule & Meaning · ${target.category}`,
           main: esc(target.head),
           sub: `${esc(target.iast)} · ${esc(target.panini_note)}`,
-          opts: choices.map((c) => ({ ok: c.id === target.id, html: `<span class="sa">${esc(c.artha_sa)}</span> — ${esc(c.artha_en.slice(0, 105))}` })),
+          opts: choices.map((c) => ({ ok: c.id === target.id, wrongHint: `That rule belongs to <strong class="sa">${esc(c.head)}</strong> (${esc(c.iast)} · ${esc(c.category)}), not <span class="sa">${esc(target.head)}</span>.`, html: `<span class="sa">${esc(c.artha_sa)}</span> — ${esc(c.artha_en.slice(0, 105))}` })),
           exp: `<strong class="sa">${esc(target.head)}</strong>: ${esc(target.artha_en)} (${esc(target.panini_note)})`,
           sayAns: target.head,
         };
@@ -747,7 +747,15 @@
           const fb = host.querySelector("#gd-drill-fb");
           if (fb) {
             fb.className = `ap-feedback ${ok ? "ok" : "bad"}`;
-            fb.innerHTML = `<strong>${ok ? "✓ Correct!" : "✗ Incorrect."}</strong> ${qObj.exp}`;
+            const chosenOpt = qObj.opts[idx];
+            if (!ok && window.SastrasvamExplain) {
+              fb.innerHTML = window.SastrasvamExplain.explainParadigmWrong(
+                chosenOpt?.wrongHint || "That option does not satisfy the Pāṇinian rule requested.",
+                qObj.exp
+              );
+            } else {
+              fb.innerHTML = `<strong>${ok ? "✓ Correct!" : "✗ Incorrect."}</strong> ${qObj.exp}`;
+            }
             fb.classList.remove("hidden");
           }
           const nx = host.querySelector("#gd-drill-next");
