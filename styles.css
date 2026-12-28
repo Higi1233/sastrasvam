@@ -5412,3 +5412,110 @@ html[data-theme="light"] .sn-ex-pill {
   }
   .sn-branch-pills > *, .sn-mode-toggle > * { flex: 0 0 auto; white-space: nowrap; }
 }
+
+/* ==================== Phase 3: 22 Upasarga Combinator (/upasarga) ==================== */
+.up-karika-bar {
+  text-align: center;
+  padding: 0.6rem 0.9rem;
+  border-radius: 12px;
+  background: rgba(224, 169, 82, 0.08);
+  border: 1px solid rgba(224, 169, 82, 0.28);
+  color: var(--accent, #f6d38b);
+  font-size: 0.96rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+html[data-theme="light"] .up-karika-bar { color: #92400e; }
+
+.up-chip-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.38rem;
+  margin-bottom: 0.75rem;
+}
+
+.up-combo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(285px, 1fr));
+  gap: 0.75rem;
+}
+.up-combo-card {
+  background: var(--vv-card-bg, linear-gradient(180deg, #101726 0%, #0c1220 100%));
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 15px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.36rem;
+  transition: border-color 0.16s ease, transform 0.14s ease;
+}
+.up-combo-card:hover {
+  border-color: rgba(224, 169, 82, 0.45);
+  transform: translateY(-1px);
+}
+.up-cc-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+.up-cc-eq {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.22rem;
+}
+.up-cc-form {
+  font-size: 1.24rem;
+  font-weight: 700;
+  color: var(--accent, #f6d38b);
+}
+html[data-theme="light"] .up-cc-form { color: #9a5b0c; }
+.up-cc-iast {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.78rem;
+  color: #93b4f5;
+}
+html[data-theme="light"] .up-cc-iast { color: #2563eb; }
+.up-cc-mean {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--text, #f8fafc);
+  line-height: 1.42;
+}
+.up-cc-krt {
+  font-size: 0.82rem;
+  color: var(--text, #e2e8f0);
+  padding: 0.32rem 0.55rem;
+  border-radius: 8px;
+  background: rgba(99, 102, 241, 0.11);
+  border: 1px solid rgba(129, 140, 248, 0.22);
+}
+html[data-theme="light"] .up-cc-krt { background: #eef2ff; color: #1e1b4b; }
+.up-cc-lbl {
+  font-weight: 700;
+  color: #a5b4fc;
+  margin-right: 0.25rem;
+}
+html[data-theme="light"] .up-cc-lbl { color: #3730a3; }
+.up-cc-note {
+  font-size: 0.77rem;
+  line-height: 1.46;
+  color: var(--vv-muted, #94a3b8);
+}
+.up-cc-foot {
+  margin-top: 0.2rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 768px) {
+  .up-chip-strip {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .up-chip-strip > * { flex: 0 0 auto; white-space: nowrap; }
+  .up-combo-grid { grid-template-columns: 1fr; }
+}

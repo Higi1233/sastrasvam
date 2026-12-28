@@ -626,6 +626,251 @@
     return raw.replace(/^to\s+/i, "").trim().slice(0, 32) || "act";
   }
 
+  /* ==================== Phase 3: Liṭ (Perfect), Karmaṇi (Passive), Ṇijanta (Causative) & Sannanta (Desiderative) ==================== */
+  const CURATED_LIT = {
+    "भवति":  ["बभूव","बभूवतुः","बभूवुः","बभूविथ","बभूवथुः","बभूव","बभूव","बभूविव","बभूविम"],
+    "अस्ति":  ["आस","आसतुः","आसुः","आसिथ","आसथुः","आस","आस","आसिव","आसिम"],
+    "गच्छति": ["जगाम","जग्मतुः","जग्मुः","जगमिथ","जग्मथुः","जग्म","जगाम","जग्मिव","जग्मिम"],
+    "पश्यति": ["ददर्श","ददृशतुः","ददृशुः","ददर्शिथ","ददृशथुः","ददृश","ददर्श","ददृशिव","ददृशिम"],
+    "वक्ति":  ["उवाच","ऊचतुः","ऊचुः","उवक्थ","ऊचथुः","ऊच","उवाच","ऊचिव","ऊचिम"],
+    "ब्रवीति": ["उवाच","ऊचतुः","ऊचुः","उवक्थ","ऊचथुः","ऊच","उवाच","ऊचिव","ऊचिम"],
+    "करोति":  ["चकार","चक्रतुः","चक्रुः","चकर्थ","चक्रथुः","चक्र","चकार","चकृव","चकृम"],
+    "ददाति":  ["ददौ","ददतुः","ददुः","ददिथ","ददथुः","दद","ददौ","ददिव","ददिम"],
+    "दधाति":  ["दधौ","दधतुः","दधुः","दधिथ","दधथुः","दध","दधौ","दधिव","दधिम"],
+    "जानाति": ["जज्ञौ","जज्ञतुः","जज्ञुः","जज्ञिथ","जज्ञथुः","जज्ञ","जज्ञौ","जज्ञिव","जज्ञिम"],
+    "शृणोति": ["शुश्राव","शुश्रुवतुः","शुश्रुवुः","शुश्रोथ","शुश्रुवथुः","शुश्रुव","शुश्राव","शुश्रुव","शुश्रुम"],
+    "वेत्ति":  ["विवेद","विविदतुः","विविदुः","विवेदिथ","विविदथुः","विविद","विवेद","विविदिव","विविदिम"],
+    "हन्ति":  ["जघान","जघ्नतुः","जघ्नुः","जघनिथ","जघ्नथुः","जघ्न","जघान","जघ्निव","जघ्निम"],
+    "तिष्ठति": ["तस्थौ","तस्थतुः","तस्थुः","तस्थिथ","तस्थथुः","तस्थ","तस्थौ","तस्थिव","तस्थिम"],
+    "पतति":   ["पपात","पेततुः","पेतुः","पेतिथ","पेतथुः","पेत","पपात","पेतिव","पेतिम"],
+    "पठति":   ["पपाठ","पेठतुः","पेठुः","पेठिथ","पेठथुः","पेठ","पपाठ","पेठिव","पेठिम"],
+    "लिखति":  ["लिलेख","लिलिखतुः","लिलिखुः","लिलिखिथ","लिलिखथुः","लिलिख","लिलेख","लिलिखिव","लिलिखिम"],
+    "नयति":   ["निनाय","निन्यतुः","निन्युः","निनेथ","निन्यथुः","निन्य","निनाय","निन्यिव","निन्यिम"],
+    "हरति":   ["जहार","जह्रतुः","जह्रुः","जहर्थ","जह्रथुः","जह्र","जहार","जह्रिव","जह्रिम"],
+    "वसति":   ["उवास","ऊषतुः","ऊषुः","उवसिथ","ऊषथुः","ऊष","उवास","ऊषिव","ऊषिम"],
+    "वहति":   ["उवाह","ऊहतुः","ऊहुः","उवहिथ","ऊहथुः","ऊह","उवाह","ऊहिव","ऊहिम"],
+    "जयति":   ["जिगाय","जिग्यतुः","जिग्युः","जिगेथ","जिग्यथुः","जिग्य","जिगाय","जिग्यिव","जिग्यिम"],
+    "विशति":  ["विवेश","विविशतुः","विविशुः","विवेशिथ","विविशथुः","विविश","विवेश","विविशिव","विविशिम"],
+    "सृजति":  ["ससर्ज","ससृजतुः","ससृजुः","ससृजिथ","ससृजथुः","ससृज","ससर्ज","ससृजिव","ससृजिम"],
+    "मुञ्चति": ["मुमोच","मुमुचतुः","मुमुचुः","मुमोचिथ","मुमुचथुः","मुमुच","मुमोच","मुमुचिव","मुमुचिम"],
+    "स्मरति": ["सस्मार","सस्मरतुः","सस्मरुः","सस्मर्थ","सस्मरथुः","सस्मर","सस्मार","सस्मरिव","सस्मरिम"],
+    "तरति":   ["ततार","तेरतुः","तेरुः","तेरिथ","तेरथुः","तेर","ततार","तेरिव","तेरिम"],
+    "लभते":   ["लेभे","लेभाते","लेभिरे","लेभिषे","लेभाथे","लेभिध्वे","लेभे","लेभिवहे","लेभिमहे"],
+    "वर्तते": ["ववृते","ववृताते","ववृतिरे","ववृतिषे","ववृताथे","ववृतिध्वे","ववृते","ववृतिवहे","ववृतिमहे"],
+    "मन्यते": ["मेने","मेनाते","मेनिरे","मेनिषे","मेनाथे","मेनिध्वे","मेने","मेनिवहे","मेनिमहे"],
+    "जायते":  ["जज्ञे","जज्ञाते","जज्ञिरे","जज्ञिषे","जज्ञाथे","जज्ञिध्वे","जज्ञे","जज्ञिवहे","जज्ञिमहे"],
+    "सेवते":  ["सिषेवे","सिषेवाते","सिषेविरे","सिषेविषे","सिषेवाथे","सिषेविध्वे","सिषेवे","सिषेविवहे","सिषेविमहे"],
+    "रमते":   ["रेमे","रेमाते","रेमिरे","रेमिषे","रेमाथे","रेमिध्वे","रेमे","रेमिवहे","रेमिमहे"],
+  };
+
+  // Curated exact Karmaṇi (Passive) stems (stem ending in -य, conjugated in Ātmanepada!)
+  const CURATED_KARMANI = {
+    "भवति": "भूय", "करोति": "क्रिय", "ददाति": "दीय", "दधाति": "धीय", "जानाति": "ज्ञाय",
+    "शृणोति": "श्रूय", "पश्यति": "दृश्य", "वक्ति": "उच्य", "ब्रवीति": "उच्य", "वदति": "उद्य",
+    "गच्छति": "गम्य", "तिष्ठति": "स्थीय", "पिबति": "पीय", "पाति": "पाय", "नयति": "नीय",
+    "हरति": "ह्रिय", "धरति": "ध्रिय", "बिभर्ति": "भ्रिय", "स्मरति": "स्मर्य", "तरति": "तीर्य",
+    "सरति": "स्रिय", "जयति": "जीय", "लभते": "लभ्य", "गृह्णाति": "गृह्य", "पृच्छति": "पृच्छ्य",
+    "वसति": "उष्य", "वहति": "उह्य", "यजति": "इज्य", "स्वपिति": "सुप्य", "मुञ्चति": "मुच्य",
+    "युनक्ति": "युज्य", "भुनक्ति": "भुज्य", "भिनत्ति": "भिद्य", "छिनत्ति": "छिद्य", "हन्ति": "हन्य",
+    "पठति": "पठ्य", "लिखति": "लिख्य", "पचति": "पच्य", "त्यजति": "त्यज्य", "भजति": "भज्य",
+    "रक्षति": "रक्ष्य", "विशति": "विश्य", "सृजति": "सृज्य", "क्षिपति": "क्षिप्य", "स्पृशति": "स्पृश्य",
+    "वेत्ति": "विद्य", "मन्यते": "मन्य", "सेवते": "सेव्य", "आप्नोति": "आप्य", "शक्नोति": "शक्य",
+    "गायति": "गीय", "ध्यायति": "ध्याय", "दाति": "दीय", "माति": "मीय", "याति": "याय",
+  };
+
+  // Curated exact Ṇijanta (Causative) stems (thematic stem ending in -अय)
+  const CURATED_NIJANTA = {
+    "भवति": "भावय", "गच्छति": "गमय", "तिष्ठति": "स्थापय", "ददाति": "दापय", "दधाति": "धापय",
+    "जानाति": "ज्ञापय", "करोति": "कारय", "पश्यति": "दर्शय", "शृणोति": "श्रावय", "नयति": "नायय",
+    "हरति": "हारय", "पठति": "पाठय", "लिखति": "लेखय", "पचति": "पाचय", "बोधति": "बोधय",
+    "वर्तते": "वर्तय", "जायते": "जनय", "म्रियते": "मारय", "हन्ति": "घातय", "पिबति": "पायय",
+    "वसति": "वासय", "वहति": "वाहय", "मुञ्चति": "मोचय", "युनक्ति": "योजय", "भुनक्ति": "भोजय",
+    "शाम्यति": "शमय", "दाम्यति": "दमय", "तुष्यति": "तोषय", "तरति": "तारय", "धरति": "धारय",
+    "स्मरति": "स्मारय", "वदति": "वादय", "वक्ति": "वाचय", "विशति": "प्रवेशय", "लभते": "लम्भय",
+    "रमते": "रमय", "क्षिपति": "क्षेपय", "नश्यति": "नाशय", "वेत्ति": "वेदय", "जीवति": "जीवय",
+    "जयति": "जापय", "सृजति": "सर्जय", "पृच्छति": "प्रच्छय", "आप्नोति": "आपय", "याति": "यापय",
+  };
+
+  // Curated exact Sannanta (Desiderative) stems ([stem, voice])
+  const CURATED_SANNANTA = {
+    "भवति": ["बुभूष", "P"], "गच्छति": ["जिगमिष", "P"], "तिष्ठति": ["तिष्ठास", "P"],
+    "करोति": ["चिकीर्ष", "P"], "ददाति": ["दित्स", "P"], "दधाति": ["धित्स", "P"],
+    "जानाति": ["जिज्ञास", "A"], "शृणोति": ["शुश्रूष", "A"], "पश्यति": ["दिदृक्ष", "A"],
+    "वक्ति": ["विवक्ष", "P"], "वदति": ["विवदिष", "P"], "पिबति": ["पिपास", "P"],
+    "नयति": ["निनीष", "P"], "हरति": ["जिहीर्ष", "P"], "लभते": ["लिप्स", "A"],
+    "वेत्ति": ["विविदिष", "P"], "जीवति": ["जिजीविष", "P"], "मुञ्चति": ["मुमुक्ष", "P"],
+    "भुनक्ति": ["बुभुक्ष", "A"], "युध्यते": ["युयुत्स", "A"], "हन्ति": ["जिघांस", "P"],
+    "पठति": ["पिपठिष", "P"], "म्रियते": ["मुमूर्ष", "P"], "आप्नोति": ["ईप्स", "P"],
+    "पतति": ["पित्स", "P"], "जयति": ["जिगीष", "P"], "स्मरति": ["सुस्मूर्ष", "P"],
+    "युनक्ति": ["युयुक्ष", "P"], "तरति": ["तितीर्ष", "P"], "पचति": ["पिपक्ष", "P"],
+  };
+
+  function abhyasaCons(ch) {
+    // Pāṇinian Abhyāsa reduplication consonant simplification (7.4.60–62 कुहोश्चुः, अभ्यासे चर्च)
+    const map = {
+      "क":"च","ख":"च","ग":"ज","घ":"ज","ह":"ज",
+      "च":"च","छ":"च","ज":"ज","झ":"ज",
+      "ट":"ट","ठ":"ट","ड":"ड","ढ":"ड",
+      "त":"त","थ":"त","द":"द","ध":"द",
+      "प":"प","फ":"प","ब":"ब","भ":"ब",
+      "य":"य","र":"र","ल":"ल","व":"व",
+      "श":"श","ष":"स","स":"स","न":"न","म":"म",
+    };
+    return map[ch] || ch;
+  }
+
+  function deriveLitForms(d, cleanLat, voice) {
+    if (CURATED_LIT[cleanLat]) return CURATED_LIT[cleanLat];
+    const base = cleanLat.replace(/(ति|ते)$/, "");
+    // Gaṇa 10 (Curādi) & long/heavy-initial roots use Periphrastic Perfect (आम् + चकार / चक्रे, Pāṇ. 3.1.35–36)!
+    const startsHeavyVowel = /^[आइईउऊऋएऐओऔ]/.test(base);
+    if (d.gana === 10 || startsHeavyVowel) {
+      const peri = stripHalant(base) + "ाम्";
+      const auxP = ["चकार","चक्रतुः","चक्रुः","चकर्थ","चक्रथुः","चक्र","चकार","चकृव","चकृम"];
+      const auxA = ["चक्रे","चक्राते","चक्रिरे","चकृषे","चक्राथे","चकृध्वे","चक्रे","चकृवहे","चकृमहे"];
+      const aux = voice === "A" ? auxA : auxP;
+      return aux.map((a) => `${peri} ${a}`);
+    }
+    // Simple automatic reduplicated Perfect (3sg/3du/3pl/etc.) for regular consonant-initial roots
+    const c0 = base[0];
+    const ab = abhyasaCons(c0);
+    const hasI = /^[क-ह][िीेै]/.test(base);
+    const hasU = /^[क-ह][ुूोौ]/.test(base);
+    const abSyl = ab + (hasI ? "ि" : hasU ? "ु" : "");
+    const cleanB = stripHalant(base);
+    if (voice === "A") {
+      return [
+        abSyl + cleanB + "े", abSyl + cleanB + "ाते", abSyl + cleanB + "िरे",
+        abSyl + cleanB + "िषे", abSyl + cleanB + "ाथे", abSyl + cleanB + "िध्वे",
+        abSyl + cleanB + "े", abSyl + cleanB + "िवहे", abSyl + cleanB + "िमहे",
+      ];
+    }
+    return [
+      abSyl + cleanB, abSyl + cleanB + "तुः", abSyl + cleanB + "ुः",
+      abSyl + cleanB + "िथ", abSyl + cleanB + "थुः", abSyl + cleanB,
+      abSyl + cleanB, abSyl + cleanB + "िव", abSyl + cleanB + "िम",
+    ];
+  }
+
+  function deriveKarmaniStem(d, cleanLat) {
+    if (CURATED_KARMANI[cleanLat]) return CURATED_KARMANI[cleanLat];
+    const base = cleanLat.replace(/(ति|ते)$/, "");
+    if (d.gana === 10) return base.replace(/य$/, "") + "्य";
+    if (d.gana === 4 && base.endsWith("य")) return base;
+    if ((d.gana === 5 || d.gana === 8) && /(नो|णो|नु|णु)$/.test(base)) {
+      return stripHalant(base.replace(/(नो|णो|नु|णु)$/, "")) + "्य";
+    }
+    if (d.gana === 9 && /(ना|णा|नी|णी)$/.test(base)) {
+      return stripHalant(base.replace(/(ना|णा|नी|णी)$/, "")) + "्य";
+    }
+    return stripHalant(base) + "्य";
+  }
+
+  function deriveNijantaStem(d, cleanLat) {
+    if (CURATED_NIJANTA[cleanLat]) return CURATED_NIJANTA[cleanLat];
+    const base = cleanLat.replace(/(ति|ते)$/, "");
+    if (d.gana === 10) return base; // Curādi already carries णिच् (-अय)!
+    if ((d.gana === 5 || d.gana === 8) && /(नो|णो|नु|णु)$/.test(base)) {
+      return stripHalant(base.replace(/(नो|णो|नु|णु)$/, "")) + "य";
+    }
+    if (d.gana === 9 && /(ना|णा|नी|णी)$/.test(base)) {
+      return stripHalant(base.replace(/(ना|णा|नी|णी)$/, "")) + "य";
+    }
+    const bare = d.gana === 4 && base.endsWith("य") ? base.slice(0, -1) : base;
+    return stripHalant(bare) + "य";
+  }
+
+  function deriveSannanta(d, cleanLat, defaultVoice) {
+    if (CURATED_SANNANTA[cleanLat]) return CURATED_SANNANTA[cleanLat];
+    const base = cleanLat.replace(/(ति|ते)$/, "");
+    const c0 = base[0];
+    const ab = abhyasaCons(c0);
+    const hasU = /^[क-ह][ुूोौ]/.test(base);
+    const abSyl = /^[अआइईउऊऋएऐओऔ]/.test(base) ? "" : (ab + (hasU ? "ु" : "ि"));
+    const bare = stripHalant(d.gana === 10 ? base.replace(/य$/, "") : base);
+    const stem = abSyl + bare + (d.it_status === "aniṭ" ? "्स" : "िष");
+    return [stem, defaultVoice === "A" ? "A" : "P"];
+  }
+
+  function appendExtendedVerbalRows(d, primaryForm, gloss, rows) {
+    if (!primaryForm) return;
+    const defaultVoice = d.pada === "A" ? "A" : "P";
+    const corePersons = [0, 2, 3, 6, 8]; // 3sg, 3pl, 2sg, 1sg, 1pl for high-signal scrolling!
+
+    // 1. Liṭ (लिट् · Perfect Narrative — all 9 slots!)
+    const litArr = deriveLitForms(d, primaryForm, defaultVoice);
+    if (litArr && litArr.length === 9) {
+      litArr.forEach((word, idx) => {
+        const per = PERSONS[idx];
+        rows.push({
+          lakara: "lit",
+          lakaraSa: "लिट्",
+          lakaraEn: "Perfect",
+          voice: defaultVoice,
+          voiceLbl: defaultVoice === "A" ? "आत्मने" : "परस्मै",
+          person: per.en,
+          personSa: per.sa,
+          form: word,
+          gloss: `${per.pron} had ${gloss} (epic past)`,
+        });
+      });
+    }
+
+    // 2. Karmaṇi (कर्मणि · Passive — 3.1.67, Ātmanepada endings!)
+    const kStem = deriveKarmaniStem(d, primaryForm);
+    const kArr = conjThematicA(kStem, "lat");
+    corePersons.forEach((idx) => {
+      const per = PERSONS[idx];
+      rows.push({
+        lakara: "karmani",
+        lakaraSa: "कर्मणि",
+        lakaraEn: "Passive",
+        voice: "A",
+        voiceLbl: "कर्मणि",
+        person: per.en,
+        personSa: per.sa,
+        form: kArr[idx],
+        gloss: `${per.pron} is [${gloss}]ed (passive)`,
+      });
+    });
+
+    // 3. Ṇijanta (णिजन्त · Causative — 3.1.26)
+    const nStem = deriveNijantaStem(d, primaryForm);
+    const nArr = conjThematicP(nStem, "lat");
+    corePersons.forEach((idx) => {
+      const per = PERSONS[idx];
+      rows.push({
+        lakara: "nijanta",
+        lakaraSa: "णिजन्त",
+        lakaraEn: "Causative",
+        voice: "P",
+        voiceLbl: "णिजन्त",
+        person: per.en,
+        personSa: per.sa,
+        form: nArr[idx],
+        gloss: `${per.pron} causes to ${gloss}`,
+      });
+    });
+
+    // 4. Sannanta (सन्नन्त · Desiderative — 3.1.7)
+    const [sStem, sVoice] = deriveSannanta(d, primaryForm, defaultVoice);
+    const sArr = sVoice === "A" ? conjThematicA(sStem, "lat") : conjThematicP(sStem, "lat");
+    corePersons.forEach((idx) => {
+      const per = PERSONS[idx];
+      rows.push({
+        lakara: "sannanta",
+        lakaraSa: "सन्नन्त",
+        lakaraEn: "Desiderative",
+        voice: sVoice,
+        voiceLbl: "सन्नन्त",
+        person: per.en,
+        personSa: per.sa,
+        form: sArr[idx],
+        gloss: `${per.pron} wishes to ${gloss}`,
+      });
+    });
+  }
+
   function buildConjugations(d) {
     if (!d) return [];
     const { pForm, aForm, primary } = parseLatForms(d.lat_3sg);
@@ -799,6 +1044,10 @@
       ["lan", "लङ्"],
       ["vidhi", "विधिलिङ्"],
       ["lrt", "लृट्"],
+      ["lit", "लिट्"],
+      ["karmani", "कर्मणि"],
+      ["nijanta", "णिजन्त"],
+      ["sannanta", "सन्नन्त"],
     ].map(([k, lbl]) => `<button type="button" class="vv-conj-chip ${stateFilter === k ? "active" : ""}" data-lk="${k}">${lbl}</button>`).join("");
 
     box.innerHTML = `

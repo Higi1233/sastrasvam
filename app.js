@@ -387,6 +387,7 @@ const SECTION_INFO = {
   avyaya: { title: "Avyayas (अव्ययानि)", desc: "" },
   reader: { title: "Śāstra Reader & Samāsa Lab (शास्त्रपाठः)", desc: "Interactive word-by-word verse decoder, Samāsa Lab & Root-Gap Finder." },
   sandhi: { title: "Pāṇinian Sandhi Workbench (सन्धिप्रकरणम्)", desc: "Interactive Sandhi-Viccheda, Sandhi-Yojana, live IAST typed recall & 22-Rule Matrix." },
+  upasarga: { title: "22 Upasarga Combinator (उपसर्ग-धातुयोगः)", desc: "Interactive 22-Prādi × Dhātu semantic shift matrix & drill." },
   taddhita: { title: "Taddhita Pratyayas (तद्धितप्रत्ययाः)", desc: "All 12 Siddhānta Kaumudī Prakaraṇas (Apatya to Samāsānta), 36 Taddhita Pratyayas, 40 derivation drills & 85 flashcards." }
 };
 
