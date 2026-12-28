@@ -767,7 +767,7 @@
       box.id = "vv-conj-box";
       box.className = "vv-conj-box";
       const revBar = backEl.querySelector(".reveal-bar");
-      if (revBar) backEl.insertBefore(box, revBar);
+      if (revBar) revBar.insertAdjacentElement("afterend", box);
       else backEl.appendChild(box);
       box.addEventListener("click", (e) => e.stopPropagation());
     }
