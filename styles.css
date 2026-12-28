@@ -5797,3 +5797,203 @@ html[data-theme="light"] .ar-live-dev { color: #9a5b0c; }
   }
   .ar-inp { font-size: 16px !important; }
 }
+
+/* ==================== Phase 5: 3-Step Prakriyā Dialog & Weakspot Pattern Sprints (/sprints) ==================== */
+.vv-pk-btn {
+  background: rgba(99, 102, 241, 0.14) !important;
+  border-color: rgba(129, 140, 248, 0.48) !important;
+  color: #c7d2fe !important;
+}
+.vv-pk-btn:hover {
+  background: rgba(99, 102, 241, 0.25) !important;
+  border-color: rgba(165, 180, 252, 0.82) !important;
+}
+html[data-theme="light"] .vv-pk-btn {
+  background: #eef2ff !important;
+  border-color: #818cf8 !important;
+  color: #3730a3 !important;
+}
+
+.pk-steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.pk-step-card {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-left: 3px solid #818cf8;
+  border-radius: 12px;
+  padding: 0.65rem 0.85rem;
+}
+html[data-theme="light"] .pk-step-card {
+  background: #ffffff;
+  border-color: rgba(120, 113, 108, 0.2);
+  border-left-color: #4f46e5;
+}
+.pk-step-head {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.28rem;
+}
+.pk-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.24);
+  color: #c7d2fe;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+html[data-theme="light"] .pk-step-num { background: #e0e7ff; color: #3730a3; }
+.pk-step-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--vv-muted, #cbd5e1);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.pk-step-expr {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--accent, #f6d38b);
+  line-height: 1.5;
+  margin-bottom: 0.22rem;
+}
+html[data-theme="light"] .pk-step-expr { color: #9a5b0c; }
+.pk-step-sutra {
+  font-size: 0.8rem;
+  color: var(--vv-muted, #94a3b8);
+  line-height: 1.45;
+}
+.pk-extra-note {
+  margin-top: 0.7rem;
+  padding: 0.58rem 0.8rem;
+  border-radius: 10px;
+  background: rgba(224, 169, 82, 0.1);
+  border: 1px solid rgba(224, 169, 82, 0.3);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--text, #e2e8f0);
+}
+html[data-theme="light"] .pk-extra-note { background: #fef7e6; color: #1c1917; }
+
+/* Weakspot Pattern Sprints Hub & Runner */
+.sp-radar-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+  gap: 0.55rem;
+  margin-bottom: 0.75rem;
+}
+.sp-kpi {
+  background: var(--vv-card-bg, linear-gradient(180deg, #101726 0%, #0c1220 100%));
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 12px;
+  padding: 0.6rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.16rem;
+}
+.sp-kpi span {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--vv-muted, #94a3b8);
+  font-weight: 700;
+}
+.sp-kpi strong {
+  font-size: 1.28rem;
+  color: var(--accent, #f6d38b);
+}
+html[data-theme="light"] .sp-kpi strong { color: #9a5b0c; }
+
+.sp-opts-row {
+  margin-bottom: 0.75rem;
+}
+.sp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 0.8rem;
+}
+.sp-card {
+  background: var(--vv-card-bg, linear-gradient(180deg, #101726 0%, #0c1220 100%));
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 16px;
+  padding: 1rem 1.08rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: border-color 0.16s, transform 0.14s;
+}
+.sp-card:hover {
+  border-color: rgba(224, 169, 82, 0.48);
+  transform: translateY(-2px);
+}
+.sp-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.sp-icon { font-size: 1.35rem; }
+.sp-card-title {
+  margin: 0;
+  font-size: 1.02rem;
+  color: var(--text, #f8fafc);
+}
+.sp-card-desc {
+  margin: 0;
+  flex: 1;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--vv-muted, #94a3b8);
+}
+.sp-launch {
+  width: 100%;
+  margin-top: 0.25rem;
+}
+
+.sp-run-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 0.55rem;
+}
+.sp-run-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  font-size: 0.84rem;
+}
+.sp-big-audio {
+  padding: 0.72rem 1.45rem;
+  border-radius: 999px;
+  border: 1px solid rgba(224, 169, 82, 0.58);
+  background: rgba(224, 169, 82, 0.16);
+  color: #fde68a;
+  font-size: 1.02rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.14s, background 0.16s;
+}
+.sp-big-audio:hover {
+  background: rgba(224, 169, 82, 0.28);
+  transform: scale(1.03);
+}
+html[data-theme="light"] .sp-big-audio {
+  background: #fef3c7;
+  color: #78350f;
+}
+
+@media (max-width: 768px) {
+  .sp-grid { grid-template-columns: 1fr; }
+  .sp-radar-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

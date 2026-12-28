@@ -389,6 +389,7 @@ const SECTION_INFO = {
   sandhi: { title: "Pāṇinian Sandhi Workbench (सन्धिप्रकरणम्)", desc: "Interactive Sandhi-Viccheda, Sandhi-Yojana, live IAST typed recall & 22-Rule Matrix." },
   upasarga: { title: "22 Upasarga Combinator (उपसर्ग-धातुयोगः)", desc: "Interactive 22-Prādi × Dhātu semantic shift matrix & drill." },
   anvaya: { title: "Anvaya & Kāraka Syntax Lab (अन्वय-कारकम्)", desc: "Interactive prose-order builder, Kāraka role drill & 6-Kāraka Pāṇinian matrix." },
+  sprints: { title: "Weakspot Pattern Sprints (दोषनिवारणाभ्यासः)", desc: "5-minute targeted micro-drills from your Error Log, homonym traps, Pada/Iṭ rules & listening recall." },
   taddhita: { title: "Taddhita Pratyayas (तद्धितप्रत्ययाः)", desc: "All 12 Siddhānta Kaumudī Prakaraṇas (Apatya to Samāsānta), 36 Taddhita Pratyayas, 40 derivation drills & 85 flashcards." }
 };
 
