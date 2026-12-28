@@ -325,6 +325,21 @@
       }
     });
 
+    // Prevent clicks/text-selection inside expanded Scriptural Usage & Derived Words from flipping fixed card
+    document.addEventListener("click", (e) => {
+      if (e.target.closest("#sec-examples, #sec-words, #avy-sec-examples, #gd-sec-ex, .section-block")) {
+        e.stopPropagation();
+      }
+      const revBtn = e.target.closest("#btn-toggle-examples, #btn-toggle-words, #avy-btn-toggle-examples, #gd-toggle-ex");
+      if (revBtn) {
+        setTimeout(() => {
+          const cardBack = revBtn.closest("#card-back, #avy-card-back, .gd-card-back");
+          const opened = cardBack?.querySelector(".section-block:not(.hidden)");
+          if (opened) opened.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }, 40);
+      }
+    }, true);
+
     const tMeta = document.getElementById("toggle-meta");
     if (tMeta) tMeta.addEventListener("change", decorateDhatuCard);
     const aTags = document.getElementById("avy-toggle-tags");

@@ -717,6 +717,39 @@
     return null;
   }
 
+  function devToIast(str) {
+    if (!str) return "";
+    const V = { "अ":"a","आ":"ā","इ":"i","ई":"ī","उ":"u","ऊ":"ū","ऋ":"ṛ","ॠ":"ṝ","ऌ":"ḷ","ए":"e","ऐ":"ai","ओ":"o","औ":"au" };
+    const M = { "ा":"ā","ि":"i","ी":"ī","ु":"u","ू":"ū","ृ":"ṛ","ॄ":"ṝ","ॢ":"ḷ","े":"e","ै":"ai","ो":"o","ौ":"au" };
+    const C = {
+      "क":"k","ख":"kh","ग":"g","घ":"gh","ङ":"ṅ",
+      "च":"c","छ":"ch","ज":"j","झ":"jh","ञ":"ñ",
+      "ट":"ṭ","ठ":"ṭh","ड":"ḍ","ढ":"ḍh","ण":"ṇ",
+      "त":"t","थ":"th","द":"d","ध":"dh","न":"n",
+      "प":"p","फ":"ph","ब":"b","भ":"bh","म":"m",
+      "य":"y","र":"r","ल":"l","व":"v",
+      "श":"ś","ष":"ṣ","स":"s","ह":"h",
+    };
+    const S = { "ं":"ṁ","ः":"ḥ","ँ":"m̐","ऽ":"'" };
+    let out = "";
+    for (let i = 0; i < str.length; i++) {
+      const ch = str[i];
+      if (C[ch]) {
+        const nxt = str[i + 1];
+        if (nxt === "्") { out += C[ch]; i++; }
+        else if (M[nxt]) { out += C[ch] + M[nxt]; i++; }
+        else { out += C[ch] + "a"; }
+      } else if (V[ch]) {
+        out += V[ch];
+      } else if (S[ch]) {
+        out += S[ch];
+      } else if (ch !== "्") {
+        out += ch;
+      }
+    }
+    return out;
+  }
+
   function esc(s) {
     return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
@@ -743,12 +776,17 @@
     let rows = stateFilter === "all" ? allRows : allRows.filter((r) => r.lakara === stateFilter);
     if (isRandomized && stateFilter === "all") rows = shuffleArr(rows);
 
-    const rowHtml = (r) => `
-      <div class="vv-conj-row" data-say="${esc(r.form)}" title="Click to pronounce ${esc(r.form)}">
-        <span class="vv-conj-tag">${esc(r.lakaraSa)} · ${esc(r.person)}</span>
-        <span class="vv-conj-form sa">${esc(r.form)}</span>
-        <span class="vv-conj-meta">${d.pada === "U" ? `<em class="vv-conj-voice">${esc(r.voiceLbl)}</em> · ` : ""}${esc(r.gloss)}</span>
+    const rowHtml = (r) => {
+      const iastTxt = devToIast(r.form);
+      const voiceBadge = d.pada === "U" ? `<em class="vv-conj-voice">${esc(r.voiceLbl)}</em>` : "";
+      return `
+      <div class="vv-conj-row" data-say="${esc(r.form)}" title="Click to pronounce ${esc(r.form)} (${esc(iastTxt)})">
+        <span class="vv-conj-tag"><span class="vv-conj-lk sa">${esc(r.lakaraSa)}</span><span class="vv-conj-per">${esc(r.person)}</span></span>
+        <span class="vv-conj-form-wrap"><span class="vv-conj-form sa">${esc(r.form)}</span><span class="vv-conj-iast-mob">${esc(iastTxt)}</span></span>
+        <span class="vv-conj-iast-col"><span class="vv-conj-iast">${esc(iastTxt)}</span>${voiceBadge}</span>
+        <span class="vv-conj-meta"><span>${esc(r.gloss)}</span><span class="vv-conj-aud" aria-hidden="true">🔊</span></span>
       </div>`;
+    };
 
     // Duplicate items seamlessly so CSS translateY(0 -> -50%) creates a silky infinite vertical loop!
     const itemsMarkup = rows.map(rowHtml).join("");
