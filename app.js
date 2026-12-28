@@ -385,6 +385,7 @@ const SECTION_INFO = {
   sup: { title: "Sup Pratyayas (सुप्प्रत्ययाः)", desc: "20 complete nominal & pronominal declension tables, 21 Sup Pratyayas, Kāraka/Upapada rules & 65 flashcards." },
   krt: { title: "Kṛt Pratyayas (कृत्प्रत्ययाः)", desc: "4-way Present/Past/Future/General + 4 SK Prakaraṇas, 20×8 Matrix, 35 Kṛt Pratyayas, 22 Upasargas & 85 flashcards." },
   avyaya: { title: "Avyayas (अव्ययानि)", desc: "" },
+  reader: { title: "Śāstra Reader & Samāsa Lab (शास्त्रपाठः)", desc: "Interactive word-by-word verse decoder, Samāsa Lab & Root-Gap Finder." },
   taddhita: { title: "Taddhita Pratyayas (तद्धितप्रत्ययाः)", desc: "All 12 Siddhānta Kaumudī Prakaraṇas (Apatya to Samāsānta), 36 Taddhita Pratyayas, 40 derivation drills & 85 flashcards." }
 };
 
@@ -462,3 +463,31 @@ function initRouter() {
 }
 
 init().then(initRouter);
+
+window.SastrasvamJumpToDhatu = function (cardId) {
+  if (!cardId || !allDhatus.length) return;
+  const tab = document.querySelector('.nav-tab[data-section="dhatu"]');
+  if (tab) tab.click();
+  // Ensure flashcard mode is active
+  const fcBtn = document.querySelector('.mode-btn[data-mode="flashcard"]');
+  if (fcBtn) fcBtn.click();
+  // Reset filters if card is filtered out
+  let idx = filteredDhatus.findIndex((d) => d.id === cardId);
+  if (idx === -1) {
+    ["filter-batch", "filter-gana", "filter-pada"].forEach((fid) => {
+      const s = el(fid);
+      if (s) s.value = "all";
+    });
+    if (el("toggle-quoted")) el("toggle-quoted").checked = false;
+    applyFilters();
+    idx = filteredDhatus.findIndex((d) => d.id === cardId);
+  }
+  if (idx >= 0) {
+    currentIndex = idx;
+    isFlipped = false;
+    renderFlashcard();
+    window.SastrasvamAP?.renderInlineGradeBar?.("dhatu");
+    window.SastrasvamVV?.syncAllDecorations?.();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+};

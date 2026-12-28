@@ -2583,6 +2583,14 @@
     renderHud,
     renderLockOverlays,
     renderInlineGradeBar,
+    enqueueToRecovery: (deck, cardId, reason = "reader_gap") => {
+      if (!state.decks[deck] || !cardId) return false;
+      enqueueRecovery(deck, cardId, reason);
+      saveState();
+      renderHud();
+      renderLockOverlays();
+      return true;
+    },
   };
 
   if (document.readyState === "loading") {
