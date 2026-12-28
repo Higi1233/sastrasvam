@@ -5231,3 +5231,184 @@ html[data-theme="light"] .rd-sg-head { color: #9a5b0c; }
   .rd-root-actions { width: 100%; }
   .rd-root-actions .rd-act-btn { flex: 1; text-align: center; }
 }
+
+/* ==================== Phase 2: Interactive Pāṇinian Sandhi Workbench (/sandhi) ==================== */
+.sn-filter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+}
+.sn-branch-pills,
+.sn-mode-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.38rem;
+}
+.rd-sm-btn.sn-act {
+  background: rgba(99, 102, 241, 0.22);
+  border-color: rgba(129, 140, 248, 0.6);
+  color: #c7d2fe;
+}
+html[data-theme="light"] .rd-sm-btn.sn-act {
+  background: #eef2ff;
+  color: #3730a3;
+}
+.sn-focus-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: 11px;
+  background: rgba(224, 169, 82, 0.12);
+  border: 1px solid rgba(224, 169, 82, 0.4);
+  margin-bottom: 0.75rem;
+  font-size: 0.84rem;
+}
+.sn-plus {
+  color: var(--accent, #e0a952);
+  font-weight: 700;
+  margin: 0 0.25rem;
+}
+
+/* Active Typed Recall Box */
+.sn-type-box {
+  margin-top: 0.75rem;
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+html[data-theme="light"] .sn-type-box { background: #ffffff; }
+.sn-type-hint {
+  font-size: 0.82rem;
+  color: var(--vv-muted, #94a3b8);
+}
+.sn-type-row {
+  display: flex;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+.sn-type-row input {
+  flex: 1 1 220px;
+  font-size: 1rem !important;
+}
+.sn-preview-line {
+  font-size: 0.86rem;
+  color: var(--vv-muted, #94a3b8);
+}
+.sn-preview-line strong {
+  font-size: 1.24rem;
+  color: var(--accent, #f6d38b);
+  margin-left: 0.35rem;
+}
+html[data-theme="light"] .sn-preview-line strong { color: #9a5b0c; }
+
+/* 22-Rule Pāṇinian Matrix */
+.sn-matrix-intro {
+  padding: 0.75rem 0.95rem;
+  border-radius: 12px;
+  background: rgba(224, 169, 82, 0.09);
+  border: 1px solid rgba(224, 169, 82, 0.28);
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+.sn-branch-block {
+  margin-bottom: 1.25rem;
+}
+.sn-branch-head {
+  font-size: 1.02rem;
+  color: var(--accent, #f6d38b);
+  margin: 0 0 0.6rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+}
+html[data-theme="light"] .sn-branch-head { color: #9a5b0c; }
+.sn-rule-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 0.75rem;
+}
+.sn-rule-card {
+  background: var(--vv-card-bg, linear-gradient(180deg, #101726 0%, #0c1220 100%));
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 14px;
+  padding: 0.82rem 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.sn-rc-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.sn-rc-name {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--text, #f8fafc);
+}
+.sn-rc-sutra {
+  font-size: 0.76rem;
+  color: var(--accent, #e0a952);
+  margin-top: 0.12rem;
+}
+html[data-theme="light"] .sn-rc-sutra { color: #9a5b0c; }
+.sn-rc-formula {
+  font-size: 0.8rem;
+  padding: 0.36rem 0.58rem;
+  border-radius: 8px;
+  background: rgba(99, 102, 241, 0.12);
+  border: 1px solid rgba(129, 140, 248, 0.25);
+  color: #c7d2fe;
+}
+html[data-theme="light"] .sn-rc-formula {
+  background: #eef2ff;
+  color: #3730a3;
+}
+.sn-rc-desc {
+  font-size: 0.8rem;
+  line-height: 1.48;
+  color: var(--vv-muted, #cbd5e1);
+}
+.sn-rc-exs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.15rem;
+}
+.sn-ex-pill {
+  padding: 0.24rem 0.56rem;
+  border-radius: 999px;
+  border: 1px solid rgba(224, 169, 82, 0.3);
+  background: rgba(224, 169, 82, 0.08);
+  color: var(--text, #e2e8f0);
+  font-size: 0.76rem;
+  cursor: pointer;
+}
+.sn-ex-pill:hover {
+  background: rgba(224, 169, 82, 0.2);
+}
+html[data-theme="light"] .sn-ex-pill {
+  background: #fef7e6;
+  color: #1c1917;
+}
+
+@media (max-width: 768px) {
+  .sn-rule-grid { grid-template-columns: 1fr; }
+  .sn-branch-pills, .sn-mode-toggle {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    width: 100%;
+    scrollbar-width: none;
+  }
+  .sn-branch-pills > *, .sn-mode-toggle > * { flex: 0 0 auto; white-space: nowrap; }
+}

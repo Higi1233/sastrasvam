@@ -386,6 +386,7 @@ const SECTION_INFO = {
   krt: { title: "Kṛt Pratyayas (कृत्प्रत्ययाः)", desc: "4-way Present/Past/Future/General + 4 SK Prakaraṇas, 20×8 Matrix, 35 Kṛt Pratyayas, 22 Upasargas & 85 flashcards." },
   avyaya: { title: "Avyayas (अव्ययानि)", desc: "" },
   reader: { title: "Śāstra Reader & Samāsa Lab (शास्त्रपाठः)", desc: "Interactive word-by-word verse decoder, Samāsa Lab & Root-Gap Finder." },
+  sandhi: { title: "Pāṇinian Sandhi Workbench (सन्धिप्रकरणम्)", desc: "Interactive Sandhi-Viccheda, Sandhi-Yojana, live IAST typed recall & 22-Rule Matrix." },
   taddhita: { title: "Taddhita Pratyayas (तद्धितप्रत्ययाः)", desc: "All 12 Siddhānta Kaumudī Prakaraṇas (Apatya to Samāsānta), 36 Taddhita Pratyayas, 40 derivation drills & 85 flashcards." }
 };
 
