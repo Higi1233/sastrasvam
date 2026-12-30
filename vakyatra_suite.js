@@ -1326,7 +1326,7 @@
 
   function buildQuickQ(kind, item, pool) {
     if (kind === "grammar_card") {
-      const dists = shuffle(pool.filter((x) => x.id !== item.id && x.artha_en !== item.artha_en)).slice(0, 3);
+      const dists = shuffle(pool.filter((x) => x.id !== item.id && x.artha_en !== item.artha_en)).slice(0, 4);
       return {
         prompt: `<span class="sa">${escapeHtml(item.head)}</span>`,
         sub: `${escapeHtml(item.iast || "")} · ${escapeHtml(item.category || "")}`,
@@ -1335,7 +1335,7 @@
       };
     }
     if (kind === "dhatu_m") {
-      const dists = shuffle(pool.filter((x) => x.id !== item.id && x.artha_en !== item.artha_en)).slice(0, 3);
+      const dists = shuffle(pool.filter((x) => x.id !== item.id && x.artha_en !== item.artha_en)).slice(0, 4);
       return {
         prompt: `<span class="sa">${escapeHtml(item.dhatu)}</span> <span style="font-size:0.95rem;opacity:.75">(${(item.iast || formatDhatuIast(item.dhatu, item.subgroup))} · ${item.gana}${item.pada})</span>`,
         sub: `Conjugation: <span class="sa">${escapeHtml(item.lat_3sg)}</span>`,
@@ -1344,7 +1344,7 @@
       };
     }
     if (kind === "dhatu_lat") {
-      const dists = shuffle(pool.filter((x) => x.id !== item.id && x.lat_3sg !== item.lat_3sg)).slice(0, 3);
+      const dists = shuffle(pool.filter((x) => x.id !== item.id && x.lat_3sg !== item.lat_3sg)).slice(0, 4);
       return {
         prompt: `<span class="sa">${escapeHtml(item.dhatu)}</span> <span style="font-size:0.95rem;opacity:.75">(${item.gana}${item.pada})</span>`,
         sub: `Select the Pāṇinian Laṭ 3rd Sg. form for "${escapeHtml(item.artha_en)}":`,
@@ -1358,7 +1358,7 @@
       const dists = [];
       for (const c of shuffle(pool)) {
         const t = tag(c);
-        if (!used.has(t)) { used.add(t); dists.push(c); if (dists.length === 3) break; }
+        if (!used.has(t)) { used.add(t); dists.push(c); if (dists.length === 4) break; }
       }
       return {
         prompt: `<span class="sa">${escapeHtml(item.dhatu)}</span> — <span class="sa">${escapeHtml(item.lat_3sg)}</span>`,
@@ -1368,7 +1368,7 @@
       };
     }
     if (kind === "avy_m") {
-      const dists = shuffle(pool.filter((x) => x.id !== item.id && x.artha_en !== item.artha_en)).slice(0, 3);
+      const dists = shuffle(pool.filter((x) => x.id !== item.id && x.artha_en !== item.artha_en)).slice(0, 4);
       return {
         prompt: `<span class="sa">${escapeHtml(item.avyaya)}</span> <span style="font-size:0.95rem;opacity:.75">(${escapeHtml(item.iast)})</span>`,
         sub: `Category: ${escapeHtml(item.category_en)}`,
@@ -1380,7 +1380,7 @@
     const ex = (item.examples || []).find((e) => e && e.quote_html && e.quote_html.includes("<u>")) || item.examples[0];
     const cloze = ex.quote_html.replace(/<u>.*?<\/u>/g, '<span style="color:#e0a952;font-weight:700">[ ____ ]</span>');
     const isDh = !!item.dhatu;
-    const dists = shuffle(pool.filter((x) => x.id !== item.id)).slice(0, 3);
+    const dists = shuffle(pool.filter((x) => x.id !== item.id)).slice(0, 4);
     return {
       prompt: `<span class="sa" style="font-size:1.18rem">${cloze}</span>`,
       sub: `${escapeHtml(ex.source)}<br><em>${escapeHtml(ex.translation)}</em>`,
@@ -1419,9 +1419,9 @@
     shuffle(otherG).slice(0, 2).forEach((c) => qs.push({ tier: 2, tierName: "Madhyama", ...buildQuickQ("dhatu_lat", c, datasets.dhatu) }));
     shuffle(datasets.avyaya).slice(0, 2).forEach((c) => qs.push({ tier: 2, tierName: "Madhyama", ...buildQuickQ("avy_m", c, datasets.avyaya) }));
     // Tier 3: Pravīṇa (4 Qs)
-    shuffle(datasets.dhatu).slice(0, 4).forEach((c) => qs.push({ tier: 3, tierName: "Pravīṇa", ...buildQuickQ("dhatu_gana", c, datasets.dhatu) }));
+    shuffle(datasets.dhatu).slice(0, 4).forEach((c) => qs.push({ tier: 3, tierName: "Pravīṇa", ...buildQuickQ(Math.random() < 0.75 ? "dhatu_m" : "dhatu_gana", c, datasets.dhatu) }));
     // Tier 4: Śāstrī (3 Qs)
-    shuffle(dhQuoted).slice(0, 2).forEach((c) => qs.push({ tier: 4, tierName: "Śāstrī", ...buildQuickQ("cloze", c, datasets.dhatu) }));
+    shuffle(dhQuoted).slice(0, 2).forEach((c) => qs.push({ tier: 4, tierName: "Śāstrī", ...buildQuickQ("dhatu_m", c, datasets.dhatu) }));
     if (avyQuoted.length) qs.push({ tier: 4, tierName: "Śāstrī", ...buildQuickQ("cloze", shuffle(avyQuoted)[0], datasets.avyaya) });
 
     runTimedExam({
@@ -1453,7 +1453,7 @@
     // 15 Dhātu Meaning + Laṭ + Gaṇa across all 10 Gaṇas
     shuffle(datasets.dhatu).slice(0, 10).forEach((c) => qs.push({ tier: 1, tierName: "Dhātupāṭha Meaning", ...buildQuickQ("dhatu_m", c, datasets.dhatu) }));
     shuffle(datasets.dhatu).slice(0, 10).forEach((c) => qs.push({ tier: 2, tierName: "Tiṅanta Laṭ Form", ...buildQuickQ("dhatu_lat", c, datasets.dhatu) }));
-    shuffle(datasets.dhatu).slice(0, 10).forEach((c) => qs.push({ tier: 3, tierName: "Gaṇa / Pada / Iṭ", ...buildQuickQ("dhatu_gana", c, datasets.dhatu) }));
+    shuffle(datasets.dhatu).slice(0, 10).forEach((c) => qs.push({ tier: 3, tierName: "Gaṇa / Pada / Iṭ", ...buildQuickQ(Math.random() < 0.75 ? "dhatu_m" : "dhatu_gana", c, datasets.dhatu) }));
     // 10 Avyayas
     shuffle(datasets.avyaya).slice(0, 10).forEach((c) => qs.push({ tier: 4, tierName: "Avyaya Mastery", ...buildQuickQ("avy_m", c, datasets.avyaya) }));
     // 10 Grammar Limbs (Tiṅ, Sup, Kṛt, Taddhita)
@@ -1466,8 +1466,8 @@
       }
     }
     // 10 Śāstra Context Cloze
-    dhQuoted.slice(0, 6).forEach((c) => qs.push({ tier: 6, tierName: "Śāstra Comprehension", ...buildQuickQ("cloze", c, datasets.dhatu) }));
-    avyQuoted.slice(0, 4).forEach((c) => qs.push({ tier: 6, tierName: "Śāstra Comprehension", ...buildQuickQ("cloze", c, datasets.avyaya) }));
+    dhQuoted.slice(0, 6).forEach((c) => qs.push({ tier: 6, tierName: "Dhātu & Avyaya Meaning", ...buildQuickQ("dhatu_m", c, datasets.dhatu) }));
+    avyQuoted.slice(0, 4).forEach((c) => qs.push({ tier: 6, tierName: "Dhātu & Avyaya Meaning", ...buildQuickQ("avy_m", c, datasets.avyaya) }));
 
     openVsModal(
       "👑 60-Minute Grand Mastery Exam",
@@ -1476,7 +1476,7 @@
          <h3 style="color:var(--accent);margin:0 0 0.6rem">Śāstrasvam Comprehensive Mastery Certification</h3>
          <p style="color:var(--muted);font-size:0.9rem;line-height:1.6;max-width:560px;margin:0 auto 1.2rem">
            <strong>60 Questions · 60 Minutes · All 6 Limbs of Śāstrasvam</strong><br>
-           Dhātupāṭha Meaning (10) · Laṭ Conjugation (10) · Gaṇa/Pada/Iṭ (10) · Avyayas (10) · Tiṅ/Sup/Kṛt/Taddhita (10) · Śāstra Cloze (10).
+           Dhātupāṭha Meaning (10) · Laṭ Conjugation (10) · Gaṇa/Pada/Iṭ (10) · Avyayas (10) · Tiṅ/Sup/Kṛt/Taddhita (10) · Grammar Meaning (10).
            ${examStats.masteryBestPct !== null ? `<br><br><strong style="color:#6ee7b7">Personal Best: ${examStats.masteryBestPct}% (${examStats.masteryAttempts} attempt${examStats.masteryAttempts > 1 ? "s" : ""})</strong>` : ""}
          </p>
          <button type="button" class="ap-cta-btn" id="vs-start-grand">Begin 60-Minute Exam</button>
@@ -2155,7 +2155,7 @@
         </div>
         <div class="vs-util-group">
           <button type="button" class="vs-btn" id="vs-btn-place">🎯 Placement</button>
-          <button type="button" class="vs-btn" id="vs-btn-rc">📖 Śāstra RC</button>
+          
           <button type="button" class="vs-btn" id="vs-btn-guide">🔤 Sūtras &amp; Gaṇas</button>
           <button type="button" class="vs-btn" id="vs-btn-mi">📊 Inspector</button>
           <button type="button" class="vs-btn vs-btn-gold" id="vs-btn-mastery" title="60-Minute Comprehensive Mastery Exam">👑 Mastery Exam</button>

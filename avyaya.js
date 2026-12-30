@@ -211,9 +211,9 @@
     fb.classList.add("hidden");
     const optsWrap = $("avy-mcq-options");
 
-    if (filtered.length < 4) {
+    if (filtered.length < 5) {
       $("avy-mcq-word").textContent = "—";
-      $("avy-mcq-iast").textContent = "Need at least 4 Avyayas in the current filter for MCQ Drill.";
+      $("avy-mcq-iast").textContent = "Need at least 5 Avyayas in the current filter for MCQ Drill.";
       optsWrap.innerHTML = "";
       return;
     }
@@ -226,7 +226,7 @@
     const pool = allAvyayas.filter((x) => x.id !== target.id && x.artha_en !== target.artha_en);
     const distractors = [];
     const usedEn = new Set([target.artha_en]);
-    while (distractors.length < 3 && pool.length) {
+    while (distractors.length < 4 && pool.length) {
       const pick = pool.splice(Math.floor(Math.random() * pool.length), 1)[0];
       if (!usedEn.has(pick.artha_en)) {
         usedEn.add(pick.artha_en);

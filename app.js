@@ -247,7 +247,7 @@ function renderMcq() {
   const traps = shuffle(others.filter((d) => d.dhatu === currentMcqItem.dhatu || d.gana === currentMcqItem.gana));
   const trapIds = new Set(traps.map((d) => d.id));
   const nonTraps = shuffle(others.filter((d) => !trapIds.has(d.id)));
-  const distractors = [...traps, ...nonTraps].slice(0, 3);
+  const distractors = [...traps, ...nonTraps].slice(0, 4);
   const options = shuffle([currentMcqItem, ...distractors]);
 
   el("mcq-options").innerHTML = options
@@ -385,7 +385,7 @@ const SECTION_INFO = {
   sup: { title: "Sup Pratyayas (सुप्प्रत्ययाः)", desc: "20 complete nominal & pronominal declension tables, 21 Sup Pratyayas, Kāraka/Upapada rules & 65 flashcards." },
   krt: { title: "Kṛt Pratyayas (कृत्प्रत्ययाः)", desc: "4-way Present/Past/Future/General + 4 SK Prakaraṇas, 20×8 Matrix, 35 Kṛt Pratyayas, 22 Upasargas & 85 flashcards." },
   avyaya: { title: "Avyayas (अव्ययानि)", desc: "" },
-  reader: { title: "Śāstra Reader & Samāsa Lab (शास्त्रपाठः)", desc: "Interactive word-by-word verse decoder, Samāsa Lab & Root-Gap Finder." },
+  reader: { title: "Samāsa & Compound Lab (समासप्रकरणम्)", desc: "Interactive word-by-word verse decoder, Samāsa Lab & Root-Gap Finder." },
   sandhi: { title: "Pāṇinian Sandhi Workbench (सन्धिप्रकरणम्)", desc: "Interactive Sandhi-Viccheda, Sandhi-Yojana, live IAST typed recall & 22-Rule Matrix." },
   upasarga: { title: "22 Upasarga Combinator (उपसर्ग-धातुयोगः)", desc: "Interactive 22-Prādi × Dhātu semantic shift matrix & drill." },
   anvaya: { title: "Anvaya & Kāraka Syntax Lab (अन्वय-कारकम्)", desc: "Interactive prose-order builder, Kāraka role drill & 6-Kāraka Pāṇinian matrix." },

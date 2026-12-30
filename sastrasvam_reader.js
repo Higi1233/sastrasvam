@@ -818,7 +818,7 @@
   let loadingPromise = null;
 
   const ui = {
-    tab: "read",            // "read" | "samasa" | "gaps"
+    tab: "samasa",          // "samasa" | "gaps"
     textId: "vsn",          // "vsn" | "isa"
     shlokaIdx: 0,
     selectedWordIdx: 0,
@@ -1186,7 +1186,7 @@
     }
     const target = samasaPool[Math.floor(Math.random() * samasaPool.length)];
     const allTypes = Object.keys(SAMASA_GUIDE);
-    const others = allTypes.filter((t) => t !== target.samasa).sort(() => Math.random() - 0.5).slice(0, 3);
+    const others = allTypes.filter((t) => t !== target.samasa).sort(() => Math.random() - 0.5).slice(0, 4);
     const opts = [target.samasa, ...others].sort(() => Math.random() - 0.5);
     ui.samasaQ = { target, opts };
     ui.samasaAnswered = false;
@@ -1345,19 +1345,18 @@
     await ensureLoaded();
 
     const bodyHtml =
-      ui.tab === "read" ? buildReaderTab() :
-      ui.tab === "samasa" ? buildSamasaTab() :
-      buildGapsTab();
+      ui.tab === "gaps" ? buildGapsTab() :
+      buildSamasaTab();
 
     ph.innerHTML = `
       <div class="rd-shell">
         <div class="rd-header">
           <div>
-            <h2 class="rd-title">Śāstra Reader &amp; Samāsa Lab <span class="sa">(शास्त्रपाठः · समासः)</span></h2>
-            <p class="rd-sub">Read real verses word-by-word, decode every Pāṇinian root &amp; compound, and push unknown roots straight into 2× Recovery.</p>
+            <h2 class="rd-title">Samāsa &amp; Compound Grammar Lab <span class="sa">(समासप्रकरणम्)</span></h2>
+            <p class="rd-sub">Master classical Pāṇinian compound classification (Bahuvrīhi, Tatpuruṣa, Karmadhāraya, Upapada, Nañ, Avyayībhāva, Dvandva) &amp; high-frequency Dhātus.</p>
           </div>
           <div class="ap-tabs" style="margin:0">
-            <button type="button" class="ap-tab-btn ${ui.tab === "read" ? "active" : ""}" data-rd-tab="read">📖 Guided Reader</button>
+            
             <button type="button" class="ap-tab-btn ${ui.tab === "samasa" ? "active" : ""}" data-rd-tab="samasa">🧩 Samāsa Lab</button>
             <button type="button" class="ap-tab-btn ${ui.tab === "gaps" ? "active" : ""}" data-rd-tab="gaps">🎯 Root-Gap Finder</button>
           </div>

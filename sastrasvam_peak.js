@@ -379,7 +379,7 @@
         const slot = Math.floor(Math.random() * 9);
         const ans = v.forms[lk][slot];
         const pool = [...new Set(v.forms[lk].filter((x) => x !== ans))];
-        const opts = [ans, ...pool.sort(() => Math.random() - 0.5).slice(0, 3)].sort(() => Math.random() - 0.5);
+        const opts = [ans, ...pool.sort(() => Math.random() - 0.5).slice(0, 4)].sort(() => Math.random() - 0.5);
 
         body = `
           <div class="ap-exam-meta"><span>Tiṅ Conjugation Drill</span><span>Score: <strong>${drillScore} / ${drillTot}</strong> · Streak: <strong>${drillStreak}</strong></span></div>
@@ -480,7 +480,7 @@
         const numLbl = ["", "एकवचनम् (Sg.)", "द्विवचनम् (Du.)", "बहुवचनम् (Pl.)"][cIdx];
         const ans = st.rows[rIdx][cIdx];
         const allForms = [...new Set(st.rows.slice(0, 7).flatMap((r) => r.slice(1)).filter((x) => x !== ans))];
-        const opts = [ans, ...allForms.sort(() => Math.random() - 0.5).slice(0, 3)].sort(() => Math.random() - 0.5);
+        const opts = [ans, ...allForms.sort(() => Math.random() - 0.5).slice(0, 4)].sort(() => Math.random() - 0.5);
         body = `
           <div class="ap-exam-meta"><span>Subanta Vibhakti Drill</span><span>Score: <strong>${dScore} / ${dTot}</strong></span></div>
           <div class="ap-q-box">
@@ -986,7 +986,7 @@
         const meta = ap && ap.getLastGradeMeta ? ap.getLastGradeMeta() : null;
         const sameAction = meta && meta.cardId === cardId && meta.deck === deck && (Date.now() - meta.ts < 1500);
         if (sameAction && meta.wasAlreadyMastered && (g === "easy" || g === "good")) {
-          showToast("Reviewed mastered card · Not counted toward 15-Q Checkpoint", "ok");
+          showToast("Reviewed mastered card · Not counted toward 20-Q Checkpoint", "ok");
         } else if (g === "easy") {
           const cpTxt = sameAction && meta.countedForCheckpoint ? "+1/10 Checkpoint" : "Mastered";
           showToast(`Graded EASY · Mastered! (${cpTxt})`, "ok");

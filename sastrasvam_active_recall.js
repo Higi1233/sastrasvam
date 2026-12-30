@@ -8,7 +8,7 @@
  *     IAST, Harvard-Kyoto (with live Devanāgarī preview!), or English gloss.
  *   • Exact/valid match automatically fires the native correct option button,
  *     preserving 100% of SM-2, 2× Recovery, Error-Log & cloud-sync logic!
- *   • Mismatch lets you either Reveal 4 Options or Mark Missed cleanly.
+ *   • Mismatch lets you either Reveal 5 Options or Mark Missed cleanly.
  *   • Zero invasive patching of anti_procrastination.js — 100% crash-proof.
  * ========================================================================= */
 (function () {
@@ -194,7 +194,7 @@
       <div class="ar-inp-row">
         <input type="text" class="avy-search ar-inp" placeholder="Type answer (e.g. bhavati / to be)..." autocomplete="off" />
         <button type="submit" class="ap-cta-btn ar-check-btn">Check</button>
-        <button type="button" class="rd-sm-btn ar-peek-btn">Reveal 4 Options</button>
+        <button type="button" class="rd-sm-btn ar-peek-btn">Reveal 5 Options</button>
       </div>
       <div class="ar-live-row">
         <span>Live Devanāgarī: <strong class="sa ar-live-dev">—</strong></span>
@@ -236,7 +236,7 @@
         optsEl.classList.remove("ar-masked");
         matchedBtn.click();
       } else {
-        msgEl.innerHTML = `<span style="color:#fda4af">No direct match for "${val.replace(/</g, "&lt;")}" — refine or click <strong>Reveal 4 Options</strong>.</span>`;
+        msgEl.innerHTML = `<span style="color:#fda4af">No direct match for "${val.replace(/</g, "&lt;")}" — refine or click <strong>Reveal 5 Options</strong>.</span>`;
         inp.select();
       }
     });

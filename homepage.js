@@ -113,7 +113,7 @@
   const FAQS = [
     {
       q: "Is Śāstrasvam completely free and private?",
-      a: "Yes. Every single module — all 1,800 flashcards, all 10 Lakāra tables, 20 declension paradigms, Śāstra Reading Comprehension, and all timed exams — is 100% free with zero ads, zero paywalls, and zero tracking. Your progress lives locally in your browser and works offline as a PWA.",
+      a: "Yes. Every single module — all 1,800 flashcards, all 10 Lakāra tables, 20 declension paradigms, Sandhi, Samāsa, Upasargas, and all timed exams — is 100% free with zero ads, zero paywalls, and zero tracking. Your progress lives locally in your browser and works offline as a PWA.",
     },
     {
       q: "How does the 1× Easy / 2× Good mastery system work?",
@@ -125,7 +125,7 @@
     },
     {
       q: "What happens if I close a test or refresh the page halfway through?",
-      a: "Every exam and review session — Checkpoint, Milestone, Recovery, Error Log, Placement, Grand Mastery, and Reading Comprehension — saves automatically after every single answer. Reopening or refreshing resumes right on the exact question with your score, hearts, and timer preserved.",
+      a: "Every exam and review session — Checkpoint, Milestone, Recovery, Error Log, Placement, Grand Mastery — saves automatically after every single answer. Reopening or refreshing resumes right on the exact question with your score, hearts, and timer preserved.",
     },
     {
       q: "Do I need to read Devanāgarī fluently before starting?",
@@ -320,7 +320,7 @@
               <div class="hm-cta-row">
                 <button type="button" class="hm-btn-primary" id="hm-cta-start">${primaryCtaLabel}</button>
                 <button type="button" class="hm-btn-secondary" id="hm-cta-place">🎯 15-Q Placement</button>
-                <button type="button" class="hm-btn-ghost" id="hm-cta-rc">📖 Śāstra Reading Lab</button>
+                
               </div>
               <div class="hm-trust-row">
                 <span>✓ Zero Ads &amp; Zero Paywalls</span>
@@ -391,7 +391,7 @@
             <div class="hm-feat-card">
               <div class="hm-feat-icon">🛡️</div>
               <h3>Auto-Saved Synthesis Checkpoints</h3>
-              <p>Every 10 new cards invite a 15-question multi-format synthesis check (meaning, reverse recall, conjugation &amp; verse cloze) that auto-saves on every tap and resumes seamlessly.</p>
+              <p>Every 10 new cards invite a 20-question grammar checkpoint (15 five-choice MCQs + 5 Match-the-Following) that auto-saves on every tap and resumes seamlessly.</p>
             </div>
             <div class="hm-feat-card">
               <div class="hm-feat-icon">🔊</div>

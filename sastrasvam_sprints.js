@@ -145,7 +145,7 @@
       const quotedPool = dhatus.filter((d) => d.examples && d.examples.length > 0);
       const sourceDh = [...shuffle(radar.dhWeakCards), ...shuffle(quotedPool.filter((d) => !radar.dhWeakCards.includes(d)))].slice(0, 10);
       for (const d of sourceDh) {
-        const dists = shuffle(dhatus.filter((x) => x.id !== d.id && x.artha_en !== d.artha_en)).slice(0, 3);
+        const dists = shuffle(dhatus.filter((x) => x.id !== d.id && x.artha_en !== d.artha_en)).slice(0, 4);
         const opts = shuffle([d, ...dists]).map((c) => ({
           ok: c.id === d.id,
           card: c,
@@ -170,8 +170,8 @@
       for (const grp of clusters) {
         const target = grp[Math.floor(Math.random() * grp.length)];
         const siblings = grp.filter((x) => x.id !== target.id);
-        const extras = shuffle(dhatus.filter((x) => x.id !== target.id && !siblings.includes(x))).slice(0, Math.max(0, 3 - siblings.length));
-        const dists = [...siblings.slice(0, 3), ...extras].slice(0, 3);
+        const extras = shuffle(dhatus.filter((x) => x.id !== target.id && !siblings.includes(x))).slice(0, Math.max(0, 4 - siblings.length));
+        const dists = [...siblings.slice(0, 4), ...extras].slice(0, 4);
         const opts = shuffle([target, ...dists]).map((c) => ({
           ok: c.id === target.id,
           card: c,
@@ -257,7 +257,7 @@
         if (pool.length) picks.push(pool[Math.floor(Math.random() * pool.length)]);
       }
       for (const d of shuffle(picks).slice(0, 10)) {
-        const otherGanas = shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9, 10].filter((x) => x !== d.gana)).slice(0, 3);
+        const otherGanas = shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9, 10].filter((x) => x !== d.gana)).slice(0, 4);
         const opts = shuffle([d.gana, ...otherGanas]).map((g) => ({
           ok: g === d.gana,
           ganaVal: g,
@@ -280,7 +280,7 @@
     // Audio-First Listening Sprint
     const quoted = shuffle(dhatus.filter((d) => d.examples && d.examples.length > 0)).slice(0, 10);
     for (const d of quoted) {
-      const dists = shuffle(dhatus.filter((x) => x.id !== d.id && x.lat_3sg !== d.lat_3sg)).slice(0, 3);
+      const dists = shuffle(dhatus.filter((x) => x.id !== d.id && x.lat_3sg !== d.lat_3sg)).slice(0, 4);
       const opts = shuffle([d, ...dists]).map((c) => ({
         ok: c.id === d.id,
         card: c,

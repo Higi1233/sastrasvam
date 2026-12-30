@@ -1887,8 +1887,13 @@
 
     const isSplit = ui.tab === "viccheda";
     const correctAns = isSplit ? `${item.p1} + ${item.p2}` : item.joined;
-    const distractors = isSplit ? item.sDist : item.jDist;
-    const opts = [correctAns, ...distractors].sort(() => Math.random() - 0.5);
+    const baseDist = (isSplit ? item.sDist : item.jDist).slice();
+    const extraPool = ITEMS.filter((x) => x.id !== item.id).map((x) => (isSplit ? `${x.p1} + ${x.p2}` : x.joined));
+    for (const cand of extraPool.sort(() => Math.random() - 0.5)) {
+      if (baseDist.length >= 4) break;
+      if (cand !== correctAns && !baseDist.includes(cand)) baseDist.push(cand);
+    }
+    const opts = [correctAns, ...baseDist.slice(0, 4)].sort(() => Math.random() - 0.5);
 
     ui.q = { item, rule, isSplit, correctAns, opts };
     ui.answered = false;
@@ -1932,7 +1937,7 @@
             </button>`).join("")}
         </div>
         <div class="sn-mode-toggle">
-          <button type="button" class="rd-sm-btn ${ui.inputMode === "mcq" ? "sn-act" : ""}" data-sn-imode="mcq">MCQ (4 Options)</button>
+          <button type="button" class="rd-sm-btn ${ui.inputMode === "mcq" ? "sn-act" : ""}" data-sn-imode="mcq">MCQ (5 Options)</button>
           <button type="button" class="rd-sm-btn ${ui.inputMode === "type" ? "sn-act" : ""}" data-sn-imode="type">⌨ Type Recall (IAST → देव)</button>
         </div>
       </div>

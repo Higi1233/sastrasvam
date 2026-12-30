@@ -57,6 +57,8 @@
       pendingCheckpoint: false,
       pendingMilestone: null,
       milestonesCleared: [],
+      centuryExamsCleared: [],
+      pendingCentury: null,
       recoveryQueue: {},
       errorLog: {},
       srs: {},
@@ -103,6 +105,8 @@
       const ds = st.decks[dk];
       ds.srs = ds.srs || {};
       ds.checkpointCards = Array.isArray(ds.checkpointCards) ? ds.checkpointCards : [];
+      ds.centuryExamsCleared = Array.isArray(ds.centuryExamsCleared) ? ds.centuryExamsCleared : [];
+      if (ds.pendingCentury === undefined) ds.pendingCentury = null;
       // One-time clean migration of legacy native mastered cards into SM-2 single source of truth
       if ((dk === "dhatu" || dk === "avyaya") && !ds._legacyMigrated) {
         try {
@@ -540,6 +544,15 @@
         }
       }
     }
+    if (ds.pendingCentury) {
+      return {
+        type: "century",
+        title: `${ds.pendingCentury.target}-Card Mastery Exam`,
+        desc: `You reached ${ds.pendingCentury.target} mastered cards! Complete 100 MCQs (5 choices each). Any wrong answer removes that card from Mastered.`,
+        cta: `Start ${ds.pendingCentury.target}-Card Exam (100 MCQs)`,
+        urgent: true,
+      };
+    }
     if (ds.pendingMilestone) {
       const savedMs = getSavedExamSession(deck, "milestone");
       const msCta = savedMs
@@ -593,6 +606,74 @@
     return isLegacyNativeMastered(deck, cardId);
   }
 
+  function demoteCardFromMastered(deck, cardId) {
+    const ds = state.decks[deck];
+    if (!ds || !cardId) return false;
+    const prev = ds.srs[cardId];
+    const wasMastered = isCardMastered(prev);
+    ds.srs[cardId] = {
+      reps: 0,
+      interval: 1,
+      ef: Math.max(1.3, (prev?.ef || 2.5) - 0.2),
+      dueDate: todayKey(0),
+      lapses: (prev?.lapses || 0) + 1,
+      lastGrade: "again",
+      lastReviewed: todayKey(),
+      goodStreak: 0,
+      mastered: false,
+    };
+    const cpIdx = ds.checkpointCards.indexOf(cardId);
+    if (cpIdx !== -1 && !ds.pendingCheckpoint) {
+      ds.checkpointCards.splice(cpIdx, 1);
+      ds.checkpointCount = ds.checkpointCards.length;
+    }
+    syncNativeMastery(deck);
+    return wasMastered;
+  }
+
+  function checkCenturyTrigger(deck) {
+    const ds = state.decks[deck];
+    if (!ds) return null;
+    ds.centuryExamsCleared = Array.isArray(ds.centuryExamsCleared) ? ds.centuryExamsCleared : [];
+    const mCnt = getMasteredCount(deck);
+    const tier = Math.floor(mCnt / 100) * 100;
+    if (tier >= 100 && !ds.centuryExamsCleared.includes(tier)) {
+      return { target: tier, label: `${tier}-Card Mastery Exam` };
+    }
+    return null;
+  }
+
+  function buildMatchQuestion(deck, cards) {
+    const cleanCards = (cards || []).filter(Boolean).slice(0, 4);
+    const pairs = cleanCards.map((c) => {
+      const leftHtml =
+        deck === "dhatu"
+          ? `<span class="sa">${escapeHtml(c.dhatu)}</span> <span style="opacity:.72;font-size:0.8rem">(${escapeHtml(c.lat_3sg)})</span>`
+          : deck === "avyaya"
+          ? `<span class="sa">${escapeHtml(c.avyaya)}</span> <span style="opacity:.72;font-size:0.78rem">(${escapeHtml(c.iast)})</span>`
+          : `<span class="sa">${escapeHtml(c.head)}</span>`;
+      const enShort = (c.artha_en || "").length > 68 ? (c.artha_en || "").slice(0, 65) + "…" : (c.artha_en || "");
+      const rightHtml = `<span class="sa">${escapeHtml(c.artha_sa || "")}</span> — ${escapeHtml(enShort)}`;
+      const label =
+        deck === "dhatu"
+          ? `${c.dhatu} (${c.lat_3sg}): ${c.artha_en}`
+          : deck === "avyaya"
+          ? `${c.avyaya} (${c.iast}): ${c.artha_en}`
+          : `${c.head}: ${c.artha_en}`;
+      return { id: c.id, leftHtml, rightHtml, label };
+    });
+    return {
+      type: "match",
+      cardId: pairs[0]?.id || "",
+      format: "match",
+      badge: "Match the Following · Pair Sanskrit → Meaning",
+      pairs,
+      rightOrder: shuffle(pairs.map((x) => x.id)),
+      matchedIds: [],
+      wrongIds: [],
+    };
+  }
+
   function gradeCard(deck, cardId, grade) {
     if (!cardId) return;
     const gate = getActiveGate(deck);
@@ -625,15 +706,19 @@
       window.SastrasvamWC?.sfx?.miss?.();
     } else if (newlyMastered) {
       // STRICT RULE (VakYatra / VerbaVia parity): ONLY cards newly crossing into Mastered
-      // (2nd Good or 1st Easy) count +1/10 toward the 15-Q Checkpoint Exam!
+      // (2nd Good or 1st Easy) count +1/10 toward the 20-Q Checkpoint Exam!
       if (!ds.checkpointCards.includes(cardId)) {
         ds.checkpointCards.push(cardId);
         ds.checkpointCount = ds.checkpointCards.length;
         countedForCheckpoint = true;
       }
 
-      if (ds.checkpointCount >= CHECKPOINT_TARGET) {
-        // Check Exclusive Milestone Gate first (skips standard checkpoint to avoid double-testing!)
+      const cent = checkCenturyTrigger(deck);
+      if (cent) {
+        // Every 100 mastered cards triggers the mandatory 100-MCQ (5-choice) Century Mastery Exam!
+        ds.pendingCentury = cent;
+        ds.pendingCheckpoint = false;
+      } else if (ds.checkpointCount >= CHECKPOINT_TARGET) {
         const ms = checkMilestoneTrigger(deck);
         if (ms) {
           ds.pendingMilestone = ms;
@@ -645,7 +730,7 @@
       window.SastrasvamWC?.sfx?.mastered?.();
     } else {
       // Either 1st Good (1/2 toward Mastery, not yet mastered) OR reviewing an already-mastered card:
-      // NEVER increments the 15-Q Checkpoint counter!
+      // NEVER increments the 20-Q Checkpoint counter!
       window.SastrasvamWC?.sfx?.good?.();
     }
 
@@ -732,23 +817,25 @@
   }
 
   function buildQuestion(deck, card, forcedFormat = null) {
-    const hasQuote = !!findClozeExample(card);
-    let formats;
-    if (deck === "dhatu") {
-      formats = ["meaning", "reverse", "lat_form", "gana_pada"];
-      if (hasQuote) formats.push("cloze");
-    } else if (deck === "avyaya") {
-      formats = ["meaning", "reverse", "category"];
-      if (hasQuote) formats.push("cloze");
-    } else {
-      formats = ["meaning", "reverse"];
-      if (hasQuote) formats.push("cloze");
+    // STRICT GRAMMAR & MEANING FOCUS:
+    //  • Zero reading-comprehension / sentence-completion cloze questions.
+    //  • Every MCQ has 5 choices (1 correct + 4 distractors).
+    //  • Heavily weighted toward Meaning & Reverse Recall (~85%+), minimal Pada/Gaṇa trivia (~3%).
+    let fmt = forcedFormat;
+    if (!fmt || fmt === "cloze") {
+      const r = Math.random();
+      if (deck === "dhatu") {
+        fmt = r < 0.55 ? "meaning" : r < 0.85 ? "reverse" : r < 0.97 ? "lat_form" : "gana_pada";
+      } else if (deck === "avyaya") {
+        fmt = r < 0.58 ? "meaning" : r < 0.93 ? "reverse" : "category";
+      } else {
+        fmt = r < 0.60 ? "meaning" : "reverse";
+      }
     }
-    const fmt = forcedFormat && formats.includes(forcedFormat) ? forcedFormat : formats[Math.floor(Math.random() * formats.length)];
 
     if (deck === "dhatu") {
       if (fmt === "meaning") {
-        const dists = pickDistractors("dhatu", card, 3, (c) => `${c.artha_sa}|${c.artha_en}`);
+        const dists = pickDistractors("dhatu", card, 4, (c) => `${c.artha_sa}|${c.artha_en}`);
         const opts = shuffle([card, ...dists]).map((c) => ({
           id: c.id,
           isCorrect: c.id === card.id,
@@ -766,7 +853,7 @@
         };
       }
       if (fmt === "reverse") {
-        const dists = pickDistractors("dhatu", card, 3, (c) => `${c.dhatu}|${c.gana}${c.pada}`);
+        const dists = pickDistractors("dhatu", card, 4, (c) => `${c.dhatu}|${c.gana}${c.pada}`);
         const opts = shuffle([card, ...dists]).map((c) => ({
           id: c.id,
           isCorrect: c.id === card.id,
@@ -784,7 +871,7 @@
         };
       }
       if (fmt === "lat_form") {
-        const dists = pickDistractors("dhatu", card, 3, (c) => c.lat_3sg);
+        const dists = pickDistractors("dhatu", card, 4, (c) => c.lat_3sg);
         const opts = shuffle([card, ...dists]).map((c) => ({
           id: c.id,
           isCorrect: c.id === card.id,
@@ -801,47 +888,27 @@
           explanation: `<span class="sa">${escapeHtml(card.dhatu)}</span> (${card.gana}${card.pada}) conjugates as <span class="sa">${escapeHtml(card.lat_3sg)}</span>.`,
         };
       }
-      if (fmt === "gana_pada") {
-        const correctTag = `Gaṇa ${card.gana} · ${card.pada === "P" ? "Parasmaipada (P)" : card.pada === "A" ? "Ātmanepada (A)" : "Ubhayapada (U)"} · ${card.it_status}`;
-        const dists = pickDistractors("dhatu", card, 3, (c) => `${c.gana}|${c.pada}|${c.it_status}`);
-        const opts = shuffle([card, ...dists]).map((c) => {
-          const lbl = `Gaṇa ${c.gana} · ${c.pada === "P" ? "Parasmaipada (P)" : c.pada === "A" ? "Ātmanepada (A)" : "Ubhayapada (U)"} · ${c.it_status}`;
-          return { id: c.id, isCorrect: c.id === card.id, label: lbl, html: escapeHtml(lbl) };
-        });
-        return {
-          cardId: card.id,
-          format: "gana",
-          badge: "Gaṇa, Pada & Iṭ Classification",
-          promptMain: `<span class="sa">${escapeHtml(card.dhatu)}</span> — <span class="sa">${escapeHtml(card.lat_3sg)}</span>`,
-          promptSub: `(${escapeHtml(card.artha_en)}) — Identify its Pāṇinian classification:`,
-          options: opts,
-          explanation: `<span class="sa">${escapeHtml(card.dhatu)}</span> is ${escapeHtml(correctTag)}.`,
-        };
-      }
-      // cloze
-      const ex = findClozeExample(card) || card.examples[0];
-      const clozeHtml = buildClozeFromQuote(ex.quote_html);
-      const dists = pickDistractors("dhatu", card, 3, (c) => c.dhatu);
-      const opts = shuffle([card, ...dists]).map((c) => ({
-        id: c.id,
-        isCorrect: c.id === card.id,
-        label: `${c.dhatu} (${c.artha_en})`,
-        html: `<span class="sa">${escapeHtml(c.dhatu)}</span> (${c.gana}${c.pada}) — ${escapeHtml(c.artha_en)}`,
-      }));
+      // Rare Gaṇa/Pada classification (~3%)
+      const correctTag = `Gaṇa ${card.gana} · ${card.pada === "P" ? "Parasmaipada (P)" : card.pada === "A" ? "Ātmanepada (A)" : "Ubhayapada (U)"} · ${card.it_status}`;
+      const dists = pickDistractors("dhatu", card, 4, (c) => `${c.gana}|${c.pada}|${c.it_status}`);
+      const opts = shuffle([card, ...dists]).map((c) => {
+        const lbl = `Gaṇa ${c.gana} · ${c.pada === "P" ? "Parasmaipada (P)" : c.pada === "A" ? "Ātmanepada (A)" : "Ubhayapada (U)"} · ${c.it_status}`;
+        return { id: c.id, isCorrect: c.id === card.id, label: lbl, html: escapeHtml(lbl) };
+      });
       return {
         cardId: card.id,
-        format: "cloze",
-        badge: "Scriptural Context Cloze",
-        promptMain: `<span class="sa" style="font-size:1.25rem">${clozeHtml}</span>`,
-        promptSub: `${escapeHtml(ex.source)}<br><em>${escapeHtml(ex.translation)}</em>`,
+        format: "gana",
+        badge: "Gaṇa, Pada & Iṭ Classification",
+        promptMain: `<span class="sa">${escapeHtml(card.dhatu)}</span> — <span class="sa">${escapeHtml(card.lat_3sg)}</span>`,
+        promptSub: `(${escapeHtml(card.artha_en)}) — Identify its Pāṇinian classification:`,
         options: opts,
-        explanation: `Full verse: <span class="sa">${ex.quote_html}</span> — Root: <span class="sa">${escapeHtml(card.dhatu)}</span> (${card.gana}${card.pada}).`,
+        explanation: `<span class="sa">${escapeHtml(card.dhatu)}</span> is ${escapeHtml(correctTag)}.`,
       };
     } else if (deck !== "avyaya") {
-      // Grammar deck formats (tin, sup, krt, taddhita)
+      // Grammar decks (Tiṅ, Sup, Kṛt, Taddhita) — 5 choices, no cloze
       const lbl = DECK_LABELS[deck] || deck;
       if (fmt === "meaning") {
-        const dists = pickDistractors(deck, card, 3, (c) => c.artha_en);
+        const dists = pickDistractors(deck, card, 4, (c) => c.artha_en);
         const opts = shuffle([card, ...dists]).map((c) => {
           const shortEn = c.artha_en.length > 95 ? c.artha_en.slice(0, 92) + "…" : c.artha_en;
           return { id: c.id, isCorrect: c.id === card.id, label: `${c.artha_sa} — ${shortEn}`, html: `<span class="sa">${escapeHtml(c.artha_sa)}</span> — ${escapeHtml(shortEn)}` };
@@ -854,38 +921,22 @@
           explanation: `<span class="sa">${escapeHtml(card.head)}</span>: <span class="sa">${escapeHtml(card.artha_sa)}</span> — ${escapeHtml(card.artha_en)} (${escapeHtml(card.panini_note)})`,
         };
       }
-      if (fmt === "reverse") {
-        const dists = pickDistractors(deck, card, 3, (c) => c.head);
-        const opts = shuffle([card, ...dists]).map((c) => ({
-          id: c.id, isCorrect: c.id === card.id, label: `${c.head} (${c.iast})`,
-          html: `<span class="sa">${escapeHtml(c.head)}</span> <span style="opacity:.75">(${escapeHtml(c.iast)})</span>`,
-        }));
-        return {
-          cardId: card.id, format: "reverse", badge: `Rule → ${lbl} (Reverse Recall)`,
-          promptMain: `<span class="sa">${escapeHtml(card.artha_sa)}</span>`,
-          promptSub: escapeHtml(card.artha_en.slice(0, 130)),
-          options: opts,
-          explanation: `<span class="sa">${escapeHtml(card.head)}</span> (${escapeHtml(card.panini_note)})`,
-        };
-      }
-      const ex = findClozeExample(card) || card.examples[0];
-      const clozeHtml = buildClozeFromQuote(ex.quote_html);
-      const dists = pickDistractors(deck, card, 3, (c) => c.head);
+      const dists = pickDistractors(deck, card, 4, (c) => c.head);
       const opts = shuffle([card, ...dists]).map((c) => ({
         id: c.id, isCorrect: c.id === card.id, label: `${c.head} (${c.iast})`,
-        html: `<span class="sa">${escapeHtml(c.head)}</span> — ${escapeHtml(c.artha_en.slice(0, 55))}`,
+        html: `<span class="sa">${escapeHtml(c.head)}</span> <span style="opacity:.75">(${escapeHtml(c.iast)})</span>`,
       }));
       return {
-        cardId: card.id, format: "cloze", badge: `${lbl} Scriptural Cloze`,
-        promptMain: `<span class="sa" style="font-size:1.25rem">${clozeHtml}</span>`,
-        promptSub: `${escapeHtml(ex.source)}<br><em>${escapeHtml(ex.translation)}</em>`,
+        cardId: card.id, format: "reverse", badge: `Rule → ${lbl} (Reverse Recall)`,
+        promptMain: `<span class="sa">${escapeHtml(card.artha_sa)}</span>`,
+        promptSub: escapeHtml(card.artha_en.slice(0, 130)),
         options: opts,
-        explanation: `Full verse: <span class="sa">${ex.quote_html}</span> — <span class="sa">${escapeHtml(card.head)}</span> (${escapeHtml(card.panini_note)})`,
+        explanation: `<span class="sa">${escapeHtml(card.head)}</span> (${escapeHtml(card.panini_note)})`,
       };
     } else {
-      // Avyaya formats
+      // Avyaya — 5 choices, no cloze
       if (fmt === "meaning") {
-        const dists = pickDistractors("avyaya", card, 3, (c) => c.artha_en);
+        const dists = pickDistractors("avyaya", card, 4, (c) => c.artha_en);
         const opts = shuffle([card, ...dists]).map((c) => {
           const shortEn = c.artha_en.length > 90 ? c.artha_en.slice(0, 87) + "…" : c.artha_en;
           return {
@@ -906,7 +957,7 @@
         };
       }
       if (fmt === "reverse") {
-        const dists = pickDistractors("avyaya", card, 3, (c) => c.iast);
+        const dists = pickDistractors("avyaya", card, 4, (c) => c.iast);
         const opts = shuffle([card, ...dists]).map((c) => ({
           id: c.id,
           isCorrect: c.id === card.id,
@@ -924,58 +975,37 @@
           explanation: `Avyaya: <span class="sa">${escapeHtml(card.avyaya)}</span> (${escapeHtml(card.iast)}).`,
         };
       }
-      if (fmt === "category") {
-        const allCats = [
-          { k: "time", l: "Time · कालवाचकाः" },
-          { k: "place", l: "Place & Direction · स्थानदिग्वाचकाः" },
-          { k: "manner", l: "Manner, Degree & Measure · रीतिपरिमाणवाचकाः" },
-          { k: "conj", l: "Conjunctions & Prepositions · संयोजकोपपदाः" },
-          { k: "neg_q", l: "Negation, Emphasis & Question · निषेधावधारणप्रश्नाः" },
-          { k: "voc_rit", l: "Vocatives, Interjections & Ritual · सम्बोधनविस्मयमन्त्राः" },
-        ];
-        const correctCat = allCats.find((x) => x.k === card.category) || allCats[0];
-        const others = shuffle(allCats.filter((x) => x.k !== correctCat.k)).slice(0, 3);
-        const opts = shuffle([correctCat, ...others]).map((c) => ({
-          id: c.k,
-          isCorrect: c.k === correctCat.k,
-          label: c.l,
-          html: escapeHtml(c.l),
-        }));
-        return {
-          cardId: card.id,
-          format: "category",
-          badge: "Semantic Category Classification",
-          promptMain: `<span class="sa">${escapeHtml(card.avyaya)}</span> <span style="font-size:1rem;opacity:.7">(${escapeHtml(card.iast)})</span>`,
-          promptSub: `Meaning: ${escapeHtml(card.artha_en.slice(0, 95))} — Select its Avyaya category:`,
-          options: opts,
-          explanation: `<span class="sa">${escapeHtml(card.avyaya)}</span> belongs to ${escapeHtml(correctCat.l)}.`,
-        };
-      }
-      // cloze
-      const ex = findClozeExample(card) || card.examples[0];
-      const clozeHtml = buildClozeFromQuote(ex.quote_html);
-      const dists = pickDistractors("avyaya", card, 3, (c) => c.iast);
-      const opts = shuffle([card, ...dists]).map((c) => ({
-        id: c.id,
-        isCorrect: c.id === card.id,
-        label: `${c.avyaya} (${c.iast})`,
-        html: `<span class="sa">${escapeHtml(c.avyaya)}</span> (${escapeHtml(c.iast)}) — ${escapeHtml(c.artha_en.slice(0, 50))}`,
+      const allCats = [
+        { k: "time", l: "Time · कालवाचकाः" },
+        { k: "place", l: "Place & Direction · स्थानदिग्वाचकाः" },
+        { k: "manner", l: "Manner, Degree & Measure · रीतिपरिमाणवाचकाः" },
+        { k: "conj", l: "Conjunctions & Prepositions · संयोजकोपपदाः" },
+        { k: "neg_q", l: "Negation, Emphasis & Question · निषेधावधारणप्रश्नाः" },
+        { k: "voc_rit", l: "Vocatives, Interjections & Ritual · सम्बोधनविस्मयमन्त्राः" },
+      ];
+      const correctCat = allCats.find((x) => x.k === card.category) || allCats[0];
+      const others = shuffle(allCats.filter((x) => x.k !== correctCat.k)).slice(0, 4);
+      const opts = shuffle([correctCat, ...others]).map((c) => ({
+        id: c.k,
+        isCorrect: c.k === correctCat.k,
+        label: c.l,
+        html: escapeHtml(c.l),
       }));
       return {
         cardId: card.id,
-        format: "cloze",
-        badge: "Scriptural Context Cloze",
-        promptMain: `<span class="sa" style="font-size:1.25rem">${clozeHtml}</span>`,
-        promptSub: `${escapeHtml(ex.source)}<br><em>${escapeHtml(ex.translation)}</em>`,
+        format: "category",
+        badge: "Semantic Category Classification",
+        promptMain: `<span class="sa">${escapeHtml(card.avyaya)}</span> <span style="font-size:1rem;opacity:.7">(${escapeHtml(card.iast)})</span>`,
+        promptSub: `Meaning: ${escapeHtml(card.artha_en.slice(0, 95))} — Select its Avyaya category:`,
         options: opts,
-        explanation: `Full verse: <span class="sa">${ex.quote_html}</span> — Avyaya: <span class="sa">${escapeHtml(card.avyaya)}</span> (${escapeHtml(card.iast)}).`,
+        explanation: `<span class="sa">${escapeHtml(card.avyaya)}</span> belongs to ${escapeHtml(correctCat.l)}.`,
       };
     }
   }
 
   /* -------------------- Exam & Session Persistence (No Reset on Close/Refresh) -------------------- */
   const SESSION_STORE_KEY = "sastrasvam_ap_sessions_v1";
-  const PERSISTED_KINDS = new Set(["checkpoint", "milestone", "recovery", "error_due", "srs_due"]);
+  const PERSISTED_KINDS = new Set(["checkpoint", "milestone", "century", "recovery", "error_due", "srs_due"]);
 
   function readSessionStore() {
     try {
@@ -999,9 +1029,9 @@
 
   function isSessionInProgress(s) {
     if (!s || !PERSISTED_KINDS.has(s.kind)) return false;
-    if (s.kind === "checkpoint" || s.kind === "milestone") {
+    if (s.kind === "checkpoint" || s.kind === "milestone" || s.kind === "century") {
       if (!Array.isArray(s.questions) || !s.questions.length) return false;
-      if (s.hearts <= 0) return false;
+      if (s.kind !== "century" && s.hearts <= 0) return false;
       if (s.index >= s.questions.length) return false;
       return true;
     }
@@ -1098,13 +1128,14 @@
     }
     if (open.kind === "checkpoint") startCheckpointExam(open.deck);
     else if (open.kind === "milestone") startMilestoneExam(open.deck);
+    else if (open.kind === "century") startCenturyExam(open.deck);
     else if (open.kind === "recovery") startRecoverySession(open.deck);
     else if (open.kind === "error_due") startErrorLogSession(open.deck);
     else if (open.kind === "srs_due") startSrsDueSession(open.deck);
     else return false;
     if (window.SastrasvamToast) {
       const lbl =
-        saved.kind === "checkpoint" || saved.kind === "milestone"
+        saved.kind === "checkpoint" || saved.kind === "milestone" || saved.kind === "century"
           ? `Question ${saved.index + 1} of ${saved.questions.length}`
           : "where you left off";
       window.SastrasvamToast(`Exam auto-resumed at ${lbl}`, "ok");
@@ -1153,36 +1184,117 @@
       .filter((id) => !ds.checkpointCards.includes(id))
       .map((id) => getDeckCard(deck, id))
       .filter(Boolean);
-    const errCards = Object.keys(ds.errorLog)
-      .map((id) => getDeckCard(deck, id))
-      .filter(Boolean);
+    const allDeck = datasets[deck] || [];
+    const fallbackPool = shuffle(allDeck.filter((c) => !recent.some((r) => r.id === c.id) && !srsStudied.some((s) => s.id === c.id)));
 
-    const questions = [];
-    // 1. All 10 cards from this cycle (primary test)
-    const fmtCycle = deck === "dhatu" ? ["meaning", "reverse", "lat_form", "gana_pada", "cloze"] : ["meaning", "reverse", "category", "cloze"];
-    recent.forEach((c, i) => {
-      questions.push(buildQuestion(deck, c, fmtCycle[i % fmtCycle.length]));
+    // 1. Build 15 Meaning-Focused 5-Choice MCQs (10 recent + 5 review)
+    const mcqCards = [...shuffle(recent), ...shuffle(srsStudied), ...fallbackPool].slice(0, 15);
+    let ganaUsed = 0;
+    const mcqQuestions = mcqCards.map((card, i) => {
+      let forced = null;
+      if (deck === "dhatu") {
+        // Strictly meaning-prioritized: ~60% meaning, ~27% reverse, ~13% lat_form, max 0 pada/gana noise!
+        forced = i % 3 === 0 ? "meaning" : i % 3 === 1 ? "reverse" : (i % 6 === 2 ? "lat_form" : "meaning");
+      }
+      const q = buildQuestion(deck, card, forced);
+      if (q.format === "gana") ganaUsed++;
+      return q;
     });
-    // 2. Remaining 5 questions from Error Log / prior SRS / second-format test on recent cards
-    const extraPool = shuffle([...errCards, ...srsStudied, ...recent]);
-    let idx = 0;
-    while (questions.length < EXAM_Q_COUNT && extraPool.length > 0) {
-      const card = extraPool[idx % extraPool.length];
-      const altFmt = idx % 2 === 0 ? "reverse" : (deck === "dhatu" ? "lat_form" : "meaning");
-      questions.push(buildQuestion(deck, card, altFmt));
-      idx++;
+
+    // 2. Build 5 Match-the-Following Questions (Q16–Q20, 4 pairs each!)
+    const matchPool = [...shuffle(recent), ...shuffle(srsStudied), ...fallbackPool];
+    const matchQuestions = [];
+    for (let m = 0; m < 5; m++) {
+      const picked = [];
+      const usedMeanings = new Set();
+      const startOffset = (m * 4) % Math.max(1, matchPool.length);
+      for (let k = 0; k < matchPool.length && picked.length < 4; k++) {
+        const c = matchPool[(startOffset + k) % matchPool.length];
+        const mKey = (c.artha_en || c.id).trim().toLowerCase();
+        if (!picked.some((p) => p.id === c.id) && !usedMeanings.has(mKey)) {
+          picked.push(c);
+          usedMeanings.add(mKey);
+        }
+      }
+      if (picked.length >= 2) {
+        matchQuestions.push(buildMatchQuestion(deck, picked));
+      }
     }
 
+    const questions = [...mcqQuestions, ...matchQuestions];
     modalSession = {
       kind: "checkpoint",
       deck,
-      title: `Compulsory 10-Card Checkpoint Exam (${DECK_LABELS[deck] || deck})`,
-      hearts: EXAM_HEARTS,
-      maxHearts: EXAM_HEARTS,
-      questions: shuffle(questions),
+      title: `20-Question Checkpoint (${mcqQuestions.length} MCQs + ${matchQuestions.length} Match)`,
+      questions,
       index: 0,
+      hearts: 5,
+      maxHearts: 5,
       correct: 0,
       missed: [],
+      demoted: [],
+      answered: false,
+      selectedOptIdx: null,
+      _resumed: false,
+    };
+    saveActiveExamSession(modalSession, true);
+    openModal();
+    renderModalSession();
+  }
+
+  function startCenturyExam(deck, forceNew = false) {
+    if (!forceNew) {
+      const saved = getSavedExamSession(deck, "century");
+      if (saved) {
+        modalSession = { ...saved, _resumed: true };
+        saveActiveExamSession(modalSession, true);
+        openModal();
+        renderModalSession();
+        return;
+      }
+    }
+    const ds = state.decks[deck];
+    const targetTier = ds.pendingCentury?.target || Math.max(100, Math.floor(getMasteredCount(deck) / 100) * 100);
+    const masteredCards = Object.entries(ds.srs)
+      .filter(([, rec]) => isCardMastered(rec))
+      .map(([id]) => getDeckCard(deck, id))
+      .filter(Boolean);
+    const otherStudied = Object.keys(ds.srs)
+      .filter((id) => !masteredCards.some((m) => m.id === id))
+      .map((id) => getDeckCard(deck, id))
+      .filter(Boolean);
+    const allDeck = datasets[deck] || [];
+    const extraPool = allDeck.filter((c) => !masteredCards.some((m) => m.id === c.id) && !otherStudied.some((s) => s.id === c.id));
+
+    const combined = [...shuffle(masteredCards), ...shuffle(otherStudied), ...shuffle(extraPool)];
+    const chosen100 = [];
+    for (let i = 0; i < Math.min(100, combined.length); i++) {
+      chosen100.push(combined[i]);
+    }
+    // Meaning-prioritized 100 MCQs (each 5 choices, zero cloze, minimal pada trivia!)
+    const questions = chosen100.map((card, i) => {
+      let forced = null;
+      if (deck === "dhatu") {
+        const mod = i % 10;
+        forced = mod < 5 ? "meaning" : mod < 8 ? "reverse" : "lat_form";
+      } else if (deck === "avyaya") {
+        forced = i % 3 === 0 ? "reverse" : "meaning";
+      }
+      return buildQuestion(deck, card, forced);
+    });
+
+    modalSession = {
+      kind: "century",
+      deck,
+      centuryTarget: targetTier,
+      title: `${targetTier}-Card Mastery Exam (100 MCQs · 5 Choices)`,
+      questions,
+      index: 0,
+      hearts: 999,
+      maxHearts: 999,
+      correct: 0,
+      missed: [],
+      demoted: [],
       answered: false,
       selectedOptIdx: null,
       _resumed: false,
@@ -1445,22 +1557,26 @@
   function renderModalSession() {
     const s = modalSession;
     if (!s) return;
+    s.demoted = Array.isArray(s.demoted) ? s.demoted : [];
     const titleEl = document.getElementById("ap-modal-title");
     const bodyEl = document.getElementById("ap-modal-body");
     titleEl.textContent = s.title;
 
-    if (s.hearts <= 0) {
+    if (s.kind !== "century" && s.hearts <= 0) {
       clearSavedExamSession(s.deck, s.kind);
       state.decks[s.deck].examsFailed += 1;
       saveState();
+      syncMasteryDisplays();
+      renderHud();
+      const demCnt = [...new Set(s.demoted)].length;
       bodyEl.innerHTML = `
         <div style="text-align:center;padding:1.25rem 0">
           <div style="font-size:2.4rem;margin-bottom:0.5rem">💔</div>
-          <h3 style="color:#fca5a5;margin:0 0 0.5rem">All 4 Hearts Lost — Gate Remains Locked</h3>
+          <h3 style="color:#fca5a5;margin:0 0 0.5rem">All ${s.maxHearts} Hearts Lost — Gate Remains Locked</h3>
           <p style="color:var(--muted);font-size:0.9rem;line-height:1.6;margin-bottom:1.25rem">
             You answered <strong>${s.correct}</strong> of <strong>${s.index}</strong> correctly.
-            The <strong>${s.missed.length}</strong> missed card(s) have been logged in your <strong>Day+1 Error Log</strong>
-            and queued for <strong>2× Recovery</strong>. Clear Recovery first or retake this exam to unlock new cards.
+            <strong>${demCnt}</strong> missed card(s) have been <strong>removed from Mastered</strong>, logged in your
+            <strong>Day+1 Error Log</strong>, and queued for <strong>2× Recovery</strong>.
           </p>
           <div style="display:flex;justify-content:center;gap:0.65rem;flex-wrap:wrap">
             ${getRecoveryIds(s.deck).length ? `<button type="button" class="ap-cta-btn danger" id="ap-go-recovery">Start 2× Recovery (${getRecoveryIds(s.deck).length})</button>` : ""}
@@ -1480,27 +1596,50 @@
       clearSavedExamSession(s.deck, s.kind);
       const ds = state.decks[s.deck];
       ds.examsPassed += 1;
-      ds.checkpointCount = 0;
-      ds.checkpointCards = [];
-      ds.pendingCheckpoint = false;
-      if (s.kind === "milestone" && s.milestone) {
-        if (!ds.milestonesCleared.includes(s.milestone.key)) {
-          ds.milestonesCleared.push(s.milestone.key);
+      if (s.kind === "century") {
+        ds.centuryExamsCleared = Array.isArray(ds.centuryExamsCleared) ? ds.centuryExamsCleared : [];
+        const tier = s.centuryTarget || 100;
+        if (!ds.centuryExamsCleared.includes(tier)) ds.centuryExamsCleared.push(tier);
+        ds.pendingCentury = null;
+        ds.checkpointCount = 0;
+        ds.checkpointCards = [];
+        ds.pendingCheckpoint = false;
+      } else {
+        ds.checkpointCount = 0;
+        ds.checkpointCards = [];
+        ds.pendingCheckpoint = false;
+        if (s.kind === "milestone" && s.milestone) {
+          if (!ds.milestonesCleared.includes(s.milestone.key)) {
+            ds.milestonesCleared.push(s.milestone.key);
+          }
+          ds.pendingMilestone = null;
         }
-        ds.pendingMilestone = null;
       }
       saveState();
+      syncMasteryDisplays();
+      renderHud();
 
       const recLeft = getRecoveryIds(s.deck).length;
+      const demUnique = [...new Set(s.demoted)].length;
       const summary =
-        `Score: <strong>${s.correct} / ${s.questions.length}</strong> · Hearts Left: ${heartsHtml(s.hearts, s.maxHearts)}<br>` +
+        `Score: <strong>${s.correct} / ${s.questions.length}</strong>` +
+        (s.kind === "century"
+          ? ` · Removed from Mastered: <strong style="color:${demUnique ? "#fda4af" : "#6ee7b7"}">${demUnique}</strong>`
+          : ` · Hearts Left: ${heartsHtml(s.hearts, s.maxHearts)} · Demoted: <strong>${demUnique}</strong>`) +
+        `<br>` +
         (recLeft > 0
-          ? `<span style="color:#fcd34d">Next Step: Clear <strong>${recLeft}</strong> card(s) in Mandatory 2× Recovery to unlock new cards.</span>`
-          : `<span style="color:#6ee7b7">Zero unrecovered misses! Your next 10-card cycle is unlocked.</span>`);
+          ? `<span style="color:#fcd34d">Next Step: Clear <strong>${recLeft}</strong> missed/demoted card(s) in Mandatory 2× Recovery to unlock new cards.</span>`
+          : `<span style="color:#6ee7b7">Zero unrecovered misses! All mastered cards verified cleanly.</span>`);
 
       window.SastrasvamWC?.celebrateLotus?.();
+      const heading =
+        s.kind === "century"
+          ? `${s.centuryTarget || 100}-Card Mastery Exam Complete!`
+          : s.kind === "milestone"
+          ? `${s.milestone.pct}% Milestone Cleared!`
+          : "20-Question Checkpoint Passed!";
       renderSessionComplete(
-        s.kind === "milestone" ? `${s.milestone.pct}% Milestone Cleared!` : "10-Card Checkpoint Passed!",
+        heading,
         summary,
         recLeft > 0 ? { label: `Start Mandatory 2× Recovery (${recLeft})`, fn: () => startRecoverySession(s.deck) } : null
       );
@@ -1508,11 +1647,163 @@
     }
 
     const q = s.questions[s.index];
+    const headerRight =
+      s.kind === "century"
+        ? `<span style="font-size:0.82rem;color:#fda4af">Demoted: <strong>${[...new Set(s.demoted)].length}</strong></span>`
+        : heartsHtml(s.hearts, s.maxHearts);
+
+    // ==================== MATCH-THE-FOLLOWING QUESTION RENDERER (Q16–Q20) ====================
+    if (q.type === "match") {
+      q.matchedIds = Array.isArray(q.matchedIds) ? q.matchedIds : [];
+      q.wrongIds = Array.isArray(q.wrongIds) ? q.wrongIds : [];
+      const pairById = new Map(q.pairs.map((p) => [p.id, p]));
+      const allMatched = q.matchedIds.length >= q.pairs.length;
+      let selectedLeftId = null;
+
+      bodyEl.innerHTML = `
+        ${resumeBannerHtml(s)}
+        <div class="ap-exam-meta">
+          <span>Question <strong>${s.index + 1}</strong> of <strong>${s.questions.length}</strong> · Correct: ${s.correct}</span>
+          ${headerRight}
+        </div>
+        <div class="ap-q-box" style="margin-bottom:0.65rem">
+          <div class="ap-q-badge">${escapeHtml(q.badge)}</div>
+          <div class="ap-q-sub" style="margin-top:0.2rem">Tap a <strong>Sanskrit term</strong> on the left, then tap its <strong>matching meaning</strong> on the right. Wrong pairs remove that card from Mastered.</div>
+        </div>
+        <div class="ap-match-grid">
+          <div class="ap-match-col" id="ap-match-left">
+            <div class="ap-match-col-lbl">Sanskrit Term</div>
+            ${q.pairs.map((p, idx) => {
+              const mPos = q.matchedIds.indexOf(p.id);
+              const isM = mPos !== -1;
+              return `<button type="button" class="ap-match-btn ${isM ? "is-matched" : ""}" data-ml="${escapeHtml(p.id)}" ${isM ? "disabled" : ""}>
+                <span class="ap-match-tag">${isM ? "✓" : idx + 1}</span>
+                <span>${p.leftHtml}</span>
+              </button>`;
+            }).join("")}
+          </div>
+          <div class="ap-match-col" id="ap-match-right">
+            <div class="ap-match-col-lbl">Meaning</div>
+            ${q.rightOrder.map((rid, idx) => {
+              const p = pairById.get(rid);
+              if (!p) return "";
+              const mPos = q.matchedIds.indexOf(p.id);
+              const isM = mPos !== -1;
+              const letter = String.fromCharCode(65 + idx);
+              return `<button type="button" class="ap-match-btn ${isM ? "is-matched" : ""}" data-mr="${escapeHtml(p.id)}" ${isM ? "disabled" : ""}>
+                <span class="ap-match-tag">${isM ? "✓" : letter}</span>
+                <span>${p.rightHtml}</span>
+              </button>`;
+            }).join("")}
+          </div>
+        </div>
+        <div class="ap-feedback ${allMatched ? "ok" : "hidden"}" id="ap-fb">${allMatched ? "<strong>✓ All pairs matched!</strong> Proceed to the next question." : ""}</div>
+        <div class="ap-modal-footer">
+          <button type="button" class="ap-cta-btn ${allMatched ? "" : "hidden"}" id="ap-next-q">${s.hearts <= 0 ? "View Exam Result →" : (s.index + 1 >= s.questions.length ? "Finish Exam →" : "Next Question →")}</button>
+        </div>`;
+
+      const fb = document.getElementById("ap-fb");
+      const nextBtn = document.getElementById("ap-next-q");
+
+      bodyEl.querySelectorAll("[data-ml]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (btn.disabled || q.matchedIds.length >= q.pairs.length) return;
+          selectedLeftId = btn.dataset.ml;
+          bodyEl.querySelectorAll("[data-ml]").forEach((b) => b.classList.toggle("is-selected", b === btn));
+        });
+      });
+
+      bodyEl.querySelectorAll("[data-mr]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (btn.disabled || !selectedLeftId) return;
+          const rightId = btn.dataset.mr;
+          const leftBtn = bodyEl.querySelector(`[data-ml="${selectedLeftId}"]`);
+
+          if (selectedLeftId === rightId) {
+            // Correct pair!
+            if (!q.matchedIds.includes(rightId)) q.matchedIds.push(rightId);
+            if (leftBtn) {
+              leftBtn.classList.remove("is-selected");
+              leftBtn.classList.add("is-matched");
+              leftBtn.disabled = true;
+              const t = leftBtn.querySelector(".ap-match-tag");
+              if (t) t.textContent = "✓";
+            }
+            btn.classList.add("is-matched");
+            btn.disabled = true;
+            const rt = btn.querySelector(".ap-match-tag");
+            if (rt) rt.textContent = "✓";
+            selectedLeftId = null;
+
+            const doneNow = q.matchedIds.length >= q.pairs.length;
+            if (doneNow) {
+              s.answered = true;
+              if (q.wrongIds.length === 0) s.correct += 1;
+              fb.className = `ap-feedback ${q.wrongIds.length === 0 ? "ok" : "bad"}`;
+              fb.innerHTML =
+                q.wrongIds.length === 0
+                  ? "<strong>✓ All 4 pairs matched cleanly!</strong>"
+                  : `<strong>Match complete</strong> (${q.wrongIds.length} missed card(s) removed from Mastered &amp; queued for 2× Recovery).`;
+              fb.classList.remove("hidden");
+              nextBtn.classList.remove("hidden");
+            }
+            saveActiveExamSession(s, true);
+          } else {
+            // Wrong pair! Demote selectedLeftId from Mastered (once per question)!
+            const targetPair = pairById.get(selectedLeftId);
+            const chosenPair = pairById.get(rightId);
+            btn.classList.add("is-wrong-flash");
+            if (leftBtn) leftBtn.classList.add("is-wrong-flash");
+            setTimeout(() => {
+              btn.classList.remove("is-wrong-flash");
+              if (leftBtn) leftBtn.classList.remove("is-wrong-flash");
+            }, 520);
+
+            if (!q.wrongIds.includes(selectedLeftId)) {
+              q.wrongIds.push(selectedLeftId);
+              s.missed.push(selectedLeftId);
+              s.demoted.push(selectedLeftId);
+              if (s.kind !== "century") s.hearts -= 1;
+              demoteCardFromMastered(s.deck, selectedLeftId);
+              enqueueRecovery(s.deck, selectedLeftId, "match_miss");
+              logError(s.deck, selectedLeftId, "match_miss", "match", chosenPair?.label || "");
+              saveState();
+              syncMasteryDisplays();
+              renderHud();
+            }
+
+            fb.className = "ap-feedback bad";
+            fb.innerHTML = `<strong>✗ Mismatch — Removed from Mastered &amp; Queued for 2× Recovery.</strong><br>`
+              + `Selected meaning belongs to <strong>${escapeHtml(chosenPair?.label || "")}</strong> — try pairing <strong>${targetPair?.leftHtml || ""}</strong> again!`;
+            fb.classList.remove("hidden");
+
+            if (s.kind !== "century" && s.hearts <= 0) {
+              s.answered = true;
+              nextBtn.textContent = "View Exam Result →";
+              nextBtn.classList.remove("hidden");
+            }
+            saveActiveExamSession(s, true);
+          }
+        });
+      });
+
+      nextBtn.addEventListener("click", () => {
+        s.index += 1;
+        s.answered = false;
+        s.selectedOptIdx = null;
+        s._resumed = false;
+        saveActiveExamSession(s, true);
+        renderModalSession();
+      });
+      return;
+    }
+
+    // ==================== STANDARD 5-CHOICE MCQ RENDERER ====================
     bodyEl.innerHTML = `
       ${resumeBannerHtml(s)}
       <div class="ap-exam-meta">
         <span>Question <strong>${s.index + 1}</strong> of <strong>${s.questions.length}</strong> · Correct: ${s.correct}</span>
-        ${heartsHtml(s.hearts, s.maxHearts)}
+        ${headerRight}
       </div>
       <div class="ap-q-box">
         <div class="ap-q-badge">${escapeHtml(q.badge)}</div>
@@ -1541,10 +1832,13 @@
         fb.innerHTML = `<strong>✓ Correct!</strong> ${q.explanation}` + (s.deck === "dhatu" && q.format === "gana" && window.SastrasvamExplain && getDeckCard("dhatu", q.cardId) ? `<div style="margin-top:0.35rem;font-size:0.82rem;opacity:.92">${window.SastrasvamExplain.explainPadaRule(getDeckCard("dhatu", q.cardId))}</div>` : "");
       } else {
         fb.className = "ap-feedback bad";
-        fb.innerHTML = `<strong>✗ Heart Lost (-1 ♥) — Logged for 2× Recovery & Day+1 Error Log.</strong>${buildContrastiveWrongHtml(s.deck, q, chosen)}`;
+        const missHdr = s.kind === "century"
+          ? "<strong>✗ Incorrect — Removed from Mastered (0/2) &amp; Logged for 2× Recovery.</strong>"
+          : "<strong>✗ Heart Lost (-1 ♥) — Removed from Mastered (0/2) &amp; Logged for 2× Recovery.</strong>";
+        fb.innerHTML = `${missHdr}${buildContrastiveWrongHtml(s.deck, q, chosen)}`;
       }
       fb.classList.remove("hidden");
-      nextBtn.textContent = s.hearts <= 0 ? "View Exam Result →" : (s.index + 1 >= s.questions.length ? "Finish Exam →" : "Next Question →");
+      nextBtn.textContent = (s.kind !== "century" && s.hearts <= 0) ? "View Exam Result →" : (s.index + 1 >= s.questions.length ? "Finish Exam →" : "Next Question →");
       nextBtn.classList.remove("hidden");
     }
 
@@ -1561,12 +1855,16 @@
         if (opt.isCorrect) {
           s.correct += 1;
         } else {
-          s.hearts -= 1;
+          if (s.kind !== "century") s.hearts -= 1;
           s.missed.push(q.cardId);
-          const missReason = s.kind === "milestone" ? "milestone_miss" : "exam_miss";
+          s.demoted.push(q.cardId);
+          const missReason = s.kind === "century" ? "century_miss" : s.kind === "milestone" ? "milestone_miss" : "exam_miss";
+          demoteCardFromMastered(s.deck, q.cardId);
           enqueueRecovery(s.deck, q.cardId, missReason);
           logError(s.deck, q.cardId, missReason, q.format, opt.label);
           saveState();
+          syncMasteryDisplays();
+          renderHud();
         }
         saveActiveExamSession(s, true);
         showAnsweredVisual(optIdx);
@@ -2127,6 +2425,7 @@
     if (gate.type === "error_due") startErrorLogSession(deck);
     else if (gate.type === "recovery") startRecoverySession(deck);
     else if (gate.type === "milestone") startMilestoneExam(deck);
+    else if (gate.type === "century") startCenturyExam(deck);
     else if (gate.type === "checkpoint") startCheckpointExam(deck);
   }
 
@@ -2583,6 +2882,8 @@
     renderHud,
     renderLockOverlays,
     renderInlineGradeBar,
+    startCenturyExam,
+    demoteCardFromMastered,
     enqueueToRecovery: (deck, cardId, reason = "reader_gap") => {
       if (!state.decks[deck] || !cardId) return false;
       enqueueRecovery(deck, cardId, reason);

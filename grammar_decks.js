@@ -178,7 +178,7 @@
         const meta = ap.getLastGradeMeta ? ap.getLastGradeMeta() : null;
         const sameAction = meta && meta.cardId === cardId && meta.deck === mod;
         if (sameAction && meta.wasAlreadyMastered && (grade === "easy" || grade === "good")) {
-          window.SastrasvamToast("Reviewed mastered card · Not counted toward 15-Q Checkpoint", "ok");
+          window.SastrasvamToast("Reviewed mastered card · Not counted toward 20-Q Checkpoint", "ok");
         } else if (grade === "easy") {
           const cpTxt = sameAction && meta.countedForCheckpoint ? "+1/10 Checkpoint" : "Mastered";
           window.SastrasvamToast(`Graded EASY · Mastered! (${cpTxt})`, "ok");
@@ -483,7 +483,7 @@
       const slot = Math.floor(Math.random() * 9);
       const ans = v.forms[lk][slot];
       const pool = [...new Set(v.forms[lk].filter((x) => x !== ans))];
-      const opts = [ans, ...pool.sort(() => Math.random() - 0.5).slice(0, 3)].sort(() => Math.random() - 0.5);
+      const opts = [ans, ...pool.sort(() => Math.random() - 0.5).slice(0, 4)].sort(() => Math.random() - 0.5);
       qObj = {
         badge: `Gaṇa ${v.gana}${v.pada} · ${lk} · ${persons[slot]}`,
         main: `${esc(v.dhatu)} <span style="font-size:1rem;opacity:.75">(${esc(v.iast)})</span>`,
@@ -499,7 +499,7 @@
       const numLbl = ["", "एकवचनम् (Sg.)", "द्विवचनम् (Du.)", "बहुवचनम् (Pl.)"][cIdx];
       const ans = stem.rows[rIdx][cIdx];
       const pool = [...new Set(stem.rows.slice(0, 7).flatMap((r) => r.slice(1)).filter((x) => x !== ans && x !== "—"))];
-      const opts = [ans, ...pool.sort(() => Math.random() - 0.5).slice(0, 3)].sort(() => Math.random() - 0.5);
+      const opts = [ans, ...pool.sort(() => Math.random() - 0.5).slice(0, 4)].sort(() => Math.random() - 0.5);
       qObj = {
         badge: `${stem.rows[rIdx][0]} · ${numLbl}`,
         main: esc(stem.stem),
@@ -515,7 +515,7 @@
         badge: "Kṛdanta Tense & Prakaraṇa Classification",
         main: esc(d.prompt),
         sub: "Identify the exact Pāṇinian Kṛdanta tense/classification:",
-        opts: d.opts.slice().sort(() => Math.random() - 0.5).map((o) => ({ ok: o === d.ans, wrongHint: `You chose <strong>${esc(o)}</strong>, which does not match this Kṛdanta suffix/tense.`, html: `<span class="sa">${esc(o)}</span>` })),
+        opts: (() => { const s = [...new Set(d.opts)]; const exPool = data.drills.flatMap((x) => x.opts || []); for (const cand of exPool.sort(() => Math.random() - 0.5)) { if (s.length >= 5) break; if (!s.includes(cand)) s.push(cand); } return s.sort(() => Math.random() - 0.5); })().map((o) => ({ ok: o === d.ans, wrongHint: `You chose <strong>${esc(o)}</strong>, which does not match this Kṛdanta suffix/tense.`, html: `<span class="sa">${esc(o)}</span>` })),
         exp: esc(d.exp),
         sayAns: d.prompt.split(" ")[0].trim(),
       };
@@ -526,7 +526,7 @@
         badge: "Pāṇinian Taddhita Derivation",
         main: esc(d.prompt),
         sub: "Select the correctly derived Taddhita form:",
-        opts: d.opts.slice().sort(() => Math.random() - 0.5).map((o) => ({ ok: o === d.ans, wrongHint: `You chose <strong class="sa">${esc(o)}</strong>, which does not apply the exact Taddhita Vṛddhi/suffix rule here.`, html: `<span class="sa" style="font-size:1.1rem">${esc(o)}</span>`, say: o })),
+        opts: (() => { const s = [...new Set(d.opts)]; const exPool = data.drills.flatMap((x) => x.opts || []); for (const cand of exPool.sort(() => Math.random() - 0.5)) { if (s.length >= 5) break; if (!s.includes(cand)) s.push(cand); } return s.sort(() => Math.random() - 0.5); })().map((o) => ({ ok: o === d.ans, wrongHint: `You chose <strong class="sa">${esc(o)}</strong>, which does not apply the exact Taddhita Vṛddhi/suffix rule here.`, html: `<span class="sa" style="font-size:1.1rem">${esc(o)}</span>`, say: o })),
         exp: esc(d.exp),
         sayAns: d.ans,
       };
@@ -534,7 +534,7 @@
       const cards = data.cards;
       const target = cards[Math.floor(Math.random() * cards.length)];
       const reverse = Math.random() < 0.45;
-      const dists = cards.filter((c) => c.id !== target.id && c.artha_en !== target.artha_en).sort(() => Math.random() - 0.5).slice(0, 3);
+      const dists = cards.filter((c) => c.id !== target.id && c.artha_en !== target.artha_en).sort(() => Math.random() - 0.5).slice(0, 4);
       const choices = [target, ...dists].sort(() => Math.random() - 0.5);
       if (reverse) {
         qObj = {

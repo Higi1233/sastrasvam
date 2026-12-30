@@ -1414,7 +1414,7 @@
     const pick = filtered[Math.floor(Math.random() * filtered.length)] || candidates[0];
 
     const allRoles = Object.keys(KARAKAS);
-    const others = allRoles.filter((r) => r !== pick.tok.role).sort(() => Math.random() - 0.5).slice(0, 3);
+    const others = allRoles.filter((r) => r !== pick.tok.role).sort(() => Math.random() - 0.5).slice(0, 4);
     const opts = [pick.tok.role, ...others].sort(() => Math.random() - 0.5);
 
     ui.kQ = { ...pick, opts };

@@ -1475,7 +1475,7 @@
       const pickedUps = [combo.up];
       for (const dc of distCombos) {
         if (!pickedUps.includes(dc.up)) pickedUps.push(dc.up);
-        if (pickedUps.length === 4) break;
+        if (pickedUps.length === 5) break;
       }
       opts = pickedUps.sort(() => Math.random() - 0.5).map((uid) => {
         const u = upMap.get(uid);
@@ -1492,7 +1492,7 @@
     } else {
       const sameRootOthers = COMBOS.filter((c) => c.root_base === combo.root_base && c.form !== combo.form);
       const otherC = COMBOS.filter((c) => c.form !== combo.form && c.meaning !== combo.meaning && !sameRootOthers.includes(c));
-      const dists = [...sameRootOthers.sort(() => Math.random() - 0.5), ...otherC.sort(() => Math.random() - 0.5)].slice(0, 3);
+      const dists = [...sameRootOthers.sort(() => Math.random() - 0.5), ...otherC.sort(() => Math.random() - 0.5)].slice(0, 4);
       opts = [combo, ...dists].sort(() => Math.random() - 0.5).map((c) => ({
         val: c.form,
         ok: c.form === combo.form,
