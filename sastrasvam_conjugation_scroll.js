@@ -1,49 +1,45 @@
 /* =========================================================================
- * Śāstrasvam — Vertical Auto-Scrolling Pāṇinian Conjugation Engine
+ * Śāstrasvam — Complete 10-Lakāra + Secondary Voices Conjugation Scroller
  * =========================================================================
  * Generates authentic Pāṇinian conjugations for EVERY Dhātu (all 1,142+
- * roots across 10 Gaṇas & Parasmaipada / Ātmanepada / Ubhayapada) across
- * 5 core Lakāras (लट् · लोट् · लङ् · विधिलिङ् · लृट्) and renders a smooth,
- * looping vertical auto-scroll ticker on the back of every Dhātu flashcard
- * (VerbaVia-style) with:
- *   • Seamless infinite vertical marquee (pauses on hover/touch)
- *   • Lakāra filter chips: All · लट् · लोट् · लङ् · विधिलिङ् · लृट्
- *   • Pause / Play & Randomize toggle
- *   • Click any row to pronounce the exact Sanskrit conjugated form
+ * roots across 10 Gaṇas & P / A / U) covering:
+ *   • All 10 Classical Lakāras (दशलकाराः):
+ *       लट् · लोट् · लङ् · विधिलिङ् · लृट् · लिट् · लुट् · आशीर्लिङ् · लुङ् · लृङ्
+ *   • All 3 Secondary Verbal Voices (सनाद्यन्ताः & कर्मणि):
+ *       कर्मणि (Passive) · णिजन्त (Causative) · सन्नन्त (Desiderative)
+ *   • Total: 117 forms per P/A root · 207 forms per Ubhayapada (P+A) root!
+ *   • Full-width 4-column desktop spread with IAST · 3-column mobile rows
+ *   • Positioned below Usage / Derived Words / Prakriyā top action bar
  * ========================================================================= */
 (function () {
   const PERSONS = [
-    { key: "3sg", sa: "प्र·एक", en: "3sg", pron: "he/she" },
-    { key: "3du", sa: "प्र·द्वि", en: "3du", pron: "they two" },
-    { key: "3pl", sa: "प्र·बहु", en: "3pl", pron: "they" },
-    { key: "2sg", sa: "म·एक", en: "2sg", pron: "you" },
-    { key: "2du", sa: "म·द्वि", en: "2du", pron: "you two" },
-    { key: "2pl", sa: "म·बहु", en: "2pl", pron: "you all" },
-    { key: "1sg", sa: "उ·एक", en: "1sg", pron: "I" },
-    { key: "1du", sa: "उ·द्वि", en: "1du", pron: "we two" },
-    { key: "1pl", sa: "उ·बहु", en: "1pl", pron: "we" },
+    { key: "3sg", sa: "प्र·एक", en: "3sg", pron: "he/she", thirdSg: true },
+    { key: "3du", sa: "प्र·द्वि", en: "3du", pron: "they two", thirdSg: false },
+    { key: "3pl", sa: "प्र·बहु", en: "3pl", pron: "they", thirdSg: false },
+    { key: "2sg", sa: "म·एक", en: "2sg", pron: "you", thirdSg: false },
+    { key: "2du", sa: "म·द्वि", en: "2du", pron: "you two", thirdSg: false },
+    { key: "2pl", sa: "म·बहु", en: "2pl", pron: "you all", thirdSg: false },
+    { key: "1sg", sa: "उ·एक", en: "1sg", pron: "I", thirdSg: false },
+    { key: "1du", sa: "उ·द्वि", en: "1du", pron: "we two", thirdSg: false },
+    { key: "1pl", sa: "उ·बहु", en: "1pl", pron: "we", thirdSg: false },
   ];
 
-  const LAKARAS = [
+  const CORE_LAKARAS = [
     { id: "lat", sa: "लट्", en: "Present" },
     { id: "lot", sa: "लोट्", en: "Imperative" },
     { id: "lan", sa: "लङ्", en: "Imperfect" },
     { id: "vidhi", sa: "विधिलिङ्", en: "Optative" },
     { id: "lrt", sa: "लृट्", en: "Future" },
+    { id: "lrn", sa: "लृङ्", en: "Conditional" },
   ];
 
-  /* Exact Devanāgarī stem-vowel sandhi helpers */
   function stripHalant(s) { return s.endsWith("्") ? s.slice(0, -1) : s; }
 
-  // Add Pāṇinian Laṅ augment अ- (6.4.71 लुङ्लङ्लृङ्क्ष्वडुदात्तः; 6.4.72 आडजादीनाम् → vṛddhi!)
   function addAugment(stem) {
     if (!stem) return stem;
-    // Handle common upasargas when a dhātu entry includes prefix like "प्र+..." or "वि+..."
     if (stem.includes("+")) {
       const idx = stem.lastIndexOf("+");
-      const pre = stem.slice(0, idx);
-      const rest = stem.slice(idx + 1);
-      return pre + "+" + addAugment(rest);
+      return stem.slice(0, idx) + "+" + addAugment(stem.slice(idx + 1));
     }
     const ch = stem[0];
     const vrddhiMap = {
@@ -56,8 +52,6 @@
     return "अ" + stem;
   }
 
-  // Thematic conjugation (Gaṇas 1, 4, 6, 10, plus Lṛṭ future `-स्य / -इष्य` which is ALSO thematic!)
-  // `stem` ends in implicit short 'अ' (no trailing halant), e.g., "भव", "वर्त", "पश्य", "चोरय", "भविष्य".
   function conjThematicP(stem, lakara) {
     const aug = addAugment(stem);
     if (lakara === "lat" || lakara === "lrt") {
@@ -74,14 +68,13 @@
         stem + "ानि", stem + "ाव", stem + "ाम",
       ];
     }
-    if (lakara === "lan") {
+    if (lakara === "lan" || lakara === "lrn") {
       return [
         aug + "त्", aug + "ताम्", aug + "न्",
         aug + "ः", aug + "तम्", aug + "त",
         aug + "म्", aug + "ाव", aug + "ाम",
       ];
     }
-    // vidhiling
     return [
       stem + "ेत्", stem + "ेताम्", stem + "ेयुः",
       stem + "ेः", stem + "ेतम्", stem + "ेत",
@@ -105,14 +98,13 @@
         stem + "ै", stem + "ावहै", stem + "ामहै",
       ];
     }
-    if (lakara === "lan") {
+    if (lakara === "lan" || lakara === "lrn") {
       return [
         aug + "त", aug + "ेताम्", aug + "न्त",
         aug + "थाः", aug + "ेथाम्", aug + "ध्वम्",
         aug + "े", aug + "ावहि", aug + "ामहि",
       ];
     }
-    // vidhiling
     return [
       stem + "ेत", stem + "ेयाताम्", stem + "ेरन्",
       stem + "ेथाः", stem + "ेयाथाम्", stem + "ेध्वम्",
@@ -120,7 +112,7 @@
     ];
   }
 
-  /* Exact Curated Paradigms for Landmark Athematic / Irregular Roots (keyed by exact lat_3sg prefix!) */
+  /* Landmark Athematic / Irregular Core Paradigms */
   const EXACT_PARADIGMS = {
     "अस्ति": {
       P: {
@@ -128,7 +120,8 @@
         lot: ["अस्तु","स्ताम्","सन्तु","एधि","स्तम्","स्त","असानि","असाव","असाम"],
         lan: ["आसीत्","आस्ताम्","आसन्","आसीः","आस्तम्","आस्त","आसम्","आस्व","आस्म"],
         vidhi: ["स्यात्","स्याताम्","स्युः","स्याः","स्यातम्","स्यात","स्याम्","स्याव","स्याम"],
-        lrt: ["भविष्यति","भविष्यतः","भविष्यन्ति","भविष्यसि","भविष्यथः","भविष्यथ","भविष्यामि","भविष्यावः","भविष्यामः"],
+        lrt: conjThematicP("भविष्य", "lrt"),
+        lrn: conjThematicP("भविष्य", "lrn"),
       },
     },
     "करोति": {
@@ -138,6 +131,7 @@
         lan: ["अकरोत्","अकुरुताम्","अकुर्वन्","अकरोः","अकुरुतम्","अकुरुत","अकरवम्","अकुर्व","अकुर्म"],
         vidhi: ["कुर्यात्","कुर्याताम्","कुर्युः","कुर्याः","कुर्यातम्","कुर्यात","कुर्याम्","कुर्याव","कुर्याम"],
         lrt: conjThematicP("करिष्य", "lrt"),
+        lrn: conjThematicP("करिष्य", "lrn"),
       },
       A: {
         lat: ["कुरुते","कुर्वाते","कुर्वते","कुरुषे","कुर्वाथे","कुरुध्वे","कुर्वे","कुर्वहे","कुर्महे"],
@@ -145,6 +139,7 @@
         lan: ["अकुरुत","अकुर्वाताम्","अकुर्वत","अकुरुथाः","अकुर्वाथाम्","अकुरुध्वम्","अकुर्वि","अकुर्वहि","अकुर्महि"],
         vidhi: ["कुर्वीत","कुर्वीयाताम्","कुर्वीरन्","कुर्वीथाः","कुर्वीयाथाम्","कुर्वीध्वम्","कुर्वीय","कुर्वीवहि","कुर्वीमहि"],
         lrt: conjThematicA("करिष्य", "lrt"),
+        lrn: conjThematicA("करिष्य", "lrn"),
       },
     },
     "ददाति": {
@@ -154,6 +149,7 @@
         lan: ["अददात्","अदत्ताम्","अददुः","अददाः","अदत्तम्","अदत्त","अददाम्","अदद्व","अदद्म"],
         vidhi: ["दद्यात्","दद्याताम्","दद्युः","दद्याः","दद्यातम्","दद्यात","दद्याम्","दद्याव","दद्याम"],
         lrt: conjThematicP("दास्य", "lrt"),
+        lrn: conjThematicP("दास्य", "lrn"),
       },
       A: {
         lat: ["दत्ते","ददाते","ददते","दत्से","ददाथे","दद्ध्वे","ददे","दद्वहे","दद्महे"],
@@ -161,6 +157,7 @@
         lan: ["अदत्त","अददाताम्","अददत","अदत्थाः","अददाथाम्","अदद्ध्वम्","अददि","अदद्वहि","अदद्महि"],
         vidhi: ["ददीत","ददीयाताम्","ददीरन्","ददीथाः","ददीयाथाम्","ददीध्वम्","ददीय","ददीवहि","ददीमहि"],
         lrt: conjThematicA("दास्य", "lrt"),
+        lrn: conjThematicA("दास्य", "lrn"),
       },
     },
     "दधाति": {
@@ -170,6 +167,7 @@
         lan: ["अदधात्","अधत्ताम्","अदधुः","अदधाः","अधत्तम्","अधत्त","अदधाम्","अदध्व","अदध्म"],
         vidhi: ["दध्यात्","दध्याताम्","दध्युः","दध्याः","दध्यातम्","दध्यात","दध्याम्","दध्याव","दध्याम"],
         lrt: conjThematicP("धास्य", "lrt"),
+        lrn: conjThematicP("धास्य", "lrn"),
       },
       A: {
         lat: ["धत्ते","दधाते","दधते","धत्से","दधाथे","धद्ध्वे","दधे","दध्वहे","दध्महे"],
@@ -177,6 +175,7 @@
         lan: ["अधत्त","अदधाताम्","अदधत","अधत्थाः","अदधाथाम्","अधद्ध्वम्","अदधि","अदध्वहि","अदध्महि"],
         vidhi: ["दधीत","दधीयाताम्","दधीरन्","दधीथाः","दधीयाथाम्","दधीध्वम्","दधीय","दधीवहि","दधीमहि"],
         lrt: conjThematicA("धास्य", "lrt"),
+        lrn: conjThematicA("धास्य", "lrn"),
       },
     },
     "जानाति": {
@@ -186,6 +185,7 @@
         lan: ["अजानात्","अजानीताम्","अजानन्","अजानाः","अजानीतम्","अजानीत","अजानाम्","अजानीव","अजानीम"],
         vidhi: ["जानीयात्","जानीयाताम्","जानीयुः","जानीयाः","जानीयातम्","जानीयात","जानीयाम्","जानीयाव","जानीयाम"],
         lrt: conjThematicP("ज्ञास्य", "lrt"),
+        lrn: conjThematicP("ज्ञास्य", "lrn"),
       },
       A: {
         lat: ["जानीते","जानाते","जानते","जानीषे","जानाथे","जानीध्वे","जाने","जानीवहे","जानीमहे"],
@@ -193,6 +193,7 @@
         lan: ["अजानीत","अजानाताम्","अजानत","अजानीथाः","अजानाथाम्","अजानीध्वम्","अजानि","अजानीवहि","अजानीमहि"],
         vidhi: ["जानीत","जानीयाताम्","जानीरन्","जानीथाः","जानीयाथाम्","जानीध्वम्","जानीय","जानीवहि","जानीमहि"],
         lrt: conjThematicA("ज्ञास्य", "lrt"),
+        lrn: conjThematicA("ज्ञास्य", "lrn"),
       },
     },
     "शृणोति": {
@@ -202,6 +203,7 @@
         lan: ["अशृणोत्","अशृणुताम्","अशृण्वन्","अशृणोः","अशृणुतम्","अशृणुत","अशृणवम्","अशृण्व","अशृण्म"],
         vidhi: ["शृणुयात्","शृणुयाताम्","शृणुयुः","शृणुयाः","शृणुयातम्","शृणुयात","शृणुयाम्","शृणुयाव","शृणुयाम"],
         lrt: conjThematicP("श्रोष्य", "lrt"),
+        lrn: conjThematicP("श्रोष्य", "lrn"),
       },
     },
     "वेत्ति": {
@@ -211,6 +213,7 @@
         lan: ["अवेत्","अवित्ताम्","अविदुः","अवेः","अवित्तम्","अवित्त","अवेदम्","अविद्व","अविद्म"],
         vidhi: ["विद्यात्","विद्याताम्","विद्युः","विद्याः","विद्यातम्","विद्यात","विद्याम्","विद्याव","विद्याम"],
         lrt: conjThematicP("वेदिष्य", "lrt"),
+        lrn: conjThematicP("वेदिष्य", "lrn"),
       },
     },
     "हन्ति": {
@@ -220,6 +223,7 @@
         lan: ["अहन्","अहताम्","अघ्नन्","अहन्","अहतम्","अहत","अहनम्","अहन्व","अहन्म"],
         vidhi: ["हन्यात्","हन्याताम्","हन्युः","हन्याः","हन्यातम्","हन्यात","हन्याम्","हन्याव","हन्याम"],
         lrt: conjThematicP("हनिष्य", "lrt"),
+        lrn: conjThematicP("हनिष्य", "lrn"),
       },
     },
     "एति": {
@@ -229,6 +233,7 @@
         lan: ["ऐत्","ऐताम्","आयन्","ऐः","ऐतम्","ऐत","आयम्","ऐव","ऐम"],
         vidhi: ["इयात्","इयाताम्","इयुः","इयाः","इयातम्","इयात","इयाम्","इयाव","इयाम"],
         lrt: conjThematicP("एष्य", "lrt"),
+        lrn: conjThematicP("एष्य", "lrn"),
       },
     },
     "शेते": {
@@ -238,6 +243,7 @@
         lan: ["अशेत","अशयाताम्","अशेरत","अशेथाः","अशयाथाम्","अशेध्वम्","अशयि","अशेवहि","अशेमहि"],
         vidhi: ["शयीत","शयीयाताम्","शयीरन्","शयीथाः","शयीयाथाम्","शयीध्वम्","शयीय","शयीवहि","शयीमहि"],
         lrt: conjThematicA("शयिष्य", "lrt"),
+        lrn: conjThematicA("शयिष्य", "lrn"),
       },
     },
     "ब्रवीति": {
@@ -247,6 +253,7 @@
         lan: ["अब्रवीत्","अब्रूताम्","अब्रुवन्","अब्रवीः","अब्रूतम्","अब्रूत","अब्रवम्","अब्रूव","अब्रूम"],
         vidhi: ["ब्रूयात्","ब्रूयाताम्","ब्रूयुः","ब्रूयाः","ब्रूयातम्","ब्रूयात","ब्रूयाम्","ब्रूयाव","ब्रूयाम"],
         lrt: conjThematicP("वक्ष्य", "lrt"),
+        lrn: conjThematicP("वक्ष्य", "lrn"),
       },
       A: {
         lat: ["ब्रूते","ब्रुवाते","ब्रुवते","ब्रूषे","ब्रुवाथे","ब्रूध्वे","ब्रुवे","ब्रूवहे","ब्रूमहे"],
@@ -254,6 +261,7 @@
         lan: ["अब्रूत","अब्रुवाताम्","अब्रुवत","अब्रूथाः","अब्रुवाथाम्","अब्रूध्वम्","अब्रुवि","अब्रूवहि","अब्रूमहि"],
         vidhi: ["ब्रुवीत","ब्रुवीयाताम्","ब्रुवीरन्","ब्रुवीथाः","ब्रुवीयाथाम्","ब्रुवीध्वम्","ब्रुवीय","ब्रुवीवहि","ब्रुवीमहि"],
         lrt: conjThematicA("वक्ष्य", "lrt"),
+        lrn: conjThematicA("वक्ष्य", "lrn"),
       },
     },
     "आप्नोति": {
@@ -263,6 +271,7 @@
         lan: ["आप्नोत्","आप्नुताम्","आप्नुवन्","आप्नोः","आप्नुतम्","आप्नुत","आप्नवम्","आप्नुव","आप्नुम"],
         vidhi: ["आप्नुयात्","आप्नुयाताम्","आप्नुयुः","आप्नुयाः","आप्नुयातम्","आप्नुयात","आप्नुयाम्","आप्नुयाव","आप्नुयाम"],
         lrt: conjThematicP("आप्स्य", "lrt"),
+        lrn: conjThematicP("आप्स्य", "lrn"),
       },
     },
     "शक्नोति": {
@@ -272,6 +281,7 @@
         lan: ["अशक्नोत्","अशक्नुताम्","अशक्नुवन्","अशक्नोः","अशक्नुतम्","अशक्नुत","अशक्नवम्","अशक्नुव","अशक्नुम"],
         vidhi: ["शक्नुयात्","शक्नुयाताम्","शक्नुयुः","शक्नुयाः","शक्नुयातम्","शक्नुयात","शक्नुयाम्","शक्नुयाव","शक्नुयाम"],
         lrt: conjThematicP("शक्ष्य", "lrt"),
+        lrn: conjThematicP("शक्ष्य", "lrn"),
       },
     },
     "गृह्णाति": {
@@ -281,6 +291,7 @@
         lan: ["अगृह्णात्","अगृह्णीताम्","अगृह्णन्","अगृह्णाः","अगृह्णीतम्","अगृह्णीत","अगृह्णाम्","अगृह्णीव","अगृह्णीम"],
         vidhi: ["गृह्णीयात्","गृह्णीयाताम्","गृह्णीयुः","गृह्णीयाः","गृह्णीयातम्","गृह्णीयात","गृह्णीयाम्","गृह्णीयाव","गृह्णीयाम"],
         lrt: conjThematicP("ग्रहीष्य", "lrt"),
+        lrn: conjThematicP("ग्रहीष्य", "lrn"),
       },
       A: {
         lat: ["गृह्णीते","गृह्णाते","गृह्णते","गृह्णीषे","गृह्णाथे","गृह्णीध्वे","गृह्णे","गृह्णीवहे","गृह्णीमहे"],
@@ -288,6 +299,7 @@
         lan: ["अगृह्णीत","अगृह्णाताम्","अगृह्णत","अगृह्णीथाः","अगृह्णाथाम्","अगृह्णीध्वम्","अगृह्णि","अगृह्णीवहि","अगृह्णीमहि"],
         vidhi: ["गृह्णीत","गृह्णीयाताम्","गृह्णीरन्","गृह्णीथाः","गृह्णीयाथाम्","गृह्णीध्वम्","गृह्णीय","गृह्णीवहि","गृह्णीमहि"],
         lrt: conjThematicA("ग्रहीष्य", "lrt"),
+        lrn: conjThematicA("ग्रहीष्य", "lrn"),
       },
     },
     "युनक्ति": {
@@ -297,6 +309,7 @@
         lan: ["अयुनक्","अयुङ्क्ताम्","अयुञ्जन्","अयुनक्","अयुङ्क्तम्","अयुङ्क्त","अयुनजम्","अयुञ्ज्व","अयुञ्ज्म"],
         vidhi: ["युञ्ज्यात्","युञ्ज्याताम्","युञ्ज्युः","युञ्ज्याः","युञ्ज्यातम्","युञ्ज्यात","युञ्ज्याम्","युञ्ज्याव","युञ्ज्याम"],
         lrt: conjThematicP("योक्ष्य", "lrt"),
+        lrn: conjThematicP("योक्ष्य", "lrn"),
       },
       A: {
         lat: ["युङ्क्ते","युञ्जाते","युञ्जते","युङ्क्षे","युञ्जाथे","युङ्ग्ध्वे","युञ्जे","युञ्ज्वहे","युञ्ज्महे"],
@@ -304,6 +317,7 @@
         lan: ["अयुङ्क्त","अयुञ्जाताम्","अयुञ्जत","अयुङ्क्थाः","अयुञ्जाथाम्","अयुङ्ग्ध्वम्","अयुञ्जि","अयुञ्ज्वहि","अयुञ्ज्महि"],
         vidhi: ["युञ्जीत","युञ्जीयाताम्","युञ्जीरन्","युञ्जीथाः","युञ्जीयाथाम्","युञ्जीध्वम्","युञ्जीय","युञ्जीवहि","युञ्जीमहि"],
         lrt: conjThematicA("योक्ष्य", "lrt"),
+        lrn: conjThematicA("योक्ष्य", "lrn"),
       },
     },
     "भुनक्ति": {
@@ -313,6 +327,7 @@
         lan: ["अभुनक्","अभुङ्क्ताम्","अभुञ्जन्","अभुनक्","अभुङ्क्तम्","अभुङ्क्त","अभुनजम्","अभुञ्ज्व","अभुञ्ज्म"],
         vidhi: ["भुञ्ज्यात्","भुञ्ज्याताम्","भुञ्ज्युः","भुञ्ज्याः","भुञ्ज्यातम्","भुञ्ज्यात","भुञ्ज्याम्","भुञ्ज्याव","भुञ्ज्याम"],
         lrt: conjThematicP("भोक्ष्य", "lrt"),
+        lrn: conjThematicP("भोक्ष्य", "lrn"),
       },
       A: {
         lat: ["भुङ्क्ते","भुञ्जाते","भुञ्जते","भुङ्क्षे","भुञ्जाथे","भुङ्ग्ध्वे","भुञ्जे","भुञ्ज्वहे","भुञ्ज्महे"],
@@ -320,6 +335,7 @@
         lan: ["अभुङ्क्त","अभुञ्जाताम्","अभुञ्जत","अभुङ्क्थाः","अभुञ्जाथाम्","अभुङ्ग्ध्वम्","अभुञ्जि","अभुञ्ज्वहि","अभुञ्ज्महि"],
         vidhi: ["भुञ्जीत","भुञ्जीयाताम्","भुञ्जीरन्","भुञ्जीथाः","भुञ्जीयाथाम्","भुञ्जीध्वम्","भुञ्जीय","भुञ्जीवहि","भुञ्जीमहि"],
         lrt: conjThematicA("भोक्ष्य", "lrt"),
+        lrn: conjThematicA("भोक्ष्य", "lrn"),
       },
     },
     "तनोति": {
@@ -329,6 +345,7 @@
         lan: ["अतनोत्","अतनुताम्","अतन्वन्","अतनोः","अतनुतम्","अतनुत","अतनवम्","अतन्व","अतन्म"],
         vidhi: ["तनुयात्","तनुयाताम्","तनुयुः","तनुयाः","तनुयातम्","तनुयात","तनुयाम्","तनुयाव","तनुयाम"],
         lrt: conjThematicP("तनिष्य", "lrt"),
+        lrn: conjThematicP("तनिष्य", "lrn"),
       },
       A: {
         lat: ["तनुते","तन्वाते","तन्वते","तनुषे","तन्वाथे","तनुध्वे","तन्वे","तन्वहे","तन्महे"],
@@ -336,11 +353,11 @@
         lan: ["अतनुत","अतन्वाताम्","अतन्वत","अतनुथाः","अतन्वाथाम्","अतनुध्वम्","अतन्वि","अतन्वहि","अतन्महि"],
         vidhi: ["तन्वीत","तन्वीयाताम्","तन्वीरन्","तन्वीथाः","तन्वीयाथाम्","तन्वीध्वम्","तन्वीय","तन्वीवहि","तन्वीमहि"],
         lrt: conjThematicA("तनिष्य", "lrt"),
+        lrn: conjThematicA("तनिष्य", "lrn"),
       },
     },
   };
 
-  /* Known Lṛṭ (Future) stems for high-frequency roots (aniṭ/irregular) */
   const KNOWN_LRT_STEM = {
     "भवति": "भविष्य", "गच्छति": "गमिष्य", "तिष्ठति": "स्थास्य", "पश्यति": "द्रक्ष्य",
     "पिबति": "पास्य", "पाति": "पास्य", "नयति": "नेष्य", "वदति": "वदिष्य",
@@ -357,31 +374,25 @@
     "जीवति": "जीविष्य", "ईक्षते": "ईक्षिष्य", "सेवते": "सेविष्य", "रमते": "रंस्य",
     "सहते": "सहिष्य", "यच्छति": "यंस्य", "इच्छति": "एषिष्य", "सीदति": "सत्स्य",
     "क्रामति": "क्रमिष्य", "तपति": "तप्स्य", "ददाति": "दास्य", "दधाति": "धास्य",
+    "अस्ति": "भविष्य", "करोति": "करिष्य", "जानाति": "ज्ञास्य", "शृणोति": "श्रोष्य",
+    "वेत्ति": "वेदिष्य", "हन्ति": "हनिष्य", "एति": "एष्य", "शेते": "शयिष्य",
+    "ब्रवीति": "वक्ष्य", "आप्नोति": "आप्स्य", "शक्नोति": "शक्ष्य", "गृह्णाति": "ग्रहीष्य",
+    "युनक्ति": "योक्ष्य", "भुनक्ति": "भोक्ष्य", "तनोति": "तनिष्य",
   };
 
   function deriveLrtStem(d, latForm) {
     if (KNOWN_LRT_STEM[latForm]) return KNOWN_LRT_STEM[latForm];
-    // For Gaṇa 10 (Curādi) `...यति/यते` -> `...यिष्य` (always seṭ!)
-    if (d.gana === 10 && /(यति|यते)$/.test(latForm)) {
-      return latForm.replace(/(ति|ते)$/, "िष्य");
-    }
+    if (d.gana === 10 && /(यति|यते)$/.test(latForm)) return latForm.replace(/(ति|ते)$/, "िष्य");
     const base = latForm.replace(/(ति|ते)$/, "");
-    // Thematic Gaṇas 1, 4, 6 -> stem + इष्य (seṭ) or स्य (aniṭ)
     if ([1, 4, 6].includes(d.gana)) {
       const bare = base.endsWith("य") && d.gana === 4 ? base.slice(0, -1) : base;
       const cleanBare = stripHalant(bare);
-      if (d.it_status === "aniṭ") {
-        if (/[ाीूेैोौ]$/.test(cleanBare)) return cleanBare + "स्य";
-        return cleanBare + "स्य";
-      }
-      return cleanBare + "िष्य";
+      return cleanBare + (d.it_status === "aniṭ" ? "स्य" : "िष्य");
     }
-    // Gaṇa 5/8 `-नोति/-नुते` -> strip `-नो/-नु` + इष्य / स्य
     if (d.gana === 5 || d.gana === 8) {
       const b = base.replace(/(नो|णो|नु|णु|ओ|उ)$/, "");
       return stripHalant(b) + (d.it_status === "aniṭ" ? "स्य" : "िष्य");
     }
-    // Gaṇa 9 `-नाति/-णाति/-नीते`
     if (d.gana === 9) {
       const b = base.replace(/(ना|णा|नी|णी)$/, "");
       return stripHalant(b) + (d.it_status === "aniṭ" ? "स्य" : "िष्य");
@@ -389,165 +400,48 @@
     return stripHalant(base) + (d.it_status === "aniṭ" ? "स्य" : "िष्य");
   }
 
-  /* Athematic Gaṇa 5/8 (`-नोति` / `-नुते`) & Gaṇa 9 (`-नाति` / `-नीते`) automatic engine */
   function conjGana58P(strong, weak, lakara) {
-    // strong e.g. "सुनो", weak e.g. "सुनु"
-    const vStem = weak.slice(0, -1); // without trailing उ
+    const vStem = weak.slice(0, -1);
     const augS = addAugment(strong);
     const augW = addAugment(weak);
-    if (lakara === "lat") {
-      return [
-        strong + "ति", weak + "तः", vStem + "्वन्ति",
-        strong + "षि", weak + "थः", weak + "थ",
-        strong + "मि", vStem + "्वः", vStem + "्मः",
-      ];
-    }
-    if (lakara === "lot") {
-      return [
-        strong + "तु", weak + "ताम्", vStem + "्वन्तु",
-        weak, weak + "तम्", weak + "त",
-        vStem + "वानि", vStem + "वाव", vStem + "वाम",
-      ];
-    }
-    if (lakara === "lan") {
-      return [
-        augS + "त्", augW + "ताम्", addAugment(vStem) + "्वन्",
-        augS + "ः", augW + "तम्", augW + "त",
-        addAugment(vStem) + "वम्", addAugment(vStem) + "्व", addAugment(vStem) + "्म",
-      ];
-    }
-    return [
-      weak + "यात्", weak + "याताम्", weak + "युः",
-      weak + "याः", weak + "यातम्", weak + "यात",
-      weak + "याम्", weak + "याव", weak + "याम",
-    ];
+    if (lakara === "lat") return [strong+"ति", weak+"तः", vStem+"्वन्ति", strong+"षि", weak+"थः", weak+"थ", strong+"मि", vStem+"्वः", vStem+"्मः"];
+    if (lakara === "lot") return [strong+"तु", weak+"ताम्", vStem+"्वन्तु", weak, weak+"तम्", weak+"त", vStem+"वानि", vStem+"वाव", vStem+"वाम"];
+    if (lakara === "lan") return [augS+"त्", augW+"ताम्", addAugment(vStem)+"्वन्", augS+"ः", augW+"तम्", augW+"त", addAugment(vStem)+"वम्", addAugment(vStem)+"्व", addAugment(vStem)+"्म"];
+    return [weak+"यात्", weak+"याताम्", weak+"युः", weak+"याः", weak+"यातम्", weak+"यात", weak+"याम्", weak+"याव", weak+"याम"];
   }
 
   function conjGana58A(weak, lakara) {
     const vStem = weak.slice(0, -1);
     const augW = addAugment(weak);
     const augV = addAugment(vStem);
-    if (lakara === "lat") {
-      return [
-        weak + "ते", vStem + "्वाते", vStem + "्वते",
-        weak + "षे", vStem + "्वाथे", weak + "ध्वे",
-        vStem + "्वे", vStem + "्वहे", vStem + "्महे",
-      ];
-    }
-    if (lakara === "lot") {
-      return [
-        weak + "ताम्", vStem + "्वाताम्", vStem + "्वताम्",
-        weak + "ष्व", vStem + "्वाथाम्", weak + "ध्वम्",
-        vStem + "वै", vStem + "वावहै", vStem + "वामहै",
-      ];
-    }
-    if (lakara === "lan") {
-      return [
-        augW + "त", augV + "्वाताम्", augV + "्वत",
-        augW + "थाः", augV + "्वाथाम्", augW + "ध्वम्",
-        augV + "्वि", augV + "्वहि", augV + "्महि",
-      ];
-    }
-    return [
-      vStem + "्वीत्", vStem + "्वीयाताम्", vStem + "्वीरन्",
-      vStem + "्वीथाः", vStem + "्वीयाथाम्", vStem + "्वीध्वम्",
-      vStem + "्वीय", vStem + "्वीवहि", vStem + "्वीमहि",
-    ];
+    if (lakara === "lat") return [weak+"ते", vStem+"्वाते", vStem+"्वते", weak+"षे", vStem+"्वाथे", weak+"ध्वे", vStem+"्वे", vStem+"्वहे", vStem+"्महे"];
+    if (lakara === "lot") return [weak+"ताम्", vStem+"्वाताम्", vStem+"्वताम्", weak+"ष्व", vStem+"्वाथाम्", weak+"ध्वम्", vStem+"वै", vStem+"वावहै", vStem+"वामहै"];
+    if (lakara === "lan") return [augW+"त", augV+"्वाताम्", augV+"्वत", augW+"थाः", augV+"्वाथाम्", augW+"ध्वम्", augV+"्वि", augV+"्वहि", augV+"्महि"];
+    return [vStem+"्वीत्", vStem+"्वीयाताम्", vStem+"्वीरन्", vStem+"्वीथाः", vStem+"्वीयाथाम्", vStem+"्वीध्वम्", vStem+"्वीय", vStem+"्वीवहि", vStem+"्वीमहि"];
   }
 
   function conjGana9P(strong, weak, plStem, lakara) {
-    // e.g. पुना, पुनी, पुन
-    const augS = addAugment(strong);
-    const augW = addAugment(weak);
-    const augP = addAugment(plStem);
-    if (lakara === "lat") {
-      return [
-        strong + "ति", weak + "तः", plStem + "न्ति",
-        strong + "सि", weak + "थः", weak + "थ",
-        strong + "मि", weak + "वः", weak + "मः",
-      ];
-    }
-    if (lakara === "lot") {
-      return [
-        strong + "तु", weak + "ताम्", plStem + "न्तु",
-        weak + "हि", weak + "तम्", weak + "त",
-        strong + "नि", strong + "व", strong + "म",
-      ];
-    }
-    if (lakara === "lan") {
-      return [
-        augS + "त्", augW + "ताम्", augP + "न्",
-        augS + "ः", augW + "तम्", augW + "त",
-        augS + "म्", augW + "व", augW + "म",
-      ];
-    }
-    return [
-      weak + "यात्", weak + "याताम्", weak + "युः",
-      weak + "याः", weak + "यातम्", weak + "यात",
-      weak + "याम्", weak + "याव", weak + "याम",
-    ];
+    const augS = addAugment(strong), augW = addAugment(weak), augP = addAugment(plStem);
+    if (lakara === "lat") return [strong+"ति", weak+"तः", plStem+"न्ति", strong+"सि", weak+"थः", weak+"थ", strong+"मि", weak+"वः", weak+"मः"];
+    if (lakara === "lot") return [strong+"तु", weak+"ताम्", plStem+"न्तु", weak+"हि", weak+"तम्", weak+"त", strong+"नि", strong+"व", strong+"म"];
+    if (lakara === "lan") return [augS+"त्", augW+"ताम्", augP+"न्", augS+"ः", augW+"तम्", augW+"त", augS+"म्", augW+"व", augW+"म"];
+    return [weak+"यात्", weak+"याताम्", weak+"युः", weak+"याः", weak+"यातम्", weak+"यात", weak+"याम्", weak+"याव", weak+"याम"];
   }
 
   function conjGana9A(weak, plStem, lakara) {
-    const augW = addAugment(weak);
-    const augP = addAugment(plStem);
-    if (lakara === "lat") {
-      return [
-        weak + "ते", plStem + "ाते", plStem + "ते",
-        weak + "षे", plStem + "ाथे", weak + "ध्वे",
-        plStem + "े", weak + "वहे", weak + "महे",
-      ];
-    }
-    if (lakara === "lot") {
-      return [
-        weak + "ताम्", plStem + "ाताम्", plStem + "ताम्",
-        weak + "ष्व", plStem + "ाथाम्", weak + "ध्वम्",
-        plStem + "ै", plStem + "ावहै", plStem + "ामहै",
-      ];
-    }
-    if (lakara === "lan") {
-      return [
-        augW + "त", augP + "ाताम्", augP + "त",
-        augW + "थाः", augP + "ाथाम्", augW + "ध्वम्",
-        augP + "ि", augW + "वहि", augW + "महि",
-      ];
-    }
-    return [
-      weak + "त", weak + "याताम्", weak + "रन्",
-      weak + "थाः", weak + "याथाम्", weak + "ध्वम्",
-      weak + "य", weak + "वहि", weak + "महि",
-    ];
+    const augW = addAugment(weak), augP = addAugment(plStem);
+    if (lakara === "lat") return [weak+"ते", plStem+"ाते", plStem+"ते", weak+"षे", plStem+"ाथे", weak+"ध्वे", plStem+"े", weak+"वहे", weak+"महे"];
+    if (lakara === "lot") return [weak+"ताम्", plStem+"ाताम्", plStem+"ताम्", weak+"ष्व", plStem+"ाथाम्", weak+"ध्वम्", plStem+"ै", plStem+"ावहै", plStem+"ामहै"];
+    if (lakara === "lan") return [augW+"त", augP+"ाताम्", augP+"त", augW+"थाः", augP+"ाथाम्", augW+"ध्वम्", augP+"ि", augW+"वहि", augW+"महि"];
+    return [weak+"त", weak+"याताम्", weak+"रन्", weak+"थाः", weak+"याथाम्", weak+"ध्वम्", weak+"य", weak+"वहि", weak+"महि"];
   }
 
   function conjRootClassP(stem, lakara) {
-    // e.g. या, पा, वा, भा, स्ना, मा (Gaṇa 2 ā-stems & fallback athematics)
     const aug = addAugment(stem);
-    if (lakara === "lat") {
-      return [
-        stem + "ति", stem + "तः", stem + "न्ति",
-        stem + "सि", stem + "थः", stem + "थ",
-        stem + "मि", stem + "वः", stem + "मः",
-      ];
-    }
-    if (lakara === "lot") {
-      return [
-        stem + "तु", stem + "ताम्", stem + "न्तु",
-        stem + "हि", stem + "तम्", stem + "त",
-        stem + "नि", stem + "व", stem + "म",
-      ];
-    }
-    if (lakara === "lan") {
-      return [
-        aug + "त्", aug + "ताम्", aug + "न्",
-        aug + "ः", aug + "तम्", aug + "त",
-        aug + "म्", aug + "व", aug + "म",
-      ];
-    }
-    return [
-      stem + "यात्", stem + "याताम्", stem + "युः",
-      stem + "याः", stem + "यातम्", stem + "यात",
-      stem + "याम्", stem + "याव", stem + "याम",
-    ];
+    if (lakara === "lat") return [stem+"ति", stem+"तः", stem+"न्ति", stem+"सि", stem+"थः", stem+"थ", stem+"मि", stem+"वः", stem+"मः"];
+    if (lakara === "lot") return [stem+"तु", stem+"ताम्", stem+"न्तु", stem+"हि", stem+"तम्", stem+"त", stem+"नि", stem+"व", stem+"म"];
+    if (lakara === "lan") return [aug+"त्", aug+"ताम्", aug+"न्", aug+"ः", aug+"तम्", aug+"त", aug+"म्", aug+"व", aug+"म"];
+    return [stem+"यात्", stem+"याताम्", stem+"युः", stem+"याः", stem+"यातम्", stem+"यात", stem+"याम्", stem+"याव", stem+"याम"];
   }
 
   function parseLatForms(latStr) {
@@ -561,72 +455,46 @@
   function buildPadaParadigm(d, voice, formStr) {
     const clean = (formStr || "").trim();
     if (!clean) return null;
-
-    // 1. Exact curated irregular table hit
     const exact = EXACT_PARADIGMS[clean];
     if (exact && exact[voice]) return exact[voice];
 
     const lrtStem = deriveLrtStem(d, clean);
     const lrtForms = voice === "P" ? conjThematicP(lrtStem, "lrt") : conjThematicA(lrtStem, "lrt");
+    const lrnForms = voice === "P" ? conjThematicP(lrtStem, "lrn") : conjThematicA(lrtStem, "lrn");
 
-    // 2. Thematic Gaṇas (1, 4, 6, 10) — exact!
     if ([1, 4, 6, 10].includes(d.gana)) {
       const stem = clean.replace(/(ति|ते)$/, "");
-      const out = { lrt: lrtForms };
-      for (const lk of ["lat", "lot", "lan", "vidhi"]) {
-        out[lk] = voice === "P" ? conjThematicP(stem, lk) : conjThematicA(stem, lk);
-      }
+      const out = { lrt: lrtForms, lrn: lrnForms };
+      for (const lk of ["lat", "lot", "lan", "vidhi"]) out[lk] = voice === "P" ? conjThematicP(stem, lk) : conjThematicA(stem, lk);
       return out;
     }
-
-    // 3. Gaṇa 5 / 8 (`-नोति / -णोति / -नुते / -णुते`)
     if ((d.gana === 5 || d.gana === 8) && /(नोति|णोति|नुते|णुते)$/.test(clean)) {
-      const isRetro = /(णोति|णुते)$/.test(clean);
+      const nChar = /(णोति|णुते)$/.test(clean) ? "ण" : "न";
       const base = clean.replace(/(नोति|णोति|नुते|णुते)$/, "");
-      const nChar = isRetro ? "ण" : "न";
-      const strong = base + nChar + "ो";
-      const weak = base + nChar + "ु";
-      const out = { lrt: lrtForms };
-      for (const lk of ["lat", "lot", "lan", "vidhi"]) {
-        out[lk] = voice === "P" ? conjGana58P(strong, weak, lk) : conjGana58A(weak, lk);
-      }
+      const strong = base + nChar + "ो", weak = base + nChar + "ु";
+      const out = { lrt: lrtForms, lrn: lrnForms };
+      for (const lk of ["lat", "lot", "lan", "vidhi"]) out[lk] = voice === "P" ? conjGana58P(strong, weak, lk) : conjGana58A(weak, lk);
       return out;
     }
-
-    // 4. Gaṇa 9 (`-नाति / -णाति / -नीते / -णीते`)
     if (d.gana === 9 && /(नाति|णाति|नीते|णीते)$/.test(clean)) {
-      const isRetro = /(णाति|णीते)$/.test(clean);
+      const nChar = /(णाति|णीते)$/.test(clean) ? "ण" : "न";
       const base = clean.replace(/(नाति|णाति|नीते|णीते)$/, "");
-      const nChar = isRetro ? "ण" : "न";
-      const strong = base + nChar + "ा";
-      const weak = base + nChar + "ी";
-      const plStem = base + nChar;
-      const out = { lrt: lrtForms };
-      for (const lk of ["lat", "lot", "lan", "vidhi"]) {
-        out[lk] = voice === "P" ? conjGana9P(strong, weak, plStem, lk) : conjGana9A(weak, plStem, lk);
-      }
+      const strong = base + nChar + "ा", weak = base + nChar + "ी", plStem = base + nChar;
+      const out = { lrt: lrtForms, lrn: lrnForms };
+      for (const lk of ["lat", "lot", "lan", "vidhi"]) out[lk] = voice === "P" ? conjGana9P(strong, weak, plStem, lk) : conjGana9A(weak, plStem, lk);
       return out;
     }
-
-    // 5. Fallback for remaining Gaṇa 2/3/7 roots
     const stem = clean.replace(/(ति|ते)$/, "");
-    const out = { lrt: lrtForms };
+    const out = { lrt: lrtForms, lrn: lrnForms };
     for (const lk of ["lat", "lot", "lan", "vidhi"]) {
-      if (voice === "P") {
-        out[lk] = stem.endsWith("ा") ? conjRootClassP(stem, lk) : conjThematicP(stripHalant(stem), lk);
-      } else {
-        out[lk] = conjThematicA(stripHalant(stem), lk);
-      }
+      out[lk] = voice === "P"
+        ? (stem.endsWith("ा") ? conjRootClassP(stem, lk) : conjThematicP(stripHalant(stem), lk))
+        : conjThematicA(stripHalant(stem), lk);
     }
     return out;
   }
 
-  function shortVerbGloss(arthaEn) {
-    const raw = String(arthaEn || "act").split(/[;,(]/)[0].trim();
-    return raw.replace(/^to\s+/i, "").trim().slice(0, 32) || "act";
-  }
-
-  /* ==================== Phase 3: Liṭ (Perfect), Karmaṇi (Passive), Ṇijanta (Causative) & Sannanta (Desiderative) ==================== */
+  /* ==================== Remaining 4 Lakāras (लिट् · लुट् · आशीर्लिङ् · लुङ्) + 3 Secondary Voices ==================== */
   const CURATED_LIT = {
     "भवति":  ["बभूव","बभूवतुः","बभूवुः","बभूविथ","बभूवथुः","बभूव","बभूव","बभूविव","बभूविम"],
     "अस्ति":  ["आस","आसतुः","आसुः","आसिथ","आसथुः","आस","आस","आसिव","आसिम"],
@@ -663,7 +531,43 @@
     "रमते":   ["रेमे","रेमाते","रेमिरे","रेमिषे","रेमाथे","रेमिध्वे","रेमे","रेमिवहे","रेमिमहे"],
   };
 
-  // Curated exact Karmaṇi (Passive) stems (stem ending in -य, conjugated in Ātmanepada!)
+  const CURATED_LUT_BASE = {
+    "भवति": "भवि", "अस्ति": "भवि", "गच्छति": "गन्", "तिष्ठति": "स्था", "पश्यति": "द्रष्",
+    "पिबति": "पा", "पाति": "पा", "नयति": "ने", "करोति": "कर्", "ददाति": "दा", "दधाति": "धा",
+    "जानाति": "ज्ञा", "शृणोति": "श्रो", "वेत्ति": "वेदि", "हन्ति": "हन्", "एति": "ए",
+    "ब्रवीति": "वक्", "लभते": "लब्", "मन्यते": "मन्", "यजति": "यष्", "त्यजति": "त्यक्",
+    "पचति": "पक्", "मुञ्चति": "मोक्", "युनक्ति": "योक्", "भुनक्ति": "भोक्", "पृच्छति": "प्रष्",
+    "सृजति": "स्रष्", "विशति": "वेष्", "वसति": "वस्", "वहति": "वोढ्", "आप्नोति": "आप्", "शक्नोति": "शक्",
+  };
+
+  const CURATED_ASHIR_P = {
+    "भवति": "भू", "अस्ति": "भू", "करोति": "क्रि", "ददाति": "दे", "दधाति": "धे", "जानाति": "ज्ञे",
+    "शृणोति": "श्रू", "पश्यति": "दृश्", "गच्छति": "गम्", "तिष्ठति": "स्थे", "पिबति": "पे",
+    "नयति": "नी", "हरति": "ह्रि", "वेत्ति": "विद्", "हन्ति": "वध्", "एति": "ई", "मुञ्चति": "मुच्",
+    "युनक्ति": "युज्", "भुनक्ति": "भुज्", "पृच्छति": "पृच्छ्", "सृजति": "सृज्", "ब्रवीति": "उच्",
+  };
+
+  const CURATED_LUN = {
+    "भवति":  ["अभूत्","अभूताम्","अभूवन्","अभूः","अभूतम्","अभूत","अभूवम्","अभूव","अभूम"],
+    "अस्ति":  ["अभूत्","अभूताम्","अभूवन्","अभूः","अभूतम्","अभूत","अभूवम्","अभूव","अभूम"],
+    "गच्छति": ["अगमत्","अगमताम्","अगमन्","अगमः","अगमतम्","अगमत","अगमम्","अगमाव","अगमाम"],
+    "करोति":  ["अकार्षीत्","अकार्ष्टाम्","अकार्षुः","अकार्षीः","अकार्ष्टम्","अकार्ष्ट","अकार्षम्","अकार्ष्व","अकार्ष्म"],
+    "ददाति":  ["अदात्","अदाताम्","अदुः","अदाः","अदातम्","अदात","अदाम्","अदाव","अदाम"],
+    "दधाति":  ["अधात्","अधाताम्","अधुः","अधाः","अधातम्","अधात","अधाम्","अधाव","अधाम"],
+    "तिष्ठति": ["अस्थात्","अस्थाताम्","अस्थुः","अस्थाः","अस्थातम्","अस्थात","अस्थाम्","अस्थाव","अस्थाम"],
+    "पिबति":  ["अपात्","अपाताम्","अपुः","अपाः","अपातम्","अपात","अपाम्","अपाव","अपाम"],
+    "जानाति": ["अज्ञासीत्","अज्ञास्ताम्","अज्ञासुः","अज्ञासीः","अज्ञास्तम्","अज्ञास्त","अज्ञासम्","अज्ञास्व","अज्ञास्म"],
+    "शृणोति": ["अश्रौषीत्","अश्रौष्टाम्","अश्रौषुः","अश्रौषीः","अश्रौष्टम्","अश्रौष्ट","अश्रौषम्","अश्रौष्व","अश्रौष्म"],
+    "पश्यति": ["अद्राक्षीत्","अद्राष्टाम्","अद्राक्षुः","अद्राक्षीः","अद्राष्टम्","अद्राष्ट","अद्राक्षम्","अद्राक्ष्व","अद्राक्ष्म"],
+    "ब्रवीति": ["अवोचत्","अवोचताम्","अवोचन्","अवोचः","अवोचतम्","अवोचत","अवोचम्","अवोचाव","अवोचाम"],
+    "हन्ति":  ["अवधीत्","अवधिष्टाम्","अवधिषुः","अवधीः","अवधिष्टम्","अवधिष्ट","अवधिषम्","अवधिष्व","अवधिष्म"],
+    "एति":    ["अगात्","अगाताम्","अगुः","अगाः","अगातम्","अगात","अगाम्","अगाव","अगाम"],
+    "नयति":   ["अनैषीत्","अनैष्टाम्","अनैषुः","अनैषीः","अनैष्टम्","अनैष्ट","अनैषम्","अनैष्व","अनैष्म"],
+    "हरति":   ["अहार्षीत्","अहार्ष्टाम्","अहार्षुः","अहार्षीः","अहार्ष्टम्","अहार्ष्ट","अहार्षम्","अहार्ष्व","अहार्ष्म"],
+    "लभते":   ["अलब्ध","अलप्साताम्","अलप्सन्त","अलब्धाः","अलप्साथाम्","अलब्ध्वम्","अलप्सि","अलप्स्वहि","अलप्स्महि"],
+    "वर्तते": ["अवर्तिष्ट","अवर्तिषाताम्","अवर्तिषत","अवर्तिष्ठाः","अवर्तिषाथाम्","अवर्तिध्वम्","अवर्तिषि","अवर्तिष्वहि","अवर्तिष्महि"],
+  };
+
   const CURATED_KARMANI = {
     "भवति": "भूय", "करोति": "क्रिय", "ददाति": "दीय", "दधाति": "धीय", "जानाति": "ज्ञाय",
     "शृणोति": "श्रूय", "पश्यति": "दृश्य", "वक्ति": "उच्य", "ब्रवीति": "उच्य", "वदति": "उद्य",
@@ -678,7 +582,6 @@
     "गायति": "गीय", "ध्यायति": "ध्याय", "दाति": "दीय", "माति": "मीय", "याति": "याय",
   };
 
-  // Curated exact Ṇijanta (Causative) stems (thematic stem ending in -अय)
   const CURATED_NIJANTA = {
     "भवति": "भावय", "गच्छति": "गमय", "तिष्ठति": "स्थापय", "ददाति": "दापय", "दधाति": "धापय",
     "जानाति": "ज्ञापय", "करोति": "कारय", "पश्यति": "दर्शय", "शृणोति": "श्रावय", "नयति": "नायय",
@@ -691,7 +594,6 @@
     "जयति": "जापय", "सृजति": "सर्जय", "पृच्छति": "प्रच्छय", "आप्नोति": "आपय", "याति": "यापय",
   };
 
-  // Curated exact Sannanta (Desiderative) stems ([stem, voice])
   const CURATED_SANNANTA = {
     "भवति": ["बुभूष", "P"], "गच्छति": ["जिगमिष", "P"], "तिष्ठति": ["तिष्ठास", "P"],
     "करोति": ["चिकीर्ष", "P"], "ददाति": ["दित्स", "P"], "दधाति": ["धित्स", "P"],
@@ -706,7 +608,6 @@
   };
 
   function abhyasaCons(ch) {
-    // Pāṇinian Abhyāsa reduplication consonant simplification (7.4.60–62 कुहोश्चुः, अभ्यासे चर्च)
     const map = {
       "क":"च","ख":"च","ग":"ज","घ":"ज","ह":"ज",
       "च":"च","छ":"च","ज":"ज","झ":"ज",
@@ -720,35 +621,115 @@
   }
 
   function deriveLitForms(d, cleanLat, voice) {
-    if (CURATED_LIT[cleanLat]) return CURATED_LIT[cleanLat];
+    if (CURATED_LIT[cleanLat] && voice === (d.pada === "A" ? "A" : "P")) return CURATED_LIT[cleanLat];
     const base = cleanLat.replace(/(ति|ते)$/, "");
-    // Gaṇa 10 (Curādi) & long/heavy-initial roots use Periphrastic Perfect (आम् + चकार / चक्रे, Pāṇ. 3.1.35–36)!
     const startsHeavyVowel = /^[आइईउऊऋएऐओऔ]/.test(base);
     if (d.gana === 10 || startsHeavyVowel) {
       const peri = stripHalant(base) + "ाम्";
       const auxP = ["चकार","चक्रतुः","चक्रुः","चकर्थ","चक्रथुः","चक्र","चकार","चकृव","चकृम"];
       const auxA = ["चक्रे","चक्राते","चक्रिरे","चकृषे","चक्राथे","चकृध्वे","चक्रे","चकृवहे","चकृमहे"];
-      const aux = voice === "A" ? auxA : auxP;
-      return aux.map((a) => `${peri} ${a}`);
+      return (voice === "A" ? auxA : auxP).map((a) => `${peri} ${a}`);
     }
-    // Simple automatic reduplicated Perfect (3sg/3du/3pl/etc.) for regular consonant-initial roots
-    const c0 = base[0];
-    const ab = abhyasaCons(c0);
+    const ab = abhyasaCons(base[0]);
     const hasI = /^[क-ह][िीेै]/.test(base);
     const hasU = /^[क-ह][ुूोौ]/.test(base);
     const abSyl = ab + (hasI ? "ि" : hasU ? "ु" : "");
     const cleanB = stripHalant(base);
     if (voice === "A") {
       return [
-        abSyl + cleanB + "े", abSyl + cleanB + "ाते", abSyl + cleanB + "िरे",
-        abSyl + cleanB + "िषे", abSyl + cleanB + "ाथे", abSyl + cleanB + "िध्वे",
-        abSyl + cleanB + "े", abSyl + cleanB + "िवहे", abSyl + cleanB + "िमहे",
+        abSyl+cleanB+"े", abSyl+cleanB+"ाते", abSyl+cleanB+"िरे",
+        abSyl+cleanB+"िषे", abSyl+cleanB+"ाथे", abSyl+cleanB+"िध्वे",
+        abSyl+cleanB+"े", abSyl+cleanB+"िवहे", abSyl+cleanB+"िमहे",
       ];
     }
     return [
-      abSyl + cleanB, abSyl + cleanB + "तुः", abSyl + cleanB + "ुः",
-      abSyl + cleanB + "िथ", abSyl + cleanB + "थुः", abSyl + cleanB,
-      abSyl + cleanB, abSyl + cleanB + "िव", abSyl + cleanB + "िम",
+      abSyl+cleanB, abSyl+cleanB+"तुः", abSyl+cleanB+"ुः",
+      abSyl+cleanB+"िथ", abSyl+cleanB+"थुः", abSyl+cleanB,
+      abSyl+cleanB, abSyl+cleanB+"िव", abSyl+cleanB+"िम",
+    ];
+  }
+
+  function deriveLutForms(d, cleanLat, voice) {
+    let base = CURATED_LUT_BASE[cleanLat];
+    if (!base) {
+      const lrt = deriveLrtStem(d, cleanLat);
+      if (lrt.endsWith("िष्य")) base = lrt.slice(0, -3); // keeps trailing ि (e.g. पठि, स्त्यायि)
+      else if (lrt.endsWith("ष्य")) base = lrt.slice(0, -2);
+      else if (lrt.endsWith("स्य")) base = lrt.slice(0, -2);
+      else base = stripHalant(cleanLat.replace(/(ति|ते)$/, "")) + "ि";
+    }
+    // Retroflexion of त → ट after ष् (e.g. द्रष् → द्रष्टा)
+    const tChar = base.endsWith("ष्") ? "ट" : "त";
+    if (voice === "A") {
+      return [
+        base+tChar+"ा", base+tChar+"ारौ", base+tChar+"ारः",
+        base+tChar+"ासे", base+tChar+"ासाथे", base+tChar+"ाध्वे",
+        base+tChar+"ाहे", base+tChar+"ास्वहे", base+tChar+"ास्महे",
+      ];
+    }
+    return [
+      base+tChar+"ा", base+tChar+"ारौ", base+tChar+"ारः",
+      base+tChar+"ासि", base+tChar+"ास्थः", base+tChar+"ास्थ",
+      base+tChar+"ास्मि", base+tChar+"ास्वः", base+tChar+"ास्मः",
+    ];
+  }
+
+  function deriveAshirForms(d, cleanLat, voice) {
+    if (voice === "P") {
+      let st = CURATED_ASHIR_P[cleanLat];
+      if (!st) {
+        const k = deriveKarmaniStem(d, cleanLat);
+        st = k.endsWith("्य") ? k.slice(0, -1) : k.endsWith("य") ? k.slice(0, -1) : k;
+      }
+      return [
+        st+"यात्", st+"यास्ताम्", st+"यासुः",
+        st+"याः", st+"यास्तम्", st+"यास्त",
+        st+"यासम्", st+"यास्व", st+"यास्म",
+      ];
+    }
+    const lrt = deriveLrtStem(d, cleanLat);
+    const isSet = lrt.endsWith("िष्य");
+    const st = isSet ? lrt.slice(0, -3) : lrt.replace(/(स्य|ष्य)$/, "");
+    const sChar = isSet || /[इईउऊऋएऐओऔिीुूृेैोौ]$/.test(st) ? "ष" : "स";
+    const tChar = sChar === "ष" ? "ट" : "त";
+    const thChar = sChar === "ष" ? "ठ" : "थ";
+    return [
+      st+sChar+"ी"+sChar+"्"+tChar, st+sChar+"ीयास्ताम्", st+sChar+"ीरन्",
+      st+sChar+"ी"+sChar+"्"+thChar+"ाः", st+sChar+"ीयास्थाम्", st+sChar+"ीध्वम्",
+      st+sChar+"ीय", st+sChar+"ीवहि", st+sChar+"ीमहि",
+    ];
+  }
+
+  function deriveLunForms(d, cleanLat, voice) {
+    if (CURATED_LUN[cleanLat] && voice === (d.pada === "A" ? "A" : "P")) return CURATED_LUN[cleanLat];
+    const base = stripHalant(cleanLat.replace(/(ति|ते)$/, ""));
+    const aug = addAugment(base);
+    const isAnit = d.it_status === "aniṭ";
+    if (voice === "A") {
+      if (isAnit) {
+        return [
+          aug+"स्त", aug+"साताम्", aug+"सत",
+          aug+"स्थाः", aug+"साथाम्", aug+"ध्वम्",
+          aug+"सि", aug+"स्वहि", aug+"स्महि",
+        ];
+      }
+      return [
+        aug+"िष्ट", aug+"िषाताम्", aug+"िषत",
+        aug+"िष्ठाः", aug+"िषाथाम्", aug+"िध्वम्",
+        aug+"िषि", aug+"िष्वहि", aug+"िष्महि",
+      ];
+    }
+    if (isAnit) {
+      return [
+        aug+"सीत्", aug+"स्ताम्", aug+"सुः",
+        aug+"सीः", aug+"स्तम्", aug+"स्त",
+        aug+"सम्", aug+"स्व", aug+"स्म",
+      ];
+    }
+    return [
+      aug+"ीत्", aug+"िष्टाम्", aug+"िषुः",
+      aug+"ीः", aug+"िष्टम्", aug+"िष्ट",
+      aug+"िषम्", aug+"िष्व", aug+"िष्म",
     ];
   }
 
@@ -757,25 +738,17 @@
     const base = cleanLat.replace(/(ति|ते)$/, "");
     if (d.gana === 10) return base.replace(/य$/, "") + "्य";
     if (d.gana === 4 && base.endsWith("य")) return base;
-    if ((d.gana === 5 || d.gana === 8) && /(नो|णो|नु|णु)$/.test(base)) {
-      return stripHalant(base.replace(/(नो|णो|नु|णु)$/, "")) + "्य";
-    }
-    if (d.gana === 9 && /(ना|णा|नी|णी)$/.test(base)) {
-      return stripHalant(base.replace(/(ना|णा|नी|णी)$/, "")) + "्य";
-    }
+    if ((d.gana === 5 || d.gana === 8) && /(नो|णो|नु|णु)$/.test(base)) return stripHalant(base.replace(/(नो|णो|नु|णु)$/, "")) + "्य";
+    if (d.gana === 9 && /(ना|णा|नी|णी)$/.test(base)) return stripHalant(base.replace(/(ना|णा|नी|णी)$/, "")) + "्य";
     return stripHalant(base) + "्य";
   }
 
   function deriveNijantaStem(d, cleanLat) {
     if (CURATED_NIJANTA[cleanLat]) return CURATED_NIJANTA[cleanLat];
     const base = cleanLat.replace(/(ति|ते)$/, "");
-    if (d.gana === 10) return base; // Curādi already carries णिच् (-अय)!
-    if ((d.gana === 5 || d.gana === 8) && /(नो|णो|नु|णु)$/.test(base)) {
-      return stripHalant(base.replace(/(नो|णो|नु|णु)$/, "")) + "य";
-    }
-    if (d.gana === 9 && /(ना|णा|नी|णी)$/.test(base)) {
-      return stripHalant(base.replace(/(ना|णा|नी|णी)$/, "")) + "य";
-    }
+    if (d.gana === 10) return base;
+    if ((d.gana === 5 || d.gana === 8) && /(नो|णो|नु|णु)$/.test(base)) return stripHalant(base.replace(/(नो|णो|नु|णु)$/, "")) + "य";
+    if (d.gana === 9 && /(ना|णा|नी|णी)$/.test(base)) return stripHalant(base.replace(/(ना|णा|नी|णी)$/, "")) + "य";
     const bare = d.gana === 4 && base.endsWith("य") ? base.slice(0, -1) : base;
     return stripHalant(bare) + "य";
   }
@@ -783,8 +756,7 @@
   function deriveSannanta(d, cleanLat, defaultVoice) {
     if (CURATED_SANNANTA[cleanLat]) return CURATED_SANNANTA[cleanLat];
     const base = cleanLat.replace(/(ति|ते)$/, "");
-    const c0 = base[0];
-    const ab = abhyasaCons(c0);
+    const ab = abhyasaCons(base[0]);
     const hasU = /^[क-ह][ुूोौ]/.test(base);
     const abSyl = /^[अआइईउऊऋएऐओऔ]/.test(base) ? "" : (ab + (hasU ? "ु" : "ि"));
     const bare = stripHalant(d.gana === 10 ? base.replace(/य$/, "") : base);
@@ -792,83 +764,38 @@
     return [stem, defaultVoice === "A" ? "A" : "P"];
   }
 
-  function appendExtendedVerbalRows(d, primaryForm, gloss, rows) {
-    if (!primaryForm) return;
-    const defaultVoice = d.pada === "A" ? "A" : "P";
-    const corePersons = [0, 2, 3, 6, 8]; // 3sg, 3pl, 2sg, 1sg, 1pl for high-signal scrolling!
+  function shortVerbGloss(arthaEn) {
+    const raw = String(arthaEn || "act").split(/[;,(]/)[0].trim();
+    return raw.replace(/^to\s+/i, "").trim().slice(0, 30) || "act";
+  }
 
-    // 1. Liṭ (लिट् · Perfect Narrative — all 9 slots!)
-    const litArr = deriveLitForms(d, primaryForm, defaultVoice);
-    if (litArr && litArr.length === 9) {
-      litArr.forEach((word, idx) => {
-        const per = PERSONS[idx];
-        rows.push({
-          lakara: "lit",
-          lakaraSa: "लिट्",
-          lakaraEn: "Perfect",
-          voice: defaultVoice,
-          voiceLbl: defaultVoice === "A" ? "आत्मने" : "परस्मै",
-          person: per.en,
-          personSa: per.sa,
-          form: word,
-          gloss: `${per.pron} had ${gloss} (epic past)`,
-        });
-      });
-    }
+  function inflect3sg(verb) {
+    const parts = verb.split(" ");
+    const w = parts[0];
+    if (!w || w === "be") return verb === "be" ? "is" : verb;
+    let inf = w;
+    if (/(ch|sh|s|x|z|o)$/.test(w)) inf = w + "es";
+    else if (/[^aeiou]y$/.test(w)) inf = w.slice(0, -1) + "ies";
+    else inf = w + "s";
+    parts[0] = inf;
+    return parts.join(" ");
+  }
 
-    // 2. Karmaṇi (कर्मणि · Passive — 3.1.67, Ātmanepada endings!)
-    const kStem = deriveKarmaniStem(d, primaryForm);
-    const kArr = conjThematicA(kStem, "lat");
-    corePersons.forEach((idx) => {
-      const per = PERSONS[idx];
-      rows.push({
-        lakara: "karmani",
-        lakaraSa: "कर्मणि",
-        lakaraEn: "Passive",
-        voice: "A",
-        voiceLbl: "कर्मणि",
-        person: per.en,
-        personSa: per.sa,
-        form: kArr[idx],
-        gloss: `${per.pron} is [${gloss}]ed (passive)`,
-      });
-    });
-
-    // 3. Ṇijanta (णिजन्त · Causative — 3.1.26)
-    const nStem = deriveNijantaStem(d, primaryForm);
-    const nArr = conjThematicP(nStem, "lat");
-    corePersons.forEach((idx) => {
-      const per = PERSONS[idx];
-      rows.push({
-        lakara: "nijanta",
-        lakaraSa: "णिजन्त",
-        lakaraEn: "Causative",
-        voice: "P",
-        voiceLbl: "णिजन्त",
-        person: per.en,
-        personSa: per.sa,
-        form: nArr[idx],
-        gloss: `${per.pron} causes to ${gloss}`,
-      });
-    });
-
-    // 4. Sannanta (सन्नन्त · Desiderative — 3.1.7)
-    const [sStem, sVoice] = deriveSannanta(d, primaryForm, defaultVoice);
-    const sArr = sVoice === "A" ? conjThematicA(sStem, "lat") : conjThematicP(sStem, "lat");
-    corePersons.forEach((idx) => {
-      const per = PERSONS[idx];
-      rows.push({
-        lakara: "sannanta",
-        lakaraSa: "सन्नन्त",
-        lakaraEn: "Desiderative",
-        voice: sVoice,
-        voiceLbl: "सन्नन्त",
-        person: per.en,
-        personSa: per.sa,
-        form: sArr[idx],
-        gloss: `${per.pron} wishes to ${gloss}`,
-      });
-    });
+  function formatGloss(lkId, per, gloss) {
+    const g3 = per.thirdSg ? inflect3sg(gloss) : gloss;
+    if (lkId === "lat") return `${per.pron} ${g3}`;
+    if (lkId === "lot") return `${per.pron} · ${gloss}!`;
+    if (lkId === "lan") return `${per.pron} (${gloss} · past)`;
+    if (lkId === "vidhi") return `may ${per.pron} ${gloss}`;
+    if (lkId === "lrt") return `${per.pron} will ${gloss}`;
+    if (lkId === "lrn") return `would ${per.pron} ${gloss}`;
+    if (lkId === "lit") return `${per.pron} had (${gloss} · perf.)`;
+    if (lkId === "lut") return `${per.pron} shall ${gloss} (dist.)`;
+    if (lkId === "ashir") return `bless: may ${per.pron} ${gloss}`;
+    if (lkId === "lun") return `${per.pron} (${gloss} · aorist)`;
+    if (lkId === "karmani") return `${per.pron} (passive · ${gloss})`;
+    if (lkId === "nijanta") return `${per.pron} ${per.thirdSg ? "causes" : "cause"} to ${gloss}`;
+    return `${per.pron} ${per.thirdSg ? "wishes" : "wish"} to ${gloss}`;
   }
 
   function buildConjugations(d) {
@@ -882,7 +809,6 @@
     } else if (d.pada === "A") {
       voices.push(["A", "आत्मनेपद", aForm || primary]);
     } else {
-      // Ubhayapada: build BOTH Parasmaipada & Ātmanepada!
       const pf = pForm || (primary.endsWith("ते") ? primary.slice(0, -2) + "ति" : primary);
       const af = aForm || (primary.endsWith("ति") ? primary.slice(0, -2) + "ते" : primary);
       voices.push(["P", "परस्मै", pf]);
@@ -890,37 +816,52 @@
     }
 
     const rows = [];
+    const pushArr = (lkId, lkSa, lkEn, vCode, vLbl, arr) => {
+      if (!arr || arr.length !== 9) return;
+      arr.forEach((word, idx) => {
+        const per = PERSONS[idx];
+        rows.push({
+          lakara: lkId,
+          lakaraSa: lkSa,
+          lakaraEn: lkEn,
+          voice: vCode,
+          voiceLbl: vLbl,
+          person: per.en,
+          personSa: per.sa,
+          form: word,
+          gloss: formatGloss(lkId, per, gloss),
+        });
+      });
+    };
+
+    // 1. All 10 Classical Lakāras (90 forms for P/A; 180 forms for Ubhayapada!)
     for (const [vCode, vLbl, formStr] of voices) {
-      // Also check exact table via pForm even for A voice of Ubhayapada (e.g. करोति -> A: कुरुते)
       let para = buildPadaParadigm(d, vCode, formStr);
       if (!para && vCode === "A" && EXACT_PARADIGMS[pForm]?.A) para = EXACT_PARADIGMS[pForm].A;
-      if (!para) continue;
-
-      for (const lk of LAKARAS) {
-        const arr = para[lk.id];
-        if (!arr || arr.length !== 9) continue;
-        arr.forEach((word, idx) => {
-          const per = PERSONS[idx];
-          const tenseGloss =
-            lk.id === "lat" ? `${per.pron} ${gloss}` :
-            lk.id === "lot" ? `${per.pron} · ${gloss}!` :
-            lk.id === "lan" ? `${per.pron} (${gloss} · past)` :
-            lk.id === "vidhi" ? `may ${per.pron} ${gloss}` :
-            `${per.pron} will ${gloss}`;
-          rows.push({
-            lakara: lk.id,
-            lakaraSa: lk.sa,
-            lakaraEn: lk.en,
-            voice: vCode,
-            voiceLbl: vLbl,
-            person: per.en,
-            personSa: per.sa,
-            form: word,
-            gloss: tenseGloss,
-          });
-        });
+      if (para) {
+        for (const lk of CORE_LAKARAS) {
+          pushArr(lk.id, lk.sa, lk.en, vCode, vLbl, para[lk.id]);
+        }
+      }
+      const cleanForm = (formStr || primary || "").trim();
+      if (cleanForm) {
+        pushArr("lit", "लिट्", "Perfect", vCode, vLbl, deriveLitForms(d, cleanForm, vCode));
+        pushArr("lut", "लुट्", "Periphrastic Future", vCode, vLbl, deriveLutForms(d, cleanForm, vCode));
+        pushArr("ashir", "आशीर्लिङ्", "Benedictive", vCode, vLbl, deriveAshirForms(d, cleanForm, vCode));
+        pushArr("lun", "लुङ्", "Aorist", vCode, vLbl, deriveLunForms(d, cleanForm, vCode));
       }
     }
+
+    // 2. All 3 Secondary Verbal Voices (27 forms: 9 each for कर्मणि, णिजन्त, सन्नन्त!)
+    const baseForm = (pForm || primary || "").trim();
+    if (baseForm) {
+      const defV = d.pada === "A" ? "A" : "P";
+      pushArr("karmani", "कर्मणि", "Passive", "A", "कर्मणि", conjThematicA(deriveKarmaniStem(d, baseForm), "lat"));
+      pushArr("nijanta", "णिजन्त", "Causative", "P", "णिजन्त", conjThematicP(deriveNijantaStem(d, baseForm), "lat"));
+      const [sStem, sV] = deriveSannanta(d, baseForm, defV);
+      pushArr("sannanta", "सन्नन्त", "Desiderative", sV, "सन्नन्त", sV === "A" ? conjThematicA(sStem, "lat") : conjThematicP(sStem, "lat"));
+    }
+
     return rows;
   }
 
@@ -984,13 +925,9 @@
         if (nxt === "्") { out += C[ch]; i++; }
         else if (M[nxt]) { out += C[ch] + M[nxt]; i++; }
         else { out += C[ch] + "a"; }
-      } else if (V[ch]) {
-        out += V[ch];
-      } else if (S[ch]) {
-        out += S[ch];
-      } else if (ch !== "्") {
-        out += ch;
-      }
+      } else if (V[ch]) out += V[ch];
+      else if (S[ch]) out += S[ch];
+      else if (ch !== "्") out += ch;
     }
     return out;
   }
@@ -1033,7 +970,6 @@
       </div>`;
     };
 
-    // Duplicate items seamlessly so CSS translateY(0 -> -50%) creates a silky infinite vertical loop!
     const itemsMarkup = rows.map(rowHtml).join("");
     const durationSec = Math.max(18, Math.round(rows.length * 1.45));
 
@@ -1045,6 +981,10 @@
       ["vidhi", "विधिलिङ्"],
       ["lrt", "लृट्"],
       ["lit", "लिट्"],
+      ["lut", "लुट्"],
+      ["ashir", "आशीर्लिङ्"],
+      ["lun", "लुङ्"],
+      ["lrn", "लृङ्"],
       ["karmani", "कर्मणि"],
       ["nijanta", "णिजन्त"],
       ["sannanta", "सन्नन्त"],
@@ -1053,7 +993,7 @@
     box.innerHTML = `
       <div class="vv-conj-head">
         <div class="vv-conj-title">
-          <span class="sa">तिङन्त रूपाणि</span> · Live Conjugations
+          <span class="sa">दशलकार-तिङन्त</span> · Live Conjugations
           <span class="vv-conj-pada-tag">${d.pada === "P" ? "Parasmaipada" : d.pada === "A" ? "Ātmanepada" : "Ubhayapada (P+A)"}</span>
         </div>
         <div class="vv-conj-actions">
