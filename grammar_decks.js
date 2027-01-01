@@ -534,7 +534,7 @@
       const cards = data.cards;
       const target = cards[Math.floor(Math.random() * cards.length)];
       const reverse = Math.random() < 0.45;
-      const dists = cards.filter((c) => c.id !== target.id && c.artha_en !== target.artha_en).sort(() => Math.random() - 0.5).slice(0, 4);
+      const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(cards, target, 4, reverse ? "reverse" : "meaning") : cards.filter((c) => c.id !== target.id && c.artha_sa !== target.artha_sa && c.artha_en !== target.artha_en).sort(() => Math.random() - 0.5).slice(0, 4);
       const choices = [target, ...dists].sort(() => Math.random() - 0.5);
       if (reverse) {
         qObj = {

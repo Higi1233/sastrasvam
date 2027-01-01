@@ -835,7 +835,7 @@
 
     if (deck === "dhatu") {
       if (fmt === "meaning") {
-        const dists = pickDistractors("dhatu", card, 4, (c) => `${c.artha_sa}|${c.artha_en}`);
+        const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(datasets.dhatu || [], card, 4, "meaning") : pickDistractors("dhatu", card, 4, (c) => `${c.artha_sa}`);
         const opts = shuffle([card, ...dists]).map((c) => ({
           id: c.id,
           isCorrect: c.id === card.id,
@@ -853,7 +853,7 @@
         };
       }
       if (fmt === "reverse") {
-        const dists = pickDistractors("dhatu", card, 4, (c) => `${c.dhatu}|${c.gana}${c.pada}`);
+        const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(datasets.dhatu || [], card, 4, "reverse") : pickDistractors("dhatu", card, 4, (c) => `${c.dhatu}|${c.artha_sa}`);
         const opts = shuffle([card, ...dists]).map((c) => ({
           id: c.id,
           isCorrect: c.id === card.id,
@@ -871,7 +871,7 @@
         };
       }
       if (fmt === "lat_form") {
-        const dists = pickDistractors("dhatu", card, 4, (c) => c.lat_3sg);
+        const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(datasets.dhatu || [], card, 4, "lat_form") : pickDistractors("dhatu", card, 4, (c) => c.lat_3sg);
         const opts = shuffle([card, ...dists]).map((c) => ({
           id: c.id,
           isCorrect: c.id === card.id,
@@ -890,7 +890,7 @@
       }
       // Rare Gaṇa/Pada classification (~3%)
       const correctTag = `Gaṇa ${card.gana} · ${card.pada === "P" ? "Parasmaipada (P)" : card.pada === "A" ? "Ātmanepada (A)" : "Ubhayapada (U)"} · ${card.it_status}`;
-      const dists = pickDistractors("dhatu", card, 4, (c) => `${c.gana}|${c.pada}|${c.it_status}`);
+      const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(datasets.dhatu || [], card, 4, "gana_pada") : pickDistractors("dhatu", card, 4, (c) => `${c.gana}|${c.pada}|${c.it_status}`);
       const opts = shuffle([card, ...dists]).map((c) => {
         const lbl = `Gaṇa ${c.gana} · ${c.pada === "P" ? "Parasmaipada (P)" : c.pada === "A" ? "Ātmanepada (A)" : "Ubhayapada (U)"} · ${c.it_status}`;
         return { id: c.id, isCorrect: c.id === card.id, label: lbl, html: escapeHtml(lbl) };
@@ -908,7 +908,7 @@
       // Grammar decks (Tiṅ, Sup, Kṛt, Taddhita) — 5 choices, no cloze
       const lbl = DECK_LABELS[deck] || deck;
       if (fmt === "meaning") {
-        const dists = pickDistractors(deck, card, 4, (c) => c.artha_en);
+        const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(datasets[deck] || [], card, 4, "meaning") : pickDistractors(deck, card, 4, (c) => c.artha_sa || c.artha_en);
         const opts = shuffle([card, ...dists]).map((c) => {
           const shortEn = c.artha_en.length > 95 ? c.artha_en.slice(0, 92) + "…" : c.artha_en;
           return { id: c.id, isCorrect: c.id === card.id, label: `${c.artha_sa} — ${shortEn}`, html: `<span class="sa">${escapeHtml(c.artha_sa)}</span> — ${escapeHtml(shortEn)}` };
@@ -921,7 +921,7 @@
           explanation: `<span class="sa">${escapeHtml(card.head)}</span>: <span class="sa">${escapeHtml(card.artha_sa)}</span> — ${escapeHtml(card.artha_en)} (${escapeHtml(card.panini_note)})`,
         };
       }
-      const dists = pickDistractors(deck, card, 4, (c) => c.head);
+      const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(datasets[deck] || [], card, 4, "reverse") : pickDistractors(deck, card, 4, (c) => c.head);
       const opts = shuffle([card, ...dists]).map((c) => ({
         id: c.id, isCorrect: c.id === card.id, label: `${c.head} (${c.iast})`,
         html: `<span class="sa">${escapeHtml(c.head)}</span> <span style="opacity:.75">(${escapeHtml(c.iast)})</span>`,
@@ -936,7 +936,7 @@
     } else {
       // Avyaya — 5 choices, no cloze
       if (fmt === "meaning") {
-        const dists = pickDistractors("avyaya", card, 4, (c) => c.artha_en);
+        const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(datasets.avyaya || [], card, 4, "meaning") : pickDistractors("avyaya", card, 4, (c) => c.artha_sa || c.artha_en);
         const opts = shuffle([card, ...dists]).map((c) => {
           const shortEn = c.artha_en.length > 90 ? c.artha_en.slice(0, 87) + "…" : c.artha_en;
           return {
@@ -957,7 +957,7 @@
         };
       }
       if (fmt === "reverse") {
-        const dists = pickDistractors("avyaya", card, 4, (c) => c.iast);
+        const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(datasets.avyaya || [], card, 4, "reverse") : pickDistractors("avyaya", card, 4, (c) => c.iast);
         const opts = shuffle([card, ...dists]).map((c) => ({
           id: c.id,
           isCorrect: c.id === card.id,
@@ -1086,6 +1086,28 @@
     }
   }
 
+  function healSavedSessionCollisions(s) {
+    if (!s || !window.SastrasvamDistinct) return s;
+    const checkAndFix = (q) => {
+      if (!q || q.type === "match" || !q.cardId) return q;
+      if (window.SastrasvamDistinct.questionHasCollision(q)) {
+        const card = getDeckCard(s.deck, q.cardId);
+        if (card) return buildQuestion(s.deck, card, q.format === "form" ? "lat_form" : q.format === "gana" ? "gana_pada" : q.format);
+      }
+      return q;
+    };
+    if (s.currentQ && !s.answered) {
+      s.currentQ = checkAndFix(s.currentQ);
+    }
+    if (Array.isArray(s.questions)) {
+      const startAt = s.answered ? (s.index || 0) + 1 : (s.index || 0);
+      for (let i = startAt; i < s.questions.length; i++) {
+        s.questions[i] = checkAndFix(s.questions[i]);
+      }
+    }
+    return s;
+  }
+
   function getSavedExamSession(deck, kind) {
     const store = readSessionStore();
     const s = store.sessions[sessionKey(deck, kind)];
@@ -1210,10 +1232,11 @@
       const startOffset = (m * 4) % Math.max(1, matchPool.length);
       for (let k = 0; k < matchPool.length && picked.length < 4; k++) {
         const c = matchPool[(startOffset + k) % matchPool.length];
-        const mKey = (c.artha_en || c.id).trim().toLowerCase();
-        if (!picked.some((p) => p.id === c.id) && !usedMeanings.has(mKey)) {
+        const conflicts = window.SastrasvamDistinct
+          ? picked.some((p) => window.SastrasvamDistinct.cardsConflict(p, c, "match"))
+          : picked.some((p) => p.id === c.id || (p.artha_sa && p.artha_sa === c.artha_sa));
+        if (!conflicts) {
           picked.push(c);
-          usedMeanings.add(mKey);
         }
       }
       if (picked.length >= 2) {

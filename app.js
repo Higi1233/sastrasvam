@@ -247,7 +247,9 @@ function renderMcq() {
   const traps = shuffle(others.filter((d) => d.dhatu === currentMcqItem.dhatu || d.gana === currentMcqItem.gana));
   const trapIds = new Set(traps.map((d) => d.id));
   const nonTraps = shuffle(others.filter((d) => !trapIds.has(d.id)));
-  const distractors = [...traps, ...nonTraps].slice(0, 4);
+  const distractors = window.SastrasvamDistinct
+    ? window.SastrasvamDistinct.pickDistinct(others, currentMcqItem, 4, "dhatu_mcq", traps)
+    : [...traps, ...nonTraps].slice(0, 4);
   const options = shuffle([currentMcqItem, ...distractors]);
 
   el("mcq-options").innerHTML = options

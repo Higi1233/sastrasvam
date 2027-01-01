@@ -1326,7 +1326,7 @@
 
   function buildQuickQ(kind, item, pool) {
     if (kind === "grammar_card") {
-      const dists = shuffle(pool.filter((x) => x.id !== item.id && x.artha_en !== item.artha_en)).slice(0, 4);
+      const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(pool, item, 4, "meaning") : shuffle(pool.filter((x) => x.id !== item.id && x.artha_sa !== item.artha_sa && x.artha_en !== item.artha_en)).slice(0, 4);
       return {
         prompt: `<span class="sa">${escapeHtml(item.head)}</span>`,
         sub: `${escapeHtml(item.iast || "")} · ${escapeHtml(item.category || "")}`,
@@ -1335,7 +1335,7 @@
       };
     }
     if (kind === "dhatu_m") {
-      const dists = shuffle(pool.filter((x) => x.id !== item.id && x.artha_en !== item.artha_en)).slice(0, 4);
+      const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(pool, item, 4, "meaning") : shuffle(pool.filter((x) => x.id !== item.id && x.artha_sa !== item.artha_sa && x.artha_en !== item.artha_en)).slice(0, 4);
       return {
         prompt: `<span class="sa">${escapeHtml(item.dhatu)}</span> <span style="font-size:0.95rem;opacity:.75">(${(item.iast || formatDhatuIast(item.dhatu, item.subgroup))} · ${item.gana}${item.pada})</span>`,
         sub: `Conjugation: <span class="sa">${escapeHtml(item.lat_3sg)}</span>`,
@@ -1344,7 +1344,7 @@
       };
     }
     if (kind === "dhatu_lat") {
-      const dists = shuffle(pool.filter((x) => x.id !== item.id && x.lat_3sg !== item.lat_3sg)).slice(0, 4);
+      const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(pool, item, 4, "lat_form") : shuffle(pool.filter((x) => x.id !== item.id && x.lat_3sg !== item.lat_3sg)).slice(0, 4);
       return {
         prompt: `<span class="sa">${escapeHtml(item.dhatu)}</span> <span style="font-size:0.95rem;opacity:.75">(${item.gana}${item.pada})</span>`,
         sub: `Select the Pāṇinian Laṭ 3rd Sg. form for "${escapeHtml(item.artha_en)}":`,
@@ -1368,7 +1368,7 @@
       };
     }
     if (kind === "avy_m") {
-      const dists = shuffle(pool.filter((x) => x.id !== item.id && x.artha_en !== item.artha_en)).slice(0, 4);
+      const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(pool, item, 4, "meaning") : shuffle(pool.filter((x) => x.id !== item.id && x.artha_sa !== item.artha_sa && x.artha_en !== item.artha_en)).slice(0, 4);
       return {
         prompt: `<span class="sa">${escapeHtml(item.avyaya)}</span> <span style="font-size:0.95rem;opacity:.75">(${escapeHtml(item.iast)})</span>`,
         sub: `Category: ${escapeHtml(item.category_en)}`,

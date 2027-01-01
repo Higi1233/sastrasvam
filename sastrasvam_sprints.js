@@ -145,7 +145,7 @@
       const quotedPool = dhatus.filter((d) => d.examples && d.examples.length > 0);
       const sourceDh = [...shuffle(radar.dhWeakCards), ...shuffle(quotedPool.filter((d) => !radar.dhWeakCards.includes(d)))].slice(0, 10);
       for (const d of sourceDh) {
-        const dists = shuffle(dhatus.filter((x) => x.id !== d.id && x.artha_en !== d.artha_en)).slice(0, 4);
+        const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(dhatus, d, 4, "dhatu_mcq") : shuffle(dhatus.filter((x) => x.id !== d.id && x.artha_sa !== d.artha_sa && x.artha_en !== d.artha_en)).slice(0, 4);
         const opts = shuffle([d, ...dists]).map((c) => ({
           ok: c.id === d.id,
           card: c,
@@ -171,7 +171,7 @@
         const target = grp[Math.floor(Math.random() * grp.length)];
         const siblings = grp.filter((x) => x.id !== target.id);
         const extras = shuffle(dhatus.filter((x) => x.id !== target.id && !siblings.includes(x))).slice(0, Math.max(0, 4 - siblings.length));
-        const dists = [...siblings.slice(0, 4), ...extras].slice(0, 4);
+        const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(dhatus, target, 4, "dhatu_mcq", siblings) : [...siblings.slice(0, 4), ...extras].slice(0, 4);
         const opts = shuffle([target, ...dists]).map((c) => ({
           ok: c.id === target.id,
           card: c,
@@ -280,7 +280,7 @@
     // Audio-First Listening Sprint
     const quoted = shuffle(dhatus.filter((d) => d.examples && d.examples.length > 0)).slice(0, 10);
     for (const d of quoted) {
-      const dists = shuffle(dhatus.filter((x) => x.id !== d.id && x.lat_3sg !== d.lat_3sg)).slice(0, 4);
+      const dists = window.SastrasvamDistinct ? window.SastrasvamDistinct.pickDistinct(dhatus, d, 4, "dhatu_mcq") : shuffle(dhatus.filter((x) => x.id !== d.id && x.lat_3sg !== d.lat_3sg && x.artha_sa !== d.artha_sa)).slice(0, 4);
       const opts = shuffle([d, ...dists]).map((c) => ({
         ok: c.id === d.id,
         card: c,

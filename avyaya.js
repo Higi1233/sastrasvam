@@ -223,16 +223,9 @@
     $("avy-mcq-word").textContent = target.avyaya;
     $("avy-mcq-iast").textContent = target.iast;
 
-    const pool = allAvyayas.filter((x) => x.id !== target.id && x.artha_en !== target.artha_en);
-    const distractors = [];
-    const usedEn = new Set([target.artha_en]);
-    while (distractors.length < 4 && pool.length) {
-      const pick = pool.splice(Math.floor(Math.random() * pool.length), 1)[0];
-      if (!usedEn.has(pick.artha_en)) {
-        usedEn.add(pick.artha_en);
-        distractors.push(pick);
-      }
-    }
+    const distractors = window.SastrasvamDistinct
+      ? window.SastrasvamDistinct.pickDistinct(allAvyayas, target, 4, "meaning")
+      : allAvyayas.filter((x) => x.id !== target.id && x.artha_sa !== target.artha_sa && x.artha_en !== target.artha_en).slice(0, 4);
 
     const choices = [target, ...distractors].sort(() => Math.random() - 0.5);
     optsWrap.innerHTML = "";

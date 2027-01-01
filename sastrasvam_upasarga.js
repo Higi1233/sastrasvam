@@ -1492,7 +1492,17 @@
     } else {
       const sameRootOthers = COMBOS.filter((c) => c.root_base === combo.root_base && c.form !== combo.form);
       const otherC = COMBOS.filter((c) => c.form !== combo.form && c.meaning !== combo.meaning && !sameRootOthers.includes(c));
-      const dists = [...sameRootOthers.sort(() => Math.random() - 0.5), ...otherC.sort(() => Math.random() - 0.5)].slice(0, 4);
+      const candAll = [...sameRootOthers.sort(() => Math.random() - 0.5), ...otherC.sort(() => Math.random() - 0.5)];
+      const dists = [];
+      const usedForms = new Set([combo.form]);
+      const usedMeans = new Set([combo.meaning.toLowerCase()]);
+      for (const c of candAll) {
+        if (dists.length >= 4) break;
+        if (usedForms.has(c.form) || usedMeans.has(c.meaning.toLowerCase())) continue;
+        usedForms.add(c.form);
+        usedMeans.add(c.meaning.toLowerCase());
+        dists.push(c);
+      }
       opts = [combo, ...dists].sort(() => Math.random() - 0.5).map((c) => ({
         val: c.form,
         ok: c.form === combo.form,
