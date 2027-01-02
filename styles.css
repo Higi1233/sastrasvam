@@ -6094,3 +6094,10 @@ html[data-theme="light"] .ap-match-btn.is-matched .ap-match-tag { color: #047857
     font-size: 0.78rem;
   }
 }
+
+/* Respect .hidden on reveal buttons cleanly */
+#card-back .reveal-btn.hidden,
+#avy-card-back .reveal-btn.hidden,
+.gd-card-back .reveal-btn.hidden {
+  display: none !important;
+}
